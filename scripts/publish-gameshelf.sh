@@ -4,9 +4,10 @@
 #
 #   scripts/publish-gameshelf.sh LIBRARY DISC_FOLDER
 #
-# DISC_FOLDER holds the Redump .cue and .bin files of Saturn Bomberman (USA) (1S). The build is game.toml's,
+# DISC_FOLDER holds the Redump .cue and .bin files of Saturn Bomberman (USA) (1S), and BOX.TGA for the shelf's art. The build is game.toml's,
 # VDP1 rasteriser included, in Release. Saves and settings go to the runtime's own folder on the device, and
-# --out keeps the run's log in gameshelf's data folder for the game.
+# --out puts the runtime's own files, such as hw-log.txt, in gameshelf's data folder for the game rather than its
+# copy of the game.
 # GAMESHELF_PUBLISH names gameshelf's publish_game.py, GAMESHELF_CHECK_HOST a Linux host to check the libraries on,
 # and GAMESHELF_MAC_HOST the ssh host that builds the Mac copy from the generated C++, with Homebrew's cmake, ninja,
 # and sdl3. Without a Mac host only Linux is published.
@@ -26,13 +27,14 @@ if [ "$(sha1sum "$disc/$cue" | cut -d' ' -f1)" != e487f482cdf1ebf93e301b5e5de760
     echo "$disc/$cue isn't the Redump USA disc." >&2
     exit 1
 fi
+[ -f "$disc/BOX.TGA" ] || { echo "$disc has no BOX.TGA for the shelf's art." >&2; exit 1; }
 
 # Regenerates the C++ in build/recomp when an input changed since the last play or run.
 (cd "$here" && uv run python -m saturnrecomp.build game.toml)
 build="$here/build/gameshelf-linux"
 cmake -S "$here/build/recomp" -B "$build" -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_COMPILER=clang++ \
     -DSATURN_GAME_DIR="$here" -DSATURN_VDP1_GPL=ON -DSATURN_EXTRA="$here/decomp/swap.cmake" > /dev/null
-ninja -C "$build" saturn > /dev/null
+ninja -C "$build" saturn > "$build/gameshelf-build.log" || { tail -30 "$build/gameshelf-build.log" >&2; exit 1; }
 
 work=$(mktemp -d)
 remote=
@@ -60,12 +62,16 @@ if [ -n "$mac" ]; then
     rsync -a --include='*/' --include='*.c' --include='*.h' --include='*.cpp' --include='*.inc' --include='*.cmake' \
         --exclude='*' "$here/decomp" "$mac:$remote/"
     # SDL3 goes in lib/, so the game doesn't depend on Homebrew's copy staying where it is.
-    ssh "$mac" sh -s -- "$remote" > "$work/mac.log" << 'MAC'
+    # The copy has no git, so the build ids come from this checkout, and a room sees the Mac and Linux as one build.
+    game_build=$(git -C "$here" rev-parse --short=7 HEAD)
+    runtime_build=$(git -C "$here/saturn-recomp" rev-parse --short=7 HEAD)
+    ssh "$mac" sh -s -- "$remote" "$game_build" "$runtime_build" > "$work/mac.log" 2>&1 << 'MAC' ||
 set -eu
 src=$1
 export PATH=/opt/homebrew/bin:$PATH
 cmake -S "$src/recomp" -B "$src/build" -G Ninja -DCMAKE_BUILD_TYPE=Release -DSATURN_RUNTIME="$src/runtime" \
-    -DSATURN_GAME_DIR="$src" -DSATURN_VDP1_GPL=ON -DSATURN_EXTRA="$src/decomp/swap.cmake" > /dev/null
+    -DSATURN_GAME_DIR="$src" -DSATURN_GAME_BUILD="$2" -DSATURN_RUNTIME_BUILD="$3" -DSATURN_VDP1_GPL=ON \
+    -DSATURN_EXTRA="$src/decomp/swap.cmake" > /dev/null
 ninja -C "$src/build" saturn
 out=$src/out
 mkdir -p "$out/lib"
@@ -78,6 +84,7 @@ install_name_tool -change "$sdl3" @executable_path/lib/libSDL3.0.dylib "$out/sat
 install_name_tool -id @executable_path/lib/libSDL3.0.dylib "$out/lib/libSDL3.0.dylib" 2> /dev/null
 for binary in "$out/saturn" "$out/lib/libSDL3.0.dylib"; do codesign --force --sign - "$binary" 2> /dev/null; done
 MAC
+        { tail -30 "$work/mac.log" >&2; exit 1; }
     stage "$work/mac"
     scp -q -r "$mac:$remote/out/." "$work/mac/"
 fi
