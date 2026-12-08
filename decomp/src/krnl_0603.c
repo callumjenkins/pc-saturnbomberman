@@ -21365,52 +21365,6 @@ int f0603D468(int r4, int r5, int r6, int r7)
 }
 
 /* Lifted by decomp/lift.py, not yet rewritten by hand. */
-int f0603D51E(int r4, int r5, int r6, int r7)
-{
-    int r0, r14;
-
-    r14 = R(14);
-    while (1) {
-        r0 = GCALL0(0x0603E212);
-        if ((r0 & r0) == 0) {
-            POLL();
-            r0 = GCALL1(r14, 2);
-            continue;
-        } else {
-            break;
-        }
-    }
-    r0 = GCALL2(0x0601A2AC, 0, 0x060B5B72);
-    r0 = GCALL2(0x0601A2AC, 1, 0x060B5B84);
-    SETR(12, 0x0601A942);
-    SETR(13, 0x0601A2AC);
-    r0 = GJUMP0(0x0603D53E);
-    return r0;
-}
-
-/* Lifted by decomp/lift.py, not yet rewritten by hand. */
-int f0603D53E(int r4, int r5, int r6, int r7)
-{
-    int r0, r12, r14;
-
-    r12 = R(12);
-    r14 = R(14);
-    while (1) {
-        r0 = GCALL0(r12);
-        if (!((r0 & r0) == 0)) {
-            POLL();
-            r0 = GCALL1(r14, 2);
-            continue;
-        } else {
-            break;
-        }
-    }
-    r0 = GCALL0(0x0603E1F0);
-    r0 = GJUMP0(0x0603D552);
-    return r0;
-}
-
-/* Lifted by decomp/lift.py, not yet rewritten by hand. */
 int f0603D5A4(int r4, int r5, int r6, int r7)
 {
     int r0;
@@ -22692,135 +22646,6 @@ int f0603FDD0(int r4, int r5, int r6, int r7)
     SETSP(sp);
     UNFRAME(sp);
     r0 = GJUMP0(0x06023450);
-    return r0;
-}
-
-/* Lifted by decomp/lift.py, not yet rewritten by hand. */
-int f0603FEC6(int r4, int r5, int r6, int r7)
-{
-    int r0, r8, r9, r10, r11, r12, r14;
-
-    r10 = R(10);
-    r11 = R(11);
-    r12 = R(12);
-    r14 = R(14);
-    r8 = R(8);
-    r9 = R(9);
-    while (1) {
-        r0 = GCALL1(0x06040918, 22);
-        r0 = r0 & 0xFFFF;
-        if (!((r0 & r0) == 0)) {
-            POLL();
-            SETIN(0, r0);
-            r0 = GCALL1(r14, 2);
-            continue;
-        } else {
-            break;
-        }
-    }
-    r0 = GCALL0(0x0603E46E);
-    SETIN(0, r0);
-    r0 = GCALL1(r10, 0);
-    if (!((r0 & r0) == 0)) {
-        SETIN(0, r0);
-        r0 = GCALL1(r12, 57);
-        r0 = GCALL0(0x0603FDD0);
-        SETIN(0, r0);
-        r0 = GCALL2(r9, 0, 0x060B5EDC);
-        r0 = GCALL0(0x06023450);
-        r0 = GCALL2(0x060408B2, 22, 0);
-        r0 = LD16(r8 + 22);
-        SETIN(0, r0);
-        r0 = GCALL3(r11, r0, 62, 62);
-        SETIN(0, r0);
-        r0 = GCALL1(r12, 58);
-    }
-    r0 = GCALL1(0x0604092C, 22);
-    r0 = GCALL1(0x0604092C, 23);
-    r0 = GJUMP0(0x0603FF5C);
-    return r0;
-}
-
-/* Lifted by decomp/lift.py, not yet rewritten by hand. */
-int f0603FF5C(int r4, int r5, int r6, int r7)
-{
-    int r0, r8, r9, r10, r11, r12, r14;
-
-    r10 = R(10);
-    r11 = R(11);
-    r12 = R(12);
-    r14 = R(14);
-    r8 = R(8);
-    r9 = R(9);
-    while (1) {
-        r0 = GCALL1(0x06040918, 23);
-        r0 = r0 & 0xFFFF;
-        if (!((r0 & r0) == 0)) {
-            POLL();
-            SETIN(0, r0);
-            r0 = GCALL1(r14, 2);
-            continue;
-        } else {
-            break;
-        }
-    }
-    SETIN(0, r0);
-    r0 = GCALL1(r10, 1);
-    if (!((r0 & r0) == 0)) {
-        SETIN(0, r0);
-        r0 = GCALL1(r12, 57);
-        SETIN(0, r0);
-        r0 = GCALL2(r9, 1, 0x060B5EF6);
-        r0 = GCALL0(0x06023450);
-        r0 = GCALL2(0x060408B2, 23, 1);
-        r4 = LD16(146 + r8);
-        SETIN(0, 146);
-        r0 = GCALL3(r11, r4, 62, 62);
-    }
-    SETIN(0, r0);
-    r0 = GCALL1(r14, 61);
-    r0 = GCALL0(0x0603E462);
-    SETIN(0, r0);
-    r0 = GCALL1(r14, 31);
-    SETIN(0, r0);
-    r0 = GCALL1(r12, 58);
-    r0 = GCALL1(0x0604092C, 22);
-    r0 = GCALL1(0x0604092C, 23);
-    r0 = GJUMP0(0x0603FFB4);
-    return r0;
-}
-
-/* Lifted by decomp/lift.py, not yet rewritten by hand. */
-int f0603FFB4(int r4, int r5, int r6, int r7)
-{
-    int r0, r13, r14;
-
-    r13 = R(13);
-    r14 = R(14);
-    while (1) {
-        r0 = GCALL1(0x06040918, 23);
-        r0 = r0 & 0xFFFF;
-        if (!((r0 & r0) == 0)) {
-            POLL();
-            SETIN(0, r0);
-            r0 = GCALL1(r14, 2);
-            continue;
-        } else {
-            break;
-        }
-    }
-    r0 = GCALL1(0x0604092C, 23);
-    SETIN(0, r0);
-    r0 = GCALL3(r13, 32, -1, 0);
-    SETIN(0, r0);
-    r0 = GCALL3(r13, 16, -2, 0);
-    SETIN(0, r0);
-    r0 = GCALL3(r13, 8, -4, 0);
-    SETIN(0, r0);
-    r0 = GCALL3(r13, 48, -2, -2);
-    SETIN(0, r0);
-    r0 = GCALL3(r13, 136, -2, 0);
-    r0 = GJUMP0(0x0603FFF2);
     return r0;
 }
 
@@ -24238,5 +24063,416 @@ int f0603EDF6(int r4, int r5, int r6, int r7)
     SETSP(sp);
     UNFRAME(sp);
     r0 = GJUMP2(0x06068A8E, (r0 & 0xFFFF), r5);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0603D51E(int r4, int r5, int r6, int r7)
+{
+    int r0, r14;
+    ENTRY_SP(sp);
+
+    r14 = R(14);
+    while (1) {
+        SETSP(sp);
+        r0 = GCALL0(0x0603E212);
+        if ((r0 & r0) == 0) {
+            POLL();
+            SETR(14, r14);
+            SETSP(sp);
+            SETPR(0x0603D51E);
+            r0 = GCALL1(r14, 2);
+            continue;
+        } else {
+            break;
+        }
+    }
+    SETR(13, 0x0601A2AC);
+    SETR(14, r14);
+    SETSP(sp);
+    SETPR(0x0603D52E);
+    r0 = GCALL2(0x0601A2AC, 0, 0x060B5B72);
+    SETR(13, 0x0601A2AC);
+    SETR(14, r14);
+    SETSP(sp);
+    SETPR(0x0603D534);
+    r0 = GCALL2(0x0601A2AC, 1, 0x060B5B84);
+    SETR(12, 0x0601A942);
+    SETR(13, 0x0601A2AC);
+    UNFRAME(sp);
+    r0 = GJUMP0(0x0603D53E);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0603D53E(int r4, int r5, int r6, int r7)
+{
+    int r0, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    r12 = R(12);
+    r13 = R(13);
+    r14 = R(14);
+    while (1) {
+        SETSP(sp);
+        r0 = GCALL0(r12);
+        if (!((r0 & r0) == 0)) {
+            POLL();
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP(sp);
+            SETPR(0x0603D53E);
+            r0 = GCALL1(r14, 2);
+            continue;
+        } else {
+            break;
+        }
+    }
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP(sp);
+    SETPR(0x0603D54A);
+    r0 = GCALL0(0x0603E1F0);
+    UNFRAME(sp);
+    r0 = GJUMP0(0x0603D552);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0603FEC6(int r4, int r5, int r6, int r7)
+{
+    int r0, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r13 = R(13);
+    r14 = R(14);
+    r8 = R(8);
+    r9 = R(9);
+    while (1) {
+        SETSP(sp);
+        r0 = GCALL1(0x06040918, 22);
+        r0 = r0 & 0xFFFF;
+        if (!((r0 & r0) == 0)) {
+            POLL();
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP(sp);
+            SETPR(0x0603FEC6);
+            SETIN(0, r0);
+            r0 = GCALL1(r14, 2);
+            continue;
+        } else {
+            break;
+        }
+    }
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP(sp);
+    SETPR(0x0603FED6);
+    r0 = GCALL0(0x0603E46E);
+    SETSP(sp);
+    SETIN(0, r0);
+    r0 = GCALL1(r10, 0);
+    if (!((r0 & r0) == 0)) {
+        SETSP(sp);
+        SETIN(0, r0);
+        r0 = GCALL1(r12, 57);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP(sp);
+        SETPR(0x0603FEE8);
+        r0 = GCALL0(0x0603FDD0);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP(sp);
+        SETPR(0x0603FEEE);
+        SETIN(0, r0);
+        r0 = GCALL2(r9, 0, 0x060B5EDC);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP(sp);
+        SETPR(0x0603FEF4);
+        r0 = GCALL0(0x06023450);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP(sp);
+        SETPR(0x0603FEFA);
+        r0 = GCALL2(0x060408B2, 22, 0);
+        r0 = LD16(r8 + 22);
+        SETSP(sp);
+        SETIN(0, r0);
+        r0 = GCALL3(r11, r0, 62, 62);
+        SETSP(sp);
+        SETIN(0, r0);
+        r0 = GCALL1(r12, 58);
+    }
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP(sp);
+    SETPR(0x0603FF0E);
+    r0 = GCALL1(0x0604092C, 22);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP(sp);
+    SETPR(0x0603FF12);
+    r0 = GCALL1(0x0604092C, 23);
+    UNFRAME(sp);
+    r0 = GJUMP0(0x0603FF5C);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0603FF5C(int r4, int r5, int r6, int r7)
+{
+    int r0, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r13 = R(13);
+    r14 = R(14);
+    r8 = R(8);
+    r9 = R(9);
+    while (1) {
+        SETSP(sp);
+        r0 = GCALL1(0x06040918, 23);
+        r0 = r0 & 0xFFFF;
+        if (!((r0 & r0) == 0)) {
+            POLL();
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP(sp);
+            SETPR(0x0603FF5C);
+            SETIN(0, r0);
+            r0 = GCALL1(r14, 2);
+            continue;
+        } else {
+            break;
+        }
+    }
+    SETSP(sp);
+    SETIN(0, r0);
+    r0 = GCALL1(r10, 1);
+    if (!((r0 & r0) == 0)) {
+        SETSP(sp);
+        SETIN(0, r0);
+        r0 = GCALL1(r12, 57);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP(sp);
+        SETPR(0x0603FF7A);
+        SETIN(0, r0);
+        r0 = GCALL2(r9, 1, 0x060B5EF6);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP(sp);
+        SETPR(0x0603FF80);
+        r0 = GCALL0(0x06023450);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP(sp);
+        SETPR(0x0603FF86);
+        r0 = GCALL2(0x060408B2, 23, 1);
+        r4 = LD16(146 + r8);
+        SETSP(sp);
+        SETIN(0, 146);
+        r0 = GCALL3(r11, r4, 62, 62);
+    }
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP(sp);
+    SETPR(0x0603FF94);
+    SETIN(0, r0);
+    r0 = GCALL1(r14, 61);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP(sp);
+    SETPR(0x0603FF9A);
+    r0 = GCALL0(0x0603E462);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP(sp);
+    SETPR(0x0603FF9E);
+    SETIN(0, r0);
+    r0 = GCALL1(r14, 31);
+    SETSP(sp);
+    SETIN(0, r0);
+    r0 = GCALL1(r12, 58);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP(sp);
+    SETPR(0x0603FFA8);
+    r0 = GCALL1(0x0604092C, 22);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP(sp);
+    SETPR(0x0603FFAC);
+    r0 = GCALL1(0x0604092C, 23);
+    UNFRAME(sp);
+    r0 = GJUMP0(0x0603FFB4);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0603FFB4(int r4, int r5, int r6, int r7)
+{
+    int r0, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r13 = R(13);
+    r14 = R(14);
+    r8 = R(8);
+    r9 = R(9);
+    while (1) {
+        SETSP(sp);
+        r0 = GCALL1(0x06040918, 23);
+        r0 = r0 & 0xFFFF;
+        if (!((r0 & r0) == 0)) {
+            POLL();
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP(sp);
+            SETPR(0x0603FFB4);
+            SETIN(0, r0);
+            r0 = GCALL1(r14, 2);
+            continue;
+        } else {
+            break;
+        }
+    }
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP(sp);
+    SETPR(0x0603FFC2);
+    r0 = GCALL1(0x0604092C, 23);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP(sp);
+    SETPR(0x0603FFCA);
+    SETIN(0, r0);
+    r0 = GCALL3(r13, 32, -1, 0);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP(sp);
+    SETPR(0x0603FFD2);
+    SETIN(0, r0);
+    r0 = GCALL3(r13, 16, -2, 0);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP(sp);
+    SETPR(0x0603FFDA);
+    SETIN(0, r0);
+    r0 = GCALL3(r13, 8, -4, 0);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP(sp);
+    SETPR(0x0603FFE2);
+    SETIN(0, r0);
+    r0 = GCALL3(r13, 48, -2, -2);
+    SETR(14, r14);
+    SETSP(sp);
+    SETPR(0x0603FFEA);
+    SETIN(0, r0);
+    r0 = GCALL3(r13, 136, -2, 0);
+    UNFRAME(sp);
+    r0 = GJUMP0(0x0603FFF2);
     return r0;
 }

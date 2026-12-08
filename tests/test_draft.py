@@ -55,3 +55,12 @@ def test_a_tail_the_plain_lift_refuses_is_lifted_parked(monkeypatch):
         return "parked\n"
     monkeypatch.setattr(draft.lift, "lift", lifted)
     assert draft.lift_one(None, 0x06006000, {}, False) == "parked\n"
+
+
+def test_a_function_with_a_call_that_returns_to_a_resume_point_resumes():
+    # bsr to BASE + 12 returns to BASE + 4, an entry of its own; the second function makes no call
+    words = (0xB004, 0x0009, 0x000B, 0x0009, 0x000B, 0x0009, 0x000B, 0x0009)
+    image = draft.sh2.Image(b"".join(w.to_bytes(2, "big") for w in words), 0x06006000)
+    code = {0x06006000: {0x06006000, 0x06006002, 0x06006004, 0x06006006}, 0x06006004: {0x06006004, 0x06006006},
+            0x06006008: {0x06006008, 0x0600600A}}
+    assert (draft.resumes(image, 0x06006000, code), draft.resumes(image, 0x06006008, code)) == (True, False)

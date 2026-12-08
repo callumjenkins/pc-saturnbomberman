@@ -18223,38 +18223,6 @@ int f0606684C(int r4)
 }
 
 /* Lifted by decomp/lift.py, not yet rewritten by hand. */
-int f060674DC(int r4, int r5, int r6, int r7)
-{
-    int r0, r14;
-
-    r14 = R(14);
-    while (1) {
-        r0 = GCALL0(0x06065F18);
-        r0 = (short)r0;
-        if ((r0 & r0) == 0) {
-            POLL();
-            SETIN(0, r0);
-            r0 = GCALL1(r14, 2);
-            continue;
-        } else {
-            break;
-        }
-    }
-    r0 = GCALL0(0x06065F2C);
-    r0 = GCALL2(0x0601A2AC, 0, 0x060B7AA2);
-    r0 = GCALL2(0x0601A2AC, 1, 0x060B7AA2);
-    r0 = GCALL1(0x060234A6, 1);
-    r0 = GCALL2(0x0601A97C, 2, 2);
-    r0 = GCALL0(0x06065924);
-    GCALL0(0x06065468);
-    GCALL3(0x0600D026, 2, 128, 128);
-    r0 = GCALL0(0x0603C7BC);
-    SETR(13, 0x06039FBC);
-    r0 = GJUMP0(0x06067532);
-    return r0;
-}
-
-/* Lifted by decomp/lift.py, not yet rewritten by hand. */
 int f06067608(void)
 {
     int r0, r1, r3, r4, r5, r12, r14, c1;
@@ -22684,5 +22652,58 @@ int f0606C8CA(int r4)
     SETSP((sp - 4));
     SETR(14, LD32((sp - 4)));
     SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060674DC(int r4, int r5, int r6, int r7)
+{
+    int r0, r14;
+    ENTRY_SP(sp);
+
+    r14 = R(14);
+    while (1) {
+        SETSP(sp);
+        r0 = GCALL0(0x06065F18);
+        r0 = (short)r0;
+        if ((r0 & r0) == 0) {
+            POLL();
+            SETR(14, r14);
+            SETSP(sp);
+            SETPR(0x060674DC);
+            SETIN(0, r0);
+            r0 = GCALL1(r14, 2);
+            continue;
+        } else {
+            break;
+        }
+    }
+    SETSP(sp);
+    r0 = GCALL0(0x06065F2C);
+    SETR(14, r14);
+    SETSP(sp);
+    SETPR(0x060674F6);
+    r0 = GCALL2(0x0601A2AC, 0, 0x060B7AA2);
+    SETR(14, r14);
+    SETSP(sp);
+    SETPR(0x060674FE);
+    r0 = GCALL2(0x0601A2AC, 1, 0x060B7AA2);
+    SETR(14, r14);
+    SETSP(sp);
+    SETPR(0x06067504);
+    r0 = GCALL1(0x060234A6, 1);
+    SETSP(sp);
+    r0 = GCALL2(0x0601A97C, 2, 2);
+    SETSP(sp);
+    r0 = GCALL0(0x06065924);
+    SETSP(sp);
+    GCALL0(0x06065468);
+    SETSP(sp);
+    GCALL3(0x0600D026, 2, 128, 128);
+    SETSP(sp);
+    r0 = GCALL0(0x0603C7BC);
+    SETR(13, 0x06039FBC);
+    UNFRAME(sp);
+    r0 = GJUMP0(0x06067532);
     return r0;
 }
