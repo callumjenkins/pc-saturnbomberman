@@ -87,3 +87,9 @@ def test_the_text_of_a_card_is_lit_cells_in_the_font():
 
 def test_a_character_the_font_lacks_is_blank_and_still_takes_its_place():
     assert pixelfont.cells("?") == [] and pixelfont.width("?A") == 2 * pixelfont.ADVANCE - 1
+
+
+def test_the_functions_bar_leaves_out_the_rows_kept_as_sh2_and_the_rows_that_are_not_code():
+    rows = [row("KRNL", 10, "swapped"), row("KRNL", 10, "drafted"), row("KRNL", 2, "asm", piece="yes"), row("KRNL", 4, "dead")]
+    m = cards.measure(rows)
+    assert (m.krnl_rows, m.krnl_swapped_rows) == (2, 1)

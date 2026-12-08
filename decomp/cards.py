@@ -20,6 +20,7 @@ import status
 import treemap
 
 CELL = 4
+KEPT = ("asm", "dead")      # rows that stay as the recompile's code or are not code, which no C is meant to replace
 WIDTH, HEIGHT = 324, 200
 TRACK_X, TRACK_WIDTH, TRACK_HEIGHT = 2, 274, 9
 PERCENT_RIGHT = 322
@@ -91,7 +92,7 @@ def measure(rows: list[dict[str, str]], trace: beetle_trace.Trace | None = None)
     return Measures(
         rows=len(rows), instructions=instructions(own), online=instructions(r for r in own if r["module"] == "XBAND"),
         run=instructions(r for r in own if r["executed"] == "yes"), swapped=instructions(r for r in own if r["state"] == "swapped"),
-        krnl_rows=sum(r["module"] == "KRNL" for r in rows), krnl_swapped_rows=sum(r["module"] == "KRNL" and r["state"] == "swapped" for r in rows),
+        krnl_rows=sum(r["module"] == "KRNL" and r["state"] not in KEPT for r in rows), krnl_swapped_rows=sum(r["module"] == "KRNL" and r["state"] == "swapped" for r in rows),
         krnl_instructions=instructions(krnl), krnl_swapped=instructions(r for r in krnl if r["state"] == "swapped"),
         krnl_run=instructions(run), krnl_run_swapped=instructions(r for r in run if r["state"] == "swapped"), trace=trace)
 
@@ -266,7 +267,7 @@ Instruction counts leave out the rows that start inside another function, such a
 | Recompilation | Game code run without XBAND | {m.run:,} instructions | {offline:,}, which is the above less the {m.online:,} of XBAND | XBAND is the online modem code. No offline route reaches it. |
 {trace_rows}| Recompilation | Frame routes and sound match | {frames[0]} | {frames[1]} checks of tests/frames.py | The routes' frame hashes and sound match what was recorded. The hashes were recorded on this build, so they show that nothing moved, not that it was right. |
 | Recompilation | Routes in sync with Beetle | {beetle[0]} | {beetle[1]} routes | Routes whose menus and play `bomberman compare` shows the same as Beetle Saturn, the reference core. Menus match to the dot. In play, enemies drift a few dots because the core's disc loads take longer. |
-| Decompilation | KRNL functions in C | {m.krnl_swapped_rows:,} | {m.krnl_rows:,} KRNL rows | Swapped: the build runs the C, the cosim agrees, and every frame route and the sound match. |
+| Decompilation | KRNL functions in C | {m.krnl_swapped_rows:,} | {m.krnl_rows:,} KRNL rows that are not `asm` or `dead` | Swapped: the build runs the C, the cosim agrees, and every frame route and the sound match. |
 | Decompilation | KRNL instructions in C | {m.krnl_swapped:,} | {m.krnl_instructions:,} | The same functions, weighted by size. |
 | Decompilation | Code a route runs that is C | {m.krnl_run_swapped:,} | {m.krnl_run:,} KRNL instructions a route runs | The share of what the routes reach that is already C. |
 | Decompilation | Whole game instructions in C | {m.swapped:,} | {m.instructions:,} | BOOT, IP and FLD are partly done; H2H, XBAND and XS have not started. XBAND is {100 * m.online / m.instructions:.0f}% of the total. |
