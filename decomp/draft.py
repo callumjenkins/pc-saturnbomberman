@@ -23,25 +23,37 @@ import lift  # noqa: E402
 import modules  # noqa: E402
 import status  # noqa: E402
 import structure  # noqa: E402
+from saturnrecomp import sh2  # noqa: E402
 
 INCLUDE = '#include "krnl.h"\n'
 MARK = "#### "
 NOTE = "/* Lifted by decomp/lift.py, not yet rewritten by hand. */\n"
+TAIL = "a piece of a larger function"           # how the lifter refuses a return with the stack off
 
 
 def lift_all(addresses: list[int]) -> str:
-    """The drafts as blocks, each lifted parked when status.tsv says a task can park in it."""
+    """The drafts as blocks, each lifted parked when status.tsv says a task can park in it, or when it is the tail of a
+    larger function, which returns with that function's frame popped and so needs r15 kept in the context."""
     image, code = status.image(), status.function_code()
     module = modules.current().name
     parked = {address for (name, address), row in status.previous().items() if name == module and row.yields}
     blocks = []
     for address in addresses:
         try:
-            draft = lift.lift(image, address, code.get(address), code, address in parked)
+            draft = lift_one(image, address, code, address in parked)
             blocks.append("%s%08X ok\n%s" % (MARK, address, draft))
         except (lift.Unsupported, structure.Unstructured) as error:
             blocks.append("%s%08X refused: %s\n" % (MARK, address, str(error).replace("\n", " ")))
     return "".join(blocks)
+
+
+def lift_one(image: sh2.Image, address: int, code: dict[int, set[int]], parked: bool) -> str:
+    try:
+        return lift.lift(image, address, code.get(address), code, parked)
+    except lift.Unsupported as error:
+        if parked or not str(error).endswith(TAIL):
+            raise
+        return lift.lift(image, address, code.get(address), code, True)
 
 
 def place(folder: str) -> dict[int, str]:

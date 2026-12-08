@@ -46,3 +46,12 @@ def test_a_function_a_task_can_park_in_is_lifted_parked(monkeypatch):
     monkeypatch.setattr(draft.lift, "lift", lambda image, address, code, functions, parked: "parked\n" if parked else "plain\n")
     out = draft.lift_all([0x06006000, 0x06006010])
     assert out == "#### 06006000 ok\nparked\n#### 06006010 ok\nplain\n"
+
+
+def test_a_tail_the_plain_lift_refuses_is_lifted_parked(monkeypatch):
+    def lifted(image, address, code, functions, parked):
+        if not parked:
+            raise draft.lift.Unsupported("returns with the stack 4 bytes off at 06006008: " + draft.TAIL)
+        return "parked\n"
+    monkeypatch.setattr(draft.lift, "lift", lifted)
+    assert draft.lift_one(None, 0x06006000, {}, False) == "parked\n"

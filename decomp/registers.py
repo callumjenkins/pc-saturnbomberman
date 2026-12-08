@@ -67,6 +67,11 @@ def written(image: sh2.Image, code: set[int]) -> frozenset[int]:
     return frozenset(r for r in found if 8 <= r <= 14)
 
 
+def popped(image: sh2.Image, code: set[int]) -> frozenset[int]:
+    """r8 to r14 that the instructions at `code`, delay slots included, pop off the stack."""
+    return frozenset(ins.n for ins in map(image.insn, code) if ins.text.startswith("mov.l @r15+,") and 8 <= ins.n <= 14)
+
+
 def kept(image: sh2.Image, code: set[int]) -> frozenset[int]:
     """r4 to r7 that the instructions at `code`, delay slots included, never write: they reach a call still holding
     what the function's caller passed."""

@@ -334,7 +334,7 @@ def walk(image: "sh2.Image", entry: int, code: set[int] | None, parked: bool,
             if ins.op in ("rts", "jmp") or leaves and ins.op == "bra":
                 if base is not None:
                     raise Unsupported("leaves below a frame of a run-time size at %08X" % at)
-                if sp and not (parked and ins.op != "rts"):
+                if sp and not (parked and (ins.op != "rts" or sp > 0)):
                     raise Unsupported("returns with the stack %d bytes off at %08X: a piece of a larger function"
                                       % (sp, at))
                 if ins.op != "rts" and (leaves or ins.op == "jmp"):
@@ -523,7 +523,8 @@ def read_block(image: "sh2.Image", entry: int, start: int, stops: Stops, params:
             step(slot, st, image)
             for reg in gives:                   # what callers read of r1 to r7 after the call, which the context carries back
                 st.effect("SETR(%d, %s);" % (reg, strip(st.get(reg))))
-            for reg in sorted(st.touched - st.saved if code is not None else ()):   # r8 to r14 written and not pushed: the function hands them on
+            # r8 to r14 written and neither pushed nor popped: the function hands them on
+            for reg in sorted(st.touched - st.saved - registers.popped(image, code) if code is not None else ()):
                 st.effect("SETR(%d, %s);" % (reg, strip(st.get(reg))))
             block.kind = "return"
             break

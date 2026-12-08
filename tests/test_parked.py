@@ -103,3 +103,22 @@ def test_saving_mach_or_macl_where_a_task_cannot_park_still_leaves_the_registers
     words = [encode("sts.l macl,@-Rn", 15), encode("lds.l @Rm+,macl", 0, 15), RTS, NOP]
     image = sh2.Image(b"".join(struct.pack(">H", w) for w in words), BASE)
     assert "MACL" not in lift.lift(image, BASE, None, None, False)
+
+
+# The shared tail of a function whose entry pushed r14: it sets r14 and pops the caller's r14 before it returns.
+TAIL = [encode("mov #imm,Rn", 14, low=5), encode("mov.l @Rm+,Rn", 14, 15), RTS, NOP]
+
+
+def tail_lifted(parked: bool) -> list[str]:
+    image = sh2.Image(b"".join(struct.pack(">H", w) for w in TAIL), BASE)
+    code = lift.lift(image, BASE, {BASE + 2 * i for i in range(4)}, {BASE: {BASE + 2 * i for i in range(4)}}, parked)
+    return [line.strip() for line in code.splitlines()[2:-1] if line.strip()]
+
+
+def test_a_parked_tail_that_pops_its_callers_push_returns_with_r15_above_its_entry_and_the_popped_r14():
+    assert tail_lifted(True) == ["ENTRY_SP(sp);", "SETR(14, LD32(sp));", "SETSP((sp + 4));"]
+
+
+def test_a_tail_that_pops_its_callers_push_is_refused_unless_parked():
+    with pytest.raises(lift.Unsupported, match="stack 4 bytes off"):
+        tail_lifted(False)
