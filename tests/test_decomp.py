@@ -277,7 +277,24 @@ def test_a_swapped_row_is_kept_when_the_table_is_rebuilt_without_the_game_toml_e
 def test_the_summary_counts_each_state_per_module():
     rows = [status.Row("KRNL", 1, 5, 0, True, "swapped"), status.Row("KRNL", 2, 5, 1, False)]
     line = [ln for ln in status.summary(rows).splitlines() if ln.startswith("KRNL")][0].split()
-    assert line[1:] == ["2", "1", "1", "0", "1", "0", "1", "0"]
+    assert line[1:] == ["2", "1", "1", "0", "1", "0", "1", "0", "0"]
+
+
+def test_the_reason_column_survives_a_round_trip(tmp_path):
+    table = tmp_path / "status.tsv"
+    status.write_table([status.Row("KRNL", 1, 5, 0, False, "dead", reason="not code"), status.Row("KRNL", 2, 5, 0, False)], str(table))
+    old = status.previous(str(table))
+    assert (old[("KRNL", 1)].reason, old[("KRNL", 2)].reason) == ("not code", "")
+
+
+def test_an_asm_or_dead_row_without_a_reason_is_reported():
+    rows = [status.Row("KRNL", 1, 5, 0, False, "asm"), status.Row("KRNL", 2, 5, 0, False, "dead", reason="data"),
+            status.Row("KRNL", 3, 5, 0, False)]
+    assert [r.address for r in status.unexplained(rows)] == [1]
+
+
+def test_every_asm_and_dead_row_of_the_table_gives_a_reason():
+    assert status.unexplained(list(status.previous().values())) == []
 
 
 def test_a_function_a_task_can_park_in_cannot_be_swapped(tmp_path):

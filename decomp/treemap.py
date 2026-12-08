@@ -22,15 +22,17 @@ ROOT = os.path.dirname(HERE)
 STATUS = os.path.join(HERE, "status.tsv")
 
 BAND = 0x1000
-FILL = {"swapped": "#9cc5a1", "drafted": "#e3b25d", "run": "#d6455d", "unrun": "#a3acb8"}
+FILL = {"swapped": "#9cc5a1", "drafted": "#e3b25d", "asm": "#7d9cc9", "dead": "#e4e4e4", "run": "#d6455d", "unrun": "#a3acb8"}
 HEADER = 15  # height of the label strip of a module or band
 MEANINGS = {
     "swapped": "The build runs its C. The cosim agrees, every frame route and the sound match, and Beetle Saturn shows the same play.",
     "drafted": "C exists in decomp/src and has not been swapped in: it was refused, differs, or is waiting for more trials.",
+    "asm": "Kept as the game's SH-2 code, which the recompile translates, for the reason its row gives.",
+    "dead": "Never runs as code, for the reason its row gives.",
     "run": "No C yet, and a route runs it.",
     "unrun": "No C yet, and no route runs it.",
 }
-NAMES = {"swapped": "Swapped", "drafted": "Drafted", "run": "To do, run by a route", "unrun": "To do, never run"}
+NAMES = {"swapped": "Swapped", "drafted": "Drafted", "asm": "Kept as SH-2", "dead": "Dead", "run": "To do, run by a route", "unrun": "To do, never run"}
 PAD = 2
 STATES = tuple(MEANINGS)
 RECOMP_FILL = {"ran": "#6fb3d9", "unran": "#a3acb8"}
@@ -51,7 +53,7 @@ def band_name(band: int) -> str:
 
 
 def state_of(row: dict[str, str]) -> str:
-    if row["state"] in ("swapped", "drafted"):
+    if row["state"] in ("swapped", "drafted", "asm", "dead"):
         return row["state"]
     return "run" if row.get("executed") == "yes" else "unrun"
 

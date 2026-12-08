@@ -3,9 +3,9 @@
     python decomp/status.py            # rewrite the table from the build, the coverage files and src/
     python decomp/status.py --summary  # counts by module and state
 
-One row per function the recompile found. Everything but `state` and `name` is read from the build, so
-rerunning keeps the table current. A state set by hand in the old table (`dead`) and every name carry
-over.
+One row per function the recompile found. Everything but `state`, `name` and `reason` is read from the build,
+so rerunning keeps the table current. A state set by hand in the old table (`asm` or `dead`), every name and
+every reason carry over.
 """
 import argparse
 import collections
@@ -22,18 +22,19 @@ from saturnrecomp import build as recomp_build, config, sh2  # noqa: E402
 from saturnrecomp.analysis import resume  # noqa: E402
 from saturnrecomp.recomp import __main__ as recomp_main, discover, emit  # noqa: E402
 
-COLUMNS = ("module", "address", "insns", "calls", "leaf", "executed", "yields", "hooked", "piece", "state", "name")
+COLUMNS = ("module", "address", "insns", "calls", "leaf", "executed", "yields", "hooked", "piece", "state", "name", "reason")
 COVERAGE = ("build/test/*/coverage.txt", "build/run/*/coverage.txt", "build/play/*/replay/coverage.txt")
 HERE = os.path.dirname(os.path.abspath(__file__))
 KRNL = ("KRNL", "build/extract/BOMSS/0KRNL.BIN", 0x06006000)
 ROOT = os.path.dirname(HERE)
 SRC = os.path.join(HERE, "src")
-STATES = ("todo", "drafted", "swapped", "dead")
+STATES = ("todo", "drafted", "swapped", "asm", "dead")
 TABLE = os.path.join(HERE, "status.tsv")
 _BRANCHES = ("bt", "bf", "bt/s", "bf/s", "bra")
 _CALL = re.compile(r"\b(?:bsr|jsr|bsrf)\b")
 _DEFINED = re.compile(r"^[^\s#/*].*?\bf([0-9A-F]{8})\(", re.MULTILINE)
 _ENDS = ("bra", "braf", "jmp", "rts", "rte")
+_KEPT = ("swapped", "asm", "dead")         # states a rebuilt table keeps from the old one
 _REPLACE = re.compile(r'\[\[replace\]\]\s*\nmodule = "(\w+)"\s*\nat = (0x[0-9A-Fa-f]+)')
 
 
@@ -49,6 +50,7 @@ class Row:
     yields: bool = False                    # a task can park inside it, so host code cannot stand in for it
     hooked: bool = False                    # its code holds an address game.toml hooks, which C never runs
     piece: bool = False                     # it starts inside another function: a resume point, which that function's C covers
+    reason: str = ""                        # why an `asm` or `dead` row is not C
 
     @property
     def leaf(self) -> bool:
@@ -57,7 +59,7 @@ class Row:
     def fields(self) -> list[str]:
         return [self.module, "%08X" % self.address, str(self.insns), str(self.calls), "yes" if self.leaf else "no",
                 "yes" if self.executed else "no", "yes" if self.yields else "no",
-                "yes" if self.hooked else "no", "yes" if self.piece else "no", self.state, self.name]
+                "yes" if self.hooked else "no", "yes" if self.piece else "no", self.state, self.name, self.reason]
 
 
 def body(image: sh2.Image, address: int) -> list[sh2.Insn]:
@@ -103,7 +105,8 @@ def build_table(root: str = ROOT) -> list[Row]:
         row.piece = row.address in inside.get(row.module, ())
         was = old.get(key)
         row.name = was.name if was else ""
-        if was and was.state in ("dead", "swapped"):
+        row.reason = was.reason if was else ""
+        if was and was.state in _KEPT:
             row.state = was.state
         elif not old and key in swapped:
             row.state = "swapped"
@@ -231,7 +234,7 @@ def previous(path: str = TABLE) -> dict[tuple[str, int], Row]:
             old[(fields["module"], address)] = Row(
                 fields["module"], address, int(fields["insns"]), int(fields["calls"]), fields["executed"] == "yes",
                 fields["state"], fields["name"], fields.get("yields") == "yes", fields.get("hooked") == "yes",
-                fields.get("piece") == "yes")
+                fields.get("piece") == "yes", fields.get("reason", ""))
     return old
 
 
@@ -283,6 +286,11 @@ def summary(rows: list[Row]) -> str:
         lines.append("%-6s %9d %7d %8d %7d" % (module, c["functions"], c["leaves"], c["executed"], c["yields"])
                      + "".join("%9d" % c[s] for s in STATES))
     return "\n".join(lines)
+
+
+def unexplained(rows: list[Row]) -> list[Row]:
+    """The `asm` and `dead` rows that give no reason."""
+    return [row for row in rows if row.state in ("asm", "dead") and not row.reason]
 
 
 def walk(root: str, address: int, module: str) -> tuple[int, int]:
@@ -365,6 +373,8 @@ def main() -> None:
         return
     write_table(rows)
     print(summary(rows))
+    for row in unexplained(rows):
+        print("%s %08X is %s with no reason" % (row.module, row.address, row.state))
 
 
 if __name__ == "__main__":

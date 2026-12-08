@@ -31,6 +31,16 @@ def test_the_table_keeps_a_row_the_map_leaves_out_whatever_its_state(monkeypatch
     assert (rows[HOOKED].name, rows[PLAIN].state) == ("drafted one", "swapped")
 
 
+def test_an_asm_row_keeps_its_state_and_reason_when_its_c_is_in_src(monkeypatch):
+    old = table(status.Row("KRNL", PLAIN, 23, 0, True, "asm", reason="ends in rte"))
+    for name, value in (("executed", set()), ("replaced", set()), ("drafted", {PLAIN}), ("functions", []),
+                        ("yielding", set()), ("hooked", set())):
+        monkeypatch.setattr(status, name, lambda *a, value=value, **k: value)
+    monkeypatch.setattr(status, "previous", lambda *a, **k: old)
+    row = status.build_table()[0]
+    assert (row.state, row.reason) == ("asm", "ends in rte")
+
+
 def test_a_hook_on_an_inner_instruction_marks_its_function():
     code = {0x06006000: {0x06006000, 0x06006002, 0x06006004}, 0x06006010: {0x06006010, 0x06006012}}
     assert status.holding(code, {0x06006004}) == {0x06006000}

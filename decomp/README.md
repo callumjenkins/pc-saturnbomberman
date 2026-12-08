@@ -14,7 +14,7 @@ modules load at addresses that overlap.
 | `src/krnl_06XX.c`, `src/<module>/` | The decompiled functions, one file per 0x10000 of address (`krnl_0600.c` holds 06006000 to 0600FFFF), so workers given different ranges edit different files; `names.h` in a module's folder is generated |
 | `modules.py` | The module `DECOMP_MODULE` names: its file, base address, folders and host-build prefix |
 | `krnl.h` | Types and tables the files share |
-| `status.tsv` | A row per function the recompile found: size, calls, whether a route runs it, whether a task can park in it, whether it starts inside another function (`piece`), and its state |
+| `status.tsv` | A row per function the recompile found: size, calls, whether a route runs it, whether a task can park in it, whether it starts inside another function (`piece`), its state, and for an `asm` or `dead` row the reason |
 | `status.py` | Rewrites `status.tsv` from the build, the coverage files and `src/` |
 | `lift.py` | A first draft of a function's C from its instructions (`state.py` turns each instruction into statements, `structure.py` rebuilds the if and while) |
 | `draft.py` | Lifts a list of addresses (for `farm map`), places the drafts in the module's files, and removes functions again with `--drop` |
@@ -302,4 +302,10 @@ with pointers to each other. What the lifter still refuses in BOOT is the reset 
 routines (`setjmp`, `longjmp`, the exception stubs), the `rte` handlers, `div0s` and `div0u`, and a call with a run-time count of
 stack arguments. In FLD it is the copy routine and its jump-table entries, and in IP the runtime routines that pass state in r0 to r9. A routine that gives r8 or r9 back to its caller without pushing them
 (`0600270A`) is lifted with a `SETR` for each at its returns, so the game's code that calls it finds them. A function of C that
-calls such a routine does not get them back, since the swap puts r8 to r14 back after every call: `060026DC` stays `drafted`.
+calls such a routine does not get them back, since the swap puts r8 to r14 back after every call, so `060026DC` is `asm`.
+
+A row is `todo` (no C yet), `drafted` (C in `src/`, not swapped), `swapped`, `asm` or `dead`, and `status.py` keeps the last
+three when it rewrites the table. `asm` keeps the game's SH-2 code, which the recompile translates, where C cannot stand in
+for it: a reset entry, an `rte` handler, `setjmp` and `longjmp`, a routine that jumps into its own body, a function that
+never returns, and the resume points inside one of those. `dead` is a row that never runs as code, such as data the
+recompile took for a function. Both carry a `reason`, and `status.py` names any that has none.
