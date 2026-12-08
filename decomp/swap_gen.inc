@@ -108,6 +108,8 @@ void f0600940A(int);
 void f0600942E(void);
 void f0600944A(void);
 int f06009452(void);
+int f06009470(int, int);
+int f060094DE(int);
 int f060094E2(int, int, int, int);
 int f060095D6(int, int);
 int f060095E0(int);
@@ -201,11 +203,13 @@ int f0600B8F0(void);
 int f0600B934(int, int);
 int f0600B950(int, int);
 int f0600B98C(int, int, int, int);
+int f0600BAC4(void);
 int f0600BC16(int, int, int, int);
 int f0600BC34(void);
 void f0600BCC8(void);
 int f0600BD3C(void);
 void f0600BD74(void);
+int f0600BDAC(void);
 int f0600C0DC(void);
 int f0600C20C(void);
 int f0600C278(int, int, int, int);
@@ -296,6 +300,7 @@ int f0600E9B0(void);
 int f0600EA3C(int, int, int, int);
 int f0600ED08(int, int, int, int);
 int f0600ED6E(int, int, int, int);
+int f0600EDA0(void);
 int f0600F104(void);
 int f0600F1C6(void);
 int f0600F1F2(void);
@@ -320,6 +325,7 @@ int f060103F2(int, int, int, int);
 int f06010468(void);
 void f06010508(void);
 int f0601051E(void);
+int f060105EC(int, int);
 int f0601079E(int, unsigned int);
 int f06010832(int, int);
 int f06010930(void);
@@ -475,6 +481,7 @@ int f06014DB4(int, int, int, int);
 int f06014DFE(int, int, int, int);
 int f06014F0A(int);
 int f06014F68(int, unsigned short);
+int f06014FC4(void);
 int f06014FEA(int, int, int, int);
 void f06015012(unsigned short, unsigned short, unsigned short, unsigned int);
 void f06015080(void);
@@ -731,6 +738,7 @@ void f0601E766(void);
 int f0601E886(int, int);
 void f0601E96E(int, int);
 void f0601ED54(int);
+int f0601EDD2(int, int, int, int);
 int f0601F090(int, int, int, int);
 int f0601F232(int, unsigned int);
 int f0601F2C0(int, unsigned int);
@@ -853,6 +861,7 @@ int f0602388A(int, int, int, int);
 int f060238F0(void);
 int f0602393C(int, int, int, int);
 int f06023A28(int, int);
+int f06023A54(void);
 int f06023B04(void);
 int f06023B22(int, int, int, int);
 int f06023B30(int, int, int, int);
@@ -1087,7 +1096,9 @@ void f0602C770(int);
 void f0602C9B6(uint32_t, short, short);
 int f0602CA08(int, int);
 int f0602CBA0(void);
+int f0602CE18(void);
 int f0602D002(void);
+int f0602D180(void);
 int f0602D32C(int, int, int, int);
 int f0602D36E(short, short, short, short);
 void f0602D45C(short, short, short, short);
@@ -1477,6 +1488,7 @@ int f06039378(int, int);
 void f060393EE(void);
 int f060393F2(int, int, int, int);
 int f06039462(int, int, int, int);
+int f0603946E(int);
 int f060394A0(int);
 int f060394C8(int);
 int f060394EC(int, int, int, int);
@@ -1508,6 +1520,7 @@ int f0603A02C(short, short);
 int f0603A04E(short, short);
 void f0603A0A8(void);
 int f0603A0D8(int, int, int, int);
+int f0603A0E6(void);
 int f0603A132(int, int);
 int f0603A1BC(unsigned short, int);
 void f0603A268(int);
@@ -1601,6 +1614,8 @@ int f0603D432(int, int, int, int);
 int f0603D44C(int, int, int, int);
 int f0603D468(int, int, int, int);
 int f0603D500(int, int, int, int);
+int f0603D51E(int, int, int, int);
+int f0603D53E(int, int, int, int);
 int f0603D552(int, int, int, int);
 int f0603D58A(int, int, int, int);
 int f0603D5A4(int, int, int, int);
@@ -1704,7 +1719,12 @@ int f0603FCCC(void);
 int f0603FD30(void);
 int f0603FDD0(int, int, int, int);
 int f0603FE10(int, int, int, int);
+int f0603FFB4(int, int, int, int);
 int f06040010(int, int, int, int);
+int f0604009E(int, int, int, int);
+int f060400B8(int, int, int, int);
+int f060400D2(int, int, int, int);
+int f060400EA(int, int, int, int);
 int f060401DE(void);
 void f0604021C(short);
 int f06040336(void);
@@ -1916,6 +1936,7 @@ int f06048AC4(int);
 void f06048C40(uint32_t);
 int f06048D6E(int, int, int, int);
 int f06048FF2(int, int, int, int);
+int f060490B8(int, int, int, int);
 int f0604918A(void);
 int f06049310(uint32_t);
 int f060493C8(int, int);
@@ -1963,6 +1984,7 @@ int f0604C168(int, int, int, int);
 int f0604C1F0(int, int);
 int f0604C360(int, int, int, int);
 int f0604C416(int, int, int, int);
+int f0604C776(int, int, int);
 int f0604CA80(int, int, int);
 int f0604CBD2(void);
 int f0604CC00(unsigned char);
@@ -2021,6 +2043,7 @@ int f0604F104(int, int);
 void f0604F198(int, int);
 unsigned short f0604F1EE(void);
 void f0604F23C(void);
+int f0604F57C(void);
 int f0604F5C8(int, int, int, int);
 int f0604F624(int);
 int f0604F9DC(int, int, int, int);
@@ -2052,6 +2075,7 @@ int f060505EE(int, int, int, int);
 int f0605065C(int);
 int f060506B4(unsigned short);
 int f060506D0(void);
+int f06050704(void);
 int f060507BE(int, int, int, int);
 int f06050AAC(int, int, int, int);
 int f06050C8C(void);
@@ -2073,6 +2097,7 @@ int f0605121E(int);
 void f060512C0(uint32_t);
 void f060516B0(short, unsigned short, unsigned short, short);
 int f060517E0(int, int, int, int);
+int f060518D0(void);
 int f06051998(void);
 int f06051A00(void);
 void f06051A78(void);
@@ -2083,6 +2108,7 @@ int f06051D88(unsigned short, int, int);
 int f06051E1C(unsigned short, int, int);
 void f06051E4C(short, short);
 int f06051EBE(int, int);
+int f06051FBC(void);
 int f06052024(void);
 int f06052048(int, int, int, int);
 int f06052070(int, int, int, int);
@@ -2100,6 +2126,7 @@ void f06052C1C(int);
 int f06052C4C(int);
 int f06052D36(int, int);
 void f06052DBA(uint32_t, unsigned short);
+int f06052E54(int, int, int, int);
 void f06052F3C(void);
 int f06052FFA(int, int, int, int);
 int f0605312E(void);
@@ -2135,6 +2162,7 @@ int f06054350(void);
 int f06054414(void);
 int f0605456C(int);
 int f060546A4(int, int, int, int);
+int f060547E4(void);
 int f06054CD2(int, int, int, int);
 int f06054D08(int, int, int, int);
 int f06054D5C(int, int, int, int);
@@ -2159,7 +2187,9 @@ int f060558D4(int, int, int, int);
 int f0605595C(int, int, int);
 int f06055CF4(int, int);
 int f06055EC4(int, int, int, int);
+int f06055F50(void);
 int f06056156(int, int, int, int);
+int f060561B0(void);
 int f060562C0(int, int, int, int);
 void f0605635C(void);
 void f060563EC(void);
@@ -2515,7 +2545,11 @@ int f06062D3C(int);
 int f06062DC0(void);
 int f06062F94(int, int, int, int);
 void f06062FF0(short, short, short, short);
+int f06063098(void);
 int f060631AE(int, int, int, int);
+int f06063260(void);
+int f060632A6(void);
+int f060632EC(void);
 void f06063370(void);
 int f060633B4(void);
 void f060633F2(short);
@@ -2665,11 +2699,13 @@ int f0606843C(int);
 int f06068550(int);
 int f060686E4(void);
 int f06068712(int, int, int, int);
+int f06068724(void);
 int f060687E4(int, int, int, int);
 int f06068834(void);
 int f06068858(void);
 void f060689EC(void);
 int f060689F8(int);
+int f060689FC(int, int);
 int f06068A28(int);
 int f06068A5E(uint32_t);
 int f06068A8E(int, int);
@@ -2736,6 +2772,7 @@ int f0606ADF0(void);
 int f0606AE6C(int, int, int);
 int f0606B060(int);
 void f0606B07E(uint32_t, int);
+int f0606B0DE(int, int, int);
 int f0606B1EC(void);
 int f0606B1F0(int);
 void f0606B21C(int);
@@ -3272,6 +3309,7 @@ void f0607A60A(void);
 void f0607A620(void);
 int f0607A6C4(int, int, int, int);
 void f0607A990(void);
+int f0607A9F2(void);
 int f0607AB38(int, int, int, int);
 int f0607ABD4(int, int, int, int);
 int f0607AC34(int, int, int, int);
@@ -3413,6 +3451,7 @@ void f0607F3BE(void);
 void f0607F3FC(void);
 int f0607F50A(int);
 int f0607F5A8(int, unsigned int);
+int f0607F648(void);
 int f0607F83C(void);
 int f0607F8F4(int, int, int, int);
 int f0607F946(int, int, int, int);
@@ -3422,6 +3461,7 @@ int f0607FA78(void);
 int f0607FAD4(int, int, int, int);
 int f0607FC00(void);
 int f0607FC5C(int, int, int, int);
+int f0607FD94(int, int, int, int);
 int f0607FE0E(int, int, int, int);
 int f0607FE68(void);
 void f0607FED8(void);
@@ -3571,6 +3611,7 @@ void f06084714(void);
 void f06084794(void);
 void f0608479C(void);
 int f060847A4(void);
+int f060847C4(void);
 int f0608485C(int, int, int, int);
 void f060848D4(void);
 int f060848E8(void);
@@ -3683,6 +3724,7 @@ void f06087C82(void);
 void f06087C98(void);
 int f06087CF4(int, int, int, int);
 int f06087D56(int, int, int, int);
+int f06087E44(int, int, int, int);
 int f06087F12(int, int, int, int);
 int f06087F80(int, int, int, int);
 int f06087FAE(void);
@@ -3828,6 +3870,7 @@ int f0608CBB8(int, int, int, int);
 int f0608CC4A(int, int, int, int);
 int f0608CC9A(void);
 void f0608CE94(int);
+int f0608CEC4(void);
 int f0608CFD8(int, int, int, int);
 int f0608D006(void);
 int f0608D044(int, int, int, int);
@@ -3995,6 +4038,7 @@ int f06092458(int, int, int, int);
 int f060924F4(int, int, int, int);
 int f060925D4(int, int, int, int);
 void f06092840(void);
+int f0609289A(void);
 int f060928F8(void);
 int f0609297A(void);
 int f060929D8(int, int, int, int);
@@ -4041,6 +4085,7 @@ uint32_t f06094CC0(uint32_t, uint32_t);
 void f06094F64(int, int, int, int);
 int f06095158(uint32_t, uint32_t, unsigned int);
 uint32_t f06095198(uint32_t, uint32_t, unsigned int);
+void f060951CC(int, int, int, int);
 void f060952EC(int, int, int, int);
 int f06095434(uint32_t);
 void f0609546E(int);
@@ -4081,6 +4126,7 @@ int f06095E5A(int, int, int, int);
 int f06095F04(int, int, int, int);
 int f06095F22(int, int, int);
 int f06095FBE(int, int, int, int);
+int f0609600A(int, int, int, int);
 int f06096052(int, int, int, int);
 int f0609618A(int, int, int, int);
 int f06096408(int, int, int, int);
@@ -4108,6 +4154,8 @@ void f06096D28(int);
 int f06096D74(int, int, int);
 int f06096DC2(int);
 int f06096E78(int);
+int f06096F14(int);
+int f06096F9E(int, int, int, int);
 int f060970DA(int, int, int, int);
 int f0609713C(int, int);
 void f06097184(uint32_t, uint32_t, uint32_t, uint32_t);
@@ -4340,6 +4388,7 @@ int f060A2E2A(int, int, int, int);
 void f060A2EE0(int, int);
 void f060A2F10(void);
 int f060A2F20(int, int);
+int f060A3062(int, int, int, int);
 int f060A30EA(int, int, int, int);
 int f060A3158(int, int, int, int);
 void f060A317A(uint32_t);
@@ -4352,6 +4401,7 @@ int f060A3464(void);
 int f060A34A6(int, int, int);
 int f060A3658(void);
 int f060A3700(int, int, int);
+int f060A37AC(int, int);
 int f060A388A(int, int, int, int);
 void f060A3900(void);
 void f060A3914(int, int, int, int);
@@ -4723,6 +4773,7 @@ void f060ADFAA(uint32_t);
 void f060AE0E0(uint32_t, int);
 void f060AE0E8(uint32_t, int);
 void f060AE0F0(uint32_t);
+int f060AE110(int, int, int, int);
 void f060AE1E6(uint32_t, int);
 void f060AE1EE(int);
 int f060AE200(void);
@@ -7043,6 +7094,8 @@ void swap_f0600940A(SH2Context& c) { InSwap in(c); f0600940A((int)c.r[4]); }
 void swap_f0600942E(SH2Context& c) { InSwap in(c); f0600942E(); }
 void swap_f0600944A(SH2Context& c) { InSwap in(c); f0600944A(); }
 void swap_f06009452(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06009452(); }
+void swap_f06009470(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06009470((int)c.r[4], (int)c.r[5]); }
+void swap_f060094DE(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060094DE((int)c.r[4]); }
 void swap_f060094E2(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060094E2((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f060095D6(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060095D6((int)c.r[4], (int)c.r[5]); }
 void swap_f060095E0(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060095E0((int)c.r[4]); }
@@ -7136,11 +7189,13 @@ void swap_f0600B8F0(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0600B8F0(
 void swap_f0600B934(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0600B934((int)c.r[4], (int)c.r[5]); }
 void swap_f0600B950(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0600B950((int)c.r[4], (int)c.r[5]); }
 void swap_f0600B98C(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0600B98C((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
+void swap_f0600BAC4(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0600BAC4(); }
 void swap_f0600BC16(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0600BC16((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0600BC34(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0600BC34(); }
 void swap_f0600BCC8(SH2Context& c) { InSwap in(c); f0600BCC8(); }
 void swap_f0600BD3C(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0600BD3C(); }
 void swap_f0600BD74(SH2Context& c) { InSwap in(c); f0600BD74(); }
+void swap_f0600BDAC(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0600BDAC(); }
 void swap_f0600C0DC(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0600C0DC(); }
 void swap_f0600C20C(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0600C20C(); }
 void swap_f0600C278(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0600C278((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
@@ -7231,6 +7286,7 @@ void swap_f0600E9B0(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0600E9B0(
 void swap_f0600EA3C(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0600EA3C((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0600ED08(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0600ED08((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0600ED6E(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0600ED6E((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
+void swap_f0600EDA0(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0600EDA0(); }
 void swap_f0600F104(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0600F104(); }
 void swap_f0600F1C6(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0600F1C6(); }
 void swap_f0600F1F2(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0600F1F2(); }
@@ -7255,6 +7311,7 @@ void swap_f060103F2(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060103F2(
 void swap_f06010468(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06010468(); }
 void swap_f06010508(SH2Context& c) { InSwap in(c); f06010508(); }
 void swap_f0601051E(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0601051E(); }
+void swap_f060105EC(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060105EC((int)c.r[4], (int)c.r[5]); }
 void swap_f0601079E(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0601079E((int)c.r[4], (unsigned int)c.r[5]); }
 void swap_f06010832(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06010832((int)c.r[4], (int)c.r[5]); }
 void swap_f06010930(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06010930(); }
@@ -7410,6 +7467,7 @@ void swap_f06014DB4(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06014DB4(
 void swap_f06014DFE(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06014DFE((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f06014F0A(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06014F0A((int)c.r[4]); }
 void swap_f06014F68(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06014F68((int)c.r[4], (unsigned short)c.r[5]); }
+void swap_f06014FC4(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06014FC4(); }
 void swap_f06014FEA(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06014FEA((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f06015012(SH2Context& c) { InSwap in(c); f06015012((unsigned short)c.r[4], (unsigned short)c.r[5], (unsigned short)c.r[6], (unsigned int)c.r[7]); }
 void swap_f06015080(SH2Context& c) { InSwap in(c); f06015080(); }
@@ -7666,6 +7724,7 @@ void swap_f0601E766(SH2Context& c) { InSwap in(c); f0601E766(); }
 void swap_f0601E886(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0601E886((int)c.r[4], (int)c.r[5]); }
 void swap_f0601E96E(SH2Context& c) { InSwap in(c); f0601E96E((int)c.r[4], (int)c.r[5]); }
 void swap_f0601ED54(SH2Context& c) { InSwap in(c); f0601ED54((int)c.r[4]); }
+void swap_f0601EDD2(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0601EDD2((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0601F090(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0601F090((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0601F232(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0601F232((int)c.r[4], (unsigned int)c.r[5]); }
 void swap_f0601F2C0(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0601F2C0((int)c.r[4], (unsigned int)c.r[5]); }
@@ -7788,6 +7847,7 @@ void swap_f0602388A(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0602388A(
 void swap_f060238F0(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060238F0(); }
 void swap_f0602393C(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0602393C((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f06023A28(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06023A28((int)c.r[4], (int)c.r[5]); }
+void swap_f06023A54(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06023A54(); }
 void swap_f06023B04(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06023B04(); }
 void swap_f06023B22(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06023B22((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f06023B30(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06023B30((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
@@ -8022,7 +8082,9 @@ void swap_f0602C770(SH2Context& c) { InSwap in(c); f0602C770((int)c.r[4]); }
 void swap_f0602C9B6(SH2Context& c) { InSwap in(c); f0602C9B6((uint32_t)c.r[4], (short)c.r[5], (short)c.r[6]); }
 void swap_f0602CA08(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0602CA08((int)c.r[4], (int)c.r[5]); }
 void swap_f0602CBA0(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0602CBA0(); }
+void swap_f0602CE18(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0602CE18(); }
 void swap_f0602D002(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0602D002(); }
+void swap_f0602D180(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0602D180(); }
 void swap_f0602D32C(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0602D32C((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0602D36E(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0602D36E((short)c.r[4], (short)c.r[5], (short)c.r[6], (short)c.r[7]); }
 void swap_f0602D45C(SH2Context& c) { InSwap in(c); f0602D45C((short)c.r[4], (short)c.r[5], (short)c.r[6], (short)c.r[7]); }
@@ -8412,6 +8474,7 @@ void swap_f06039378(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06039378(
 void swap_f060393EE(SH2Context& c) { InSwap in(c); f060393EE(); }
 void swap_f060393F2(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060393F2((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f06039462(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06039462((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
+void swap_f0603946E(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0603946E((int)c.r[4]); }
 void swap_f060394A0(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060394A0((int)c.r[4]); }
 void swap_f060394C8(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060394C8((int)c.r[4]); }
 void swap_f060394EC(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060394EC((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
@@ -8443,6 +8506,7 @@ void swap_f0603A02C(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0603A02C(
 void swap_f0603A04E(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0603A04E((short)c.r[4], (short)c.r[5]); }
 void swap_f0603A0A8(SH2Context& c) { InSwap in(c); f0603A0A8(); }
 void swap_f0603A0D8(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0603A0D8((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
+void swap_f0603A0E6(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0603A0E6(); }
 void swap_f0603A132(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0603A132((int)c.r[4], (int)c.r[5]); }
 void swap_f0603A1BC(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0603A1BC((unsigned short)c.r[4], (int)c.r[5]); }
 void swap_f0603A268(SH2Context& c) { InSwap in(c); f0603A268((int)c.r[4]); }
@@ -8536,6 +8600,8 @@ void swap_f0603D432(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0603D432(
 void swap_f0603D44C(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0603D44C((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0603D468(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0603D468((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0603D500(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0603D500((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
+void swap_f0603D51E(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0603D51E((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
+void swap_f0603D53E(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0603D53E((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0603D552(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0603D552((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0603D58A(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0603D58A((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0603D5A4(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0603D5A4((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
@@ -8639,7 +8705,12 @@ void swap_f0603FCCC(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0603FCCC(
 void swap_f0603FD30(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0603FD30(); }
 void swap_f0603FDD0(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0603FDD0((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0603FE10(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0603FE10((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
+void swap_f0603FFB4(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0603FFB4((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f06040010(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06040010((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
+void swap_f0604009E(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0604009E((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
+void swap_f060400B8(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060400B8((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
+void swap_f060400D2(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060400D2((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
+void swap_f060400EA(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060400EA((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f060401DE(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060401DE(); }
 void swap_f0604021C(SH2Context& c) { InSwap in(c); f0604021C((short)c.r[4]); }
 void swap_f06040336(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06040336(); }
@@ -8851,6 +8922,7 @@ void swap_f06048AC4(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06048AC4(
 void swap_f06048C40(SH2Context& c) { InSwap in(c); f06048C40((uint32_t)c.r[4]); }
 void swap_f06048D6E(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06048D6E((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f06048FF2(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06048FF2((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
+void swap_f060490B8(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060490B8((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0604918A(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0604918A(); }
 void swap_f06049310(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06049310((uint32_t)c.r[4]); }
 void swap_f060493C8(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060493C8((int)c.r[4], (int)c.r[5]); }
@@ -8898,6 +8970,7 @@ void swap_f0604C168(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0604C168(
 void swap_f0604C1F0(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0604C1F0((int)c.r[4], (int)c.r[5]); }
 void swap_f0604C360(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0604C360((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0604C416(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0604C416((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
+void swap_f0604C776(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0604C776((int)c.r[4], (int)c.r[5], (int)c.r[6]); }
 void swap_f0604CA80(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0604CA80((int)c.r[4], (int)c.r[5], (int)c.r[6]); }
 void swap_f0604CBD2(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0604CBD2(); }
 void swap_f0604CC00(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0604CC00((unsigned char)c.r[4]); }
@@ -8956,6 +9029,7 @@ void swap_f0604F104(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0604F104(
 void swap_f0604F198(SH2Context& c) { InSwap in(c); f0604F198((int)c.r[4], (int)c.r[5]); }
 void swap_f0604F1EE(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0604F1EE(); }
 void swap_f0604F23C(SH2Context& c) { InSwap in(c); f0604F23C(); }
+void swap_f0604F57C(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0604F57C(); }
 void swap_f0604F5C8(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0604F5C8((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0604F624(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0604F624((int)c.r[4]); }
 void swap_f0604F9DC(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0604F9DC((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
@@ -8987,6 +9061,7 @@ void swap_f060505EE(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060505EE(
 void swap_f0605065C(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0605065C((int)c.r[4]); }
 void swap_f060506B4(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060506B4((unsigned short)c.r[4]); }
 void swap_f060506D0(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060506D0(); }
+void swap_f06050704(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06050704(); }
 void swap_f060507BE(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060507BE((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f06050AAC(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06050AAC((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f06050C8C(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06050C8C(); }
@@ -9008,6 +9083,7 @@ void swap_f0605121E(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0605121E(
 void swap_f060512C0(SH2Context& c) { InSwap in(c); f060512C0((uint32_t)c.r[4]); }
 void swap_f060516B0(SH2Context& c) { InSwap in(c); f060516B0((short)c.r[4], (unsigned short)c.r[5], (unsigned short)c.r[6], (short)c.r[7]); }
 void swap_f060517E0(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060517E0((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
+void swap_f060518D0(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060518D0(); }
 void swap_f06051998(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06051998(); }
 void swap_f06051A00(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06051A00(); }
 void swap_f06051A78(SH2Context& c) { InSwap in(c); f06051A78(); }
@@ -9018,6 +9094,7 @@ void swap_f06051D88(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06051D88(
 void swap_f06051E1C(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06051E1C((unsigned short)c.r[4], (int)c.r[5], (int)c.r[6]); }
 void swap_f06051E4C(SH2Context& c) { InSwap in(c); f06051E4C((short)c.r[4], (short)c.r[5]); }
 void swap_f06051EBE(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06051EBE((int)c.r[4], (int)c.r[5]); }
+void swap_f06051FBC(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06051FBC(); }
 void swap_f06052024(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06052024(); }
 void swap_f06052048(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06052048((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f06052070(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06052070((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
@@ -9035,6 +9112,7 @@ void swap_f06052C1C(SH2Context& c) { InSwap in(c); f06052C1C((int)c.r[4]); }
 void swap_f06052C4C(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06052C4C((int)c.r[4]); }
 void swap_f06052D36(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06052D36((int)c.r[4], (int)c.r[5]); }
 void swap_f06052DBA(SH2Context& c) { InSwap in(c); f06052DBA((uint32_t)c.r[4], (unsigned short)c.r[5]); }
+void swap_f06052E54(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06052E54((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f06052F3C(SH2Context& c) { InSwap in(c); f06052F3C(); }
 void swap_f06052FFA(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06052FFA((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0605312E(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0605312E(); }
@@ -9070,6 +9148,7 @@ void swap_f06054350(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06054350(
 void swap_f06054414(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06054414(); }
 void swap_f0605456C(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0605456C((int)c.r[4]); }
 void swap_f060546A4(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060546A4((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
+void swap_f060547E4(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060547E4(); }
 void swap_f06054CD2(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06054CD2((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f06054D08(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06054D08((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f06054D5C(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06054D5C((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
@@ -9094,7 +9173,9 @@ void swap_f060558D4(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060558D4(
 void swap_f0605595C(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0605595C((int)c.r[4], (int)c.r[5], (int)c.r[6]); }
 void swap_f06055CF4(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06055CF4((int)c.r[4], (int)c.r[5]); }
 void swap_f06055EC4(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06055EC4((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
+void swap_f06055F50(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06055F50(); }
 void swap_f06056156(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06056156((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
+void swap_f060561B0(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060561B0(); }
 void swap_f060562C0(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060562C0((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0605635C(SH2Context& c) { InSwap in(c); f0605635C(); }
 void swap_f060563EC(SH2Context& c) { InSwap in(c); f060563EC(); }
@@ -9450,7 +9531,11 @@ void swap_f06062D3C(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06062D3C(
 void swap_f06062DC0(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06062DC0(); }
 void swap_f06062F94(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06062F94((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f06062FF0(SH2Context& c) { InSwap in(c); f06062FF0((short)c.r[4], (short)c.r[5], (short)c.r[6], (short)c.r[7]); }
+void swap_f06063098(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06063098(); }
 void swap_f060631AE(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060631AE((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
+void swap_f06063260(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06063260(); }
+void swap_f060632A6(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060632A6(); }
+void swap_f060632EC(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060632EC(); }
 void swap_f06063370(SH2Context& c) { InSwap in(c); f06063370(); }
 void swap_f060633B4(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060633B4(); }
 void swap_f060633F2(SH2Context& c) { InSwap in(c); f060633F2((short)c.r[4]); }
@@ -9600,11 +9685,13 @@ void swap_f0606843C(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0606843C(
 void swap_f06068550(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06068550((int)c.r[4]); }
 void swap_f060686E4(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060686E4(); }
 void swap_f06068712(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06068712((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
+void swap_f06068724(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06068724(); }
 void swap_f060687E4(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060687E4((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f06068834(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06068834(); }
 void swap_f06068858(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06068858(); }
 void swap_f060689EC(SH2Context& c) { InSwap in(c); f060689EC(); }
 void swap_f060689F8(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060689F8((int)c.r[4]); }
+void swap_f060689FC(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060689FC((int)c.r[4], (int)c.r[5]); }
 void swap_f06068A28(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06068A28((int)c.r[4]); }
 void swap_f06068A5E(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06068A5E((uint32_t)c.r[4]); }
 void swap_f06068A8E(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06068A8E((int)c.r[4], (int)c.r[5]); }
@@ -9671,6 +9758,7 @@ void swap_f0606ADF0(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0606ADF0(
 void swap_f0606AE6C(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0606AE6C((int)c.r[4], (int)c.r[5], (int)c.r[6]); }
 void swap_f0606B060(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0606B060((int)c.r[4]); }
 void swap_f0606B07E(SH2Context& c) { InSwap in(c); f0606B07E((uint32_t)c.r[4], (int)c.r[5]); }
+void swap_f0606B0DE(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0606B0DE((int)c.r[4], (int)c.r[5], (int)c.r[6]); }
 void swap_f0606B1EC(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0606B1EC(); }
 void swap_f0606B1F0(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0606B1F0((int)c.r[4]); }
 void swap_f0606B21C(SH2Context& c) { InSwap in(c); f0606B21C((int)c.r[4]); }
@@ -10207,6 +10295,7 @@ void swap_f0607A60A(SH2Context& c) { InSwap in(c); f0607A60A(); }
 void swap_f0607A620(SH2Context& c) { InSwap in(c); f0607A620(); }
 void swap_f0607A6C4(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0607A6C4((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0607A990(SH2Context& c) { InSwap in(c); f0607A990(); }
+void swap_f0607A9F2(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0607A9F2(); }
 void swap_f0607AB38(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0607AB38((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0607ABD4(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0607ABD4((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0607AC34(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0607AC34((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
@@ -10348,6 +10437,7 @@ void swap_f0607F3BE(SH2Context& c) { InSwap in(c); f0607F3BE(); }
 void swap_f0607F3FC(SH2Context& c) { InSwap in(c); f0607F3FC(); }
 void swap_f0607F50A(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0607F50A((int)c.r[4]); }
 void swap_f0607F5A8(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0607F5A8((int)c.r[4], (unsigned int)c.r[5]); }
+void swap_f0607F648(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0607F648(); }
 void swap_f0607F83C(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0607F83C(); }
 void swap_f0607F8F4(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0607F8F4((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0607F946(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0607F946((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
@@ -10357,6 +10447,7 @@ void swap_f0607FA78(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0607FA78(
 void swap_f0607FAD4(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0607FAD4((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0607FC00(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0607FC00(); }
 void swap_f0607FC5C(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0607FC5C((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
+void swap_f0607FD94(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0607FD94((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0607FE0E(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0607FE0E((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0607FE68(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0607FE68(); }
 void swap_f0607FED8(SH2Context& c) { InSwap in(c); f0607FED8(); }
@@ -10506,6 +10597,7 @@ void swap_f06084714(SH2Context& c) { InSwap in(c); f06084714(); }
 void swap_f06084794(SH2Context& c) { InSwap in(c); f06084794(); }
 void swap_f0608479C(SH2Context& c) { InSwap in(c); f0608479C(); }
 void swap_f060847A4(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060847A4(); }
+void swap_f060847C4(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060847C4(); }
 void swap_f0608485C(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0608485C((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f060848D4(SH2Context& c) { InSwap in(c); f060848D4(); }
 void swap_f060848E8(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060848E8(); }
@@ -10618,6 +10710,7 @@ void swap_f06087C82(SH2Context& c) { InSwap in(c); f06087C82(); }
 void swap_f06087C98(SH2Context& c) { InSwap in(c); f06087C98(); }
 void swap_f06087CF4(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06087CF4((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f06087D56(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06087D56((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
+void swap_f06087E44(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06087E44((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f06087F12(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06087F12((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f06087F80(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06087F80((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f06087FAE(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06087FAE(); }
@@ -10763,6 +10856,7 @@ void swap_f0608CBB8(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0608CBB8(
 void swap_f0608CC4A(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0608CC4A((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0608CC9A(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0608CC9A(); }
 void swap_f0608CE94(SH2Context& c) { InSwap in(c); f0608CE94((int)c.r[4]); }
+void swap_f0608CEC4(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0608CEC4(); }
 void swap_f0608CFD8(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0608CFD8((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0608D006(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0608D006(); }
 void swap_f0608D044(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0608D044((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
@@ -10930,6 +11024,7 @@ void swap_f06092458(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06092458(
 void swap_f060924F4(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060924F4((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f060925D4(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060925D4((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f06092840(SH2Context& c) { InSwap in(c); f06092840(); }
+void swap_f0609289A(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0609289A(); }
 void swap_f060928F8(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060928F8(); }
 void swap_f0609297A(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0609297A(); }
 void swap_f060929D8(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060929D8((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
@@ -10976,6 +11071,7 @@ void swap_f06094CC0(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06094CC0(
 void swap_f06094F64(SH2Context& c) { InSwap in(c); f06094F64((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f06095158(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06095158((uint32_t)c.r[4], (uint32_t)c.r[5], (unsigned int)c.r[6]); }
 void swap_f06095198(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06095198((uint32_t)c.r[4], (uint32_t)c.r[5], (unsigned int)c.r[6]); }
+void swap_f060951CC(SH2Context& c) { InSwap in(c); f060951CC((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f060952EC(SH2Context& c) { InSwap in(c); f060952EC((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f06095434(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06095434((uint32_t)c.r[4]); }
 void swap_f0609546E(SH2Context& c) { InSwap in(c); f0609546E((int)c.r[4]); }
@@ -11016,6 +11112,7 @@ void swap_f06095E5A(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06095E5A(
 void swap_f06095F04(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06095F04((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f06095F22(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06095F22((int)c.r[4], (int)c.r[5], (int)c.r[6]); }
 void swap_f06095FBE(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06095FBE((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
+void swap_f0609600A(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0609600A((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f06096052(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06096052((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0609618A(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0609618A((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f06096408(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06096408((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
@@ -11043,6 +11140,8 @@ void swap_f06096D28(SH2Context& c) { InSwap in(c); f06096D28((int)c.r[4]); }
 void swap_f06096D74(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06096D74((int)c.r[4], (int)c.r[5], (int)c.r[6]); }
 void swap_f06096DC2(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06096DC2((int)c.r[4]); }
 void swap_f06096E78(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06096E78((int)c.r[4]); }
+void swap_f06096F14(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06096F14((int)c.r[4]); }
+void swap_f06096F9E(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f06096F9E((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f060970DA(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060970DA((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0609713C(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0609713C((int)c.r[4], (int)c.r[5]); }
 void swap_f06097184(SH2Context& c) { InSwap in(c); f06097184((uint32_t)c.r[4], (uint32_t)c.r[5], (uint32_t)c.r[6], (uint32_t)c.r[7]); }
@@ -11275,6 +11374,7 @@ void swap_f060A2E2A(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060A2E2A(
 void swap_f060A2EE0(SH2Context& c) { InSwap in(c); f060A2EE0((int)c.r[4], (int)c.r[5]); }
 void swap_f060A2F10(SH2Context& c) { InSwap in(c); f060A2F10(); }
 void swap_f060A2F20(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060A2F20((int)c.r[4], (int)c.r[5]); }
+void swap_f060A3062(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060A3062((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f060A30EA(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060A30EA((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f060A3158(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060A3158((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f060A317A(SH2Context& c) { InSwap in(c); f060A317A((uint32_t)c.r[4]); }
@@ -11287,6 +11387,7 @@ void swap_f060A3464(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060A3464(
 void swap_f060A34A6(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060A34A6((int)c.r[4], (int)c.r[5], (int)c.r[6]); }
 void swap_f060A3658(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060A3658(); }
 void swap_f060A3700(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060A3700((int)c.r[4], (int)c.r[5], (int)c.r[6]); }
+void swap_f060A37AC(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060A37AC((int)c.r[4], (int)c.r[5]); }
 void swap_f060A388A(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060A388A((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f060A3900(SH2Context& c) { InSwap in(c); f060A3900(); }
 void swap_f060A3914(SH2Context& c) { InSwap in(c); f060A3914((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
@@ -11658,6 +11759,7 @@ void swap_f060ADFAA(SH2Context& c) { InSwap in(c); f060ADFAA((uint32_t)c.r[4]); 
 void swap_f060AE0E0(SH2Context& c) { InSwap in(c); f060AE0E0((uint32_t)c.r[4], (int)c.r[5]); }
 void swap_f060AE0E8(SH2Context& c) { InSwap in(c); f060AE0E8((uint32_t)c.r[4], (int)c.r[5]); }
 void swap_f060AE0F0(SH2Context& c) { InSwap in(c); f060AE0F0((uint32_t)c.r[4]); }
+void swap_f060AE110(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060AE110((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f060AE1E6(SH2Context& c) { InSwap in(c); f060AE1E6((uint32_t)c.r[4], (int)c.r[5]); }
 void swap_f060AE1EE(SH2Context& c) { InSwap in(c); f060AE1EE((int)c.r[4]); }
 void swap_f060AE200(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f060AE200(); }

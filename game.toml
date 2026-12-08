@@ -779,6 +779,16 @@ symbol = "swap_f06009452"
 
 [[replace]]
 module = "KRNL"
+at = 0x06009470
+symbol = "swap_f06009470"
+
+[[replace]]
+module = "KRNL"
+at = 0x060094DE
+symbol = "swap_f060094DE"
+
+[[replace]]
+module = "KRNL"
 at = 0x060094E2
 symbol = "swap_f060094E2"
 
@@ -1244,6 +1254,11 @@ symbol = "swap_f0600B98C"
 
 [[replace]]
 module = "KRNL"
+at = 0x0600BAC4
+symbol = "swap_f0600BAC4"
+
+[[replace]]
+module = "KRNL"
 at = 0x0600BC16
 symbol = "swap_f0600BC16"
 
@@ -1266,6 +1281,11 @@ symbol = "swap_f0600BD3C"
 module = "KRNL"
 at = 0x0600BD74
 symbol = "swap_f0600BD74"
+
+[[replace]]
+module = "KRNL"
+at = 0x0600BDAC
+symbol = "swap_f0600BDAC"
 
 [[replace]]
 module = "KRNL"
@@ -1719,6 +1739,11 @@ symbol = "swap_f0600ED6E"
 
 [[replace]]
 module = "KRNL"
+at = 0x0600EDA0
+symbol = "swap_f0600EDA0"
+
+[[replace]]
+module = "KRNL"
 at = 0x0600F104
 symbol = "swap_f0600F104"
 
@@ -1836,6 +1861,11 @@ symbol = "swap_f06010508"
 module = "KRNL"
 at = 0x0601051E
 symbol = "swap_f0601051E"
+
+[[replace]]
+module = "KRNL"
+at = 0x060105EC
+symbol = "swap_f060105EC"
 
 [[replace]]
 module = "KRNL"
@@ -2611,6 +2641,11 @@ symbol = "swap_f06014F0A"
 module = "KRNL"
 at = 0x06014F68
 symbol = "swap_f06014F68"
+
+[[replace]]
+module = "KRNL"
+at = 0x06014FC4
+symbol = "swap_f06014FC4"
 
 [[replace]]
 module = "KRNL"
@@ -3894,6 +3929,11 @@ symbol = "swap_f0601ED54"
 
 [[replace]]
 module = "KRNL"
+at = 0x0601EDD2
+symbol = "swap_f0601EDD2"
+
+[[replace]]
+module = "KRNL"
 at = 0x0601F090
 symbol = "swap_f0601F090"
 
@@ -4501,6 +4541,11 @@ symbol = "swap_f0602393C"
 module = "KRNL"
 at = 0x06023A28
 symbol = "swap_f06023A28"
+
+[[replace]]
+module = "KRNL"
+at = 0x06023A54
+symbol = "swap_f06023A54"
 
 [[replace]]
 module = "KRNL"
@@ -5674,8 +5719,18 @@ symbol = "swap_f0602CBA0"
 
 [[replace]]
 module = "KRNL"
+at = 0x0602CE18
+symbol = "swap_f0602CE18"
+
+[[replace]]
+module = "KRNL"
 at = 0x0602D002
 symbol = "swap_f0602D002"
+
+[[replace]]
+module = "KRNL"
+at = 0x0602D180
+symbol = "swap_f0602D180"
 
 [[replace]]
 module = "KRNL"
@@ -7624,6 +7679,11 @@ symbol = "swap_f06039462"
 
 [[replace]]
 module = "KRNL"
+at = 0x0603946E
+symbol = "swap_f0603946E"
+
+[[replace]]
+module = "KRNL"
 at = 0x060394A0
 symbol = "swap_f060394A0"
 
@@ -7776,6 +7836,11 @@ symbol = "swap_f0603A0A8"
 module = "KRNL"
 at = 0x0603A0D8
 symbol = "swap_f0603A0D8"
+
+[[replace]]
+module = "KRNL"
+at = 0x0603A0E6
+symbol = "swap_f0603A0E6"
 
 [[replace]]
 module = "KRNL"
@@ -8241,6 +8306,16 @@ symbol = "swap_f0603D468"
 module = "KRNL"
 at = 0x0603D500
 symbol = "swap_f0603D500"
+
+[[replace]]
+module = "KRNL"
+at = 0x0603D51E
+symbol = "swap_f0603D51E"
+
+[[replace]]
+module = "KRNL"
+at = 0x0603D53E
+symbol = "swap_f0603D53E"
 
 [[replace]]
 module = "KRNL"
@@ -8759,8 +8834,33 @@ symbol = "swap_f0603FE10"
 
 [[replace]]
 module = "KRNL"
+at = 0x0603FFB4
+symbol = "swap_f0603FFB4"
+
+[[replace]]
+module = "KRNL"
 at = 0x06040010
 symbol = "swap_f06040010"
+
+[[replace]]
+module = "KRNL"
+at = 0x0604009E
+symbol = "swap_f0604009E"
+
+[[replace]]
+module = "KRNL"
+at = 0x060400B8
+symbol = "swap_f060400B8"
+
+[[replace]]
+module = "KRNL"
+at = 0x060400D2
+symbol = "swap_f060400D2"
+
+[[replace]]
+module = "KRNL"
+at = 0x060400EA
+symbol = "swap_f060400EA"
 
 [[replace]]
 module = "KRNL"
@@ -9819,6 +9919,11 @@ symbol = "swap_f06048FF2"
 
 [[replace]]
 module = "KRNL"
+at = 0x060490B8
+symbol = "swap_f060490B8"
+
+[[replace]]
+module = "KRNL"
 at = 0x0604918A
 symbol = "swap_f0604918A"
 
@@ -10051,6 +10156,11 @@ symbol = "swap_f0604C360"
 module = "KRNL"
 at = 0x0604C416
 symbol = "swap_f0604C416"
+
+[[replace]]
+module = "KRNL"
+at = 0x0604C776
+symbol = "swap_f0604C776"
 
 [[replace]]
 module = "KRNL"
@@ -10344,6 +10454,11 @@ symbol = "swap_f0604F23C"
 
 [[replace]]
 module = "KRNL"
+at = 0x0604F57C
+symbol = "swap_f0604F57C"
+
+[[replace]]
+module = "KRNL"
 at = 0x0604F5C8
 symbol = "swap_f0604F5C8"
 
@@ -10499,6 +10614,11 @@ symbol = "swap_f060506D0"
 
 [[replace]]
 module = "KRNL"
+at = 0x06050704
+symbol = "swap_f06050704"
+
+[[replace]]
+module = "KRNL"
 at = 0x060507BE
 symbol = "swap_f060507BE"
 
@@ -10604,6 +10724,11 @@ symbol = "swap_f060517E0"
 
 [[replace]]
 module = "KRNL"
+at = 0x060518D0
+symbol = "swap_f060518D0"
+
+[[replace]]
+module = "KRNL"
 at = 0x06051998
 symbol = "swap_f06051998"
 
@@ -10651,6 +10776,11 @@ symbol = "swap_f06051E4C"
 module = "KRNL"
 at = 0x06051EBE
 symbol = "swap_f06051EBE"
+
+[[replace]]
+module = "KRNL"
+at = 0x06051FBC
+symbol = "swap_f06051FBC"
 
 [[replace]]
 module = "KRNL"
@@ -10736,6 +10866,11 @@ symbol = "swap_f06052D36"
 module = "KRNL"
 at = 0x06052DBA
 symbol = "swap_f06052DBA"
+
+[[replace]]
+module = "KRNL"
+at = 0x06052E54
+symbol = "swap_f06052E54"
 
 [[replace]]
 module = "KRNL"
@@ -10914,6 +11049,11 @@ symbol = "swap_f060546A4"
 
 [[replace]]
 module = "KRNL"
+at = 0x060547E4
+symbol = "swap_f060547E4"
+
+[[replace]]
+module = "KRNL"
 at = 0x06054CD2
 symbol = "swap_f06054CD2"
 
@@ -11034,8 +11174,18 @@ symbol = "swap_f06055EC4"
 
 [[replace]]
 module = "KRNL"
+at = 0x06055F50
+symbol = "swap_f06055F50"
+
+[[replace]]
+module = "KRNL"
 at = 0x06056156
 symbol = "swap_f06056156"
+
+[[replace]]
+module = "KRNL"
+at = 0x060561B0
+symbol = "swap_f060561B0"
 
 [[replace]]
 module = "KRNL"
@@ -12814,8 +12964,28 @@ symbol = "swap_f06062FF0"
 
 [[replace]]
 module = "KRNL"
+at = 0x06063098
+symbol = "swap_f06063098"
+
+[[replace]]
+module = "KRNL"
 at = 0x060631AE
 symbol = "swap_f060631AE"
+
+[[replace]]
+module = "KRNL"
+at = 0x06063260
+symbol = "swap_f06063260"
+
+[[replace]]
+module = "KRNL"
+at = 0x060632A6
+symbol = "swap_f060632A6"
+
+[[replace]]
+module = "KRNL"
+at = 0x060632EC
+symbol = "swap_f060632EC"
 
 [[replace]]
 module = "KRNL"
@@ -13564,6 +13734,11 @@ symbol = "swap_f06068712"
 
 [[replace]]
 module = "KRNL"
+at = 0x06068724
+symbol = "swap_f06068724"
+
+[[replace]]
+module = "KRNL"
 at = 0x060687E4
 symbol = "swap_f060687E4"
 
@@ -13586,6 +13761,11 @@ symbol = "swap_f060689EC"
 module = "KRNL"
 at = 0x060689F8
 symbol = "swap_f060689F8"
+
+[[replace]]
+module = "KRNL"
+at = 0x060689FC
+symbol = "swap_f060689FC"
 
 [[replace]]
 module = "KRNL"
@@ -13916,6 +14096,11 @@ symbol = "swap_f0606B060"
 module = "KRNL"
 at = 0x0606B07E
 symbol = "swap_f0606B07E"
+
+[[replace]]
+module = "KRNL"
+at = 0x0606B0DE
+symbol = "swap_f0606B0DE"
 
 [[replace]]
 module = "KRNL"
@@ -16599,6 +16784,11 @@ symbol = "swap_f0607A990"
 
 [[replace]]
 module = "KRNL"
+at = 0x0607A9F2
+symbol = "swap_f0607A9F2"
+
+[[replace]]
+module = "KRNL"
 at = 0x0607AB38
 symbol = "swap_f0607AB38"
 
@@ -17304,6 +17494,11 @@ symbol = "swap_f0607F5A8"
 
 [[replace]]
 module = "KRNL"
+at = 0x0607F648
+symbol = "swap_f0607F648"
+
+[[replace]]
+module = "KRNL"
 at = 0x0607F83C
 symbol = "swap_f0607F83C"
 
@@ -17346,6 +17541,11 @@ symbol = "swap_f0607FC00"
 module = "KRNL"
 at = 0x0607FC5C
 symbol = "swap_f0607FC5C"
+
+[[replace]]
+module = "KRNL"
+at = 0x0607FD94
+symbol = "swap_f0607FD94"
 
 [[replace]]
 module = "KRNL"
@@ -18094,6 +18294,11 @@ symbol = "swap_f060847A4"
 
 [[replace]]
 module = "KRNL"
+at = 0x060847C4
+symbol = "swap_f060847C4"
+
+[[replace]]
+module = "KRNL"
 at = 0x0608485C
 symbol = "swap_f0608485C"
 
@@ -18651,6 +18856,11 @@ symbol = "swap_f06087CF4"
 module = "KRNL"
 at = 0x06087D56
 symbol = "swap_f06087D56"
+
+[[replace]]
+module = "KRNL"
+at = 0x06087E44
+symbol = "swap_f06087E44"
 
 [[replace]]
 module = "KRNL"
@@ -19376,6 +19586,11 @@ symbol = "swap_f0608CC9A"
 module = "KRNL"
 at = 0x0608CE94
 symbol = "swap_f0608CE94"
+
+[[replace]]
+module = "KRNL"
+at = 0x0608CEC4
+symbol = "swap_f0608CEC4"
 
 [[replace]]
 module = "KRNL"
@@ -20214,6 +20429,11 @@ symbol = "swap_f06092840"
 
 [[replace]]
 module = "KRNL"
+at = 0x0609289A
+symbol = "swap_f0609289A"
+
+[[replace]]
+module = "KRNL"
 at = 0x060928F8
 symbol = "swap_f060928F8"
 
@@ -20444,6 +20664,11 @@ symbol = "swap_f06095198"
 
 [[replace]]
 module = "KRNL"
+at = 0x060951CC
+symbol = "swap_f060951CC"
+
+[[replace]]
+module = "KRNL"
 at = 0x060952EC
 symbol = "swap_f060952EC"
 
@@ -20644,6 +20869,11 @@ symbol = "swap_f06095FBE"
 
 [[replace]]
 module = "KRNL"
+at = 0x0609600A
+symbol = "swap_f0609600A"
+
+[[replace]]
+module = "KRNL"
 at = 0x06096052
 symbol = "swap_f06096052"
 
@@ -20776,6 +21006,16 @@ symbol = "swap_f06096DC2"
 module = "KRNL"
 at = 0x06096E78
 symbol = "swap_f06096E78"
+
+[[replace]]
+module = "KRNL"
+at = 0x06096F14
+symbol = "swap_f06096F14"
+
+[[replace]]
+module = "KRNL"
+at = 0x06096F9E
+symbol = "swap_f06096F9E"
 
 [[replace]]
 module = "KRNL"
@@ -21939,6 +22179,11 @@ symbol = "swap_f060A2F20"
 
 [[replace]]
 module = "KRNL"
+at = 0x060A3062
+symbol = "swap_f060A3062"
+
+[[replace]]
+module = "KRNL"
 at = 0x060A30EA
 symbol = "swap_f060A30EA"
 
@@ -21996,6 +22241,11 @@ symbol = "swap_f060A3658"
 module = "KRNL"
 at = 0x060A3700
 symbol = "swap_f060A3700"
+
+[[replace]]
+module = "KRNL"
+at = 0x060A37AC
+symbol = "swap_f060A37AC"
 
 [[replace]]
 module = "KRNL"
@@ -23851,6 +24101,11 @@ symbol = "swap_f060AE0E8"
 module = "KRNL"
 at = 0x060AE0F0
 symbol = "swap_f060AE0F0"
+
+[[replace]]
+module = "KRNL"
+at = 0x060AE110
+symbol = "swap_f060AE110"
 
 [[replace]]
 module = "KRNL"
