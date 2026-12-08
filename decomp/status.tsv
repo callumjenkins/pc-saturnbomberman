@@ -6562,7 +6562,7 @@ KRNL	0604224A	206	42	no	no	no	no	yes	asm		resume point after a call that can swi
 KRNL	0604227C	181	36	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	06042282	178	34	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	06042286	176	32	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
-KRNL	060422F4	118	64	no	yes	yes	no	no	drafted		
+KRNL	060422F4	118	64	no	yes	yes	no	no	swapped		
 KRNL	06042312	90	58	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	0604231A	86	56	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	06042320	83	54	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
@@ -6591,7 +6591,7 @@ KRNL	060423AE	12	6	no	no	no	no	yes	asm		resume point after a call that can switc
 KRNL	060423B4	9	4	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	060423BE	4	2	no	yes	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	060423C2	2	0	yes	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
-KRNL	060423CA	17	6	no	yes	no	no	no	drafted		
+KRNL	060423CA	17	6	no	yes	no	no	no	swapped		
 KRNL	060423EC	13	4	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	06042402	45	14	no	yes	yes	no	no	swapped		
 KRNL	0604240A	41	12	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
@@ -6609,7 +6609,7 @@ KRNL	0604262C	84	16	no	no	no	no	yes	asm		resume point after a call that can swit
 KRNL	0604263E	75	14	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	0604269C	68	14	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	0604271C	152	4	no	yes	no	no	no	swapped		
-KRNL	06042864	153	6	no	yes	yes	no	no	drafted		
+KRNL	06042864	153	6	no	yes	yes	no	no	swapped		
 KRNL	06042964	105	6	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	060429A8	4	0	yes	yes	no	no	no	swapped	slot1_set_fn	
 KRNL	060429B0	82	18	no	yes	yes	no	no	swapped		
@@ -6624,7 +6624,7 @@ KRNL	06042AFE	13	6	no	no	no	no	yes	asm		resume point after a call that can switc
 KRNL	06042B04	10	4	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	06042B0A	140	36	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	06042B10	137	34	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
-KRNL	06042B3C	133	34	no	yes	yes	no	yes	drafted		
+KRNL	06042B3C	133	34	no	yes	yes	no	yes	swapped		
 KRNL	06042B72	106	28	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	06042BAC	77	20	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	06042BFC	37	12	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
@@ -8975,8 +8975,8 @@ KRNL	0605C8C8	15	4	no	yes	no	no	yes	asm		resume point after a call that can swit
 KRNL	0605C8CC	15	4	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	0605C8E2	48	16	no	yes	yes	no	no	swapped		
 KRNL	0605C8F0	41	12	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
-KRNL	0605C900	8	0	yes	yes	yes	no	no	drafted		
-KRNL	0605C968	40	20	no	yes	no	no	no	drafted		
+KRNL	0605C900	8	0	yes	yes	yes	no	no	swapped		
+KRNL	0605C968	40	20	no	yes	no	no	no	swapped		
 KRNL	0605C980	26	10	no	yes	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	0605C98C	20	6	no	yes	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	0605C998	14	2	no	yes	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
@@ -11062,7 +11062,7 @@ KRNL	06078D16	17	2	no	yes	yes	no	no	swapped
 KRNL	06078D38	60	6	no	yes	no	no	no	swapped		
 KRNL	06078DB0	4	0	yes	yes	no	no	no	swapped	set_half	
 KRNL	06078DEC	10	2	no	yes	no	no	no	swapped		
-KRNL	06078E00	152	22	no	yes	yes	no	no	drafted		
+KRNL	06078E00	152	22	no	yes	yes	no	no	swapped		
 KRNL	06078E30	128	18	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	06078EDC	23	2	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	06078FA4	7	0	yes	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
@@ -11081,7 +11081,7 @@ KRNL	06079232	144	24	no	yes	yes	no	no	swapped
 KRNL	0607923E	138	22	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	06079250	129	20	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	06079368	26	0	yes	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
-KRNL	060793A6	51	12	no	yes	yes	no	no	drafted		
+KRNL	060793A6	51	12	no	yes	yes	no	no	swapped		
 KRNL	060793E4	17	2	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	0607940C	91	6	no	yes	yes	no	no	swapped		
 KRNL	06079412	88	4	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
@@ -11099,7 +11099,7 @@ KRNL	060796B0	12	0	yes	no	no	no	yes	asm		resume point after a call that can swit
 KRNL	060796CE	21	2	no	yes	no	no	no	swapped		
 KRNL	060796F8	47	8	no	yes	yes	no	no	swapped		
 KRNL	06079730	19	4	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
-KRNL	06079756	94	16	no	yes	yes	no	no	drafted		
+KRNL	06079756	94	16	no	yes	yes	no	no	swapped		
 KRNL	06079760	89	14	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	060797E6	3	0	yes	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	06079804	4	0	yes	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
@@ -11108,7 +11108,7 @@ KRNL	06079922	6	0	yes	no	no	no	yes	asm		resume point after a call that can switc
 KRNL	0607992E	20	2	no	yes	no	no	no	swapped		
 KRNL	06079956	25	6	no	yes	yes	no	no	swapped		
 KRNL	0607995E	21	4	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
-KRNL	06079988	73	10	no	yes	yes	no	no	drafted		
+KRNL	06079988	73	10	no	yes	yes	no	no	swapped		
 KRNL	06079996	66	8	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	060799C4	13	0	yes	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	06079A1A	56	8	no	yes	yes	no	no	swapped		
@@ -11118,7 +11118,7 @@ KRNL	06079A8A	21	2	no	yes	no	no	no	swapped
 KRNL	06079AB4	46	6	no	no	yes	no	no	swapped		
 KRNL	06079ABE	41	4	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	06079B68	11	0	yes	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
-KRNL	06079B84	189	14	no	no	yes	no	no	drafted		
+KRNL	06079B84	189	14	no	no	yes	no	no	swapped		
 KRNL	06079B9C	177	12	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	06079BAE	158	10	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	06079C2E	94	8	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
@@ -11146,7 +11146,7 @@ KRNL	0607A1AE	7	2	no	no	no	no	yes	asm		resume point after a call that can switch
 KRNL	0607A1C2	34	10	no	yes	yes	no	no	swapped		
 KRNL	0607A1CA	30	8	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	0607A1FA	3	0	yes	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
-KRNL	0607A206	86	4	no	yes	yes	no	yes	drafted		
+KRNL	0607A206	86	4	no	yes	yes	no	yes	swapped		
 KRNL	0607A29E	10	0	yes	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	0607A2B2	35	2	no	no	yes	no	no	swapped		
 KRNL	0607A2CA	23	0	yes	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
@@ -11198,7 +11198,7 @@ KRNL	0607ADA2	3	0	yes	no	no	no	yes	asm		resume point after a call that can switc
 KRNL	0607ADAE	23	0	yes	yes	no	no	no	swapped		
 KRNL	0607ADDC	81	2	no	yes	yes	no	no	swapped		
 KRNL	0607AE32	8	0	yes	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
-KRNL	0607AE7E	78	2	no	yes	yes	no	yes	drafted		
+KRNL	0607AE7E	78	2	no	yes	yes	no	yes	swapped		
 KRNL	0607AED6	9	0	yes	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	0607AF36	14	0	yes	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	0607AFC0	66	14	no	no	yes	no	no	swapped		
@@ -11271,9 +11271,9 @@ KRNL	0607BCCA	47	8	no	yes	yes	no	no	swapped
 KRNL	0607BD12	7	2	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	0607BD28	40	2	no	yes	no	no	no	swapped		
 KRNL	0607BD78	33	2	no	no	no	no	no	swapped		
-KRNL	0607BDBA	35	8	no	no	yes	no	no	drafted		
+KRNL	0607BDBA	35	8	no	no	yes	no	no	swapped		
 KRNL	0607BDC2	31	6	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
-KRNL	0607BE00	36	8	no	no	yes	no	no	drafted		
+KRNL	0607BE00	36	8	no	no	yes	no	no	swapped		
 KRNL	0607BE08	32	6	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	0607BEBC	44	8	no	no	yes	no	no	swapped		
 KRNL	0607BEC4	40	6	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
@@ -14372,9 +14372,9 @@ KRNL	060BA142	9	0	yes	no	no	no	no	drafted
 KRNL	060BA182	9	0	yes	no	no	no	no	drafted		
 KRNL	060BA1A0	9	0	yes	no	no	no	no	drafted		
 KRNL	060BCBC0	11	2	no	no	no	no	no	dead		not code: a table of small words
-KRNL	060BCBC4	9	0	yes	no	no	no	yes	drafted		
+KRNL	060BCBC4	9	0	yes	no	no	no	yes	dead		not code: inside the table of small words at 060BCBC0
 KRNL	060BD914	10	2	no	no	no	no	no	dead		not code: a table of small words
-KRNL	060BD924	2	0	yes	no	no	no	yes	swapped		
+KRNL	060BD924	2	0	yes	no	no	no	yes	dead		not code: inside the table of small words at 060BD914
 TRAMP	00200000	64	0	yes	yes	no	no	no	todo		
 XBAND	06006000	11	4	no	no	no	no	no	todo		
 XBAND	06006002	10	4	no	no	no	no	no	todo		
