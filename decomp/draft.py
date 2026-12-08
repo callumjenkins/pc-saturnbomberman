@@ -30,11 +30,15 @@ NOTE = "/* Lifted by decomp/lift.py, not yet rewritten by hand. */\n"
 
 
 def lift_all(addresses: list[int]) -> str:
+    """The drafts as blocks, each lifted parked when status.tsv says a task can park in it."""
     image, code = status.image(), status.function_code()
+    module = modules.current().name
+    parked = {address for (name, address), row in status.previous().items() if name == module and row.yields}
     blocks = []
     for address in addresses:
         try:
-            blocks.append("%s%08X ok\n%s" % (MARK, address, lift.lift(image, address, code.get(address), code, False)))
+            draft = lift.lift(image, address, code.get(address), code, address in parked)
+            blocks.append("%s%08X ok\n%s" % (MARK, address, draft))
         except (lift.Unsupported, structure.Unstructured) as error:
             blocks.append("%s%08X refused: %s\n" % (MARK, address, str(error).replace("\n", " ")))
     return "".join(blocks)

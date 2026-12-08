@@ -509,6 +509,14 @@ def test_a_jump_table_of_bytes_added_to_its_address_is_a_switch_on_the_signed_by
         "int r1;", "r1 = LD8(0x0600600C + r4);", "switch (r1) {", "case 4:", "return 1;", "case 8:", "return 2;", "}"]
 
 
+def test_a_jump_table_of_words_added_by_braf_is_a_switch_on_the_word_loaded(monkeypatch):
+    # mova table,r0 ; mov.w @(r0,r4),r0 ; braf r0 ; nop ; rts ; mov #1,r0 ; rts ; mov #2,r0 ; table: 0 4
+    words = (encode("mova @T,r0", low=3), encode("mov.w @(r0,Rm),Rn", 0, 4), encode("braf Rn", 0), NOP,
+             RTS, encode("mov #imm,Rn", 0, low=1), RTS, encode("mov #imm,Rn", 0, low=2), 0x0000, 0x0004)
+    monkeypatch.setattr(status, "jump_targets", lambda: {BASE + 4: [BASE + 8, BASE + 12]})
+    assert body(lift.lift(image(*words), BASE))[-6:] == ["switch (r0) {", "case 0:", "return 1;", "case 4:", "return 2;", "}"]
+
+
 def test_or_of_a_register_with_itself_is_a_filler_that_reads_and_writes_nothing():
     assert body(lifted(encode("or Rm,Rn", 0, 0, 0), RTS, NOP)) == []
 

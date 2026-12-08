@@ -35,3 +35,14 @@ def test_dropping_an_address_the_files_do_not_define_changes_nothing(source):
     before = source.read_text(encoding="utf-8")
     assert draft.drop({0x06010030}) == 0
     assert source.read_text(encoding="utf-8") == before
+
+
+def test_a_function_a_task_can_park_in_is_lifted_parked(monkeypatch):
+    rows = {("KRNL", 0x06006000): draft.status.Row("KRNL", 0x06006000, 5, 1, True, yields=True),
+            ("KRNL", 0x06006010): draft.status.Row("KRNL", 0x06006010, 5, 1, True)}
+    monkeypatch.setattr(draft.status, "image", lambda: None)
+    monkeypatch.setattr(draft.status, "function_code", lambda: {})
+    monkeypatch.setattr(draft.status, "previous", lambda: rows)
+    monkeypatch.setattr(draft.lift, "lift", lambda image, address, code, functions, parked: "parked\n" if parked else "plain\n")
+    out = draft.lift_all([0x06006000, 0x06006010])
+    assert out == "#### 06006000 ok\nparked\n#### 06006010 ok\nplain\n"

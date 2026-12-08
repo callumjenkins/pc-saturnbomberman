@@ -172,6 +172,16 @@ def call(ins: "sh2.Insn", slot: "sh2.Insn", st: State, params: set[int], image: 
     return tail
 
 
+def added_to_origin(image: "sh2.Image", ins: "sh2.Insn", table: tuple[int, int, int], targets: list[int]) -> bool:
+    """Whether each target is the jump's origin plus its entry: the table's address for a `jmp` after an `add` of the
+    entry, and the `braf`'s own address plus 4 for a `braf` of the entry."""
+    if ins.op == "braf":
+        origin, added = ins.pc + 4, ins.n == table[1]
+    else:
+        origin, added = table[0], image.insn(ins.pc - 2).text == "add r%d,r0" % table[1]
+    return added and all(origin + table_entry(image, table, k) == target for k, target in enumerate(targets))
+
+
 def table_entry(image: "sh2.Image", table: tuple[int | None, int, int], k: int) -> int:
     """Entry k of a jump table of words or of bytes, which `mov.w` and `mov.b` load signed."""
     base, _, size = table
@@ -290,7 +300,7 @@ def walk(image: "sh2.Image", entry: int, code: set[int] | None, parked: bool,
             ins = image.insn(at)
             slot = image.insn(at + 2) if ins.delay else None
             nxt = at + (4 if slot else 2)
-            if ins.op in ("braf", "bsrf", "rte", "trapa", "sleep") or ins.op == ".word":
+            if ins.op in ("bsrf", "rte", "trapa", "sleep") or ins.op == ".word" or ins.op == "braf" and at not in tables:
                 raise Unsupported("%s at %08X" % (ins.text, at))
             for each in (ins, slot) if slot else (ins,):
                 copies.note(each, sp, known, base is not None)
@@ -315,7 +325,7 @@ def walk(image: "sh2.Image", entry: int, code: set[int] | None, parked: bool,
                 for target in ([ins.target] if ins.op == "bra" else [ins.target, nxt]):
                     reach(target, sp, base)
                 break
-            if ins.op == "jmp" and at in tables:
+            if ins.op in ("jmp", "braf") and at in tables:
                 if code is not None and (not set(tables[at]) <= code or set(tables[at]) & set(status.function_code())):
                     raise Unsupported("a jump table at %08X to code the game's build enters as functions" % at)
                 for target in dict.fromkeys(tables[at]):
@@ -517,10 +527,9 @@ def read_block(image: "sh2.Image", entry: int, start: int, stops: Stops, params:
                 st.effect("SETR(%d, %s);" % (reg, strip(st.get(reg))))
             block.kind = "return"
             break
-        if ins.op == "jmp" and ins.pc in status.jump_targets():
+        if ins.op in ("jmp", "braf") and ins.pc in status.jump_targets():
             targets = status.jump_targets()[ins.pc]
-            if table is None or table[0] is None or image.insn(ins.pc - 2).text != "add r%d,r0" % table[1] or any(
-                    table[0] + table_entry(image, table, k) != target for k, target in enumerate(targets)):
+            if table is None or table[0] is None or not added_to_origin(image, ins, table, targets):
                 raise Unsupported("a jump table at %08X that is not words or bytes added to its address" % ins.pc)
             step(slot, st, image)
             if ins.pc in status.polling_jumps():
