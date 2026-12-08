@@ -12494,3 +12494,16599 @@ int f060A25CA(int r4, int r5, int r6, int r7)
     SETSP(sp);
     return r0;
 }
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A0604(int r4, int r5, int r6)
+{
+    int r0, r1, r2, r3, r11, r12, r13, r14, c3, c1007;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    r14 = r5;
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    r13 = r4;
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), PR());
+    SETSP((sp - 20));
+    r11 = 0x060AAA1C;
+    SETSP((sp - 44));
+    ST8(20 + (sp - 44), r6);
+    r4 = LD32(r14 + 20);
+    r0 = GCALL3(0x060AAA1C, r4, (sp - 36), (sp - 32));
+    r12 = r13;
+    while (1) {
+        r0 = LD32(r12);
+        if (!((r0 & r0) == 0)) {
+            POLL();
+            r4 = LD32(r12);
+            r4 = LD32(r4 + 20);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 44));
+            SETPR(0x060A0636);
+            SETIN(0, r0);
+            r0 = GCALL3(r11, r4, (sp - 44), (sp - 40));
+            r3 = LD32(sp - 44);
+            r2 = LD32(sp - 36);
+            if (!(r2 > r3)) {
+                break;
+            } else {
+                r1 = LD32(r12);
+                r12 = r1 + 8;
+                continue;
+            }
+        } else {
+            break;
+        }
+    }
+    r3 = LD32(r12);
+    ST32(r14 + 8, r3);
+    ST32(r12, r14);
+    r2 = LD32(r14 + 20);
+    r0 = LD32(r2 + 28);
+    if (!((r0 & r0) == 0)) {
+        r4 = 1;
+        r2 = LD16(56 + r13);
+        if (((r2 & 0xFFFF) & 1) == 0) {
+            r0 = LD8(20 + (sp - 44));
+            if (((r0 & 255) & 2) == 0) {
+                r3 = LD32(r13);
+                if (r14 == r3) {
+                    ST32(r13 + 8, r14);
+                }
+            }
+        } else {
+            if ((r4 & r4) == 0) {
+                r0 = LD8(20 + (sp - 44));
+                if (((r0 & 255) & 2) == 0) {
+                    r3 = LD32(r13);
+                    if (r14 == r3) {
+                        ST32(r13 + 8, r14);
+                    }
+                }
+            }
+        }
+        r0 = 1;
+    } else {
+        SETSP((sp - 44));
+        r0 = GCALL1(0x060A057E, r13);
+        ST32(sp - 40, r0);
+        r3 = LD32(sp - 32);
+        c3 = r3 > r0;
+        r11 = 0;
+        c1007 = c3;
+        if (c3) {
+            ST32(r13 + 12, r14);
+            c1007 = 1;
+        }
+        r12 = r13 + 4;
+        while (1) {
+            r0 = LD32(r12);
+            if (!((r0 & r0) == 0)) {
+                POLL();
+                r4 = LD32(r12);
+                r11 = r4;
+                r12 = r4 + 12;
+                continue;
+            } else {
+                break;
+            }
+        }
+        r5 = LD32(r14 + 20);
+        ST32(sp - 28, r5);
+        r5 = LD32(r5 + 32);
+        r4 = LD32(sp - 28);
+        r4 = LD32(r4 + 40);
+        SETSP((sp - 44));
+        r0 = GCALL3(0x060A7E66, r4, r5, 255);
+        if ((r11 & r11) == 0) {
+            r3 = LD32(r13 + 52);
+            if (r3 >= 0) {
+                r5 = LD32(r13 + 52);
+                r4 = LD32(r14 + 20);
+                r4 = LD32(r4 + 40);
+                SETSP((sp - 44));
+                r0 = GCALL2(0x060A7A12, r4, r5);
+            }
+        } else {
+            r6 = LD32(r14 + 20);
+            r5 = LD32(r11 + 20);
+            r6 = LD32(r6 + 32);
+            ST32(sp - 28, r5);
+            r5 = LD32(r5 + 32);
+            r4 = LD32(sp - 28);
+            r4 = LD32(r4 + 40);
+            SETSP((sp - 44));
+            r0 = GCALL3(0x060A7E66, r4, r5, r6);
+        }
+        ST32(r12, r14);
+        ST32(r14 + 12, 0);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 44));
+        SETPR(0x060A06C6);
+        r0 = GCALL0(0x060A8206);
+        r4 = r0;
+        if ((r4 & r4) == 0) {
+            r4 = 1;
+            r2 = LD16(56 + r13);
+            if (((r2 & 0xFFFF) & 1) == 0) {
+                r0 = LD8(20 + (sp - 44));
+                if (((r0 & 255) & 2) == 0) {
+                    r3 = LD32(r13);
+                    if (r14 == r3) {
+                        ST32(r13 + 8, r14);
+                    }
+                }
+            } else {
+                if ((r4 & r4) == 0) {
+                    r0 = LD8(20 + (sp - 44));
+                    if (((r0 & 255) & 2) == 0) {
+                        r3 = LD32(r13);
+                        if (r14 == r3) {
+                            ST32(r13 + 8, r14);
+                        }
+                    }
+                }
+            }
+            r0 = 1;
+        } else {
+            SETSP((sp - 44));
+            r0 = GCALL1(0x060A05C4, r4);
+            r0 = 0;
+        }
+    }
+    SETSP((sp - 20));
+    SETPR(LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A0764(int r4, int r5, int r6, int r7)
+{
+    int r0, r1, r2, r3, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    r14 = r4;
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    r13 = r5;
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    r9 = r6;
+    ST32((sp - 28), PR());
+    SETSP((sp - 28));
+    SETSP((sp - 52));
+    r11 = r9 + 12;
+    ST32(sp - 40, r7);
+    r12 = r11;
+    r5 = LD32(r12 + 20);
+    r0 = GCALL2(0x060A6C8E, r11, r5);
+    ST32(r12 + 20, r0);
+    r10 = 0;
+    ST32(r12 + 24, 0);
+    ST32(r14, r13);
+    ST32(r14 + 4, r14);
+    ST32(r14 + 16, r9);
+    ST32(r14 + 20, r12);
+    ST32(r14 + 24, 0);
+    ST32(r14 + 28, 0);
+    r2 = LD8(59 + (sp - 52));
+    ST8(44 + r14, r2);
+    r0 = GCALL3(0x060AAA1C, r12, (sp - 48), (sp - 44));
+    r0 = LD16(56 + r13);
+    if (((r0 & 0xFFFF) & 2) == 0) {
+        r0 = r10;
+    } else {
+        r0 = 1;
+    }
+    if (r0 == 1) {
+        r3 = LD32(r13 + 20);
+        r2 = LD32(sp - 48);
+        if (r2 >= r3) {
+            r2 = LD8(44 + r14);
+            ST8(44 + r14, (r2 | 1));
+        }
+    }
+    ST8(45 + r14, 1);
+    ST32(160 + r9, 6);
+    ST32(r14 + 40, 150);
+    r3 = LD32(r14 + 20);
+    r1 = LD32(r3 + 28);
+    if (!((r1 & r1) == 0)) {
+        r6 = LD8(59 + (sp - 52));
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 52));
+        SETPR(0x060A0836);
+        r0 = GCALL3(0x060A0604, r13, r14, r6);
+        if (!((r0 & r0) == 0)) {
+            r4 = LD16(56 + r13);
+            r4 = r4 & 0xFFFF;
+            if ((2 & r4) == 0) {
+                r0 = 0;
+            } else {
+                r0 = 1;
+            }
+            if (r0 == 1) {
+                if ((32 & r4) == 0) {
+                    r1 = LD32(r13 + 12);
+                    if (r1 == r14) {
+                        SETSP((sp - 52));
+                        r0 = GCALL2(0x060A6CE6, (sp - 52), 0);
+                        r3 = LD32(0x060FC00C);
+                        r1 = LD32(r3 + 24);
+                        r3 = LD32(sp - 52);
+                        if (!(r3 >= (r1 - 10))) {
+                            r5 = LD32(sp - 44);
+                            SETSP((sp - 52));
+                            r0 = GCALL2(0x060AABEA, r13, r5);
+                            r4 = r0;
+                            if (!((r4 & r4) == 0)) {
+                                SETSP((sp - 52));
+                                r0 = GCALL1(0x060A11EA, r4);
+                            }
+                        }
+                    }
+                }
+            }
+            r0 = r14;
+        } else {
+            r0 = 0;
+        }
+    } else {
+        r5 = LD32(sp - 40);
+        r4 = LD32(sp);
+        SETSP((sp - 52));
+        r0 = GCALL3(0x060A0732, r4, 0, (sp - 36));
+        r2 = LD32(r12 + 20);
+        ST32((sp - 56), r2);
+        r7 = LD32(r12 + 4);
+        r4 = LD32(r11 + 40);
+        SETSP((sp - 56));
+        r0 = GCALL4(0x060A7920, r4, r0, (sp - 36), r7);
+        SETSP((sp - 52));
+        SETR(11, r11);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETPR(0x060A0816);
+        r0 = GCALL0(0x060A8206);
+        r4 = r0;
+        if ((r4 & r4) == 0) {
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 52));
+            SETPR(0x060A082C);
+            r0 = GCALL2(0x060A6902, r11, 0x7FFFFFFF);
+            r6 = LD8(59 + (sp - 52));
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 52));
+            SETPR(0x060A0836);
+            r0 = GCALL3(0x060A0604, r13, r14, r6);
+            if (!((r0 & r0) == 0)) {
+                r4 = LD16(56 + r13);
+                r4 = r4 & 0xFFFF;
+                if ((2 & r4) == 0) {
+                    r0 = 0;
+                } else {
+                    r0 = 1;
+                }
+                if (r0 == 1) {
+                    if ((32 & r4) == 0) {
+                        r1 = LD32(r13 + 12);
+                        if (r1 == r14) {
+                            SETSP((sp - 52));
+                            r0 = GCALL2(0x060A6CE6, (sp - 52), 0);
+                            r3 = LD32(0x060FC00C);
+                            r1 = LD32(r3 + 24);
+                            r3 = LD32(sp - 52);
+                            if (!(r3 >= (r1 - 10))) {
+                                r5 = LD32(sp - 44);
+                                SETSP((sp - 52));
+                                r0 = GCALL2(0x060AABEA, r13, r5);
+                                r4 = r0;
+                                if (!((r4 & r4) == 0)) {
+                                    SETSP((sp - 52));
+                                    r0 = GCALL1(0x060A11EA, r4);
+                                }
+                            }
+                        }
+                    }
+                }
+                r0 = r14;
+            } else {
+                r0 = 0;
+            }
+        } else {
+            SETSP((sp - 52));
+            r0 = GCALL1(0x060A05C4, r4);
+            r0 = 0;
+        }
+    }
+    SETSP((sp - 28));
+    SETPR(LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    r6 = R(6);
+    SETR(6, r6);
+    r7 = R(7);
+    SETR(7, r7);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A0A60(int r4, int r5, int r6, int r7)
+{
+    int r0, r1, r2, r3, r12, r13, r14, c2, c3, c1005;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    r13 = r4;
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), PR());
+    SETSP((sp - 16));
+    SETSP((sp - 32));
+    r0 = LD8(45 + r13);
+    r14 = LD32(r13);
+    SETIN(6, r6);
+    SETIN(7, r7);
+    if ((r0 & 255) == 1) {
+        r2 = LD32(r14 + 8);
+        if (r13 == r2) {
+            r4 = LD32(r14);
+            while (!((r4 & r4) == 0)) {
+                POLL();
+                c2 = r4 == r13;
+                c1005 = c2;
+                if (c2) {
+                    r4 = LD32(r4 + 8);
+                    continue;
+                } else {
+                    r0 = LD8(44 + r4);
+                    c3 = ((r0 & 255) & 2) == 0;
+                    c1005 = c3;
+                    if (c3) {
+                        break;
+                    } else {
+                        r4 = LD32(r4 + 8);
+                    }
+                }
+            }
+            ST32(r14 + 8, r4);
+            r2 = LD16(56 + r14);
+            ST16(56 + r14, (r2 & 0xFFFE));
+        }
+        r3 = LD32(r14 + 16);
+        r12 = 0;
+        if (r13 == r3) {
+            r4 = LD32(r13 + 16);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 32));
+            SETPR(0x060A0AB2);
+            r0 = GCALL4(0x060A5F8E, r4, -1, r6, r7);
+            r2 = LD32(r13 + 16);
+            ST32(160 + r2, r12);
+            r3 = LD32(r13 + 8);
+            ST32(r14 + 16, r3);
+            if ((r3 & r3) == 0) {
+                r2 = LD32(r14);
+                ST32(r14 + 16, r2);
+            }
+            r3 = LD32(r14 + 16);
+            if (r3 == r13) {
+                ST32(r14 + 16, r12);
+            }
+        }
+        r4 = LD32(r13 + 20);
+        r3 = LD32(r4 + 40);
+        ST32(r4 + 32, r3);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 32));
+        SETPR(0x060A0AD8);
+        r0 = GCALL1(0x060A096C, r13);
+        ST32((sp - 36), (sp - 20));
+        ST32((sp - 40), r12);
+        ST32((sp - 44), r12);
+        ST32((sp - 48), r12);
+        r4 = LD32(r13 + 20);
+        SETSP((sp - 48));
+        r0 = GCALL4(0x060A6938, r4, r12, r12, r12);
+        r0 = LD16(56 + r14);
+        SETSP((sp - 32));
+        if (((r0 & 0xFFFF) & 2) == 0) {
+            r0 = 0;
+        } else {
+            r0 = 1;
+        }
+        if (r0 == 1) {
+            r0 = LD32(sp - 20);
+            if ((r0 & 64) == 0) {
+                r4 = LD32(r13 + 20);
+                SETSP((sp - 32));
+                r0 = GCALL3(0x060AAA1C, r4, (sp - 24), (sp - 32));
+                SETSP((sp - 32));
+                r0 = GCALL2(0x060A6CE6, (sp - 28), 0);
+                r3 = LD32(sp - 24);
+                r2 = LD32(sp - 28);
+                if (!((r3 - 10) >= r2)) {
+                    r1 = LD32(sp - 32);
+                    r3 = LD32(sp - 28);
+                    if (!(r3 > r1)) {
+                        SETSP((sp - 32));
+                        r0 = GCALL0(0x060AAD98);
+                    }
+                }
+            }
+        }
+        r4 = LD32(r13 + 16);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 32));
+        SETPR(0x060A0B50);
+        r0 = GCALL1(0x06095F04, r4);
+    }
+    r3 = LD32(r14 + 12);
+    if (r13 == r3) {
+        SETSP((sp - 32));
+        r0 = GCALL1(0x060A09BC, r14);
+        r0 = LD32(r14 + 12);
+        if (!((r0 & r0) == 0)) {
+            r0 = LD16(56 + r14);
+            if (((r0 & 0xFFFF) & 2) == 0) {
+                r0 = 0;
+            } else {
+                r0 = 1;
+            }
+            if (r0 == 1) {
+                r4 = LD32(r14 + 12);
+                r4 = LD32(r4 + 20);
+                SETSP((sp - 32));
+                r0 = GCALL3(0x060AAA1C, r4, (sp - 24), (sp - 32));
+                r1 = LD32(sp - 32);
+                r2 = LD32(0x060FC00C);
+                r2 = LD32(r2 + 20);
+                if (!((r1 - r2) >= 0)) {
+                    SETSP((sp - 32));
+                    r0 = GCALL1(0x060AAAEE, r14);
+                    r13 = r0;
+                    SETR(13, r13);
+                    SETR(14, r14);
+                    SETSP((sp - 32));
+                    SETPR(0x060A0BAA);
+                    r0 = GCALL1(0x060A1882, r14);
+                    r2 = LD32(r14 + 48);
+                    ST32(r14 + 48, (r2 + 1));
+                    ST32(r14 + 20, 150);
+                    r2 = LD16(56 + r14);
+                    ST16(56 + r14, (r2 & 0xFFD9));
+                } else {
+                    r5 = LD32(sp - 32);
+                    SETSP((sp - 32));
+                    r0 = GCALL2(0x060AABEA, r14, r5);
+                    r13 = r0;
+                }
+                if (!((r13 & r13) == 0)) {
+                    SETSP((sp - 32));
+                    r0 = GCALL1(0x060A11EA, r13);
+                }
+            }
+        }
+    }
+    r0 = LD32(r14 + 4);
+    if ((r0 & r0) == 0) {
+        r0 = LD16(56 + r14);
+        if (((r0 & 0xFFFF) & 2) == 0) {
+            r0 = 0;
+        } else {
+            r0 = 1;
+        }
+        if (r0 == 1) {
+            SETSP((sp - 32));
+            r0 = GCALL1(0x060AAAEE, r14);
+            r4 = r0;
+            if ((r4 & r4) == 0) {
+                SETR(14, r14);
+                SETSP((sp - 32));
+                SETPR(0x060A0C20);
+                r0 = GCALL1(0x060A1882, r14);
+                r3 = LD32(r14 + 48);
+                r0 = 56;
+                ST32(r14 + 48, (r3 + 1));
+                ST32(r14 + 20, 150);
+                r2 = LD16(56 + r14);
+                ST16(56 + r14, (r2 & 0xFFD9));
+            } else {
+                SETSP((sp - 32));
+                r0 = GCALL1(0x060A11EA, r4);
+            }
+        }
+    }
+    SETSP((sp - 16));
+    SETPR(LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    r6 = R(6);
+    SETR(6, r6);
+    r7 = R(7);
+    SETR(7, r7);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A0C40(int r4, int r5, int r6, int r7)
+{
+    int r0, r1, r3, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    r14 = r4;
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), PR());
+    SETSP((sp - 12));
+    GCALL1(0x060A11E2, 0x302);
+    if (!((r14 & r14) == 0)) {
+        while (1) {
+            r4 = LD32(r14);
+            if (!((r4 & r4) == 0)) {
+                POLL();
+                SETR(14, r14);
+                SETSP((sp - 12));
+                SETPR(0x060A0C62);
+                r0 = GCALL1(0x060A0A60, r4);
+                continue;
+            } else {
+                break;
+            }
+        }
+        r3 = LD32(r14 + 52);
+        if (r3 >= 0) {
+            r3 = LD32(0x060FC00C);
+            ST32(r3 + 16, 0);
+            r4 = LD32(r14 + 52);
+            SETSP((sp - 12));
+            r0 = GCALL1(0x060A78E0, r4);
+            ST32(r14 + 52, -1);
+            SETSP((sp - 12));
+            r0 = GCALL2(0x060A8C32, 0, 0);
+            SETSP((sp - 12));
+            r0 = GCALL0(0x060A8CA6);
+        }
+        SETSP((sp - 12));
+        r0 = GCALL1(0x060A08BA, r14);
+        r0 = LD32(0x060FC00C);
+        r1 = LD32(r0 + 28);
+        if ((r1 & r1) == 0) {
+            r0 = 0;
+        } else {
+            r0 = 1;
+        }
+        if (r0 == 1) {
+            SETSP((sp - 12));
+            SETPR(0x060A0CAA);
+            r0 = GCALL0(0x060A1256);
+        }
+        SETPR(LD32((sp - 12)));
+        SETSP((sp - 8));
+        SETR(13, LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        UNFRAME(sp);
+        r0 = GJUMP0(0x060A1200);
+        return r0;
+    } else {
+        SETSP((sp - 12));
+        r0 = GCALL1(0x060A11EA, -11);
+        SETPR(LD32((sp - 12)));
+        SETSP((sp - 8));
+        SETR(13, LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        UNFRAME(sp);
+        r0 = GJUMP4(0x060A1256, 0, 0, r6, r7);
+        return r0;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A0D32(int r4, int r5, int r6, int r7)
+{
+    int r0, r2, r3, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), PR());
+    SETSP((sp - 20));
+    SETSP((sp - 48));
+    ST32(sp - 32, r4);
+    ST32(sp - 36, r5);
+    ST32(sp - 24, r6);
+    ST32(sp - 28, r7);
+    r0 = GCALL0(0x060A0558);
+    r13 = r0;
+    if (!((r13 & r13) == 0)) {
+        SETSP((sp - 48));
+        r0 = GCALL0(0x06096B9C);
+        r4 = r0;
+        if (!((r4 & r4) == 0)) {
+            r6 = LD32(sp - 24);
+            r5 = LD32(sp - 36);
+            SETR(13, r13);
+            SETSP((sp - 48));
+            SETPR(0x060A0D82);
+            r0 = GCALL3(0x06096D74, r4, r5, r6);
+            r14 = r0;
+            r2 = LD8(51 + (sp - 48));
+            ST32((sp - 52), r2);
+            r3 = LD32(sp - 28);
+            ST32((sp - 56), r3);
+            r7 = LD32(sp - 36);
+            r5 = LD32(sp - 32);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 56));
+            SETPR(0x060A0D98);
+            r0 = GCALL4(0x060A0764, r13, r5, r14, r7);
+            r12 = r0;
+            SETSP((sp - 48));
+            if (!((r12 & r12) == 0)) {
+                r0 = LD8(51 + (sp - 48));
+                if (!(((r0 & 255) & 2) == 0)) {
+                    SETR(12, r12);
+                    SETR(13, r13);
+                    SETR(14, r14);
+                    SETSP((sp - 48));
+                    SETPR(0x060A0DBA);
+                    r0 = GCALL2(0x060966F6, r14, 1);
+                }
+                r2 = LD32(r13 + 20);
+                r0 = LD32(r2 + 28);
+                if (!((r0 & r0) == 0)) {
+                    SETR(12, r12);
+                    SETR(14, r14);
+                    SETSP((sp - 48));
+                    SETPR(0x060A0DD0);
+                    r0 = GCALL4(0x060960A6, r14, 0, (sp - 44), 0);
+                    r5 = LD32(sp - 44);
+                    SETR(12, r12);
+                    SETR(14, r14);
+                    SETSP((sp - 48));
+                    SETPR(0x060A0DD8);
+                    r0 = GCALL2(0x06096408, r14, r5);
+                    r11 = 0x060965C0;
+                    r13 = 0x06096534;
+                    do {
+                        SETR(11, r11);
+                        SETR(12, r12);
+                        SETR(13, r13);
+                        SETR(14, r14);
+                        SETSP((sp - 48));
+                        SETPR(0x060A0DE0);
+                        SETIN(0, r0);
+                        r0 = GCALL1(r11, r14);
+                        SETR(11, r11);
+                        SETR(12, r12);
+                        SETR(13, r13);
+                        SETR(14, r14);
+                        SETSP((sp - 48));
+                        SETPR(0x060A0DEA);
+                        SETIN(0, r0);
+                        r0 = GCALL3(r13, r14, (sp - 40), (sp - 48));
+                        r3 = LD32(sp - 44);
+                        r2 = LD32(sp - 48);
+                    } while (AGAIN(!(r2 >= r3)));
+                }
+                r3 = LD32(r12 + 16);
+                ST32(r3 + 4, 1);
+                r2 = LD32(r12 + 16);
+                ST32(r2 + 8, 1);
+                SETSP((sp - 48));
+                GCALL1(0x060A5F82, (r14 + 108));
+                r0 = r12;
+            } else {
+                SETSP((sp - 48));
+                SETPR(0x060A0DA4);
+                r0 = GCALL0(0x060A1256);
+                r0 = 0;
+            }
+        } else {
+            SETSP((sp - 48));
+            SETPR(0x060A0D6C);
+            r0 = GCALL1(0x060A096C, r13);
+            SETSP((sp - 48));
+            r0 = GCALL1(0x060A11EA, -19);
+            SETSP((sp - 48));
+            SETPR(0x060A0D74);
+            r0 = GCALL0(0x060A1256);
+            r0 = 0;
+        }
+    } else {
+        SETSP((sp - 48));
+        r0 = GCALL1(0x060A11EA, -19);
+        SETSP((sp - 48));
+        SETPR(0x060A0D58);
+        r6 = R(6);
+        r0 = GCALL4(0x060A1256, 0, 0, r6, r7);
+        r0 = 0;
+    }
+    SETSP((sp - 20));
+    SETPR(LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A0E14(int r4, int r5, int r6, int r7)
+{
+    int r0;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    SETSP((sp - 44));
+    ST32(sp - 40, r4);
+    ST32(sp - 44, r5);
+    ST32(sp - 32, r6);
+    ST8(sp - 36, r7);
+    r4 = LD32(sp - 44);
+    SETPR(0x060A0E2E);
+    r0 = GCALL4(0x06095D9C, r4, (sp - 16), r6, r7);
+    r4 = r0;
+    if (!((r4 & r4) == 0)) {
+        SETSP((sp - 44));
+        r0 = GCALL1(0x060A11EA, r4);
+        SETSP((sp - 44));
+        SETPR(0x060A0E72);
+        r0 = GCALL0(0x060A1256);
+        r4 = 0;
+    } else {
+        r5 = LD32(sp - 32);
+        SETSP((sp - 44));
+        r0 = GCALL3(0x060949E0, (sp - 28), r5, 12);
+        r0 = LD8(sp - 6);
+        ST16((sp - 28), (r0 & 255));
+        r0 = LD8(sp - 36);
+        ST32((sp - 48), r0);
+        r6 = LD32(sp - 44);
+        r4 = LD32(sp - 40);
+        SETSP((sp - 48));
+        SETPR(0x060A0E64);
+        r0 = GCALL4(0x060A0D32, r4, (sp - 16), r6, (sp - 28));
+        SETSP((sp - 44));
+        r4 = r0;
+    }
+    SETSP((sp - 4));
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    r7 = R(7);
+    SETR(7, r7);
+    return r4;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A1070(int r4, int r5, int r6, int r7)
+{
+    int r0, r3, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    SETSP((sp - 24));
+    ST32(sp - 20, r4);
+    ST32(sp - 16, r5);
+    ST32(sp - 12, r6);
+    ST32(sp - 24, r7);
+    GCALL1(0x060A11E2, 0x308);
+    r0 = LD32(sp - 20);
+    if (!((r0 & r0) == 0)) {
+        r3 = LD32(sp - 24);
+        if (r3 >= 0) {
+            r6 = LD32(sp - 12);
+            r5 = LD32(sp - 16);
+            r4 = LD32(sp - 20);
+            SETSP((sp - 24));
+            SETPR(0x060A10CE);
+            r0 = GCALL4(0x060A0E14, r4, r5, r6, 6);
+            r14 = r0;
+            if (!((r14 & r14) == 0)) {
+                r5 = LD32(sp - 24);
+                SETR(14, r14);
+                SETSP((sp - 24));
+                SETPR(0x060A10E4);
+                r0 = GCALL2(0x060A0FFE, r14, r5);
+                SETR(14, r14);
+                SETSP((sp - 24));
+                SETPR(0x060A10E8);
+                r0 = GCALL0(0x060A1200);
+                if (r0 >= 0) {
+                    SETSP((sp - 8));
+                    SETPR(LD32((sp - 8)));
+                    SETSP((sp - 4));
+                    SETR(14, LD32((sp - 4)));
+                    SETSP(sp);
+                    return r14;
+                } else {
+                    SETSP((sp - 8));
+                    SETPR(LD32((sp - 8)));
+                    SETSP((sp - 4));
+                    SETR(14, LD32((sp - 4)));
+                    SETSP(sp);
+                    return 0;
+                }
+            } else {
+                SETSP((sp - 8));
+                SETPR(LD32((sp - 8)));
+                SETSP((sp - 4));
+                SETR(14, LD32((sp - 4)));
+                SETSP(sp);
+                return 0;
+            }
+        } else {
+            SETSP((sp - 24));
+            r0 = GCALL1(0x060A11EA, -14);
+            SETSP((sp - 24));
+            SETPR(0x060A10AA);
+            r0 = GCALL4(0x060A1256, 0, 0, r6, r7);
+            SETSP((sp - 8));
+            SETPR(LD32((sp - 8)));
+            SETSP((sp - 4));
+            SETR(14, LD32((sp - 4)));
+            SETSP(sp);
+            return 0;
+        }
+    } else {
+        SETSP((sp - 24));
+        r0 = GCALL1(0x060A11EA, -11);
+        SETSP((sp - 24));
+        SETPR(0x060A1092);
+        r0 = GCALL4(0x060A1256, 0, 0, r6, r7);
+        SETSP((sp - 8));
+        SETPR(LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        return 0;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A1140(int r4, int r5, int r6, int r7)
+{
+    int r0, r3, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), PR());
+    SETSP((sp - 12));
+    SETSP((sp - 24));
+    ST32(sp - 24, r4);
+    r14 = r5;
+    GCALL1(0x060A11E2, 0x310);
+    r0 = LD32(sp - 24);
+    if (!((r0 & r0) == 0)) {
+        r13 = LD32(sp - 24);
+        r13 = LD32(r13 + 4);
+        r3 = LD32(r13 + 20);
+        r0 = LD32(r3 + 28);
+        if ((r0 & r0) == 0) {
+            r0 = LD8(r14 + 1);
+            ST8((sp - 20), r0);
+            r0 = LD8(r14 + 3);
+            ST8((sp - 20) + 1, r0);
+            r0 = LD8(r14 + 5);
+            ST8((sp - 20) + 2, r0);
+            r0 = LD8(r14 + 7);
+            ST8((sp - 20) + 3, r0);
+            r0 = LD8(r14 + 9);
+            ST8((sp - 20) + 4, r0);
+            r0 = LD8(r14 + 11);
+            ST8((sp - 20) + 5, r0);
+            SETSP((sp - 24));
+            r0 = GCALL1(0x060A0706, r14);
+            r14 = LD32(r13 + 20);
+            ST32(sp - 24, r14);
+            r3 = LD32(r14 + 20);
+            ST32((sp - 28), r3);
+            r4 = LD32(sp - 24);
+            r7 = LD32(r14 + 4);
+            r4 = LD32(r4 + 40);
+            SETSP((sp - 28));
+            r0 = GCALL4(0x060A7920, r4, r0, (sp - 20), r7);
+            SETSP((sp - 24));
+            SETPR(0x060A11CA);
+            r0 = GCALL0(0x060A8206);
+            r4 = r0;
+            if (!((r4 & r4) == 0)) {
+                SETSP((sp - 24));
+                r0 = GCALL1(0x060A05C4, r4);
+                SETSP((sp - 24));
+                SETPR(0x060A11D8);
+                r0 = GCALL0(0x060A1256);
+            }
+        }
+    } else {
+        SETSP((sp - 24));
+        r0 = GCALL1(0x060A11EA, -11);
+        SETSP((sp - 24));
+        SETPR(0x060A115E);
+        r0 = GCALL4(0x060A1256, 0, 0, r6, r7);
+    }
+    SETSP((sp - 12));
+    SETPR(LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A13AE(int r4)
+{
+    int r0, r1, r2, r3, r5, r11, r12, r13, r14, c11, c12, c1024;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    r13 = r4;
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), PR());
+    SETSP((sp - 20));
+    SETSP((sp - 28));
+    r4 = LD32(0x060FC00C);
+    r2 = LD32(r4 + 16);
+    r5 = 1;
+    if (!(r2 == r13)) {
+        r14 = LD32(r4 + 16);
+        r12 = 0;
+        if (!((r14 & r14) == 0)) {
+            SETSP((sp - 28));
+            r0 = GCALL2(0x060A6CE6, (sp - 28), 0);
+            r11 = r0;
+            SETSP((sp - 28));
+            r0 = GCALL1(0x060A1356, r0);
+            r4 = LD16(56 + r14);
+            r4 = r4 & 0xFFFF;
+            if ((2 & r4) == 0) {
+                r0 = 0;
+            } else {
+                r0 = 1;
+            }
+            if (r0 == 1) {
+                if ((16 & r4) == 0) {
+                    SETSP((sp - 28));
+                    r0 = GCALL1(0x060AAAEE, r14);
+                    r4 = r0;
+                    if (!((r4 & r4) == 0)) {
+                        SETSP((sp - 28));
+                        r0 = GCALL1(0x060A11EA, r4);
+                    }
+                    r2 = LD16(56 + r14);
+                    ST16(56 + r14, (r2 | 16));
+                }
+            }
+            r1 = LD32(r14 + 52);
+            if (r1 >= 0) {
+                r4 = LD32(r14 + 52);
+                SETSP((sp - 28));
+                r0 = GCALL1(0x060A78E0, r4);
+                ST32(r14 + 52, -1);
+                SETSP((sp - 28));
+                r0 = GCALL2(0x060A8C32, 0, 0);
+            }
+            r2 = LD32(r14 + 24);
+            if (!(r2 == 0x100)) {
+                ST32(r14 + 24, 0x101);
+            }
+            if ((r11 & r11) == 0) {
+                r11 = LD32(r14 + 16);
+                if (!((r11 & r11) == 0)) {
+                    r4 = LD32(r11 + 16);
+                    SETR(11, r11);
+                    SETR(12, r12);
+                    SETR(13, r13);
+                    SETR(14, r14);
+                    SETSP((sp - 28));
+                    SETPR(0x060A1466);
+                    r0 = GCALL2(0x060A5F8E, r4, -1);
+                    r2 = LD32(r11 + 16);
+                    ST32(160 + r2, r12);
+                }
+                r0 = LD16(56 + r14);
+                if (((r0 & 0xFFFF) & 16) == 0) {
+                    r0 = 0;
+                } else {
+                    r0 = 1;
+                }
+                c11 = r0 == 1;
+                c1024 = c11;
+                if (c11) {
+                    SETSP((sp - 28));
+                    r0 = GCALL1(0x060A057E, r14);
+                    ST32(sp - 24, r0);
+                    SETSP((sp - 28));
+                    r0 = GCALL0(0x060AA9FC);
+                    ST32(sp - 28, r0);
+                    r3 = LD32(sp - 24);
+                    r1 = LD32(r14 + 20);
+                    c12 = r1 > r3;
+                    c1024 = c12;
+                    if (!(c12)) {
+                        r3 = LD32(sp - 28);
+                        ST32(r14 + 20, r3);
+                        c1024 = 0;
+                    }
+                }
+                r2 = LD16(56 + r14);
+                ST16(56 + r14, (r2 & 0xFFC9));
+                r14 = r12;
+            }
+        }
+        if (!((r14 & r14) == 0)) {
+            r5 = r12;
+        } else {
+            if (!((r13 & r13) == 0)) {
+                r3 = LD32(r13 + 52);
+                if (!(r3 >= 0)) {
+                    SETSP((sp - 28));
+                    r0 = GCALL0(0x060A78B0);
+                    r4 = r0;
+                    r5 = r13;
+                    if (r4 >= 0) {
+                        ST32(r13 + 52, r4);
+                    }
+                    SETSP((sp - 28));
+                    r0 = GCALL2(0x060A8C32, 0x060A1300, r5);
+                }
+                r3 = LD32(r13 + 52);
+                if (!(r3 >= 0)) {
+                    SETSP((sp - 28));
+                    r0 = GCALL1(0x060A11EA, -20);
+                } else {
+                    r5 = LD32(r13 + 4);
+                    if ((r5 & r5) == 0) {
+                        r4 = 255;
+                    } else {
+                        r4 = LD32(r5 + 20);
+                        r4 = LD32(r4 + 40);
+                    }
+                    r5 = LD32(r13 + 52);
+                    SETSP((sp - 28));
+                    r0 = GCALL2(0x060A7A12, r4, r5);
+                    SETR(13, r13);
+                    SETSP((sp - 28));
+                    SETPR(0x060A151E);
+                    r0 = GCALL0(0x060A8206);
+                    r4 = r0;
+                    if (!((r4 & r4) == 0)) {
+                        SETSP((sp - 28));
+                        r0 = GCALL1(0x060A05C4, r4);
+                    }
+                    r2 = LD16(56 + r13);
+                    ST16(56 + r13, (r2 & 0xFFD9));
+                }
+            }
+            r2 = LD32(0x060FC00C);
+            ST32(r2 + 16, r13);
+            r5 = 1;
+        }
+    }
+    SETSP((sp - 20));
+    SETPR(LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r5;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A1704(int r4, int r5, int r6, int r7)
+{
+    int r0, r2, r3, r12, r13, r14, c7, c1013, c1014;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    r14 = r4;
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    r13 = r5;
+    ST32((sp - 16), PR());
+    SETSP((sp - 16));
+    SETSP((sp - 20));
+    ST32(sp - 20, r6);
+    r2 = LD32(r14 + 24);
+    r12 = 1;
+    if (r2 == 0x100) {
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 20));
+        SETPR(0x060A1722);
+        r0 = GCALL4(0x060A168C, r14, 0, 0, r7);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 20));
+        SETPR(0x060A1726);
+        r0 = GCALL1(0x060A16B8, r14);
+    }
+    r7 = 0;
+    if (!(r13 == -1)) {
+        if ((r13 & r13) == 0) {
+            c7 = (r13 & r13) == 0;
+            c1013 = c7;
+            if (!(c7)) {
+                r13 = LD32(r13 + 4);
+                c1013 = 0;
+            }
+            ST32(r14 + 8, r13);
+            r0 = 56;
+            r2 = LD16(56 + r14);
+            r2 = r2 | 1;
+            c1014 = c1013;
+            ST16(r0 + r14, r2);
+        } else {
+            r0 = LD8(44 + r13);
+            if (!(((r0 & 255) & 2) == 0)) {
+                r12 = r7;
+            } else {
+                c7 = (r13 & r13) == 0;
+                c1013 = c7;
+                if (!(c7)) {
+                    r13 = LD32(r13 + 4);
+                    c1013 = 0;
+                }
+                ST32(r14 + 8, r13);
+                r0 = 56;
+                r2 = LD16(56 + r14);
+                r2 = r2 | 1;
+                c1014 = c1013;
+                ST16(r0 + r14, r2);
+            }
+        }
+    } else {
+        r6 = 8;
+        r5 = LD32(r14);
+        while (!((r5 & r5) == 0)) {
+            POLL();
+            r4 = LD8(44 + r5);
+            r4 = r4 & 255;
+            if (!((r4 & r6) == 0)) {
+                r5 = LD32(r5 + 8);
+                continue;
+            } else {
+                if ((2 & r4) == 0) {
+                    break;
+                } else {
+                    r5 = LD32(r5 + 8);
+                }
+            }
+        }
+        ST32(r14 + 8, r5);
+        r0 = 56;
+        r2 = LD16(56 + r14);
+        r2 = r2 & 0xFFFE;
+        c1014 = 1;
+        ST16(r0 + r14, r2);
+    }
+    r3 = LD32(sp - 20);
+    ST32(r14 + 44, r3);
+    ST32(r14 + 48, r7);
+    SETSP((sp - 16));
+    SETPR(LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r12;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+void f060A1882(int r4)
+{
+    int r0, r2, r3, r6, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    r13 = r4;
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    r8 = 0x060A09BC;
+    SETSP((sp - 40));
+    r9 = 0x060A08C6;
+    r11 = LD32(r13 + 20);
+    r10 = 0x060AAA1C;
+    r14 = LD32(r13 + 4);
+    while (!((r14 & r14) == 0)) {
+        POLL();
+        r4 = LD32(r14 + 20);
+        SETSP((sp - 40));
+        r0 = GCALL3(r10, r4, (sp - 36), (sp - 40));
+        r2 = LD32(sp - 40);
+        if (!(r2 >= r11)) {
+            r0 = LD8(44 + r14);
+            if (((r0 & 255) & 1) == 0) {
+                r0 = 0;
+            } else {
+                r0 = 1;
+            }
+            if (r0 == 1) {
+                r0 = LD8(44 + r14);
+                if (((r0 & 255) & 4) == 0) {
+                    r0 = 0;
+                } else {
+                    r0 = 1;
+                }
+                if (r0 == 1) {
+                    r2 = LD8(44 + r14);
+                    ST8(44 + r14, (r2 | 8));
+                    SETR(8, r8);
+                    SETR(9, r9);
+                    SETR(10, r10);
+                    SETR(11, r11);
+                    SETR(13, r13);
+                    SETR(14, r14);
+                    SETSP((sp - 40));
+                    SETPR(0x060A18E8);
+                    SETIN(0, 44);
+                    r0 = GCALL1(r9, r14);
+                    r3 = LD32(r13 + 8);
+                    if (r3 == r14) {
+                        r6 = LD32(r13 + 44);
+                        r12 = LD32(r13 + 48);
+                        SETR(8, r8);
+                        SETR(9, r9);
+                        SETR(10, r10);
+                        SETR(11, r11);
+                        SETR(12, r12);
+                        SETR(13, r13);
+                        SETR(14, r14);
+                        SETSP((sp - 40));
+                        SETPR(0x060A18F8);
+                        r0 = GCALL3(0x060A1704, r13, -1, r6);
+                        ST32(r13 + 48, r12);
+                    }
+                    r2 = LD32(r13 + 12);
+                    if (r2 == r14) {
+                        SETSP((sp - 40));
+                        SETIN(0, r0);
+                        r0 = GCALL1(r8, r13);
+                    }
+                }
+            }
+        }
+        r14 = LD32(r14 + 12);
+    }
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A199C(int r4, int r5, int r6, int r7)
+{
+    int r0, r1, r2, r3, r8, r9, r10, r11, r12, r13, r14, c10, c12, c17, c18, c22, c1016, c1031, c1039, c1040, c1041;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    r14 = r4;
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    r11 = 0;
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    r9 = r5;
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    r8 = r7;
+    SETSP((sp - 40));
+    ST32(sp - 40, r6);
+    r13 = LD32(sp);
+    r10 = LD32(sp + 4);
+    ST32(sp - 36, 0);
+    r3 = LD32(r14 + 44);
+    r2 = LD32(r14 + 48);
+    r12 = -1;
+    if (!(r2 == r3)) {
+        r1 = LD32(sp - 40);
+        r3 = LD32(r14 + 20);
+        if (!(r3 > r1)) {
+            r1 = LD32(r14 + 4);
+            if (!((r1 & r1) == 0)) {
+                r0 = LD16(56 + r14);
+                if (!(((r0 & 0xFFFF) & 2) == 0)) {
+                    r0 = LD16(56 + r14);
+                    if (((r0 & 0xFFFF) & 4) == 0) {
+                        r0 = 0;
+                    } else {
+                        r0 = 1;
+                    }
+                    c12 = r0 == 1;
+                    c1039 = c12;
+                    if (!(c12)) {
+                        ST32(r13, r12);
+                        c1040 = c1039;
+                        ST32(r10, r11);
+                        c1041 = c1040;
+                    } else {
+                        r3 = LD32(sp - 40);
+                        if (r9 > r3) {
+                            if (!((r8 & r8) == 0)) {
+                                ST32(r13, r12);
+                                ST32(r10, r11);
+                                c1041 = 0;
+                            } else {
+                                ST32(r14 + 20, r9);
+                                r2 = LD16(56 + r14);
+                                ST16(56 + r14, (r2 & 0xFFD9));
+                                SETR(10, r10);
+                                SETR(11, r11);
+                                SETR(12, r12);
+                                SETR(13, r13);
+                                SETR(14, r14);
+                                SETSP((sp - 40));
+                                SETPR(0x060A1B20);
+                                r0 = GCALL1(0x060A1882, r14);
+                                SETSP((sp - 40));
+                                r0 = GCALL1(0x060A12CC, r14);
+                                if ((r0 & r0) == 0) {
+                                    r3 = LD32(r14 + 48);
+                                    ST32(r14 + 48, (r3 + 1));
+                                }
+                                ST32(r10, r11);
+                                ST32(r13, r12);
+                                r0 = LD32(r14 + 8);
+                                if ((r0 & r0) == 0) {
+                                    ST32(sp - 36, 1);
+                                    c1041 = 1;
+                                } else {
+                                    r3 = LD32(r14 + 44);
+                                    r2 = LD32(r14 + 48);
+                                    c22 = r2 >= r3;
+                                    c1041 = c22;
+                                    if (c22) {
+                                        ST32(sp - 36, 1);
+                                        c1041 = 1;
+                                    }
+                                }
+                            }
+                        } else {
+                            SETSP((sp - 40));
+                            r0 = GCALL2(0x060A6CE6, 0, 0);
+                            SETSP((sp - 40));
+                            r0 = GCALL1(0x060A1356, r0);
+                            if (!((r8 & r8) == 0)) {
+                                ST32(r14 + 20, r9);
+                                r0 = LD16(56 + r14);
+                                if (!(((r0 & 0xFFFF) & 32) == 0)) {
+                                    c18 = r8 == 2;
+                                    c1031 = c18;
+                                    if (!(c18)) {
+                                        r2 = LD16(56 + r14);
+                                        ST16(56 + r14, (r2 & 0xFFDF));
+                                        c1031 = 0;
+                                    }
+                                    ST32(r13, r12);
+                                    c1040 = c1031;
+                                } else {
+                                    SETSP((sp - 40));
+                                    r0 = GCALL2(0x060A191E, r14, r9);
+                                    c17 = r0 >= 0;
+                                    ST32(r13, r0);
+                                    c1040 = c17;
+                                    if (c17) {
+                                        r2 = LD16(56 + r14);
+                                        ST16(56 + r14, (r2 | 32));
+                                        c1040 = 1;
+                                    }
+                                }
+                            } else {
+                                r3 = LD32(0x060FC00C);
+                                r1 = LD32(r3 + 24);
+                                if (!(r9 > r1)) {
+                                    ST32(r14 + 20, r9);
+                                    r0 = LD16(56 + r14);
+                                    if (!(((r0 & 0xFFFF) & 32) == 0)) {
+                                        c18 = r8 == 2;
+                                        c1031 = c18;
+                                        if (!(c18)) {
+                                            r2 = LD16(56 + r14);
+                                            ST16(56 + r14, (r2 & 0xFFDF));
+                                            c1031 = 0;
+                                        }
+                                        ST32(r13, r12);
+                                        c1040 = c1031;
+                                    } else {
+                                        SETSP((sp - 40));
+                                        r0 = GCALL2(0x060A191E, r14, r9);
+                                        c17 = r0 >= 0;
+                                        ST32(r13, r0);
+                                        c1040 = c17;
+                                        if (c17) {
+                                            r2 = LD16(56 + r14);
+                                            ST16(56 + r14, (r2 | 32));
+                                            c1040 = 1;
+                                        }
+                                    }
+                                } else {
+                                    ST32(r14 + 20, r9);
+                                    r2 = LD16(56 + r14);
+                                    ST16(56 + r14, (r2 & 0xFFD9));
+                                    c1039 = 1;
+                                    ST32(r13, r12);
+                                    c1040 = c1039;
+                                }
+                            }
+                            ST32(r10, r11);
+                            c1041 = c1040;
+                        }
+                    }
+                } else {
+                    r2 = LD32(r14 + 52);
+                    if (!(r2 >= 0)) {
+                        ST32(r13, r12);
+                        ST32(r10, r11);
+                        c1041 = 0;
+                    } else {
+                        r5 = LD32(r14 + 20);
+                        SETSP((sp - 40));
+                        r0 = GCALL2(0x060A191E, r14, r5);
+                        c10 = r0 >= 0;
+                        ST32(r13, r0);
+                        c1016 = c10;
+                        if (c10) {
+                            r1 = LD32(r13);
+                            ST32(r14 + 20, r1);
+                            c1016 = 1;
+                        }
+                        ST32(r10, 1);
+                        ST32(r14 + 24, 0x102);
+                        ST32(r13, r12);
+                        c1041 = c1016;
+                    }
+                }
+                r0 = LD32(sp - 36);
+            } else {
+                r1 = LD32(r14 + 8);
+                if (!((r1 & r1) == 0)) {
+                    SETSP((sp - 40));
+                    r0 = GCALL1(0x060A197E, r14);
+                    ST32(r14 + 20, r0);
+                    SETR(8, r8);
+                    SETR(9, r9);
+                    SETR(10, r10);
+                    SETR(11, r11);
+                    SETR(12, r12);
+                    SETR(13, r13);
+                    SETR(14, r14);
+                    SETSP((sp - 40));
+                    SETPR(0x060A1A4A);
+                    r0 = GCALL1(0x060A16B8, r14);
+                    r0 = LD16(56 + r14);
+                    if (!(((r0 & 0xFFFF) & 2) == 0)) {
+                        r0 = LD16(56 + r14);
+                        if (((r0 & 0xFFFF) & 4) == 0) {
+                            r0 = 0;
+                        } else {
+                            r0 = 1;
+                        }
+                        c12 = r0 == 1;
+                        c1039 = c12;
+                        if (!(c12)) {
+                            ST32(r13, r12);
+                            c1040 = c1039;
+                            ST32(r10, r11);
+                            c1041 = c1040;
+                        } else {
+                            r3 = LD32(sp - 40);
+                            if (r9 > r3) {
+                                if (!((r8 & r8) == 0)) {
+                                    ST32(r13, r12);
+                                    ST32(r10, r11);
+                                    c1041 = 0;
+                                } else {
+                                    ST32(r14 + 20, r9);
+                                    r2 = LD16(56 + r14);
+                                    ST16(56 + r14, (r2 & 0xFFD9));
+                                    SETR(10, r10);
+                                    SETR(11, r11);
+                                    SETR(12, r12);
+                                    SETR(13, r13);
+                                    SETR(14, r14);
+                                    SETSP((sp - 40));
+                                    SETPR(0x060A1B20);
+                                    r0 = GCALL1(0x060A1882, r14);
+                                    SETSP((sp - 40));
+                                    r0 = GCALL1(0x060A12CC, r14);
+                                    if ((r0 & r0) == 0) {
+                                        r3 = LD32(r14 + 48);
+                                        ST32(r14 + 48, (r3 + 1));
+                                    }
+                                    ST32(r10, r11);
+                                    ST32(r13, r12);
+                                    r0 = LD32(r14 + 8);
+                                    if ((r0 & r0) == 0) {
+                                        ST32(sp - 36, 1);
+                                        c1041 = 1;
+                                    } else {
+                                        r3 = LD32(r14 + 44);
+                                        r2 = LD32(r14 + 48);
+                                        c22 = r2 >= r3;
+                                        c1041 = c22;
+                                        if (c22) {
+                                            ST32(sp - 36, 1);
+                                            c1041 = 1;
+                                        }
+                                    }
+                                }
+                            } else {
+                                SETSP((sp - 40));
+                                r0 = GCALL2(0x060A6CE6, 0, 0);
+                                SETSP((sp - 40));
+                                r0 = GCALL1(0x060A1356, r0);
+                                if (!((r8 & r8) == 0)) {
+                                    ST32(r14 + 20, r9);
+                                    r0 = LD16(56 + r14);
+                                    if (!(((r0 & 0xFFFF) & 32) == 0)) {
+                                        c18 = r8 == 2;
+                                        c1031 = c18;
+                                        if (!(c18)) {
+                                            r2 = LD16(56 + r14);
+                                            ST16(56 + r14, (r2 & 0xFFDF));
+                                            c1031 = 0;
+                                        }
+                                        ST32(r13, r12);
+                                        c1040 = c1031;
+                                    } else {
+                                        SETSP((sp - 40));
+                                        r0 = GCALL2(0x060A191E, r14, r9);
+                                        c17 = r0 >= 0;
+                                        ST32(r13, r0);
+                                        c1040 = c17;
+                                        if (c17) {
+                                            r2 = LD16(56 + r14);
+                                            ST16(56 + r14, (r2 | 32));
+                                            c1040 = 1;
+                                        }
+                                    }
+                                } else {
+                                    r3 = LD32(0x060FC00C);
+                                    r1 = LD32(r3 + 24);
+                                    if (!(r9 > r1)) {
+                                        ST32(r14 + 20, r9);
+                                        r0 = LD16(56 + r14);
+                                        if (!(((r0 & 0xFFFF) & 32) == 0)) {
+                                            c18 = r8 == 2;
+                                            c1031 = c18;
+                                            if (!(c18)) {
+                                                r2 = LD16(56 + r14);
+                                                ST16(56 + r14, (r2 & 0xFFDF));
+                                                c1031 = 0;
+                                            }
+                                            ST32(r13, r12);
+                                            c1040 = c1031;
+                                        } else {
+                                            SETSP((sp - 40));
+                                            r0 = GCALL2(0x060A191E, r14, r9);
+                                            c17 = r0 >= 0;
+                                            ST32(r13, r0);
+                                            c1040 = c17;
+                                            if (c17) {
+                                                r2 = LD16(56 + r14);
+                                                ST16(56 + r14, (r2 | 32));
+                                                c1040 = 1;
+                                            }
+                                        }
+                                    } else {
+                                        ST32(r14 + 20, r9);
+                                        r2 = LD16(56 + r14);
+                                        ST16(56 + r14, (r2 & 0xFFD9));
+                                        c1039 = 1;
+                                        ST32(r13, r12);
+                                        c1040 = c1039;
+                                    }
+                                }
+                                ST32(r10, r11);
+                                c1041 = c1040;
+                            }
+                        }
+                    } else {
+                        r2 = LD32(r14 + 52);
+                        if (!(r2 >= 0)) {
+                            ST32(r13, r12);
+                            ST32(r10, r11);
+                            c1041 = 0;
+                        } else {
+                            r5 = LD32(r14 + 20);
+                            SETSP((sp - 40));
+                            r0 = GCALL2(0x060A191E, r14, r5);
+                            c10 = r0 >= 0;
+                            ST32(r13, r0);
+                            c1016 = c10;
+                            if (c10) {
+                                r1 = LD32(r13);
+                                ST32(r14 + 20, r1);
+                                c1016 = 1;
+                            }
+                            ST32(r10, 1);
+                            ST32(r14 + 24, 0x102);
+                            ST32(r13, r12);
+                            c1041 = c1016;
+                        }
+                    }
+                    r0 = LD32(sp - 36);
+                } else {
+                    ST32(r13, r12);
+                    ST32(r10, r11);
+                    r0 = 1;
+                }
+            }
+        } else {
+            r0 = LD16(56 + r14);
+            if (((r0 & 0xFFFF) & 2) == 0) {
+                r1 = LD32(r14 + 8);
+                if (!((r1 & r1) == 0)) {
+                    SETSP((sp - 40));
+                    r0 = GCALL1(0x060A197E, r14);
+                    ST32(r14 + 20, r0);
+                    SETR(8, r8);
+                    SETR(9, r9);
+                    SETR(10, r10);
+                    SETR(11, r11);
+                    SETR(12, r12);
+                    SETR(13, r13);
+                    SETR(14, r14);
+                    SETSP((sp - 40));
+                    SETPR(0x060A1A4A);
+                    r0 = GCALL1(0x060A16B8, r14);
+                    r0 = LD16(56 + r14);
+                    if (!(((r0 & 0xFFFF) & 2) == 0)) {
+                        r0 = LD16(56 + r14);
+                        if (((r0 & 0xFFFF) & 4) == 0) {
+                            r0 = 0;
+                        } else {
+                            r0 = 1;
+                        }
+                        c12 = r0 == 1;
+                        c1039 = c12;
+                        if (!(c12)) {
+                            ST32(r13, r12);
+                            c1040 = c1039;
+                            ST32(r10, r11);
+                            c1041 = c1040;
+                        } else {
+                            r3 = LD32(sp - 40);
+                            if (r9 > r3) {
+                                if (!((r8 & r8) == 0)) {
+                                    ST32(r13, r12);
+                                    ST32(r10, r11);
+                                    c1041 = 0;
+                                } else {
+                                    ST32(r14 + 20, r9);
+                                    r2 = LD16(56 + r14);
+                                    ST16(56 + r14, (r2 & 0xFFD9));
+                                    SETR(10, r10);
+                                    SETR(11, r11);
+                                    SETR(12, r12);
+                                    SETR(13, r13);
+                                    SETR(14, r14);
+                                    SETSP((sp - 40));
+                                    SETPR(0x060A1B20);
+                                    r0 = GCALL1(0x060A1882, r14);
+                                    SETSP((sp - 40));
+                                    r0 = GCALL1(0x060A12CC, r14);
+                                    if ((r0 & r0) == 0) {
+                                        r3 = LD32(r14 + 48);
+                                        ST32(r14 + 48, (r3 + 1));
+                                    }
+                                    ST32(r10, r11);
+                                    ST32(r13, r12);
+                                    r0 = LD32(r14 + 8);
+                                    if ((r0 & r0) == 0) {
+                                        ST32(sp - 36, 1);
+                                        c1041 = 1;
+                                    } else {
+                                        r3 = LD32(r14 + 44);
+                                        r2 = LD32(r14 + 48);
+                                        c22 = r2 >= r3;
+                                        c1041 = c22;
+                                        if (c22) {
+                                            ST32(sp - 36, 1);
+                                            c1041 = 1;
+                                        }
+                                    }
+                                }
+                            } else {
+                                SETSP((sp - 40));
+                                r0 = GCALL2(0x060A6CE6, 0, 0);
+                                SETSP((sp - 40));
+                                r0 = GCALL1(0x060A1356, r0);
+                                if (!((r8 & r8) == 0)) {
+                                    ST32(r14 + 20, r9);
+                                    r0 = LD16(56 + r14);
+                                    if (!(((r0 & 0xFFFF) & 32) == 0)) {
+                                        c18 = r8 == 2;
+                                        c1031 = c18;
+                                        if (!(c18)) {
+                                            r2 = LD16(56 + r14);
+                                            ST16(56 + r14, (r2 & 0xFFDF));
+                                            c1031 = 0;
+                                        }
+                                        ST32(r13, r12);
+                                        c1040 = c1031;
+                                    } else {
+                                        SETSP((sp - 40));
+                                        r0 = GCALL2(0x060A191E, r14, r9);
+                                        c17 = r0 >= 0;
+                                        ST32(r13, r0);
+                                        c1040 = c17;
+                                        if (c17) {
+                                            r2 = LD16(56 + r14);
+                                            ST16(56 + r14, (r2 | 32));
+                                            c1040 = 1;
+                                        }
+                                    }
+                                } else {
+                                    r3 = LD32(0x060FC00C);
+                                    r1 = LD32(r3 + 24);
+                                    if (!(r9 > r1)) {
+                                        ST32(r14 + 20, r9);
+                                        r0 = LD16(56 + r14);
+                                        if (!(((r0 & 0xFFFF) & 32) == 0)) {
+                                            c18 = r8 == 2;
+                                            c1031 = c18;
+                                            if (!(c18)) {
+                                                r2 = LD16(56 + r14);
+                                                ST16(56 + r14, (r2 & 0xFFDF));
+                                                c1031 = 0;
+                                            }
+                                            ST32(r13, r12);
+                                            c1040 = c1031;
+                                        } else {
+                                            SETSP((sp - 40));
+                                            r0 = GCALL2(0x060A191E, r14, r9);
+                                            c17 = r0 >= 0;
+                                            ST32(r13, r0);
+                                            c1040 = c17;
+                                            if (c17) {
+                                                r2 = LD16(56 + r14);
+                                                ST16(56 + r14, (r2 | 32));
+                                                c1040 = 1;
+                                            }
+                                        }
+                                    } else {
+                                        ST32(r14 + 20, r9);
+                                        r2 = LD16(56 + r14);
+                                        ST16(56 + r14, (r2 & 0xFFD9));
+                                        c1039 = 1;
+                                        ST32(r13, r12);
+                                        c1040 = c1039;
+                                    }
+                                }
+                                ST32(r10, r11);
+                                c1041 = c1040;
+                            }
+                        }
+                    } else {
+                        r2 = LD32(r14 + 52);
+                        if (!(r2 >= 0)) {
+                            ST32(r13, r12);
+                            ST32(r10, r11);
+                            c1041 = 0;
+                        } else {
+                            r5 = LD32(r14 + 20);
+                            SETSP((sp - 40));
+                            r0 = GCALL2(0x060A191E, r14, r5);
+                            c10 = r0 >= 0;
+                            ST32(r13, r0);
+                            c1016 = c10;
+                            if (c10) {
+                                r1 = LD32(r13);
+                                ST32(r14 + 20, r1);
+                                c1016 = 1;
+                            }
+                            ST32(r10, 1);
+                            ST32(r14 + 24, 0x102);
+                            ST32(r13, r12);
+                            c1041 = c1016;
+                        }
+                    }
+                    r0 = LD32(sp - 36);
+                } else {
+                    ST32(r13, r12);
+                    ST32(r10, r11);
+                    r0 = 1;
+                }
+            } else {
+                r1 = LD32(r14 + 4);
+                if (!((r1 & r1) == 0)) {
+                    r0 = LD16(56 + r14);
+                    if (!(((r0 & 0xFFFF) & 2) == 0)) {
+                        r0 = LD16(56 + r14);
+                        if (((r0 & 0xFFFF) & 4) == 0) {
+                            r0 = 0;
+                        } else {
+                            r0 = 1;
+                        }
+                        c12 = r0 == 1;
+                        c1039 = c12;
+                        if (!(c12)) {
+                            ST32(r13, r12);
+                            c1040 = c1039;
+                            ST32(r10, r11);
+                            c1041 = c1040;
+                        } else {
+                            r3 = LD32(sp - 40);
+                            if (r9 > r3) {
+                                if (!((r8 & r8) == 0)) {
+                                    ST32(r13, r12);
+                                    ST32(r10, r11);
+                                    c1041 = 0;
+                                } else {
+                                    ST32(r14 + 20, r9);
+                                    r2 = LD16(56 + r14);
+                                    ST16(56 + r14, (r2 & 0xFFD9));
+                                    SETR(10, r10);
+                                    SETR(11, r11);
+                                    SETR(12, r12);
+                                    SETR(13, r13);
+                                    SETR(14, r14);
+                                    SETSP((sp - 40));
+                                    SETPR(0x060A1B20);
+                                    r0 = GCALL1(0x060A1882, r14);
+                                    SETSP((sp - 40));
+                                    r0 = GCALL1(0x060A12CC, r14);
+                                    if ((r0 & r0) == 0) {
+                                        r3 = LD32(r14 + 48);
+                                        ST32(r14 + 48, (r3 + 1));
+                                    }
+                                    ST32(r10, r11);
+                                    ST32(r13, r12);
+                                    r0 = LD32(r14 + 8);
+                                    if ((r0 & r0) == 0) {
+                                        ST32(sp - 36, 1);
+                                        c1041 = 1;
+                                    } else {
+                                        r3 = LD32(r14 + 44);
+                                        r2 = LD32(r14 + 48);
+                                        c22 = r2 >= r3;
+                                        c1041 = c22;
+                                        if (c22) {
+                                            ST32(sp - 36, 1);
+                                            c1041 = 1;
+                                        }
+                                    }
+                                }
+                            } else {
+                                SETSP((sp - 40));
+                                r0 = GCALL2(0x060A6CE6, 0, 0);
+                                SETSP((sp - 40));
+                                r0 = GCALL1(0x060A1356, r0);
+                                if (!((r8 & r8) == 0)) {
+                                    ST32(r14 + 20, r9);
+                                    r0 = LD16(56 + r14);
+                                    if (!(((r0 & 0xFFFF) & 32) == 0)) {
+                                        c18 = r8 == 2;
+                                        c1031 = c18;
+                                        if (!(c18)) {
+                                            r2 = LD16(56 + r14);
+                                            ST16(56 + r14, (r2 & 0xFFDF));
+                                            c1031 = 0;
+                                        }
+                                        ST32(r13, r12);
+                                        c1040 = c1031;
+                                    } else {
+                                        SETSP((sp - 40));
+                                        r0 = GCALL2(0x060A191E, r14, r9);
+                                        c17 = r0 >= 0;
+                                        ST32(r13, r0);
+                                        c1040 = c17;
+                                        if (c17) {
+                                            r2 = LD16(56 + r14);
+                                            ST16(56 + r14, (r2 | 32));
+                                            c1040 = 1;
+                                        }
+                                    }
+                                } else {
+                                    r3 = LD32(0x060FC00C);
+                                    r1 = LD32(r3 + 24);
+                                    if (!(r9 > r1)) {
+                                        ST32(r14 + 20, r9);
+                                        r0 = LD16(56 + r14);
+                                        if (!(((r0 & 0xFFFF) & 32) == 0)) {
+                                            c18 = r8 == 2;
+                                            c1031 = c18;
+                                            if (!(c18)) {
+                                                r2 = LD16(56 + r14);
+                                                ST16(56 + r14, (r2 & 0xFFDF));
+                                                c1031 = 0;
+                                            }
+                                            ST32(r13, r12);
+                                            c1040 = c1031;
+                                        } else {
+                                            SETSP((sp - 40));
+                                            r0 = GCALL2(0x060A191E, r14, r9);
+                                            c17 = r0 >= 0;
+                                            ST32(r13, r0);
+                                            c1040 = c17;
+                                            if (c17) {
+                                                r2 = LD16(56 + r14);
+                                                ST16(56 + r14, (r2 | 32));
+                                                c1040 = 1;
+                                            }
+                                        }
+                                    } else {
+                                        ST32(r14 + 20, r9);
+                                        r2 = LD16(56 + r14);
+                                        ST16(56 + r14, (r2 & 0xFFD9));
+                                        c1039 = 1;
+                                        ST32(r13, r12);
+                                        c1040 = c1039;
+                                    }
+                                }
+                                ST32(r10, r11);
+                                c1041 = c1040;
+                            }
+                        }
+                    } else {
+                        r2 = LD32(r14 + 52);
+                        if (!(r2 >= 0)) {
+                            ST32(r13, r12);
+                            ST32(r10, r11);
+                            c1041 = 0;
+                        } else {
+                            r5 = LD32(r14 + 20);
+                            SETSP((sp - 40));
+                            r0 = GCALL2(0x060A191E, r14, r5);
+                            c10 = r0 >= 0;
+                            ST32(r13, r0);
+                            c1016 = c10;
+                            if (c10) {
+                                r1 = LD32(r13);
+                                ST32(r14 + 20, r1);
+                                c1016 = 1;
+                            }
+                            ST32(r10, 1);
+                            ST32(r14 + 24, 0x102);
+                            ST32(r13, r12);
+                            c1041 = c1016;
+                        }
+                    }
+                    r0 = LD32(sp - 36);
+                } else {
+                    r1 = LD32(r14 + 8);
+                    if (!((r1 & r1) == 0)) {
+                        SETSP((sp - 40));
+                        r0 = GCALL1(0x060A197E, r14);
+                        ST32(r14 + 20, r0);
+                        SETR(8, r8);
+                        SETR(9, r9);
+                        SETR(10, r10);
+                        SETR(11, r11);
+                        SETR(12, r12);
+                        SETR(13, r13);
+                        SETR(14, r14);
+                        SETSP((sp - 40));
+                        SETPR(0x060A1A4A);
+                        r0 = GCALL1(0x060A16B8, r14);
+                        r0 = LD16(56 + r14);
+                        if (!(((r0 & 0xFFFF) & 2) == 0)) {
+                            r0 = LD16(56 + r14);
+                            if (((r0 & 0xFFFF) & 4) == 0) {
+                                r0 = 0;
+                            } else {
+                                r0 = 1;
+                            }
+                            c12 = r0 == 1;
+                            c1039 = c12;
+                            if (!(c12)) {
+                                ST32(r13, r12);
+                                c1040 = c1039;
+                                ST32(r10, r11);
+                                c1041 = c1040;
+                            } else {
+                                r3 = LD32(sp - 40);
+                                if (r9 > r3) {
+                                    if (!((r8 & r8) == 0)) {
+                                        ST32(r13, r12);
+                                        ST32(r10, r11);
+                                        c1041 = 0;
+                                    } else {
+                                        ST32(r14 + 20, r9);
+                                        r2 = LD16(56 + r14);
+                                        ST16(56 + r14, (r2 & 0xFFD9));
+                                        SETR(10, r10);
+                                        SETR(11, r11);
+                                        SETR(12, r12);
+                                        SETR(13, r13);
+                                        SETR(14, r14);
+                                        SETSP((sp - 40));
+                                        SETPR(0x060A1B20);
+                                        r0 = GCALL1(0x060A1882, r14);
+                                        SETSP((sp - 40));
+                                        r0 = GCALL1(0x060A12CC, r14);
+                                        if ((r0 & r0) == 0) {
+                                            r3 = LD32(r14 + 48);
+                                            ST32(r14 + 48, (r3 + 1));
+                                        }
+                                        ST32(r10, r11);
+                                        ST32(r13, r12);
+                                        r0 = LD32(r14 + 8);
+                                        if ((r0 & r0) == 0) {
+                                            ST32(sp - 36, 1);
+                                            c1041 = 1;
+                                        } else {
+                                            r3 = LD32(r14 + 44);
+                                            r2 = LD32(r14 + 48);
+                                            c22 = r2 >= r3;
+                                            c1041 = c22;
+                                            if (c22) {
+                                                ST32(sp - 36, 1);
+                                                c1041 = 1;
+                                            }
+                                        }
+                                    }
+                                } else {
+                                    SETSP((sp - 40));
+                                    r0 = GCALL2(0x060A6CE6, 0, 0);
+                                    SETSP((sp - 40));
+                                    r0 = GCALL1(0x060A1356, r0);
+                                    if (!((r8 & r8) == 0)) {
+                                        ST32(r14 + 20, r9);
+                                        r0 = LD16(56 + r14);
+                                        if (!(((r0 & 0xFFFF) & 32) == 0)) {
+                                            c18 = r8 == 2;
+                                            c1031 = c18;
+                                            if (!(c18)) {
+                                                r2 = LD16(56 + r14);
+                                                ST16(56 + r14, (r2 & 0xFFDF));
+                                                c1031 = 0;
+                                            }
+                                            ST32(r13, r12);
+                                            c1040 = c1031;
+                                        } else {
+                                            SETSP((sp - 40));
+                                            r0 = GCALL2(0x060A191E, r14, r9);
+                                            c17 = r0 >= 0;
+                                            ST32(r13, r0);
+                                            c1040 = c17;
+                                            if (c17) {
+                                                r2 = LD16(56 + r14);
+                                                ST16(56 + r14, (r2 | 32));
+                                                c1040 = 1;
+                                            }
+                                        }
+                                    } else {
+                                        r3 = LD32(0x060FC00C);
+                                        r1 = LD32(r3 + 24);
+                                        if (!(r9 > r1)) {
+                                            ST32(r14 + 20, r9);
+                                            r0 = LD16(56 + r14);
+                                            if (!(((r0 & 0xFFFF) & 32) == 0)) {
+                                                c18 = r8 == 2;
+                                                c1031 = c18;
+                                                if (!(c18)) {
+                                                    r2 = LD16(56 + r14);
+                                                    ST16(56 + r14, (r2 & 0xFFDF));
+                                                    c1031 = 0;
+                                                }
+                                                ST32(r13, r12);
+                                                c1040 = c1031;
+                                            } else {
+                                                SETSP((sp - 40));
+                                                r0 = GCALL2(0x060A191E, r14, r9);
+                                                c17 = r0 >= 0;
+                                                ST32(r13, r0);
+                                                c1040 = c17;
+                                                if (c17) {
+                                                    r2 = LD16(56 + r14);
+                                                    ST16(56 + r14, (r2 | 32));
+                                                    c1040 = 1;
+                                                }
+                                            }
+                                        } else {
+                                            ST32(r14 + 20, r9);
+                                            r2 = LD16(56 + r14);
+                                            ST16(56 + r14, (r2 & 0xFFD9));
+                                            c1039 = 1;
+                                            ST32(r13, r12);
+                                            c1040 = c1039;
+                                        }
+                                    }
+                                    ST32(r10, r11);
+                                    c1041 = c1040;
+                                }
+                            }
+                        } else {
+                            r2 = LD32(r14 + 52);
+                            if (!(r2 >= 0)) {
+                                ST32(r13, r12);
+                                ST32(r10, r11);
+                                c1041 = 0;
+                            } else {
+                                r5 = LD32(r14 + 20);
+                                SETSP((sp - 40));
+                                r0 = GCALL2(0x060A191E, r14, r5);
+                                c10 = r0 >= 0;
+                                ST32(r13, r0);
+                                c1016 = c10;
+                                if (c10) {
+                                    r1 = LD32(r13);
+                                    ST32(r14 + 20, r1);
+                                    c1016 = 1;
+                                }
+                                ST32(r10, 1);
+                                ST32(r14 + 24, 0x102);
+                                ST32(r13, r12);
+                                c1041 = c1016;
+                            }
+                        }
+                        r0 = LD32(sp - 36);
+                    } else {
+                        ST32(r13, r12);
+                        ST32(r10, r11);
+                        r0 = 1;
+                    }
+                }
+            }
+        }
+    } else {
+        r0 = LD32(sp - 40);
+        r1 = LD32(r14 + 20);
+        if (!(r1 > r0)) {
+            if ((r8 & r8) == 0) {
+                SETSP((sp - 40));
+                r0 = GCALL2(0x060A6CE6, 0, 0);
+                SETSP((sp - 40));
+                r0 = GCALL1(0x060A1356, r0);
+                r3 = LD32(0x060FC00C);
+                r1 = LD32(r3 + 24);
+                if (r9 > r1) {
+                    SETSP((sp - 40));
+                    r0 = GCALL0(0x060AA9FC);
+                    ST32(r14 + 20, r0);
+                    r2 = LD32(r14 + 48);
+                    ST32(r14 + 48, (r2 - 1));
+                }
+            }
+            r0 = LD16(56 + r14);
+            if (!(((r0 & 0xFFFF) & 2) == 0)) {
+                r0 = LD16(56 + r14);
+                if (((r0 & 0xFFFF) & 4) == 0) {
+                    r0 = 0;
+                } else {
+                    r0 = 1;
+                }
+                c12 = r0 == 1;
+                c1039 = c12;
+                if (!(c12)) {
+                    ST32(r13, r12);
+                    c1040 = c1039;
+                    ST32(r10, r11);
+                    c1041 = c1040;
+                } else {
+                    r3 = LD32(sp - 40);
+                    if (r9 > r3) {
+                        if (!((r8 & r8) == 0)) {
+                            ST32(r13, r12);
+                            ST32(r10, r11);
+                            c1041 = 0;
+                        } else {
+                            ST32(r14 + 20, r9);
+                            r2 = LD16(56 + r14);
+                            ST16(56 + r14, (r2 & 0xFFD9));
+                            SETR(10, r10);
+                            SETR(11, r11);
+                            SETR(12, r12);
+                            SETR(13, r13);
+                            SETR(14, r14);
+                            SETSP((sp - 40));
+                            SETPR(0x060A1B20);
+                            r0 = GCALL1(0x060A1882, r14);
+                            SETSP((sp - 40));
+                            r0 = GCALL1(0x060A12CC, r14);
+                            if ((r0 & r0) == 0) {
+                                r3 = LD32(r14 + 48);
+                                ST32(r14 + 48, (r3 + 1));
+                            }
+                            ST32(r10, r11);
+                            ST32(r13, r12);
+                            r0 = LD32(r14 + 8);
+                            if ((r0 & r0) == 0) {
+                                ST32(sp - 36, 1);
+                                c1041 = 1;
+                            } else {
+                                r3 = LD32(r14 + 44);
+                                r2 = LD32(r14 + 48);
+                                c22 = r2 >= r3;
+                                c1041 = c22;
+                                if (c22) {
+                                    ST32(sp - 36, 1);
+                                    c1041 = 1;
+                                }
+                            }
+                        }
+                    } else {
+                        SETSP((sp - 40));
+                        r0 = GCALL2(0x060A6CE6, 0, 0);
+                        SETSP((sp - 40));
+                        r0 = GCALL1(0x060A1356, r0);
+                        if (!((r8 & r8) == 0)) {
+                            ST32(r14 + 20, r9);
+                            r0 = LD16(56 + r14);
+                            if (!(((r0 & 0xFFFF) & 32) == 0)) {
+                                c18 = r8 == 2;
+                                c1031 = c18;
+                                if (!(c18)) {
+                                    r2 = LD16(56 + r14);
+                                    ST16(56 + r14, (r2 & 0xFFDF));
+                                    c1031 = 0;
+                                }
+                                ST32(r13, r12);
+                                c1040 = c1031;
+                            } else {
+                                SETSP((sp - 40));
+                                r0 = GCALL2(0x060A191E, r14, r9);
+                                c17 = r0 >= 0;
+                                ST32(r13, r0);
+                                c1040 = c17;
+                                if (c17) {
+                                    r2 = LD16(56 + r14);
+                                    ST16(56 + r14, (r2 | 32));
+                                    c1040 = 1;
+                                }
+                            }
+                        } else {
+                            r3 = LD32(0x060FC00C);
+                            r1 = LD32(r3 + 24);
+                            if (!(r9 > r1)) {
+                                ST32(r14 + 20, r9);
+                                r0 = LD16(56 + r14);
+                                if (!(((r0 & 0xFFFF) & 32) == 0)) {
+                                    c18 = r8 == 2;
+                                    c1031 = c18;
+                                    if (!(c18)) {
+                                        r2 = LD16(56 + r14);
+                                        ST16(56 + r14, (r2 & 0xFFDF));
+                                        c1031 = 0;
+                                    }
+                                    ST32(r13, r12);
+                                    c1040 = c1031;
+                                } else {
+                                    SETSP((sp - 40));
+                                    r0 = GCALL2(0x060A191E, r14, r9);
+                                    c17 = r0 >= 0;
+                                    ST32(r13, r0);
+                                    c1040 = c17;
+                                    if (c17) {
+                                        r2 = LD16(56 + r14);
+                                        ST16(56 + r14, (r2 | 32));
+                                        c1040 = 1;
+                                    }
+                                }
+                            } else {
+                                ST32(r14 + 20, r9);
+                                r2 = LD16(56 + r14);
+                                ST16(56 + r14, (r2 & 0xFFD9));
+                                c1039 = 1;
+                                ST32(r13, r12);
+                                c1040 = c1039;
+                            }
+                        }
+                        ST32(r10, r11);
+                        c1041 = c1040;
+                    }
+                }
+            } else {
+                r2 = LD32(r14 + 52);
+                if (!(r2 >= 0)) {
+                    ST32(r13, r12);
+                    ST32(r10, r11);
+                    c1041 = 0;
+                } else {
+                    r5 = LD32(r14 + 20);
+                    SETSP((sp - 40));
+                    r0 = GCALL2(0x060A191E, r14, r5);
+                    c10 = r0 >= 0;
+                    ST32(r13, r0);
+                    c1016 = c10;
+                    if (c10) {
+                        r1 = LD32(r13);
+                        ST32(r14 + 20, r1);
+                        c1016 = 1;
+                    }
+                    ST32(r10, 1);
+                    ST32(r14 + 24, 0x102);
+                    ST32(r13, r12);
+                    c1041 = c1016;
+                }
+            }
+            r0 = LD32(sp - 36);
+        } else {
+            ST32(r13, r12);
+            ST32(r10, r11);
+            r0 = 1;
+        }
+    }
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A1BD0(int r4, int r5, int r6, int r7)
+{
+    int r0, r2, r3, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    r14 = r4;
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    SETSP((sp - 28));
+    ST32(sp - 12, r5);
+    ST32(sp - 16, r6);
+    ST32(sp - 20, r7);
+    r0 = GCALL1(0x060A12CC, r14);
+    if (!(r0 == 1)) {
+        ST32((sp - 32), (sp - 24));
+        ST32((sp - 36), (sp - 28));
+        r7 = LD32(sp - 20);
+        r6 = LD32(sp - 16);
+        r5 = LD32(sp - 12);
+        SETR(14, r14);
+        SETSP((sp - 36));
+        SETPR(0x060A1C40);
+        r0 = GCALL4(0x060A199C, r14, r5, r6, r7);
+        SETSP((sp - 28));
+        ST32(sp - 20, r0);
+        r7 = LD32(sp - 24);
+        r6 = LD32(sp - 16);
+        r5 = LD32(sp - 28);
+        r0 = GCALL4(0x060A1B68, r14, r5, r6, r7);
+        r4 = r0;
+        if (!((r4 & r4) == 0)) {
+            SETSP((sp - 28));
+            r0 = GCALL1(0x060A11EA, r4);
+        }
+        r0 = LD32(sp - 20);
+        SETSP((sp - 8));
+        SETPR(LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        return r0;
+    } else {
+        r2 = LD32(r14 + 24);
+        if (r2 == 0x101) {
+            r2 = LD32(r14);
+            if (!((r2 & r2) == 0)) {
+                r3 = LD32(r14 + 44);
+                r2 = LD32(r14 + 48);
+                if (!(r2 >= r3)) {
+                    SETSP((sp - 28));
+                    r0 = GCALL4(0x060A1806, r14, 0, 0, r7);
+                    SETR(14, r14);
+                    SETSP((sp - 28));
+                    SETPR(0x060A1C0E);
+                    r0 = GCALL1(0x060A16B8, r14);
+                    ST32(r14 + 20, 0x7FFFFFFF);
+                    ST32(r14 + 24, 0x102);
+                    r2 = LD16(56 + r14);
+                    ST16(56 + r14, (r2 & 0xFFBF));
+                }
+            }
+        } else {
+            r0 = LD16(56 + r14);
+            if (!(((r0 & 0xFFFF) & 64) == 0)) {
+                r2 = LD32(r14);
+                if (!((r2 & r2) == 0)) {
+                    r3 = LD32(r14 + 44);
+                    r2 = LD32(r14 + 48);
+                    if (!(r2 >= r3)) {
+                        SETSP((sp - 28));
+                        r0 = GCALL4(0x060A1806, r14, 0, 0, r7);
+                        SETR(14, r14);
+                        SETSP((sp - 28));
+                        SETPR(0x060A1C0E);
+                        r0 = GCALL1(0x060A16B8, r14);
+                        ST32(r14 + 20, 0x7FFFFFFF);
+                        ST32(r14 + 24, 0x102);
+                        r2 = LD16(56 + r14);
+                        ST16(56 + r14, (r2 & 0xFFBF));
+                    }
+                }
+            }
+        }
+        SETSP((sp - 8));
+        SETPR(LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        return 1;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A1ED4(int r4, int r5, int r6, int r7)
+{
+    int r0, r1, r2, r3, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    r12 = 1;
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    r11 = 0;
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    r10 = r4;
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    SETSP((sp - 68));
+    ST32(sp - 40, r5);
+    ST8(sp - 56, r6);
+    ST32(sp - 52, r7);
+    r13 = LD32(68 + (sp - 68));
+    ST32(sp - 36, 0);
+    r3 = LD32(sp - 52);
+    ST32(r3, 0);
+    r14 = LD32(r10 + 16);
+    r3 = LD32(r14 + 20);
+    r0 = LD32(r3 + 28);
+    r9 = 1;
+    if (!((r0 & r0) == 0)) {
+        if ((r11 & r11) == 0) {
+            ST32(sp - 64, 150);
+            ST32(sp - 68, 150);
+        } else {
+            r4 = LD32(r14 + 20);
+            SETSP((sp - 68));
+            r0 = GCALL3(0x060AAA1C, r4, (sp - 68), (sp - 64));
+        }
+    } else {
+        if ((r12 & r12) == 0) {
+            ST32(sp - 64, 150);
+            ST32(sp - 68, 150);
+        } else {
+            r4 = LD32(r14 + 20);
+            SETSP((sp - 68));
+            r0 = GCALL3(0x060AAA1C, r4, (sp - 68), (sp - 64));
+        }
+    }
+    r0 = LD8(44 + r14);
+    ST8(sp - 60, r0);
+    r2 = LD32(r14 + 40);
+    if (!(r2 == 0x7FFFFFFF)) {
+        r5 = LD32(r14 + 40);
+    } else {
+        SETSP((sp - 68));
+        r0 = GCALL1(0x060A057E, r10);
+        r5 = r0;
+    }
+    r6 = 16;
+    r0 = LD8(sp - 60);
+    r4 = r0 & 255;
+    if ((r4 & 16) == 0) {
+        r2 = LD32(sp - 68);
+        r1 = LD32(r10 + 20);
+        if (r1 > r2) {
+            r3 = LD32(r10 + 20);
+            if (r3 >= r5) {
+                r2 = LD8(44 + r14);
+                ST8(44 + r14, (r2 | 16));
+            }
+        }
+    }
+    r7 = 32;
+    if ((r4 & 32) == 0) {
+        r2 = LD32(sp - 64);
+        r1 = LD32(r10 + 20);
+        if (r1 > r2) {
+            r3 = LD32(r10 + 20);
+            if (r3 >= r5) {
+                r2 = LD8(44 + r14);
+                ST8(44 + r14, (r2 | 32));
+            }
+        }
+    }
+    if (!((r4 & r7) == 0)) {
+        if ((r4 & r6) == 0) {
+            r3 = LD8(44 + r14);
+            if (!(((r3 & 255) & r6) == 0)) {
+                r4 = LD32(r14 + 16);
+                SETSP((sp - 68));
+                r0 = GCALL2(0x060A5F32, (r4 + 108), 0x7FFFFFFF);
+            }
+        }
+    } else {
+        r3 = LD8(44 + r14);
+        if (((r3 & 255) & r7) == 0) {
+            if ((r4 & r6) == 0) {
+                r3 = LD8(44 + r14);
+                if (!(((r3 & 255) & r6) == 0)) {
+                    r4 = LD32(r14 + 16);
+                    SETSP((sp - 68));
+                    r0 = GCALL2(0x060A5F32, (r4 + 108), 0x7FFFFFFF);
+                }
+            }
+        } else {
+            r4 = LD32(r14 + 16);
+            SETSP((sp - 68));
+            r0 = GCALL4(0x060A5E62, r4, 0, 0, r7);
+            r4 = LD32(r14 + 16);
+            SETSP((sp - 68));
+            r0 = GCALL2(0x060A5F32, (r4 + 108), r0);
+        }
+    }
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 68));
+    SETPR(0x060A1FE4);
+    r0 = GCALL1(0x060A1E46, r14);
+    SETSP((sp - 68));
+    r0 = GCALL1(0x060A15BC, r14);
+    if (!(r0 == 1)) {
+        ST32(sp - 48, r14);
+        r8 = r11;
+        while (!(r8 >= 2)) {
+            r0 = LD32(sp - 36);
+            if (!(r0 == 1)) {
+                POLL();
+                r14 = LD32(r14 + 8);
+                ST32(sp - 44, ((r8 & r8) == 0));
+                while (1) {
+                    if ((r14 & r14) == 0) {
+                        r14 = LD32(r10);
+                    }
+                    r3 = LD32(sp - 40);
+                    if (r14 == r3) {
+                        r1 = LD32(sp - 52);
+                        ST32(r1, r12);
+                    }
+                    r4 = LD32(r14 + 16);
+                    SETSP((sp - 68));
+                    r0 = GCALL1(0x060A5E62, r4);
+                    ST32(sp - 60, r0);
+                    r3 = LD32(r14 + 20);
+                    r0 = LD32(r3 + 28);
+                    if (!((r0 & r0) == 0)) {
+                        ST32(sp - 64, 150);
+                        ST32(sp - 68, 150);
+                    } else {
+                        r4 = LD32(r14 + 20);
+                        SETSP((sp - 68));
+                        r0 = GCALL3(0x060AAA1C, r4, (sp - 68), (sp - 64));
+                    }
+                    r7 = LD32(sp - 60);
+                    r6 = LD32(sp - 64);
+                    r5 = LD32(sp - 68);
+                    SETSP((sp - 68));
+                    r0 = GCALL4(0x060A1D3E, r14, r5, r6, r7);
+                    ST32(r13, r0);
+                    r2 = LD32(sp - 60);
+                    if (r2 > 0) {
+                        r0 = LD32(sp - 44);
+                        if ((r0 & r0) == 0) {
+                            if (!(r8 == 1)) {
+                                r4 = LD32(r13);
+                                if (r4 == 0x102) {
+                                    r9 = r11;
+                                } else {
+                                    if (r4 == 0x103) {
+                                        r9 = r11;
+                                    }
+                                }
+                                r2 = LD32(sp - 48);
+                                if (r14 == r2) {
+                                    break;
+                                } else {
+                                    r14 = LD32(r14 + 8);
+                                    POLL();
+                                    continue;
+                                }
+                            } else {
+                                r3 = LD32(r13);
+                                if (!(r3 == 0x103)) {
+                                    r4 = LD32(r13);
+                                    if (r4 == 0x102) {
+                                        r9 = r11;
+                                    } else {
+                                        if (r4 == 0x103) {
+                                            r9 = r11;
+                                        }
+                                    }
+                                    r2 = LD32(sp - 48);
+                                    if (r14 == r2) {
+                                        break;
+                                    } else {
+                                        r14 = LD32(r14 + 8);
+                                        POLL();
+                                        continue;
+                                    }
+                                } else {
+                                    ST32(sp - 36, r12);
+                                    r9 = r11;
+                                    break;
+                                }
+                            }
+                        } else {
+                            r2 = LD32(r13);
+                            if (r2 == 0x102) {
+                                ST32(sp - 36, r12);
+                                r9 = r11;
+                                break;
+                            } else {
+                                if (!(r8 == 1)) {
+                                    r4 = LD32(r13);
+                                    if (r4 == 0x102) {
+                                        r9 = r11;
+                                    } else {
+                                        if (r4 == 0x103) {
+                                            r9 = r11;
+                                        }
+                                    }
+                                    r2 = LD32(sp - 48);
+                                    if (r14 == r2) {
+                                        break;
+                                    } else {
+                                        r14 = LD32(r14 + 8);
+                                        POLL();
+                                        continue;
+                                    }
+                                } else {
+                                    r3 = LD32(r13);
+                                    if (!(r3 == 0x103)) {
+                                        r4 = LD32(r13);
+                                        if (r4 == 0x102) {
+                                            r9 = r11;
+                                        } else {
+                                            if (r4 == 0x103) {
+                                                r9 = r11;
+                                            }
+                                        }
+                                        r2 = LD32(sp - 48);
+                                        if (r14 == r2) {
+                                            break;
+                                        } else {
+                                            r14 = LD32(r14 + 8);
+                                            POLL();
+                                            continue;
+                                        }
+                                    } else {
+                                        ST32(sp - 36, r12);
+                                        r9 = r11;
+                                        break;
+                                    }
+                                }
+                            }
+                        }
+                    } else {
+                        r0 = LD8(sp - 56);
+                        if ((r0 & 255) == 2) {
+                            r0 = LD32(sp - 44);
+                            if ((r0 & r0) == 0) {
+                                if (!(r8 == 1)) {
+                                    r4 = LD32(r13);
+                                    if (r4 == 0x102) {
+                                        r9 = r11;
+                                    } else {
+                                        if (r4 == 0x103) {
+                                            r9 = r11;
+                                        }
+                                    }
+                                    r2 = LD32(sp - 48);
+                                    if (r14 == r2) {
+                                        break;
+                                    } else {
+                                        r14 = LD32(r14 + 8);
+                                        POLL();
+                                        continue;
+                                    }
+                                } else {
+                                    r3 = LD32(r13);
+                                    if (!(r3 == 0x103)) {
+                                        r4 = LD32(r13);
+                                        if (r4 == 0x102) {
+                                            r9 = r11;
+                                        } else {
+                                            if (r4 == 0x103) {
+                                                r9 = r11;
+                                            }
+                                        }
+                                        r2 = LD32(sp - 48);
+                                        if (r14 == r2) {
+                                            break;
+                                        } else {
+                                            r14 = LD32(r14 + 8);
+                                            POLL();
+                                            continue;
+                                        }
+                                    } else {
+                                        ST32(sp - 36, r12);
+                                        r9 = r11;
+                                        break;
+                                    }
+                                }
+                            } else {
+                                r2 = LD32(r13);
+                                if (r2 == 0x102) {
+                                    ST32(sp - 36, r12);
+                                    r9 = r11;
+                                    break;
+                                } else {
+                                    if (!(r8 == 1)) {
+                                        r4 = LD32(r13);
+                                        if (r4 == 0x102) {
+                                            r9 = r11;
+                                        } else {
+                                            if (r4 == 0x103) {
+                                                r9 = r11;
+                                            }
+                                        }
+                                        r2 = LD32(sp - 48);
+                                        if (r14 == r2) {
+                                            break;
+                                        } else {
+                                            r14 = LD32(r14 + 8);
+                                            POLL();
+                                            continue;
+                                        }
+                                    } else {
+                                        r3 = LD32(r13);
+                                        if (!(r3 == 0x103)) {
+                                            r4 = LD32(r13);
+                                            if (r4 == 0x102) {
+                                                r9 = r11;
+                                            } else {
+                                                if (r4 == 0x103) {
+                                                    r9 = r11;
+                                                }
+                                            }
+                                            r2 = LD32(sp - 48);
+                                            if (r14 == r2) {
+                                                break;
+                                            } else {
+                                                r14 = LD32(r14 + 8);
+                                                POLL();
+                                                continue;
+                                            }
+                                        } else {
+                                            ST32(sp - 36, r12);
+                                            r9 = r11;
+                                            break;
+                                        }
+                                    }
+                                }
+                            }
+                        } else {
+                            r0 = LD8(sp - 56);
+                            if (!((r0 & 255) == 1)) {
+                                r4 = LD32(r13);
+                                if (r4 == 0x102) {
+                                    r9 = r11;
+                                } else {
+                                    if (r4 == 0x103) {
+                                        r9 = r11;
+                                    }
+                                }
+                                r2 = LD32(sp - 48);
+                                if (r14 == r2) {
+                                    break;
+                                } else {
+                                    r14 = LD32(r14 + 8);
+                                    POLL();
+                                    continue;
+                                }
+                            } else {
+                                r0 = LD32(sp - 44);
+                                if ((r0 & r0) == 0) {
+                                    if (!(r8 == 1)) {
+                                        r4 = LD32(r13);
+                                        if (r4 == 0x102) {
+                                            r9 = r11;
+                                        } else {
+                                            if (r4 == 0x103) {
+                                                r9 = r11;
+                                            }
+                                        }
+                                        r2 = LD32(sp - 48);
+                                        if (r14 == r2) {
+                                            break;
+                                        } else {
+                                            r14 = LD32(r14 + 8);
+                                            POLL();
+                                            continue;
+                                        }
+                                    } else {
+                                        r3 = LD32(r13);
+                                        if (!(r3 == 0x103)) {
+                                            r4 = LD32(r13);
+                                            if (r4 == 0x102) {
+                                                r9 = r11;
+                                            } else {
+                                                if (r4 == 0x103) {
+                                                    r9 = r11;
+                                                }
+                                            }
+                                            r2 = LD32(sp - 48);
+                                            if (r14 == r2) {
+                                                break;
+                                            } else {
+                                                r14 = LD32(r14 + 8);
+                                                POLL();
+                                                continue;
+                                            }
+                                        } else {
+                                            ST32(sp - 36, r12);
+                                            r9 = r11;
+                                            break;
+                                        }
+                                    }
+                                } else {
+                                    r2 = LD32(r13);
+                                    if (r2 == 0x102) {
+                                        ST32(sp - 36, r12);
+                                        r9 = r11;
+                                        break;
+                                    } else {
+                                        if (!(r8 == 1)) {
+                                            r4 = LD32(r13);
+                                            if (r4 == 0x102) {
+                                                r9 = r11;
+                                            } else {
+                                                if (r4 == 0x103) {
+                                                    r9 = r11;
+                                                }
+                                            }
+                                            r2 = LD32(sp - 48);
+                                            if (r14 == r2) {
+                                                break;
+                                            } else {
+                                                r14 = LD32(r14 + 8);
+                                                POLL();
+                                                continue;
+                                            }
+                                        } else {
+                                            r3 = LD32(r13);
+                                            if (!(r3 == 0x103)) {
+                                                r4 = LD32(r13);
+                                                if (r4 == 0x102) {
+                                                    r9 = r11;
+                                                } else {
+                                                    if (r4 == 0x103) {
+                                                        r9 = r11;
+                                                    }
+                                                }
+                                                r2 = LD32(sp - 48);
+                                                if (r14 == r2) {
+                                                    break;
+                                                } else {
+                                                    r14 = LD32(r14 + 8);
+                                                    POLL();
+                                                    continue;
+                                                }
+                                            } else {
+                                                ST32(sp - 36, r12);
+                                                r9 = r11;
+                                                break;
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    POLL();
+                }
+                r8 = r8 + 1;
+                continue;
+            } else {
+                break;
+            }
+        }
+        ST32(r10 + 16, r14);
+        r0 = LD32(sp - 36);
+        if ((r0 & r0) == 0) {
+            if ((r9 & r9) == 0) {
+                ST32(r13, 0x102);
+            }
+        }
+        r0 = r9;
+    } else {
+        r3 = LD32(sp - 52);
+        ST32(r3, r12);
+        r6 = LD32(sp - 64);
+        r5 = LD32(sp - 68);
+        SETSP((sp - 68));
+        r0 = GCALL4(0x060A1D3E, r14, r5, r6, r12);
+        ST32(r13, r0);
+        r0 = 0;
+    }
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A2110(int r4, int r5)
+{
+    int r0, r1, r2, r3, r7, r12, r13, r14, c0, c6, c1002, c1011;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    r14 = r4;
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), PR());
+    SETSP((sp - 16));
+    SETSP((sp - 28));
+    ST8(sp - 20, r5);
+    r1 = LD32(r14 + 16);
+    c0 = (r1 & r1) == 0;
+    c1002 = c0;
+    if (c0) {
+        r3 = LD32(r14);
+        ST32(r14 + 16, r3);
+        c1002 = 1;
+    }
+    r12 = LD32(r14 + 16);
+    do {
+        ST32((sp - 32), (sp - 28));
+        r0 = LD8(sp - 20);
+        SETR(12, r12);
+        SETR(14, r14);
+        SETSP((sp - 32));
+        SETPR(0x060A213E);
+        r0 = GCALL4(0x060A1ED4, r14, r12, r0, (sp - 24));
+        SETSP((sp - 28));
+        r1 = LD32(sp - 24);
+        r13 = r0;
+    } while (AGAIN((r1 & r1) == 0));
+    r4 = 0x103;
+    r3 = LD32(sp - 28);
+    if (r3 == 0x103) {
+        r2 = LD32(sp - 28);
+        ST32(r14 + 24, r2);
+    } else {
+        r1 = LD32(r14 + 24);
+        if (!(r1 == r4)) {
+            SETSP((sp - 28));
+            r0 = GCALL1(0x060A12CC, r14);
+            if (r0 == 1) {
+                r2 = LD32(r14 + 44);
+                r3 = LD32(r14 + 48);
+                if (r3 >= r2) {
+                    ST32(r14 + 20, 150);
+                    r2 = LD16(56 + r14);
+                    r13 = 1;
+                    ST16(56 + r14, (r2 | 64));
+                } else {
+                    r1 = LD32(sp - 28);
+                    c6 = r1 == 0x100;
+                    r13 = 0;
+                    c1011 = c6;
+                    if (c6) {
+                        r2 = LD32(r14 + 48);
+                        ST32(r14 + 48, (r2 + 1));
+                        r2 = LD16(56 + r14);
+                        ST16(56 + r14, (r2 | 64));
+                        c1011 = 1;
+                    }
+                }
+            }
+        } else {
+            r2 = LD32(sp - 28);
+            ST32(r14 + 24, r2);
+        }
+    }
+    SETSP((sp - 16));
+    SETPR(LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    r7 = R(7);
+    SETR(7, r7);
+    return r13;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A22EC(int r4, int r5, int r6, int r7)
+{
+    int r0, r1, r2, r3, r13, r14, c7, c1017;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), PR());
+    SETSP((sp - 12));
+    SETSP((sp - 28));
+    ST32(sp - 24, r4);
+    ST32(sp - 16, r5);
+    GCALL1(0x060A11E2, 0x331);
+    r0 = LD32(sp - 24);
+    if (!((r0 & r0) == 0)) {
+        r13 = LD32(sp - 24);
+        r13 = LD32(r13 + 4);
+        r3 = LD32(0x060FC00C);
+        r14 = LD32(r13);
+        r1 = LD32(r3 + 16);
+        if (!(r1 == r14)) {
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 28));
+            SETPR(0x060A23C0);
+            r0 = GCALL1(0x060A1882, r14);
+            SETSP((sp - 28));
+            r0 = GCALL1(0x060A1644, r14);
+            r4 = LD32(r13 + 20);
+            SETSP((sp - 28));
+            r0 = GCALL3(0x060AAA1C, r4, (sp - 28), (sp - 20));
+            r3 = LD32(sp - 28);
+            r2 = LD32(sp - 16);
+            ST32(r14 + 20, (r2 + r3));
+            SETSP((sp - 28));
+            SETPR(0x060A23DC);
+            r0 = GCALL0(0x060A1200);
+        } else {
+            r0 = LD16(56 + r14);
+            if (((r0 & 0xFFFF) & 2) == 0) {
+                r0 = 0;
+            } else {
+                r0 = 1;
+            }
+            if (r0 == 1) {
+                r4 = LD32(r13);
+                SETSP((sp - 28));
+                r0 = GCALL1(0x060AAAEE, r4);
+                r4 = r0;
+                if (!((r4 & r4) == 0)) {
+                    SETSP((sp - 28));
+                    r0 = GCALL1(0x060A11EA, r4);
+                }
+                ST32(r14 + 24, 0x101);
+            }
+            SETSP((sp - 28));
+            r0 = GCALL2(0x060A6CE6, (sp - 28), 0);
+            SETSP((sp - 28));
+            r0 = GCALL1(0x060A1356, r0);
+            r0 = LD32(0x060FC00C);
+            r1 = LD32(r0 + 28);
+            if ((r1 & r1) == 0) {
+                r0 = 0;
+            } else {
+                r0 = 1;
+            }
+            if (!(r0 == 1)) {
+                r2 = LD32(sp - 28);
+                c7 = r2 >= 0;
+                c1017 = c7;
+                if (c7) {
+                    r1 = LD32(sp - 28);
+                    ST32(r14 + 20, r1);
+                    c1017 = 1;
+                }
+                r2 = LD16(56 + r14);
+                ST16(56 + r14, (r2 & 0xFFD9));
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 28));
+                SETPR(0x060A23C0);
+                r0 = GCALL1(0x060A1882, r14);
+                SETSP((sp - 28));
+                r0 = GCALL1(0x060A1644, r14);
+                r4 = LD32(r13 + 20);
+                SETSP((sp - 28));
+                r0 = GCALL3(0x060AAA1C, r4, (sp - 28), (sp - 20));
+                r3 = LD32(sp - 28);
+                r2 = LD32(sp - 16);
+                ST32(r14 + 20, (r2 + r3));
+                SETSP((sp - 28));
+                SETPR(0x060A23DC);
+                r0 = GCALL0(0x060A1200);
+            } else {
+                SETSP((sp - 28));
+                SETPR(0x060A2378);
+                r0 = GCALL0(0x060A1256);
+            }
+        }
+    } else {
+        SETSP((sp - 28));
+        r0 = GCALL1(0x060A11EA, -11);
+        SETSP((sp - 28));
+        SETPR(0x060A2312);
+        r0 = GCALL4(0x060A1256, 0, 0, r6, r7);
+    }
+    SETSP((sp - 12));
+    SETPR(LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A27D4(int r4, int r5, int r6, int r7)
+{
+    int r0, r1, r3, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), PR());
+    SETSP((sp - 12));
+    SETSP((sp - 20));
+    ST32(sp - 16, r4);
+    ST32(sp - 20, r5);
+    GCALL1(0x060A11E2, 0x337);
+    r0 = LD32(sp - 16);
+    if (!((r0 & r0) == 0)) {
+        r13 = LD32(sp - 16);
+        r1 = LD32(sp - 20);
+        r13 = LD32(r13 + 4);
+        if (!((r1 & r1) == 0)) {
+            r5 = LD32(sp - 20);
+            r5 = LD32(r5 + 4);
+            r14 = LD32(r5 + 20);
+            r14 = LD32(r14 + 32);
+        } else {
+            r14 = 255;
+        }
+        r3 = LD32(r13 + 20);
+        ST32(r3 + 32, r14);
+        r4 = LD32(r13 + 20);
+        r4 = LD32(r4 + 40);
+        SETSP((sp - 20));
+        r0 = GCALL3(0x060A7E66, r4, r14, -2);
+        SETSP((sp - 20));
+        SETPR(0x060A282E);
+        r0 = GCALL0(0x060A8206);
+        r4 = r0;
+        if ((r4 & r4) == 0) {
+            SETSP((sp - 12));
+            SETPR(LD32((sp - 12)));
+            SETSP((sp - 8));
+            SETR(13, LD32((sp - 8)));
+            SETSP((sp - 4));
+            SETR(14, LD32((sp - 4)));
+            SETSP(sp);
+            return r0;
+        } else {
+            SETSP((sp - 20));
+            r0 = GCALL1(0x060A05C4, r4);
+            SETSP((sp - 12));
+            SETPR(LD32((sp - 12)));
+            SETSP((sp - 8));
+            SETR(13, LD32((sp - 8)));
+            SETSP((sp - 4));
+            SETR(14, LD32((sp - 4)));
+            SETSP(sp);
+            UNFRAME(sp);
+            r0 = GJUMP0(0x060A1256);
+            return r0;
+        }
+    } else {
+        SETSP((sp - 20));
+        r0 = GCALL1(0x060A11EA, -11);
+        SETSP((sp - 12));
+        SETPR(LD32((sp - 12)));
+        SETSP((sp - 8));
+        SETR(13, LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        UNFRAME(sp);
+        r0 = GJUMP4(0x060A1256, 0, 0, r6, r7);
+        return r0;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A2850(int r4, int r5, int r6, int r7)
+{
+    int r0, r1, r2, r3, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), PR());
+    SETSP((sp - 12));
+    SETSP((sp - 28));
+    ST32(sp - 28, r4);
+    ST32(sp - 20, r5);
+    ST32(sp - 16, r6);
+    ST32(sp - 24, r7);
+    GCALL1(0x060A11E2, 0x338);
+    r13 = 0x060A1256;
+    r0 = LD32(sp - 28);
+    if ((r0 & r0) == 0) {
+        r4 = -11;
+        SETSP((sp - 28));
+        r0 = GCALL1(0x060A11EA, -11);
+        SETSP((sp - 28));
+        SETPR(0x060A28BA);
+        r5 = R(5);
+        SETIN(0, r0);
+        r0 = GCALL4(r13, r4, r5, r6, r7);
+    } else {
+        r1 = LD32(sp - 24);
+        if (!((r1 & r1) == 0)) {
+            r2 = LD32(sp - 20);
+            if (!(r2 >= 0)) {
+                r4 = -14;
+                SETSP((sp - 28));
+                r0 = GCALL1(0x060A11EA, -14);
+                SETSP((sp - 28));
+                SETPR(0x060A28BA);
+                r5 = R(5);
+                SETIN(0, r0);
+                r0 = GCALL4(r13, r4, r5, r6, r7);
+            } else {
+                r1 = LD32(sp - 16);
+                if (r1 >= 0) {
+                    r3 = LD32(sp - 28);
+                    r2 = LD32(r3 + 4);
+                    ST32(sp - 28, r2);
+                    r14 = LD32(sp - 24);
+                    r14 = LD32(r14 + 4);
+                    r7 = LD32(sp - 16);
+                    r6 = LD32(sp - 20);
+                    r5 = LD32(r2 + 20);
+                    r5 = LD32(r5 + 32);
+                    r4 = LD32(r14 + 20);
+                    r4 = LD32(r4 + 32);
+                    SETSP((sp - 28));
+                    r0 = GCALL4(0x060A7D2E, r4, r5, r6, r7);
+                    r2 = LD8(44 + r14);
+                    ST8(44 + r14, (r2 & 223));
+                    SETR(13, r13);
+                    SETSP((sp - 28));
+                    SETPR(0x060A28E8);
+                    r0 = GCALL0(0x060A8206);
+                    r4 = r0;
+                    if (!((r4 & r4) == 0)) {
+                        SETSP((sp - 28));
+                        r0 = GCALL1(0x060A05C4, r4);
+                        SETSP((sp - 28));
+                        SETPR(0x060A28F8);
+                        SETIN(0, r0);
+                        r0 = GCALL0(r13);
+                    }
+                } else {
+                    r4 = -14;
+                    SETSP((sp - 28));
+                    r0 = GCALL1(0x060A11EA, -14);
+                    SETSP((sp - 28));
+                    SETPR(0x060A28BA);
+                    r5 = R(5);
+                    SETIN(0, r0);
+                    r0 = GCALL4(r13, r4, r5, r6, r7);
+                }
+            }
+        } else {
+            r4 = -11;
+            SETSP((sp - 28));
+            r0 = GCALL1(0x060A11EA, -11);
+            SETSP((sp - 28));
+            SETPR(0x060A28BA);
+            r5 = R(5);
+            SETIN(0, r0);
+            r0 = GCALL4(r13, r4, r5, r6, r7);
+        }
+    }
+    SETSP((sp - 12));
+    SETPR(LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A2902(int r4, int r5, int r6, int r7)
+{
+    int r0, r1, r2, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), PR());
+    SETSP((sp - 12));
+    SETSP((sp - 24));
+    ST32(sp - 16, r4);
+    ST32(sp - 24, r5);
+    ST32(sp - 20, r6);
+    GCALL1(0x060A11E2, 0x339);
+    r13 = 0x060A1256;
+    r0 = LD32(sp - 16);
+    if (!((r0 & r0) == 0)) {
+        r2 = LD32(sp - 24);
+        if (!(r2 >= 0)) {
+            r4 = -14;
+            SETSP((sp - 24));
+            r0 = GCALL1(0x060A11EA, -14);
+            SETSP((sp - 24));
+            SETPR(0x060A2940);
+            r5 = R(5);
+            SETIN(0, r0);
+            r0 = GCALL4(r13, r4, r5, r6, r7);
+            SETSP((sp - 12));
+            SETPR(LD32((sp - 12)));
+            SETSP((sp - 8));
+            SETR(13, LD32((sp - 8)));
+            SETSP((sp - 4));
+            SETR(14, LD32((sp - 4)));
+            SETSP(sp);
+            return r0;
+        } else {
+            r1 = LD32(sp - 20);
+            if (r1 >= 0) {
+                r14 = LD32(sp - 16);
+                r14 = LD32(r14 + 4);
+                r4 = LD32(r14 + 16);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 24));
+                SETPR(0x060A2950);
+                r0 = GCALL4(0x060A5F8E, r4, 0, r6, r7);
+                r2 = LD32(r14 + 16);
+                ST32(160 + r2, 0);
+                r2 = LD32(r14 + 20);
+                r1 = LD32(r2 + 28);
+                if (!((r1 & r1) == 0)) {
+                    r4 = LD32(r14 + 16);
+                    SETSP((sp - 24));
+                    SETPR(0x060A298E);
+                    r0 = GCALL3(0x06095F22, r4, 0, 0);
+                    SETSP((sp - 12));
+                    SETPR(LD32((sp - 12)));
+                    SETSP((sp - 8));
+                    SETR(13, LD32((sp - 8)));
+                    SETSP((sp - 4));
+                    SETR(14, LD32((sp - 4)));
+                    SETSP(sp);
+                    UNFRAME(sp);
+                    r0 = GJUMP0(0x060A1200);
+                    return r0;
+                } else {
+                    r6 = LD32(sp - 20);
+                    r5 = LD32(sp - 24);
+                    r4 = LD32(r14 + 20);
+                    SETR(13, r13);
+                    SETSP((sp - 24));
+                    SETPR(0x060A296A);
+                    r0 = GCALL3(0x060AAD08, r4, r5, r6);
+                    SETR(13, r13);
+                    SETSP((sp - 24));
+                    SETPR(0x060A2970);
+                    r0 = GCALL0(0x060A8206);
+                    r4 = r0;
+                    if (!((r4 & r4) == 0)) {
+                        SETSP((sp - 24));
+                        r0 = GCALL1(0x060A05C4, r4);
+                        SETSP((sp - 24));
+                        SETPR(0x060A2980);
+                        SETIN(0, r0);
+                        r0 = GCALL0(r13);
+                    }
+                    SETSP((sp - 12));
+                    SETPR(LD32((sp - 12)));
+                    SETSP((sp - 8));
+                    SETR(13, LD32((sp - 8)));
+                    SETSP((sp - 4));
+                    SETR(14, LD32((sp - 4)));
+                    SETSP(sp);
+                    return r0;
+                }
+            } else {
+                r4 = -14;
+                SETSP((sp - 24));
+                r0 = GCALL1(0x060A11EA, -14);
+                SETSP((sp - 24));
+                SETPR(0x060A2940);
+                r5 = R(5);
+                SETIN(0, r0);
+                r0 = GCALL4(r13, r4, r5, r6, r7);
+                SETSP((sp - 12));
+                SETPR(LD32((sp - 12)));
+                SETSP((sp - 8));
+                SETR(13, LD32((sp - 8)));
+                SETSP((sp - 4));
+                SETR(14, LD32((sp - 4)));
+                SETSP(sp);
+                return r0;
+            }
+        }
+    } else {
+        r4 = -11;
+        SETSP((sp - 24));
+        r0 = GCALL1(0x060A11EA, -11);
+        SETSP((sp - 24));
+        SETPR(0x060A2940);
+        r5 = R(5);
+        SETIN(0, r0);
+        r0 = GCALL4(r13, r4, r5, r6, r7);
+        SETSP((sp - 12));
+        SETPR(LD32((sp - 12)));
+        SETSP((sp - 8));
+        SETR(13, LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        return r0;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A3062(int r4, int r5, int r6, int r7)
+{
+    int r0, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    r14 = r4;
+    if (!((r14 & r14) == 0)) {
+        r0 = LD32(r14);
+        r0 = LD32(r0 + 0x144);
+        if (!(r0 == 2)) {
+            SETSP((sp - 8));
+            r0 = GCALL4(0x060AAE08, 0x202, 0, r6, r7);
+        }
+        SETSP((sp - 8));
+        r0 = GCALL1(0x060A3250, r14);
+        r4 = LD32(r14);
+        r4 = LD32(0x148 + r4);
+        SETR(14, r14);
+        SETSP((sp - 8));
+        SETPR(0x060A30E0);
+        r0 = GCALL3(0x060AA694, r4, 0x060A32A6, 0);
+        SETPR(LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        UNFRAME(sp);
+        r0 = GJUMP1(0x060AB12E, r14);
+        return r0;
+    } else {
+        SETPR(LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        UNFRAME(sp);
+        r0 = GJUMP4(0x060AAE08, 0x504, 0, r6, r7);
+        return r0;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A31A4(int r4)
+{
+    int r0, r2, r3, r5, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    r14 = r4;
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), PR());
+    SETSP((sp - 12));
+    SETSP((sp - 24));
+    r0 = GCALL4(0x060AB1B0, r4, (sp - 20), (sp - 24), (sp - 16));
+    r2 = LD32(r14);
+    r3 = LD32(sp - 20);
+    ST32(0x15C + r2, r3);
+    r3 = LD32(r14);
+    r2 = LD32(sp - 24);
+    ST32(0x160 + r3, r2);
+    r3 = LD32(r14);
+    r0 = 0x164;
+    ST32(0x164 + r3, 0);
+    r3 = LD32(sp - 24);
+    if (r3 >= 0x800) {
+        r4 = LD32(r14);
+        r4 = LD32(0x148 + r4);
+        SETR(14, r14);
+        SETSP((sp - 24));
+        SETPR(0x060A31E6);
+        r0 = GCALL1(0x060A1CF0, r4);
+        r13 = r0;
+        r5 = LD32(r14);
+        r4 = LD32(0x150 + r5);
+        if (r4 == -1) {
+            ST32(0x060FC020, r14);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 24));
+            SETPR(0x060A320A);
+            r0 = GCALL2(0x060A21B2, 0, r5);
+            ST32(0x060FC020, 0);
+            r5 = LD32(r14);
+            r5 = LD32(0x164 + r5);
+            SETSP((sp - 24));
+            r0 = GCALL2(0x060AB228, r14, r5);
+        } else {
+            if (r4 == r13) {
+                ST32(0x060FC020, r14);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 24));
+                SETPR(0x060A320A);
+                r0 = GCALL2(0x060A21B2, 0, r5);
+                ST32(0x060FC020, 0);
+                r5 = LD32(r14);
+                r5 = LD32(0x164 + r5);
+                SETSP((sp - 24));
+                r0 = GCALL2(0x060AB228, r14, r5);
+            } else {
+                r3 = LD32(0x14C + r5);
+                if (r13 >= r3) {
+                    ST32(0x060FC020, r14);
+                    SETR(13, r13);
+                    SETR(14, r14);
+                    SETSP((sp - 24));
+                    SETPR(0x060A320A);
+                    r0 = GCALL2(0x060A21B2, 0, r5);
+                    ST32(0x060FC020, 0);
+                    r5 = LD32(r14);
+                    r5 = LD32(0x164 + r5);
+                    SETSP((sp - 24));
+                    r0 = GCALL2(0x060AB228, r14, r5);
+                }
+            }
+        }
+        r2 = LD32(r14);
+        r0 = 0x150;
+        ST32(0x150 + r2, r13);
+    }
+    SETSP((sp - 12));
+    SETPR(LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A34A6(int r4, int r5, int r6)
+{
+    int r0, r1, r2, r3, r11, r12, r13, r14, c2012;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    r14 = r4;
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), PR());
+    SETSP((sp - 20));
+    r11 = r5;
+    SETSP((sp - 24));
+    r3 = LD32(0x060FC020);
+    r12 = r6;
+    if (r3 == r14) {
+        r0 = LD32(r14);
+        r0 = LD32(r0 + 0x154);
+        if (!(r0 == 1)) {
+            r0 = LD32(0x060FC01C);
+            if (!(r0 == 1)) {
+                r1 = LD32(r14);
+                r1 = LD32(0x160 + r1);
+                SETSP((sp - 24));
+                r0 = DIVS(r1, 0x800);
+                r13 = r0;
+                if (r13 > r12) {
+                    r13 = r12;
+                }
+                if (r13 > 0) {
+                    SETR(12, r12);
+                    SETR(13, r13);
+                    SETR(14, r14);
+                    SETSP((sp - 24));
+                    SETPR(0x060A3578);
+                    r0 = GCALL2(0x060AA726, r11, (sp - 24));
+                    r4 = LD32(r14);
+                    r4 = LD32(0x15C + r4);
+                    SETR(13, r13);
+                    SETR(14, r14);
+                    SETSP((sp - 24));
+                    SETPR(0x060A358A);
+                    c2012 = R(12);
+                    SETR(12, r12);
+                    r0 = GCALL3(0x060A35D0, r4, r0, (((r13 << 8) << 2) << 1));
+                    SETR(12, c2012);
+                    ST32(0x060FC01C, 1);
+                    r2 = LD32(r14);
+                    ST32(0x154 + r2, 1);
+                    r3 = LD32(r14);
+                    ST32(0x158 + r3, r13);
+                    r3 = LD32(r14);
+                    r2 = LD32(0x15C + r3);
+                    ST32(0x15C + r3, (r2 + (((r13 << 8) << 1) << 2)));
+                    r0 = -1;
+                } else {
+                    r0 = 0;
+                }
+            } else {
+                SETSP((sp - 24));
+                r0 = GCALL0(0x060A3658);
+                if (!(r0 == 2)) {
+                    r1 = LD32(r14);
+                    r1 = LD32(0x160 + r1);
+                    SETSP((sp - 24));
+                    r0 = DIVS(r1, 0x800);
+                    r13 = r0;
+                    if (r13 > r12) {
+                        r13 = r12;
+                    }
+                    if (r13 > 0) {
+                        SETR(12, r12);
+                        SETR(13, r13);
+                        SETR(14, r14);
+                        SETSP((sp - 24));
+                        SETPR(0x060A3578);
+                        r0 = GCALL2(0x060AA726, r11, (sp - 24));
+                        r4 = LD32(r14);
+                        r4 = LD32(0x15C + r4);
+                        SETR(13, r13);
+                        SETR(14, r14);
+                        SETSP((sp - 24));
+                        SETPR(0x060A358A);
+                        c2012 = R(12);
+                        SETR(12, r12);
+                        r0 = GCALL3(0x060A35D0, r4, r0, (((r13 << 8) << 2) << 1));
+                        SETR(12, c2012);
+                        ST32(0x060FC01C, 1);
+                        r2 = LD32(r14);
+                        ST32(0x154 + r2, 1);
+                        r3 = LD32(r14);
+                        ST32(0x158 + r3, r13);
+                        r3 = LD32(r14);
+                        r2 = LD32(0x15C + r3);
+                        ST32(0x15C + r3, (r2 + (((r13 << 8) << 1) << 2)));
+                        r0 = -1;
+                    } else {
+                        r0 = 0;
+                    }
+                } else {
+                    r0 = 0;
+                }
+            }
+        } else {
+            SETSP((sp - 24));
+            r0 = GCALL0(0x060A3658);
+            if (!(r0 == 2)) {
+                r2 = LD32(r14);
+                ST32(0x154 + r2, 0);
+                r4 = LD32(r14);
+                r3 = LD32(0x158 + r4);
+                r2 = LD32(0x164 + r4);
+                ST32(0x164 + r4, (r2 + (((r3 << 8) << 2) << 1)));
+                r0 = LD32(r14);
+                r0 = LD32(r0 + 0x158);
+            } else {
+                r0 = -1;
+            }
+        }
+    } else {
+        r0 = LD32(r14);
+        r0 = LD32(r0 + 0x154);
+        if (!(r0 == 1)) {
+            r0 = 0;
+        } else {
+            r0 = -1;
+        }
+    }
+    SETSP((sp - 20));
+    SETPR(LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A35D0(int r4, int r5, int r6, int r7)
+{
+    int r0, r2, r13, c2014;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), PR());
+    SETSP((sp - 12));
+    SETSP((sp - 52));
+    r0 = SR();
+    r13 = ((int)((unsigned)((int)((unsigned)r0 >> 2)) >> 2)) & 15;
+    r0 = SR();
+    SETSR(((r0 & -241) | 240));
+    ST32(0x060FC02C, r4);
+    ST32(0x060FC030, r6);
+    ST32(sp - 52, r5);
+    ST32(sp - 48, r4);
+    ST32(sp - 44, r6);
+    ST32(sp - 40, 0);
+    ST32(sp - 36, 2);
+    ST32(sp - 32, 0);
+    ST32(sp - 28, 0);
+    ST32(sp - 24, 0);
+    ST32(sp - 20, 7);
+    ST32(sp - 16, 3);
+    r0 = GCALL2(0x060A5338, (sp - 52), 0);
+    SETR(13, r13);
+    SETPR(0x060A361E);
+    c2014 = R(14);
+    SETR(14, 0);
+    r6 = R(6);
+    r0 = GCALL4(0x060A5398, 0, 0, r6, r7);
+    SETR(14, c2014);
+    ST8(0x060FC034, 1);
+    r2 = SR();
+    r0 = (((r13 & 15) << 2) << 2) | (r2 & -241);
+    SETSR(r0);
+    SETSP((sp - 12));
+    SETPR(LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A40CC(int r4, int r5)
+{
+    int r0, r2, r3, r6, r7, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    r13 = r5;
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), PR());
+    SETSP((sp - 20));
+    SETSP((sp - 36));
+    r11 = 0x060AD62C;
+    r12 = 0x503;
+    r14 = r4;
+    if (!((r13 & r13) == 0)) {
+        if (!((r14 & r14) == 0)) {
+            r0 = LD32(r14);
+            if ((r0 & r0) == 0) {
+                SETSP((sp - 36));
+                SETIN(0, r0);
+                r0 = GCALL2(r11, r12, r5);
+                r0 = 0;
+            } else {
+                r0 = LD32(r14 + 4);
+                if ((r0 & r0) == 0) {
+                    SETSP((sp - 36));
+                    SETIN(0, r0);
+                    r0 = GCALL2(r11, r12, r5);
+                    r0 = 0;
+                } else {
+                    r3 = LD32(r14 + 8);
+                    if (!(r3 > 0)) {
+                        SETSP((sp - 36));
+                        SETIN(0, r0);
+                        r0 = GCALL2(r11, r12, r5);
+                        r0 = 0;
+                    } else {
+                        r0 = LD32(r14 + 12);
+                        if ((r0 & r0) == 0) {
+                            SETSP((sp - 36));
+                            SETIN(0, r0);
+                            r0 = GCALL2(r11, r12, r5);
+                            r0 = 0;
+                        } else {
+                            r3 = LD32(r14 + 16);
+                            if (r3 > 0) {
+                                r3 = LD32(r14 + 16);
+                                ST32((sp - 40), r3);
+                                r2 = LD32(r14 + 12);
+                                ST32((sp - 44), r2);
+                                r7 = LD32(r14 + 8);
+                                r6 = LD32(r14 + 4);
+                                r5 = LD32(r14);
+                                SETSP((sp - 44));
+                                r0 = GCALL4(0x060A4280, 0, r5, r6, r7);
+                                r14 = r0;
+                                SETSP((sp - 36));
+                                if (!((r14 & r14) == 0)) {
+                                    r3 = LD32(r14);
+                                    ST32(0x18C + r3, 1);
+                                    r3 = LD32(r14);
+                                    ST32(0x1BC + r3, 0x060A42F0);
+                                    r3 = LD32(r14);
+                                    ST32(0x1C0 + r3, 0x060A432A);
+                                    r3 = LD32(r14);
+                                    ST32(0x1C4 + r3, 0x060A44D8);
+                                    r3 = LD32(r14);
+                                    ST32(0x1C8 + r3, 0x060A42BC);
+                                    r3 = LD32(r14);
+                                    ST32(0x1CC + r3, 0x060A4598);
+                                    SETR(13, r13);
+                                    SETR(14, r14);
+                                    SETSP((sp - 36));
+                                    SETPR(0x060A417E);
+                                    r0 = GCALL4(0x060960A6, r13, (sp - 28), (sp - 36), (sp - 24));
+                                    r2 = LD32(r14);
+                                    r3 = LD32(sp - 36);
+                                    ST32(0x1A8 + r2, r3);
+                                    r3 = LD32(r14);
+                                    ST32(0x198 + r3, 0);
+                                    r3 = LD32(r14);
+                                    ST32(0x1A4 + r3, 0);
+                                    r3 = LD32(r14);
+                                    ST32(0x190 + r3, r13);
+                                    r3 = LD32(r14);
+                                    ST32(0x194 + r3, 20);
+                                    r3 = LD32(r14);
+                                    ST32(sp - 32, r3);
+                                    r5 = LD32(0x194 + r3);
+                                    r4 = LD32(0x190 + r3);
+                                    SETR(14, r14);
+                                    SETSP((sp - 36));
+                                    SETPR(0x060A41B6);
+                                    r0 = GCALL2(0x0609682E, r4, r5);
+                                    r2 = LD32(r14);
+                                    ST32(0x1AC + r2, 2);
+                                    r3 = LD32(r14);
+                                    ST32(sp - 32, r3);
+                                    r5 = LD32(0x1AC + r3);
+                                    r4 = LD32(0x190 + r3);
+                                    SETR(14, r14);
+                                    SETSP((sp - 36));
+                                    SETPR(0x060A41D2);
+                                    r0 = GCALL2(0x0609675E, r4, r5);
+                                }
+                                r0 = r14;
+                            } else {
+                                SETSP((sp - 36));
+                                SETIN(0, r0);
+                                r0 = GCALL2(r11, r12, r5);
+                                r0 = 0;
+                            }
+                        }
+                    }
+                }
+            }
+        } else {
+            SETSP((sp - 36));
+            r0 = GCALL2(r11, r12, r5);
+            r0 = 0;
+        }
+    } else {
+        SETSP((sp - 36));
+        r0 = GCALL2(r11, r12, r5);
+        r0 = 0;
+    }
+    SETSP((sp - 20));
+    SETPR(LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A432A(int r4, int r5, int r6, int r7)
+{
+    int r0, r2, r3, r14;
+    ENTRY_SP(sp);
+
+    r14 = R(14);
+    ST32((sp - 4), r14);
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    r14 = r4;
+    SETR(14, r14);
+    SETPR(0x060A4332);
+    r0 = GCALL4(0x060A437C, r4, 0, r6, r7);
+    SETR(14, r14);
+    SETPR(0x060A4338);
+    r0 = GCALL1(0x060AE32A, r14);
+    r0 = GCALL1(0x060A4AF4, r14);
+    if (!(r0 == 5)) {
+        SETPR(LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        return r0;
+    } else {
+        r3 = LD32(r14);
+        r0 = 64;
+        r2 = LD32(64 + r3);
+        r2 = r2 - 1;
+        ST32(64 + r3, r2);
+        if (!(r2 > 0)) {
+            SETPR(LD32((sp - 8)));
+            SETSP((sp - 4));
+            SETR(14, LD32((sp - 4)));
+            SETSP(sp);
+            return r0;
+        } else {
+            SETR(14, r14);
+            SETSP((sp - 8));
+            SETPR(0x060A4354);
+            r0 = GCALL1(0x060A4240, r14);
+            r4 = r14;
+            SETPR(LD32((sp - 8)));
+            SETSP((sp - 4));
+            SETR(14, LD32((sp - 4)));
+            SETSP(sp);
+            POLL();
+            ST32((sp - 4), R(14));
+            SETSP((sp - 4));
+            r14 = r4;
+            ST32((sp - 8), PR());
+            SETSP((sp - 8));
+            r4 = LD32(r14);
+            r5 = LD32(0x1A8 + r4);
+            r3 = LD32(0x1A4 + r4);
+            r5 = r5 - r3;
+            if (!(r5 > 0)) {
+                SETPR(LD32((sp - 8)));
+                SETSP((sp - 4));
+                SETR(14, LD32((sp - 4)));
+                SETSP(sp);
+                UNFRAME(sp);
+                r0 = GJUMP1(0x060ADC82, r14);
+                return r0;
+            } else {
+                r4 = LD32(r14);
+                r4 = LD32(0x190 + r4);
+                SETR(14, r14);
+                SETSP((sp - 8));
+                SETPR(0x060A4310);
+                r0 = GCALL2(0x06096408, r4, r5);
+                if (r0 >= 0) {
+                    SETPR(LD32((sp - 8)));
+                    SETSP((sp - 4));
+                    SETR(14, LD32((sp - 4)));
+                    SETSP(sp);
+                    UNFRAME(sp);
+                    r0 = GJUMP1(0x060ADC82, r14);
+                    return r0;
+                } else {
+                    SETPR(LD32((sp - 8)));
+                    SETSP((sp - 4));
+                    SETR(14, LD32((sp - 4)));
+                    SETSP(sp);
+                    UNFRAME(sp);
+                    r0 = GJUMP1(0x060AD62C, 0x901);
+                    return r0;
+                }
+            }
+        }
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A437C(int r4)
+{
+    int r0, r2, r3, r5, r6, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    r14 = r4;
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), PR());
+    SETSP((sp - 16));
+    ST32((sp - 20), MACL());
+    SETSP((sp - 20));
+    SETSP((sp - 40));
+    r13 = 0x800;
+    r4 = LD32(r14);
+    r3 = LD32(0x1A4 + r4);
+    r0 = 0x1A8;
+    r2 = LD32(0x1A8 + r4);
+    if (!(r3 >= r2)) {
+        r2 = LD32(r14);
+        r0 = LD32(0x198 + r2);
+        if (!((r0 & r0) == 0)) {
+            r0 = LD32(r14);
+            r0 = LD32(r0 + 0x198);
+            if (r0 == 1) {
+                r4 = LD32(r14);
+                r4 = LD32(0x190 + r4);
+                SETR(14, r14);
+                SETSP((sp - 40));
+                SETPR(0x060A4456);
+                r0 = GCALL1(0x060965C0, r4);
+                r12 = r0;
+                if (r12 >= 0) {
+                    r4 = LD32(r14);
+                    r4 = LD32(0x190 + r4);
+                    SETR(12, r12);
+                    SETR(14, r14);
+                    SETSP((sp - 40));
+                    SETPR(0x060A4478);
+                    r0 = GCALL3(0x06096534, r4, (sp - 28), (sp - 40));
+                    r2 = LD32(sp - 40);
+                    if (r2 > 0) {
+                        r4 = LD32(r14);
+                        r5 = LD32(sp - 40);
+                        r3 = LD32(sp - 40);
+                        r2 = LD32(0x1A0 + r4);
+                        r5 = r5 - r2;
+                        ST32(0x1A0 + r4, r3);
+                        if (r5 > 0) {
+                            SETSP((sp - 40));
+                            r0 = GCALL2(0x060ADBF6, r14, r5);
+                        }
+                    }
+                    r2 = LD32(r14);
+                    r3 = LD32(sp - 40);
+                    r0 = 0x19C;
+                    r2 = LD32(0x19C + r2);
+                    if (r3 >= r2) {
+                        r3 = LD32(r14);
+                        r0 = 0x198;
+                        ST32(0x198 + r3, 0);
+                    } else {
+                        if ((r12 & r12) == 0) {
+                            r3 = LD32(r14);
+                            r0 = 0x198;
+                            ST32(0x198 + r3, 0);
+                        }
+                    }
+                } else {
+                    SETSP((sp - 40));
+                    r0 = GCALL1(0x060AD62C, 0x901);
+                }
+            }
+        } else {
+            SETSP((sp - 40));
+            r0 = GCALL4(0x060ADBA8, r14, (sp - 32), (sp - 36), (sp - 24));
+            r2 = LD32(sp - 36);
+            if (!(r2 >= r13)) {
+                r0 = LD32(r14);
+                r0 = LD32(r0 + 0x198);
+                if (r0 == 1) {
+                    r4 = LD32(r14);
+                    r4 = LD32(0x190 + r4);
+                    SETR(14, r14);
+                    SETSP((sp - 40));
+                    SETPR(0x060A4456);
+                    r0 = GCALL1(0x060965C0, r4);
+                    r12 = r0;
+                    if (r12 >= 0) {
+                        r4 = LD32(r14);
+                        r4 = LD32(0x190 + r4);
+                        SETR(12, r12);
+                        SETR(14, r14);
+                        SETSP((sp - 40));
+                        SETPR(0x060A4478);
+                        r0 = GCALL3(0x06096534, r4, (sp - 28), (sp - 40));
+                        r2 = LD32(sp - 40);
+                        if (r2 > 0) {
+                            r4 = LD32(r14);
+                            r5 = LD32(sp - 40);
+                            r3 = LD32(sp - 40);
+                            r2 = LD32(0x1A0 + r4);
+                            r5 = r5 - r2;
+                            ST32(0x1A0 + r4, r3);
+                            if (r5 > 0) {
+                                SETSP((sp - 40));
+                                r0 = GCALL2(0x060ADBF6, r14, r5);
+                            }
+                        }
+                        r2 = LD32(r14);
+                        r3 = LD32(sp - 40);
+                        r0 = 0x19C;
+                        r2 = LD32(0x19C + r2);
+                        if (r3 >= r2) {
+                            r3 = LD32(r14);
+                            r0 = 0x198;
+                            ST32(0x198 + r3, 0);
+                        } else {
+                            if ((r12 & r12) == 0) {
+                                r3 = LD32(r14);
+                                r0 = 0x198;
+                                ST32(0x198 + r3, 0);
+                            }
+                        }
+                    } else {
+                        SETSP((sp - 40));
+                        r0 = GCALL1(0x060AD62C, 0x901);
+                    }
+                }
+            } else {
+                r2 = LD32(r14);
+                r3 = LD32(0x194 + r2);
+                r2 = LD32(sp - 36);
+                if (!(r2 >= (((r3 << 8) << 2) << 1))) {
+                    r4 = LD32(sp - 36);
+                } else {
+                    r4 = LD32(r14);
+                    r4 = LD32(0x194 + r4);
+                    r4 = ((r4 << 8) << 2) << 1;
+                }
+                SETSP((sp - 40));
+                r0 = DIVS(r4, r13);
+                r5 = r0;
+                r6 = LD32(sp - 32);
+                r4 = LD32(r14);
+                r12 = r5 * r13;
+                r4 = LD32(0x190 + r4);
+                SETR(12, r12);
+                SETR(14, r14);
+                SETSP((sp - 40));
+                SETPR(0x060A43FE);
+                r0 = GCALL4(0x0609632A, r4, r5, r6, r12);
+                if (r0 >= 0) {
+                    r2 = LD32(r14);
+                    ST32(0x19C + r2, r12);
+                    r3 = LD32(r14);
+                    ST32(0x198 + r3, 1);
+                    r3 = LD32(r14);
+                    ST32(0x1A0 + r3, 0);
+                    r0 = LD32(r14);
+                    r0 = LD32(r0 + 0x198);
+                    if (r0 == 1) {
+                        r4 = LD32(r14);
+                        r4 = LD32(0x190 + r4);
+                        SETR(14, r14);
+                        SETSP((sp - 40));
+                        SETPR(0x060A4456);
+                        r0 = GCALL1(0x060965C0, r4);
+                        r12 = r0;
+                        if (r12 >= 0) {
+                            r4 = LD32(r14);
+                            r4 = LD32(0x190 + r4);
+                            SETR(12, r12);
+                            SETR(14, r14);
+                            SETSP((sp - 40));
+                            SETPR(0x060A4478);
+                            r0 = GCALL3(0x06096534, r4, (sp - 28), (sp - 40));
+                            r2 = LD32(sp - 40);
+                            if (r2 > 0) {
+                                r4 = LD32(r14);
+                                r5 = LD32(sp - 40);
+                                r3 = LD32(sp - 40);
+                                r2 = LD32(0x1A0 + r4);
+                                r5 = r5 - r2;
+                                ST32(0x1A0 + r4, r3);
+                                if (r5 > 0) {
+                                    SETSP((sp - 40));
+                                    r0 = GCALL2(0x060ADBF6, r14, r5);
+                                }
+                            }
+                            r2 = LD32(r14);
+                            r3 = LD32(sp - 40);
+                            r0 = 0x19C;
+                            r2 = LD32(0x19C + r2);
+                            if (r3 >= r2) {
+                                r3 = LD32(r14);
+                                r0 = 0x198;
+                                ST32(0x198 + r3, 0);
+                            } else {
+                                if ((r12 & r12) == 0) {
+                                    r3 = LD32(r14);
+                                    r0 = 0x198;
+                                    ST32(0x198 + r3, 0);
+                                }
+                            }
+                        } else {
+                            SETSP((sp - 40));
+                            r0 = GCALL1(0x060AD62C, 0x901);
+                        }
+                    }
+                } else {
+                    SETSP((sp - 40));
+                    r0 = GCALL1(0x060AD62C, 0x901);
+                }
+            }
+        }
+    }
+    SETSP((sp - 20));
+    SETMACL(LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETPR(LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A44D8(int r4, int r5)
+{
+    int r0, r2, r3, r6, r7, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    r14 = 0;
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    r13 = r4;
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), PR());
+    SETSP((sp - 20));
+    ST32((sp - 24), MACL());
+    SETSP((sp - 24));
+    SETSP((sp - 40));
+    r6 = sp - 40;
+    r11 = 0x800;
+    r7 = (sp - 40) + 12;
+    ST32(sp - 32, r5);
+    r0 = GCALL4(0x060ADBA8, r13, (sp - 36), r6, r7);
+    r2 = LD32(sp - 40);
+    if (!(r2 >= 0x800)) {
+        r0 = r14;
+    } else {
+        r2 = LD32(sp - 32);
+        r3 = LD32(sp - 40);
+        if (!(r2 > r3)) {
+            r4 = LD32(sp - 32);
+        } else {
+            r4 = LD32(sp - 40);
+        }
+        SETSP((sp - 40));
+        r0 = DIVS(r4, r11);
+        r12 = r0;
+        r14 = r12 * r11;
+        if (!(r12 > 0)) {
+            r0 = r14;
+        } else {
+            r4 = LD32(r13);
+            r4 = LD32(0x190 + r4);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 40));
+            SETPR(0x060A4530);
+            r0 = GCALL4(0x0609682E, r4, r12, r6, r7);
+            r4 = LD32(r13);
+            r6 = LD32(sp - 36);
+            r4 = LD32(0x190 + r4);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETSP((sp - 40));
+            SETPR(0x060A4540);
+            r0 = GCALL4(0x06096234, r4, r12, r6, r14);
+            r14 = r0;
+            if (r14 >= 0) {
+                SETSP((sp - 40));
+                r0 = GCALL2(0x060ADBF6, r13, r14);
+                r2 = LD32(r13);
+                r3 = LD32(0x1A4 + r2);
+                ST32(0x1A4 + r2, (r3 + r12));
+                r0 = r14;
+            } else {
+                SETSP((sp - 40));
+                r0 = GCALL1(0x060AD62C, 0x901);
+                r0 = r14;
+            }
+        }
+    }
+    SETSP((sp - 24));
+    SETMACL(LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETPR(LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A4720(int r4, int r5, int r6, int r7)
+{
+    int r0, r2, r3, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    SETSP((sp - 12));
+    r14 = r4;
+    SETR(14, r14);
+    SETPR(0x060A472C);
+    r0 = GCALL4(0x060AE32A, r4, r5, r6, r7);
+    r0 = GCALL1(0x060A4AF4, r14);
+    if (!(r0 == 5)) {
+        SETSP((sp - 8));
+        SETPR(LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        return r0;
+    } else {
+        r0 = 64;
+        r3 = LD32(r14);
+        r2 = LD32(64 + r3);
+        r2 = r2 - 1;
+        ST32(64 + r3, r2);
+        if (!(r2 > 0)) {
+            SETSP((sp - 8));
+            SETPR(LD32((sp - 8)));
+            SETSP((sp - 4));
+            SETR(14, LD32((sp - 4)));
+            SETSP(sp);
+            return r0;
+        } else {
+            SETSP((sp - 12));
+            r0 = GCALL1(0x060ADBA0, r14);
+            ST32(sp - 12, r0);
+            SETSP((sp - 12));
+            r0 = GCALL1(0x060AD848, r14);
+            r5 = LD32(sp - 12);
+            SETSP((sp - 12));
+            r0 = GCALL2(0x060ADBF6, r14, r5);
+            SETSP((sp - 8));
+            SETPR(LD32((sp - 8)));
+            SETSP((sp - 4));
+            SETR(14, LD32((sp - 4)));
+            SETSP(sp);
+            UNFRAME(sp);
+            r0 = GJUMP1(0x060ADC82, r14);
+            return r0;
+        }
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A4CBE(int r4, int r5, int r6, int r7)
+{
+    int r0, r1, r2, r12, r13, r14, c3;
+    ENTRY_SP(sp);
+
+    r12 = R(12);
+    r13 = R(13);
+    r14 = R(14);
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    r0 = GCALL4(0x060A4CE4, 0, r5, r6, r7);
+    r0 = GCALL0(0x060A4CEC);
+    if (!((r0 & r0) == 0)) {
+        SETPR(LD32((sp - 4)));
+        SETSP(sp);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        return r0;
+    } else {
+        r0 = LD32(0x0600029C);
+        SETSP((sp - 4));
+        SETPR(0x060A4CD4);
+        r0 = GCALL1(r0, 0);
+        if (!((r0 & r0) == 0)) {
+            SETPR(LD32((sp - 4)));
+            SETSP(sp);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            return r0;
+        } else {
+            SETPR(LD32((sp - 4)));
+            SETSP(sp);
+            ST32((sp - 4), R(14));
+            SETSP((sp - 4));
+            ST32((sp - 8), R(13));
+            SETSP((sp - 8));
+            ST32((sp - 12), R(12));
+            SETSP((sp - 12));
+            ST32((sp - 16), PR());
+            SETSP((sp - 16));
+            r0 = GCALL1(0x060AE3CC, 0x06002000);
+            r12 = 0;
+            r13 = 0x00E4E1C0;
+            r14 = 0x06000288;
+            ST32(0x060FC040, r0);
+            while (1) {
+                r2 = LD32(r14);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 16));
+                SETPR(0x060A4E06);
+                r0 = GCALL1(r2, 0);
+                if (!(r0 >= 0)) {
+                    break;
+                } else {
+                    c3 = r12 > r13;
+                    r12 = r12 + 1;
+                    if (!(c3)) {
+                        POLL();
+                        continue;
+                    } else {
+                        break;
+                    }
+                }
+                POLL();
+            }
+            r4 = LD32(0x060FC040);
+            SETSP((sp - 16));
+            r0 = GCALL1(0x060AE3CC, r4);
+            SETPR(LD32((sp - 16)));
+            SETSP((sp - 12));
+            r1 = LD32(0x0600026C);
+            SETR(12, LD32((sp - 12)));
+            SETSP((sp - 8));
+            SETR(13, LD32((sp - 8)));
+            SETSP((sp - 4));
+            SETR(14, LD32((sp - 4)));
+            SETSP(sp);
+            UNFRAME(sp);
+            r0 = GJUMP1(r1, r4);
+            return r0;
+        }
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A5398(int r4, int r5, int r6, int r7)
+{
+    int r0, r1, r2, r3, r8, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    r12 = R(12);
+    r14 = R(14);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(8));
+    SETSP((sp - 16));
+    ST32((sp - 20), PR());
+    SETSP((sp - 20));
+    SETSP((sp - 28));
+    r13 = r4;
+    r0 = SR();
+    ST32(sp - 28, (((int)((unsigned)((int)((unsigned)r0 >> 2)) >> 2)) & 15));
+    r0 = SR();
+    SETSR(((r0 & -241) | 240));
+    r0 = r13;
+    if (r0 == 0) {
+        POLL();
+        r12 = 0x060A54C0;
+        r14 = 75;
+    } else {
+        if (r0 == 1) {
+            POLL();
+            r12 = 0x060A5530;
+            r14 = 74;
+        } else {
+            if (r0 == 2) {
+                POLL();
+                r12 = 0x060A55A0;
+                r14 = 73;
+            }
+        }
+    }
+    r2 = r13 << 2;
+    ST32(sp - 24, r2);
+    r1 = LD32(0x06000304);
+    r8 = r2 + 0x060FC050;
+    SETR(8, r8);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 28));
+    SETPR(0x060A540C);
+    SETIN(0, r0);
+    r0 = GCALL4(r1, r14, r5, r6, r7);
+    ST32(r8, r0);
+    r3 = LD32(sp - 24);
+    r1 = LD32(0x06000314);
+    r8 = r3 + 0x060FC05C;
+    SETR(8, r8);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 28));
+    SETPR(0x060A541E);
+    SETIN(0, r0);
+    r0 = GCALL1(r1, r14);
+    ST32(r8, r0);
+    ST8((0x060FC068 + r13), 1);
+    r3 = LD32(0x06000300);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 28));
+    SETPR(0x060A5432);
+    SETIN(0, r0);
+    r0 = GCALL2(r3, r14, r12);
+    r2 = LD32(0x06000310);
+    SETR(13, r13);
+    SETSP((sp - 28));
+    SETPR(0x060A543C);
+    SETIN(0, r0);
+    r0 = GCALL2(r2, r14, 0);
+    r13 = (r13 << 2) << 2;
+    ST32(0x25FE0010 + (r13 << 1), 0x101);
+    r0 = LD32(sp - 28);
+    r3 = (SR() & ~1) | ((unsigned)r13 >> 31);
+    r0 = (((r0 & 15) << 2) << 2) | (r3 & -241);
+    SETSR(r0);
+    SETSP((sp - 20));
+    SETPR(LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(8, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A5610(int r4, int r5, int r6)
+{
+    int r0, r2, r7, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    r14 = r4;
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), PR());
+    SETSP((sp - 12));
+    SETSP((sp - 20));
+    ST32(sp - 16, r6);
+    r13 = r5;
+    if ((r14 & r14) == 0) {
+        r2 = LD32(r13);
+        if (!((r2 & r2) == 0)) {
+            r6 = LD32(r13 + 4);
+            r5 = LD32(r13 + 8);
+            SETSP((sp - 20));
+            SETPR(0x060A566A);
+            r0 = GCALL3(0x060A57E2, r14, r5, r6);
+        } else {
+            r6 = LD32(r13 + 4);
+            r5 = LD32(r13 + 8);
+            SETSP((sp - 20));
+            SETPR(0x060A565E);
+            r0 = GCALL3(0x060A577A, r14, r5, r6);
+        }
+    } else {
+        ST32((sp - 24), (sp - 20));
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 24));
+        SETPR(0x060A5632);
+        r0 = GCALL4(0x060960FE, r14, 0, 0, 0);
+        SETSP((sp - 20));
+        r0 = LD32(sp - 20);
+        if (!((r0 & 128) == 0)) {
+            r5 = LD32(sp - 16);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 20));
+            SETPR(0x060A5646);
+            r0 = GCALL2(0x06096408, r14, r5);
+            r4 = r0;
+            if ((r4 & r4) == 0) {
+                r2 = LD32(r13);
+                if (!((r2 & r2) == 0)) {
+                    r6 = LD32(r13 + 4);
+                    r5 = LD32(r13 + 8);
+                    SETSP((sp - 20));
+                    SETPR(0x060A566A);
+                    r0 = GCALL3(0x060A57E2, r14, r5, r6);
+                } else {
+                    r6 = LD32(r13 + 4);
+                    r5 = LD32(r13 + 8);
+                    SETSP((sp - 20));
+                    SETPR(0x060A565E);
+                    r0 = GCALL3(0x060A577A, r14, r5, r6);
+                }
+            } else {
+                r0 = r4;
+            }
+        } else {
+            r0 = -6;
+        }
+    }
+    SETSP((sp - 12));
+    SETPR(LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    r6 = R(6);
+    SETR(6, r6);
+    r7 = R(7);
+    SETR(7, r7);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A5AF6(int r4, int r5)
+{
+    int r0, r1, r2, r3, r8, r9, r10, r11, r12, r13, r14, c1092, c1093;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    r14 = r4;
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    r12 = r5;
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    SETSP((sp - 44));
+    r0 = LD32(r14);
+    r9 = 0;
+    if (!((r0 & r0) == 0)) {
+        goto L060A5B1C;
+    }
+    ST8(r12 + 8, r9);
+    r0 = 0;
+    goto L060A5E12;
+    L060A5B1C:
+    SETR(9, r9);
+    SETR(12, r12);
+    SETR(14, r14);
+    SETSP((sp - 44));
+    SETPR(0x060A5B22);
+    r0 = GCALL2(0x060A5A76, r14, (sp - 44));
+    ST8(r12 + 8, r0);
+    r1 = LD32(sp - 44);
+    if ((r1 & r1) == 0) {
+        goto L060A5B30;
+    }
+    r0 = LD32(sp - 44);
+    goto L060A5E12;
+    L060A5B30:
+    r0 = LD8(r12 + 8);
+    if (!((r0 & r0) == 0)) {
+        goto L060A5B3A;
+    }
+    r0 = 0;
+    goto L060A5E12;
+    L060A5B3A:
+    SETR(9, r9);
+    SETR(12, r12);
+    SETR(14, r14);
+    SETSP((sp - 44));
+    SETPR(0x060A5B40);
+    r0 = GCALL2(0x060A5992, r14, (sp - 44));
+    r0 = LD32(sp - 44);
+    if ((r0 & r0) == 0) {
+        goto L060A5B4C;
+    }
+    r0 = LD32(sp - 44);
+    goto L060A5E12;
+    L060A5B4C:
+    SETR(9, r9);
+    SETR(12, r12);
+    SETR(14, r14);
+    SETSP((sp - 44));
+    SETPR(0x060A5B52);
+    r0 = GCALL2(0x060A5A12, r14, (sp - 44));
+    ST32(r12, (r0 + 150));
+    r1 = LD32(sp - 44);
+    if ((r1 & r1) == 0) {
+        goto L060A5B64;
+    }
+    r0 = LD32(sp - 44);
+    goto L060A5E12;
+    L060A5B64:
+    SETR(9, r9);
+    SETR(12, r12);
+    SETR(14, r14);
+    SETSP((sp - 44));
+    SETPR(0x060A5B6A);
+    r0 = GCALL2(0x060A5A12, r14, (sp - 44));
+    ST32(r12 + 4, r0);
+    r1 = LD32(sp - 44);
+    if ((r1 & r1) == 0) {
+        goto L060A5B78;
+    }
+    r0 = LD32(sp - 44);
+    goto L060A5E12;
+    L060A5B78:
+    r13 = r9;
+    r11 = 7;
+    L060A5B7C:
+    SETR(9, r9);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 44));
+    SETPR(0x060A5B82);
+    r0 = GCALL2(0x060A5992, r14, (sp - 44));
+    r0 = LD32(sp - 44);
+    if ((r0 & r0) == 0) {
+        goto L060A5B98;
+    }
+    r0 = LD32(sp - 44);
+    goto L060A5E12;
+    L060A5B98:
+    r13 = r13 + 1;
+    if (!(r13 >= r11)) {
+        POLL();
+        goto L060A5B7C;
+    }
+    SETR(9, r9);
+    SETR(12, r12);
+    SETR(14, r14);
+    SETSP((sp - 44));
+    SETPR(0x060A5BA4);
+    r0 = GCALL2(0x060A5992, r14, (sp - 44));
+    ST8(sp - 36, r0);
+    r2 = LD32(sp - 44);
+    if ((r2 & r2) == 0) {
+        goto L060A5BB2;
+    }
+    r0 = LD32(sp - 44);
+    goto L060A5E12;
+    L060A5BB2:
+    SETR(9, r9);
+    SETR(12, r12);
+    SETR(14, r14);
+    SETSP((sp - 44));
+    SETPR(0x060A5BB8);
+    r0 = GCALL2(0x060A5992, r14, (sp - 44));
+    ST8(r12 + 10, r0);
+    r1 = LD32(sp - 44);
+    if ((r1 & r1) == 0) {
+        goto L060A5BC6;
+    }
+    r0 = LD32(sp - 44);
+    goto L060A5E12;
+    L060A5BC6:
+    SETR(9, r9);
+    SETR(12, r12);
+    SETR(14, r14);
+    SETSP((sp - 44));
+    SETPR(0x060A5BCC);
+    r0 = GCALL2(0x060A5992, r14, (sp - 44));
+    ST8(r12 + 11, r0);
+    r1 = LD32(sp - 44);
+    if ((r1 & r1) == 0) {
+        goto L060A5BDA;
+    }
+    r0 = LD32(sp - 44);
+    goto L060A5E12;
+    L060A5BDA:
+    SETR(9, r9);
+    SETR(12, r12);
+    SETR(14, r14);
+    SETSP((sp - 44));
+    SETPR(0x060A5BE0);
+    r0 = GCALL2(0x060A59CA, r14, (sp - 44));
+    r0 = LD32(sp - 44);
+    if ((r0 & r0) == 0) {
+        goto L060A5BEC;
+    }
+    r0 = LD32(sp - 44);
+    goto L060A5E12;
+    L060A5BEC:
+    SETR(9, r9);
+    SETR(12, r12);
+    SETR(14, r14);
+    SETSP((sp - 44));
+    SETPR(0x060A5BF2);
+    r0 = GCALL2(0x060A5992, r14, (sp - 44));
+    r4 = r0;
+    r1 = LD32(sp - 44);
+    if ((r1 & r1) == 0) {
+        goto L060A5C00;
+    }
+    r0 = LD32(sp - 44);
+    goto L060A5E12;
+    L060A5C00:
+    r11 = r4 & 255;
+    ST32(sp - 40, (r11 + 33));
+    r13 = r9;
+    r10 = r12 + 12;
+    r8 = 8;
+    goto L060A5C3C;
+    L060A5C12:
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 44));
+    SETPR(0x060A5C18);
+    r0 = GCALL2(0x060A5992, r14, (sp - 44));
+    r4 = r0;
+    r0 = LD32(sp - 44);
+    r13 = r13 + 1;
+    if ((r0 & r0) == 0) {
+        goto L060A5C28;
+    }
+    r0 = LD32(sp - 44);
+    goto L060A5E12;
+    L060A5C28:
+    if (((signed char)r4) == 59) {
+        goto L060A5C4A;
+    }
+    ST8(r10, r4);
+    r10 = r10 + 1;
+    if (!(((signed char)r4) == 46)) {
+        goto L060A5C3C;
+    }
+    r8 = r10;
+    goto L060A5C4A;
+    L060A5C3C:
+    if (!(r11 > r8)) {
+        goto L060A5C44;
+    }
+    r3 = r8;
+    goto L060A5C46;
+    L060A5C44:
+    r3 = r11;
+    L060A5C46:
+    if (!(r13 >= r3)) {
+        POLL();
+        goto L060A5C12;
+    }
+    L060A5C4A:
+    if (!(((signed char)r4) == 59)) {
+        goto L060A5C70;
+    }
+    if (r13 >= r11) {
+        goto L060A5CFE;
+    }
+    L060A5C54:
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 44));
+    SETPR(0x060A5C5A);
+    r0 = GCALL2(0x060A5992, r14, (sp - 44));
+    r0 = LD32(sp - 44);
+    r13 = r13 + 1;
+    if ((r0 & r0) == 0) {
+        goto L060A5C68;
+    }
+    r0 = LD32(sp - 44);
+    goto L060A5E12;
+    L060A5C68:
+    if (!(r13 >= r11)) {
+        POLL();
+        goto L060A5C54;
+    }
+    goto L060A5CFE;
+    L060A5C70:
+    if (((signed char)r4) == 46) {
+        goto L060A5CFE;
+    }
+    if (r13 >= r11) {
+        goto L060A5CFE;
+    }
+    L060A5C7A:
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 44));
+    SETPR(0x060A5C80);
+    r0 = GCALL2(0x060A5992, r14, (sp - 44));
+    r4 = r0;
+    r0 = LD32(sp - 44);
+    r13 = r13 + 1;
+    if ((r0 & r0) == 0) {
+        goto L060A5C90;
+    }
+    r0 = LD32(sp - 44);
+    goto L060A5E12;
+    L060A5C90:
+    if (!(((signed char)r4) == 46)) {
+        goto L060A5C9E;
+    }
+    ST8(r10, r4);
+    r10 = r10 + 1;
+    r8 = r10;
+    goto L060A5CFE;
+    L060A5C9E:
+    if (!(r13 >= r11)) {
+        POLL();
+        goto L060A5C7A;
+    }
+    goto L060A5CFE;
+    L060A5CA6:
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 44));
+    SETPR(0x060A5CAC);
+    r0 = GCALL2(0x060A5992, r14, (sp - 44));
+    r4 = r0;
+    r0 = LD32(sp - 44);
+    r13 = r13 + 1;
+    if ((r0 & r0) == 0) {
+        goto L060A5CBC;
+    }
+    r0 = LD32(sp - 44);
+    goto L060A5E12;
+    L060A5CBC:
+    if (!(((signed char)r4) == 59)) {
+        goto L060A5CE2;
+    }
+    if (r13 >= r11) {
+        goto L060A5D02;
+    }
+    L060A5CC6:
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 44));
+    SETPR(0x060A5CCC);
+    r0 = GCALL2(0x060A5992, r14, (sp - 44));
+    r0 = LD32(sp - 44);
+    r13 = r13 + 1;
+    if ((r0 & r0) == 0) {
+        goto L060A5CDA;
+    }
+    r0 = LD32(sp - 44);
+    goto L060A5E12;
+    L060A5CDA:
+    if (!(r13 >= r11)) {
+        POLL();
+        goto L060A5CC6;
+    }
+    goto L060A5D02;
+    L060A5CE2:
+    if ((r10 - r8) > 3) {
+        goto L060A5CFE;
+    }
+    if ((r10 - (r12 + 12)) >= 12) {
+        goto L060A5CFE;
+    }
+    ST8(r10, r4);
+    r10 = r10 + 1;
+    L060A5CFE:
+    if (!(r13 >= r11)) {
+        POLL();
+        goto L060A5CA6;
+    }
+    L060A5D02:
+    r0 = r11;
+    if ((r10 - (r12 + 12)) >= 12) {
+        goto L060A5D14;
+    }
+    ST8(r10, r9);
+    L060A5D14:
+    if (((r0 + 1) & 1) == 0) {
+        goto L060A5D32;
+    }
+    SETR(9, r9);
+    SETR(12, r12);
+    SETR(14, r14);
+    SETSP((sp - 44));
+    SETPR(0x060A5D20);
+    r0 = GCALL2(0x060A5992, r14, (sp - 44));
+    r0 = LD32(sp - 44);
+    if ((r0 & r0) == 0) {
+        goto L060A5D2C;
+    }
+    r0 = LD32(sp - 44);
+    goto L060A5E12;
+    L060A5D2C:
+    r3 = LD32(sp - 40);
+    ST32(sp - 40, (r3 + 1));
+    L060A5D32:
+    r0 = LD8(r12 + 12);
+    if (!((r0 & r0) == 0)) {
+        goto L060A5D46;
+    }
+    SETSP((sp - 44));
+    r0 = STRCPY((r12 + 12), 0x060B1218);
+    goto L060A5D56;
+    L060A5D46:
+    r0 = LD8(r12 + 12);
+    if (!(r0 == 1)) {
+        goto L060A5D56;
+    }
+    SETSP((sp - 44));
+    r0 = STRCPY((r12 + 12), 0x060B121C);
+    L060A5D56:
+    r0 = LD8(r12 + 8);
+    r3 = LD32(sp - 40);
+    if (r3 >= (r0 & 255)) {
+        goto L060A5DEA;
+    }
+    SETR(12, r12);
+    SETR(14, r14);
+    SETSP((sp - 44));
+    SETPR(0x060A5D66);
+    r0 = GCALL2(0x060A5A5A, r14, (sp - 44));
+    r0 = LD32(sp - 44);
+    if ((r0 & r0) == 0) {
+        goto L060A5D72;
+    }
+    r0 = LD32(sp - 44);
+    goto L060A5E12;
+    L060A5D72:
+    SETR(12, r12);
+    SETR(14, r14);
+    SETSP((sp - 44));
+    SETPR(0x060A5D78);
+    r0 = GCALL2(0x060A5992, r14, (sp - 44));
+    ST8(r12 + 9, (r0 & 248));
+    r1 = LD32(sp - 44);
+    if ((r1 & r1) == 0) {
+        goto L060A5D88;
+    }
+    r0 = LD32(sp - 44);
+    goto L060A5E12;
+    L060A5D88:
+    SETR(12, r12);
+    SETR(14, r14);
+    SETSP((sp - 44));
+    SETPR(0x060A5D8E);
+    r0 = GCALL2(0x060A5992, r14, (sp - 44));
+    r0 = LD32(sp - 44);
+    if ((r0 & r0) == 0) {
+        goto L060A5D9A;
+    }
+    r0 = LD32(sp - 44);
+    goto L060A5E12;
+    L060A5D9A:
+    SETR(12, r12);
+    SETR(14, r14);
+    SETSP((sp - 44));
+    SETPR(0x060A5DA0);
+    r0 = GCALL2(0x060A59AE, r14, (sp - 44));
+    r0 = LD32(sp - 44);
+    if ((r0 & r0) == 0) {
+        goto L060A5DAC;
+    }
+    r0 = LD32(sp - 44);
+    goto L060A5E12;
+    L060A5DAC:
+    SETR(12, r12);
+    SETR(14, r14);
+    SETSP((sp - 44));
+    SETPR(0x060A5DB2);
+    r0 = GCALL2(0x060A5992, r14, (sp - 44));
+    ST8((25 + r12), r0);
+    r2 = LD32(sp - 44);
+    if ((r2 & r2) == 0) {
+        goto L060A5DC4;
+    }
+    r0 = LD32(sp - 44);
+    goto L060A5E12;
+    L060A5DC4:
+    r13 = LD32(sp - 40);
+    r13 = r13 + 9;
+    goto L060A5DDE;
+    L060A5DCA:
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 44));
+    SETPR(0x060A5DD0);
+    r0 = GCALL2(0x060A5992, r14, (sp - 44));
+    r0 = LD32(sp - 44);
+    if ((r0 & r0) == 0) {
+        goto L060A5DDC;
+    }
+    r0 = LD32(sp - 44);
+    goto L060A5E12;
+    L060A5DDC:
+    r13 = r13 + 1;
+    L060A5DDE:
+    r0 = LD8(r12 + 8);
+    if (!(r13 >= (r0 & 255))) {
+        POLL();
+        goto L060A5DCA;
+    }
+    c1093 = 1;
+    goto L060A5E10;
+    L060A5DEA:
+    r0 = LD8(sp - 36);
+    if (((r0 & 255) & 2) == 0) {
+        goto L060A5E08;
+    }
+    r0 = 128;
+    c1092 = 0;
+    goto L060A5E0A;
+    L060A5E08:
+    r0 = 0;
+    c1092 = 1;
+    L060A5E0A:
+    ST8(r12 + 9, r0);
+    ST8(25 + r12, r9);
+    c1093 = c1092;
+    L060A5E10:
+    r0 = 0;
+    L060A5E12:
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A5F8E(int r4, int r5)
+{
+    int r0, r1, r2, r3, r6, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    r13 = r4;
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    r10 = 0;
+    r12 = 0x060FA8BC;
+    ST32((sp - 24), PR());
+    SETSP((sp - 24));
+    r11 = 0x00600000;
+    SETSP((sp - 32));
+    ST32(sp - 28, r5);
+    r3 = LD32(0x060FA8BC);
+    ST32(200 + r3, 0);
+    r14 = r13 + 108;
+    while (1) {
+        r4 = LD32(r14 + 52);
+        if ((r4 & r4) == 0) {
+            break;
+        } else {
+            if (r4 == 6) {
+                break;
+            } else {
+                if (!(r4 == 7)) {
+                    POLL();
+                    SETR(10, r10);
+                    SETR(11, r11);
+                    SETR(12, r12);
+                    SETR(13, r13);
+                    SETR(14, r14);
+                    SETSP((sp - 32));
+                    SETPR(0x060A5FB8);
+                    r0 = GCALL2(0x060A6108, r13, (sp - 32));
+                    r3 = LD32(r12);
+                    r2 = LD32(200 + r3);
+                    r2 = r2 + 1;
+                    ST32(200 + r3, r2);
+                    if (r2 > r11) {
+                        break;
+                    } else {
+                        continue;
+                    }
+                } else {
+                    break;
+                }
+            }
+        }
+    }
+    r0 = LD32(r14 + 12);
+    if (!((r0 & r0) == 0)) {
+        r6 = LD32(sp - 28);
+        r5 = LD32(r14 + 12);
+        SETSP((sp - 32));
+        r0 = GCALL3(0x060A5EB6, r13, r5, r6);
+        r2 = LD32(r14 + 12);
+        r3 = LD32(r2 + 12);
+        r1 = LD32(r14 + 28);
+        ST32(r14 + 28, (r1 + r3));
+        ST32(r14 + 12, r10);
+    }
+    r0 = LD32(r14 + 16);
+    if (!((r0 & r0) == 0)) {
+        r5 = LD32(r14 + 16);
+        SETSP((sp - 32));
+        r0 = GCALL2(0x060A674C, r14, r5);
+        ST32(r14 + 16, r10);
+    }
+    ST32(r14 + 52, 6);
+    SETSP((sp - 24));
+    SETPR(LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A6028(int r4, int r5)
+{
+    int r0, r1, r6, r12, r13, r14, c3, c4, c1009;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    r12 = r4;
+    ST32((sp - 16), PR());
+    SETSP((sp - 16));
+    SETSP((sp - 20));
+    r4 = r12 + 108;
+    ST32(sp - 20, r5);
+    r5 = LD32(r4 + 56);
+    r0 = r5;
+    r6 = 1;
+    if (r0 == 0) {
+        r1 = LD32(r4 + 52);
+        if ((r1 & r1) == 0) {
+            r14 = r6;
+        } else {
+            r14 = 2;
+        }
+    } else {
+        if (r0 == 1) {
+            r1 = LD32(r4 + 52);
+            if ((r1 & r1) == 0) {
+                r14 = r6;
+            } else {
+                r14 = 2;
+            }
+        } else {
+            if (r0 == 2) {
+                r1 = LD32(r4 + 52);
+                if ((r1 & r1) == 0) {
+                    r14 = r6;
+                } else {
+                    r14 = 2;
+                }
+            } else {
+                c3 = r0 == 3;
+                c1009 = c3;
+                if (!(c3)) {
+                    c4 = r0 == 4;
+                    c1009 = c4;
+                    if (!(c4)) {
+                        c1009 = 0;
+                    }
+                }
+                r14 = r6;
+            }
+        }
+    }
+    r4 = 0;
+    r13 = 0;
+    if (!(0 >= r14)) {
+        while (1) {
+            r5 = LD32(sp - 20);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 20));
+            SETPR(0x060A6076);
+            r0 = GCALL2(0x060A6108, r12, r5);
+            r4 = r0;
+            if (r0 == 7) {
+                break;
+            } else {
+                if ((r4 & r4) == 0) {
+                    r13 = r13 + 1;
+                    if (!(r13 >= r14)) {
+                        POLL();
+                        continue;
+                    } else {
+                        break;
+                    }
+                } else {
+                    if (!(r4 == 6)) {
+                        break;
+                    } else {
+                        r13 = r13 + 1;
+                        if (!(r13 >= r14)) {
+                            POLL();
+                            continue;
+                        } else {
+                            break;
+                        }
+                    }
+                }
+            }
+            POLL();
+        }
+    }
+    SETSP((sp - 16));
+    SETPR(LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r4;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A6108(int r4, int r5, int r6, int r7)
+{
+    int r0, r1, r2, r3, r10, r11, r12, r13, r14, c8, c9, c10, c11, c12, c1026;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    r14 = r4 + 108;
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    r12 = 0;
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    r11 = r4;
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    r10 = r5;
+    ST32((sp - 24), PR());
+    SETSP((sp - 24));
+    r3 = LD32(r14 + 24);
+    r13 = 0;
+    if (r3 > 0) {
+        r1 = LD32(r14 + 48);
+        if (!((r1 & r1) == 0)) {
+            r0 = LD32(r14 + 52);
+            if (r0 == 0) {
+                SETSP((sp - 24));
+                r0 = GCALL4(0x060A61E2, r11, 0, r6, r7);
+                r0 = LD32(r14 + 12);
+                c8 = (r0 & r0) == 0;
+                c1026 = c8;
+                if (!(c8)) {
+                    ST32(r14 + 52, 1);
+                    SETSP((sp - 24));
+                    r0 = GCALL1(0x060A625E, r14);
+                    r0 = LD32(r14 + 16);
+                    c9 = (r0 & r0) == 0;
+                    c1026 = c9;
+                    if (!(c9)) {
+                        ST32(r14 + 52, 2);
+                        SETSP((sp - 24));
+                        r0 = GCALL1(0x060A6554, r14);
+                        c10 = (r0 & r0) == 0;
+                        c1026 = c10;
+                        if (!(c10)) {
+                            ST32(r14 + 52, 3);
+                            SETR(10, r10);
+                            SETR(11, r11);
+                            SETR(12, r12);
+                            SETR(13, r13);
+                            SETR(14, r14);
+                            SETSP((sp - 24));
+                            SETPR(0x060A6182);
+                            r0 = GCALL1(0x060A65A6, r11);
+                            c11 = (r0 & r0) == 0;
+                            c1026 = c11;
+                            if (!(c11)) {
+                                ST32(r14 + 52, 4);
+                                SETSP((sp - 24));
+                                r0 = GCALL1(0x060A6668, r14);
+                                c12 = r0 > 0;
+                                c1026 = c12;
+                                if (!(c12)) {
+                                    r13 = 1;
+                                    ST32(r14 + 52, 5);
+                                    r3 = LD32(r14 + 12);
+                                    r2 = LD32(r3 + 8);
+                                    r1 = LD32(r14 + 32);
+                                    if (r1 == r2) {
+                                        r5 = LD32(r14 + 12);
+                                        SETSP((sp - 24));
+                                        r0 = GCALL3(0x060A5EB6, r11, r5, -1);
+                                        r3 = LD32(r14 + 12);
+                                        r3 = LD32(r3 + 12);
+                                        r2 = LD32(r14 + 28);
+                                        ST32(r14 + 28, (r2 + r3));
+                                        ST32(r14 + 12, r12);
+                                    }
+                                    r5 = LD32(r14 + 16);
+                                    SETSP((sp - 24));
+                                    r0 = GCALL2(0x060A674C, r14, r5);
+                                    ST32(r14 + 16, r12);
+                                    r2 = LD32(r14 + 24);
+                                    r3 = LD32(r14 + 28);
+                                    if (!(r3 >= r2)) {
+                                        ST32(r14 + 52, r12);
+                                        SETIN(5, r5);
+                                        c1026 = 0;
+                                    } else {
+                                        ST32(r14 + 52, 6);
+                                        SETIN(5, r5);
+                                        c1026 = 1;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            } else {
+                if (r0 == 1) {
+                    SETSP((sp - 24));
+                    r0 = GCALL1(0x060A625E, r14);
+                    r0 = LD32(r14 + 16);
+                    c9 = (r0 & r0) == 0;
+                    c1026 = c9;
+                    if (!(c9)) {
+                        ST32(r14 + 52, 2);
+                        SETSP((sp - 24));
+                        r0 = GCALL1(0x060A6554, r14);
+                        c10 = (r0 & r0) == 0;
+                        c1026 = c10;
+                        if (!(c10)) {
+                            ST32(r14 + 52, 3);
+                            SETR(10, r10);
+                            SETR(11, r11);
+                            SETR(12, r12);
+                            SETR(13, r13);
+                            SETR(14, r14);
+                            SETSP((sp - 24));
+                            SETPR(0x060A6182);
+                            r0 = GCALL1(0x060A65A6, r11);
+                            c11 = (r0 & r0) == 0;
+                            c1026 = c11;
+                            if (!(c11)) {
+                                ST32(r14 + 52, 4);
+                                SETSP((sp - 24));
+                                r0 = GCALL1(0x060A6668, r14);
+                                c12 = r0 > 0;
+                                c1026 = c12;
+                                if (!(c12)) {
+                                    r13 = 1;
+                                    ST32(r14 + 52, 5);
+                                    r3 = LD32(r14 + 12);
+                                    r2 = LD32(r3 + 8);
+                                    r1 = LD32(r14 + 32);
+                                    if (r1 == r2) {
+                                        r5 = LD32(r14 + 12);
+                                        SETSP((sp - 24));
+                                        r0 = GCALL3(0x060A5EB6, r11, r5, -1);
+                                        r3 = LD32(r14 + 12);
+                                        r3 = LD32(r3 + 12);
+                                        r2 = LD32(r14 + 28);
+                                        ST32(r14 + 28, (r2 + r3));
+                                        ST32(r14 + 12, r12);
+                                    }
+                                    r5 = LD32(r14 + 16);
+                                    SETSP((sp - 24));
+                                    r0 = GCALL2(0x060A674C, r14, r5);
+                                    ST32(r14 + 16, r12);
+                                    r2 = LD32(r14 + 24);
+                                    r3 = LD32(r14 + 28);
+                                    if (!(r3 >= r2)) {
+                                        ST32(r14 + 52, r12);
+                                        SETIN(5, r5);
+                                        c1026 = 0;
+                                    } else {
+                                        ST32(r14 + 52, 6);
+                                        SETIN(5, r5);
+                                        c1026 = 1;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                } else {
+                    if (r0 == 2) {
+                        SETSP((sp - 24));
+                        r0 = GCALL1(0x060A6554, r14);
+                        c10 = (r0 & r0) == 0;
+                        c1026 = c10;
+                        if (!(c10)) {
+                            ST32(r14 + 52, 3);
+                            SETR(10, r10);
+                            SETR(11, r11);
+                            SETR(12, r12);
+                            SETR(13, r13);
+                            SETR(14, r14);
+                            SETSP((sp - 24));
+                            SETPR(0x060A6182);
+                            r0 = GCALL1(0x060A65A6, r11);
+                            c11 = (r0 & r0) == 0;
+                            c1026 = c11;
+                            if (!(c11)) {
+                                ST32(r14 + 52, 4);
+                                SETSP((sp - 24));
+                                r0 = GCALL1(0x060A6668, r14);
+                                c12 = r0 > 0;
+                                c1026 = c12;
+                                if (!(c12)) {
+                                    r13 = 1;
+                                    ST32(r14 + 52, 5);
+                                    r3 = LD32(r14 + 12);
+                                    r2 = LD32(r3 + 8);
+                                    r1 = LD32(r14 + 32);
+                                    if (r1 == r2) {
+                                        r5 = LD32(r14 + 12);
+                                        SETSP((sp - 24));
+                                        r0 = GCALL3(0x060A5EB6, r11, r5, -1);
+                                        r3 = LD32(r14 + 12);
+                                        r3 = LD32(r3 + 12);
+                                        r2 = LD32(r14 + 28);
+                                        ST32(r14 + 28, (r2 + r3));
+                                        ST32(r14 + 12, r12);
+                                    }
+                                    r5 = LD32(r14 + 16);
+                                    SETSP((sp - 24));
+                                    r0 = GCALL2(0x060A674C, r14, r5);
+                                    ST32(r14 + 16, r12);
+                                    r2 = LD32(r14 + 24);
+                                    r3 = LD32(r14 + 28);
+                                    if (!(r3 >= r2)) {
+                                        ST32(r14 + 52, r12);
+                                        SETIN(5, r5);
+                                        c1026 = 0;
+                                    } else {
+                                        ST32(r14 + 52, 6);
+                                        SETIN(5, r5);
+                                        c1026 = 1;
+                                    }
+                                }
+                            }
+                        }
+                    } else {
+                        if (r0 == 3) {
+                            SETR(10, r10);
+                            SETR(11, r11);
+                            SETR(12, r12);
+                            SETR(13, r13);
+                            SETR(14, r14);
+                            SETSP((sp - 24));
+                            SETPR(0x060A6182);
+                            r0 = GCALL1(0x060A65A6, r11);
+                            c11 = (r0 & r0) == 0;
+                            c1026 = c11;
+                            if (!(c11)) {
+                                ST32(r14 + 52, 4);
+                                SETSP((sp - 24));
+                                r0 = GCALL1(0x060A6668, r14);
+                                c12 = r0 > 0;
+                                c1026 = c12;
+                                if (!(c12)) {
+                                    r13 = 1;
+                                    ST32(r14 + 52, 5);
+                                    r3 = LD32(r14 + 12);
+                                    r2 = LD32(r3 + 8);
+                                    r1 = LD32(r14 + 32);
+                                    if (r1 == r2) {
+                                        r5 = LD32(r14 + 12);
+                                        SETSP((sp - 24));
+                                        r0 = GCALL3(0x060A5EB6, r11, r5, -1);
+                                        r3 = LD32(r14 + 12);
+                                        r3 = LD32(r3 + 12);
+                                        r2 = LD32(r14 + 28);
+                                        ST32(r14 + 28, (r2 + r3));
+                                        ST32(r14 + 12, r12);
+                                    }
+                                    r5 = LD32(r14 + 16);
+                                    SETSP((sp - 24));
+                                    r0 = GCALL2(0x060A674C, r14, r5);
+                                    ST32(r14 + 16, r12);
+                                    r2 = LD32(r14 + 24);
+                                    r3 = LD32(r14 + 28);
+                                    if (!(r3 >= r2)) {
+                                        ST32(r14 + 52, r12);
+                                        SETIN(5, r5);
+                                        c1026 = 0;
+                                    } else {
+                                        ST32(r14 + 52, 6);
+                                        SETIN(5, r5);
+                                        c1026 = 1;
+                                    }
+                                }
+                            }
+                        } else {
+                            if (r0 == 4) {
+                                SETSP((sp - 24));
+                                r0 = GCALL1(0x060A6668, r14);
+                                c12 = r0 > 0;
+                                c1026 = c12;
+                                if (!(c12)) {
+                                    r13 = 1;
+                                    ST32(r14 + 52, 5);
+                                    r3 = LD32(r14 + 12);
+                                    r2 = LD32(r3 + 8);
+                                    r1 = LD32(r14 + 32);
+                                    if (r1 == r2) {
+                                        r5 = LD32(r14 + 12);
+                                        SETSP((sp - 24));
+                                        r0 = GCALL3(0x060A5EB6, r11, r5, -1);
+                                        r3 = LD32(r14 + 12);
+                                        r3 = LD32(r3 + 12);
+                                        r2 = LD32(r14 + 28);
+                                        ST32(r14 + 28, (r2 + r3));
+                                        ST32(r14 + 12, r12);
+                                    }
+                                    r5 = LD32(r14 + 16);
+                                    SETSP((sp - 24));
+                                    r0 = GCALL2(0x060A674C, r14, r5);
+                                    ST32(r14 + 16, r12);
+                                    r2 = LD32(r14 + 24);
+                                    r3 = LD32(r14 + 28);
+                                    if (!(r3 >= r2)) {
+                                        ST32(r14 + 52, r12);
+                                        SETIN(5, r5);
+                                        c1026 = 0;
+                                    } else {
+                                        ST32(r14 + 52, 6);
+                                        SETIN(5, r5);
+                                        c1026 = 1;
+                                    }
+                                }
+                            } else {
+                                if (r0 == 5) {
+                                    r3 = LD32(r14 + 12);
+                                    r2 = LD32(r3 + 8);
+                                    r1 = LD32(r14 + 32);
+                                    if (r1 == r2) {
+                                        r5 = LD32(r14 + 12);
+                                        SETSP((sp - 24));
+                                        r0 = GCALL3(0x060A5EB6, r11, r5, -1);
+                                        r3 = LD32(r14 + 12);
+                                        r3 = LD32(r3 + 12);
+                                        r2 = LD32(r14 + 28);
+                                        ST32(r14 + 28, (r2 + r3));
+                                        ST32(r14 + 12, r12);
+                                    }
+                                    r5 = LD32(r14 + 16);
+                                    SETSP((sp - 24));
+                                    r0 = GCALL2(0x060A674C, r14, r5);
+                                    ST32(r14 + 16, r12);
+                                    r2 = LD32(r14 + 24);
+                                    r3 = LD32(r14 + 28);
+                                    if (!(r3 >= r2)) {
+                                        ST32(r14 + 52, r12);
+                                        SETIN(5, r5);
+                                        c1026 = 0;
+                                    } else {
+                                        ST32(r14 + 52, 6);
+                                        SETIN(5, r5);
+                                        c1026 = 1;
+                                    }
+                                } else {
+                                    SETIN(5, r5);
+                                    SETIN(6, r6);
+                                    c1026 = 0;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            ST32(r10, r13);
+            r0 = LD32(r14 + 52);
+        } else {
+            ST32(r10, r13);
+            r0 = LD32(r14 + 52);
+            SETIN(5, r5);
+            SETIN(6, r6);
+        }
+    } else {
+        ST32(r10, r13);
+        r0 = 6;
+        SETIN(5, r5);
+        SETIN(6, r6);
+    }
+    SETPR(LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    r5 = R(5);
+    SETR(5, r5);
+    r6 = R(6);
+    SETR(6, r6);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+void f060A62A0(int r4, int r5, int r6, int r7)
+{
+    int r0, r3, r13, r14, c3, c4, c1009, c2014;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), PR());
+    SETSP((sp - 12));
+    r13 = r4;
+    SETSP((sp - 52));
+    if (!((r13 & r13) == 0)) {
+        ST32(sp - 52, r6);
+        ST32(sp - 48, r13);
+        r3 = LD32(sp);
+        ST32(sp - 44, r3);
+        r14 = 0;
+        if (!((r7 & r7) == 0)) {
+            ST32(sp - 40, 0x100);
+        } else {
+            ST32(sp - 40, r14);
+        }
+        r4 = 1;
+        if (!((r5 & r5) == 0)) {
+            r5 = 0x0FFFFFFF & r13;
+            c3 = (unsigned)r5 >= (unsigned)0x05A00000;
+            c1009 = c3;
+            if (!(c3)) {
+                ST32(sp - 36, 2);
+            } else {
+                c4 = (unsigned)r5 >= (unsigned)0x05FE0000;
+                c1009 = c4;
+                if (c4) {
+                    ST32(sp - 36, 2);
+                } else {
+                    ST32(sp - 36, r4);
+                }
+            }
+        } else {
+            ST32(sp - 36, r14);
+        }
+        ST32(sp - 32, r14);
+        ST32(sp - 28, r14);
+        ST32(sp - 24, r14);
+        ST32(sp - 20, 7);
+        ST32(sp - 16, 3);
+        ST32(0x060FA8C4, r4);
+        r5 = r14;
+        SETSP((sp - 52));
+        r0 = GCALL2(0x060A5338, (sp - 52), r5);
+        SETR(13, r13);
+        SETSP((sp - 52));
+        SETPR(0x060A6324);
+        c2014 = R(14);
+        SETR(14, r14);
+        r6 = R(6);
+        r0 = GCALL4(0x060A5398, r14, r5, r6, r7);
+        SETR(14, c2014);
+        r5 = LD32(sp);
+        SETSP((sp - 52));
+        GCALL2(0x060A5180, r13, r5);
+    }
+    SETSP((sp - 12));
+    SETPR(LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A681A(int r4, int r5, int r6)
+{
+    int r0, r2, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    r13 = r5;
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    r12 = r4;
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), PR());
+    SETSP((sp - 28));
+    r9 = r6;
+    r10 = 0x800;
+    r14 = r4;
+    if (!((r13 & r13) == 0)) {
+        r0 = LD8(r13 + 11);
+        r11 = LD32(r13 + 4);
+        if (!(((r0 & 255) & 128) == 0)) {
+            SETSP((sp - 28));
+            r0 = DIVS((0x7FF + r11), r10);
+            r11 = r0 * r10;
+        }
+        ST32(r14, r9);
+        r2 = LD32(r13);
+        ST32(r14 + 4, r2);
+        ST32(r14 + 8, r11);
+        r0 = LD8(r13 + 8);
+        ST8(r14 + 12, r0);
+        r0 = LD8(r13 + 9);
+        ST8(r14 + 13, r0);
+        r0 = LD8(r13 + 10);
+        ST8(r14 + 14, r0);
+        r0 = LD8(r13 + 11);
+        ST8(r14 + 15, r0);
+        r0 = LD8(r13 + 11);
+        SETSP((sp - 28));
+        r0 = GCALL1(0x060A6DA6, (r0 & 255));
+        ST32(r14 + 16, r0);
+        ST32(r14 + 20, ((int)((unsigned)((int)((unsigned)((int)((unsigned)(0x7FF + r11) >> 8)) >> 2)) >> 1)));
+        r0 = LD32(r14 + 16);
+        r13 = 0;
+        if (!((r0 & r0) == 0)) {
+            SETSP((sp - 28));
+            r0 = MODS(r11, r10);
+            SETSP((sp - 28));
+            r0 = MODS((r10 - r0), r10);
+            ST32(r14 + 24, r0);
+        } else {
+            ST32(r14 + 24, r13);
+        }
+        SETR(12, r12);
+        SETR(13, r13);
+        SETSP((sp - 28));
+        SETPR(0x060A68D2);
+        r0 = GCALL1(0x060A6FE0, r12);
+        if (!((r0 & r0) == 0)) {
+            ST32(76 + r12, r13);
+            ST32(80 + r12, r13);
+            ST32(88 + r12, r13);
+            ST32(84 + r12, r13);
+            ST32(92 + r12, 0x7FFFFFFF);
+            r0 = 1;
+        } else {
+            r0 = 0;
+        }
+    } else {
+        ST32(r14, r9);
+        SETSP((sp - 28));
+        r0 = GCALL2(0x060A7F4E, r9, (r14 + 4));
+        if ((r0 & r0) == 0) {
+            r11 = LD32(r14 + 8);
+            r0 = LD8(r13 + 11);
+            SETSP((sp - 28));
+            r0 = GCALL1(0x060A6DA6, (r0 & 255));
+            ST32(r14 + 16, r0);
+            ST32(r14 + 20, ((int)((unsigned)((int)((unsigned)((int)((unsigned)(0x7FF + r11) >> 8)) >> 2)) >> 1)));
+            r0 = LD32(r14 + 16);
+            r13 = 0;
+            if (!((r0 & r0) == 0)) {
+                SETSP((sp - 28));
+                r0 = MODS(r11, r10);
+                SETSP((sp - 28));
+                r0 = MODS((r10 - r0), r10);
+                ST32(r14 + 24, r0);
+            } else {
+                ST32(r14 + 24, r13);
+            }
+            SETR(12, r12);
+            SETR(13, r13);
+            SETSP((sp - 28));
+            SETPR(0x060A68D2);
+            r0 = GCALL1(0x060A6FE0, r12);
+            if (!((r0 & r0) == 0)) {
+                ST32(76 + r12, r13);
+                ST32(80 + r12, r13);
+                ST32(88 + r12, r13);
+                ST32(84 + r12, r13);
+                ST32(92 + r12, 0x7FFFFFFF);
+                r0 = 1;
+            } else {
+                r0 = 0;
+            }
+        } else {
+            r0 = 0;
+        }
+    }
+    SETPR(LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A6B08(int r4, int r5)
+{
+    int r0, r1, r2, r3, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), PR());
+    SETSP((sp - 12));
+    r14 = 0x060FA8BC;
+    SETSP((sp - 28));
+    ST32(sp - 24, r5);
+    r13 = r4 + 28;
+    r3 = LD32(0x060FA8BC);
+    ST32(176 + r3, 0);
+    ST32(172 + r3, 0);
+    ST32((sp - 20), 3);
+    r0 = GCALL2(0x060A7494, r13, (sp - 20));
+    r0 = LD32(sp - 24);
+    if (!((r0 & r0) == 0)) {
+        SETSP((sp - 28));
+        r0 = GCALL0(0x060A8CA6);
+    }
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 28));
+    SETPR(0x060A6B4A);
+    r0 = GCALL1(0x060A71CC, r13);
+    SETSP((sp - 28));
+    r0 = GCALL1(0x060A750A, r13);
+    if (!((r0 & r0) == 0)) {
+        SETSP((sp - 28));
+        r0 = GCALL1(0x060A7516, r13);
+        SETSP((sp - 28));
+        r0 = GCALL2(0x060A6CE6, (sp - 28), 0);
+        r3 = LD32(r14);
+        r2 = LD32(sp - 28);
+        r0 = 176;
+        r1 = LD32(176 + r3);
+        if (!(r1 > r2)) {
+            r3 = LD32(r14);
+            r1 = LD32(176 + r3);
+            r0 = 172;
+            ST32(172 + r3, r1);
+        }
+    }
+    SETSP((sp - 12));
+    SETPR(LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A6BFE(int r4, int r5, int r6, int r7)
+{
+    int r0;
+    ENTRY_SP(sp);
+
+    UNFRAME(sp);
+    r0 = GJUMP3(0x060A723C, r4, r5, 0);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A6FE0(int r4)
+{
+    int r0, r2, r3, r5, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), PR());
+    SETSP((sp - 12));
+    r13 = 0;
+    SETSP((sp - 28));
+    r14 = r4 + 28;
+    ST32(r14, 0);
+    ST32(r14 + 24, 1);
+    r0 = LD8(r4 + 14);
+    ST8((sp - 20), r0);
+    ST8((sp - 20) + 1, 0);
+    ST8((sp - 20) + 2, 0);
+    ST8((sp - 20) + 3, 0);
+    ST8((sp - 20) + 4, 0);
+    ST8((sp - 20) + 5, 0);
+    r0 = COPYB((r14 + 16), (sp - 20), 6);
+    ST32(r14 + 28, -1);
+    ST32(r14 + 36, 0);
+    ST32(r14 + 32, 0);
+    ST32(r14 + 44, 0);
+    ST32(r14 + 40, 0);
+    r0 = GCALL1(0x060A77E0, (sp - 24));
+    if ((r0 & r0) == 0) {
+        r3 = LD32(sp - 24);
+        ST32(r14 + 4, r3);
+        SETSP((sp - 28));
+        r0 = GCALL1(0x060A777E, (sp - 28));
+        if ((r0 & r0) == 0) {
+            r2 = LD32(sp - 28);
+            ST32(r14 + 12, r2);
+            ST32((sp - 32), r13);
+            r4 = LD32(sp - 28);
+            r5 = LD32(r14 + 24);
+            SETSP((sp - 32));
+            r0 = GCALL4(0x060A7920, r4, r5, (sp - 20), r13);
+            SETSP((sp - 28));
+            if ((r0 & r0) == 0) {
+                r5 = LD32(sp - 24);
+                r4 = LD32(sp - 28);
+                SETSP((sp - 28));
+                r0 = GCALL3(0x060A7E66, r4, r5, 255);
+                if ((r0 & r0) == 0) {
+                    SETR(14, r14);
+                    SETSP((sp - 28));
+                    SETPR(0x060A709C);
+                    r0 = GCALL0(0x060A8206);
+                    if ((r0 & r0) == 0) {
+                        SETSP((sp - 28));
+                        SETPR(0x060A70A8);
+                        r0 = GCALL1(0x060A71CC, r14);
+                        if ((r0 & r0) == 0) {
+                            r0 = 1;
+                        } else {
+                            r0 = 0;
+                        }
+                    } else {
+                        r0 = 0;
+                    }
+                } else {
+                    r0 = 0;
+                }
+            } else {
+                r0 = 0;
+            }
+        } else {
+            r4 = LD32(sp - 24);
+            SETSP((sp - 28));
+            SETPR(0x060A7060);
+            r0 = GCALL1(0x060A780A, r4);
+            r0 = 0;
+        }
+    } else {
+        r0 = 0;
+    }
+    SETSP((sp - 12));
+    SETPR(LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A70D4(int r4, int r5, int r6)
+{
+    int r0, r1, r2, r3, r13, r14, c2, c3, c4, c5, c1009;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    r13 = r6;
+    ST32((sp - 16), PR());
+    SETSP((sp - 16));
+    SETSP((sp - 40));
+    ST32(sp - 24, r4);
+    ST32(sp - 20, r5);
+    r14 = LD32(sp - 24);
+    ST32((sp - 44), r6);
+    r14 = r14 + 28;
+    r6 = LD32(sp - 20);
+    r5 = LD32(r14 + 36);
+    r4 = LD32(r14 + 4);
+    SETSP((sp - 44));
+    r0 = GCALL4(0x060A7ACA, r4, r5, r6, (sp - 40));
+    SETSP((sp - 40));
+    if ((r0 & r0) == 0) {
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 40));
+        SETPR(0x060A7132);
+        r0 = GCALL0(0x060A8206);
+        if ((r0 & r0) == 0) {
+            c2 = (r13 & r13) == 0;
+            c1009 = c2;
+            if (!(c2)) {
+                ST32((sp - 44), 0);
+                ST32((sp - 48), 0);
+                ST32((sp - 52), (sp - 36));
+                ST32((sp - 56), (sp - 28));
+                r4 = LD32(sp - 24);
+                SETSP((sp - 56));
+                r0 = GCALL4(0x060A6938, r4, 0, 0, (sp - 32));
+                SETSP((sp - 40));
+                r0 = GCALL1(0x060A71E4, r14);
+                r3 = LD32(sp - 40);
+                r2 = LD32(sp - 28);
+                c3 = (r0 + r3) >= r2;
+                c1009 = c3;
+                if (c3) {
+                    r0 = LD32(sp - 36);
+                    c4 = (r0 & r0) == 0;
+                    c1009 = c4;
+                    if (!(c4)) {
+                        c5 = r3 > 0;
+                        c1009 = c5;
+                        if (c5) {
+                            r3 = LD32(sp - 36);
+                            r2 = LD32(sp - 32);
+                            r1 = LD32(r13);
+                            ST32(r13, (r1 - (r2 - r3)));
+                            c1009 = 1;
+                        }
+                    }
+                }
+            }
+            r0 = LD32(sp - 40);
+        } else {
+            r0 = 0;
+        }
+    } else {
+        r0 = 0;
+    }
+    SETSP((sp - 16));
+    SETPR(LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A7196(int r4, int r5, int r6, int r7)
+{
+    int r0, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    r14 = r4;
+    ST32(r14 + 24, r5);
+    r0 = COPYB((r14 + 16), r6, 6);
+    ST32((sp - 12), 0);
+    r4 = LD32(r14 + 12);
+    SETSP((sp - 12));
+    r0 = GCALL4(0x060A7920, r4, r5, r6, 0);
+    SETSP((sp - 8));
+    if (!((r0 & r0) == 0)) {
+        SETPR(LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        return r0;
+    } else {
+        SETPR(LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        UNFRAME(sp);
+        r0 = GJUMP0(0x060A8206);
+        return r0;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A71CC(int r4, int r5, int r6, int r7)
+{
+    int r0;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    SETSP((sp - 8));
+    ST32(sp - 8, r4);
+    r4 = LD32(r4 + 4);
+    r0 = GCALL3(0x060A7BB0, r4, 0, -1);
+    SETSP((sp - 4));
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP0(0x060A8206);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A7400(int r4, int r5)
+{
+    int r0, r6;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    SETSP((sp - 12));
+    ST32(sp - 8, r4);
+    ST32(sp - 12, r5);
+    r6 = LD32(sp - 8);
+    r5 = LD32(r5 + 36);
+    r6 = LD32(r6 + 12);
+    r4 = LD32(sp - 12);
+    r4 = LD32(r4 + 4);
+    r0 = GCALL3(0x060A7B24, r4, r5, r6);
+    if ((r0 & r0) == 0) {
+        SETSP((sp - 12));
+        SETPR(0x060A742A);
+        r0 = GCALL0(0x060A8206);
+        if ((r0 & r0) == 0) {
+            SETSP((sp - 4));
+            SETPR(LD32((sp - 4)));
+            SETSP(sp);
+            return 1;
+        } else {
+            SETSP((sp - 4));
+            SETPR(LD32((sp - 4)));
+            SETSP(sp);
+            return 0;
+        }
+    } else {
+        SETSP((sp - 4));
+        SETPR(LD32((sp - 4)));
+        SETSP(sp);
+        return 0;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A7568(int r4, int r5)
+{
+    int r0, r1, r3, r6, r7, r8, r9, r10, r11, r12, r13, r14;
+    FRAME(sp, 56);
+
+    r12 = 0;
+    r14 = 0x060FC084;
+    r13 = 0x060FC080;
+    ST32(sp - 52, r5);
+    ST32(0x060FC084, r4);
+    ST32(0x060FC088, 0);
+    ST32(0x060FC080, 0);
+    r0 = GCALL0(0x060A8B98);
+    r4 = LD32(sp - 52);
+    r0 = GCALL1(0x060A7540, r4);
+    r0 = GCALL1(0x060A7C3E, (sp - 44));
+    r4 = LD32(0x060FC080);
+    if ((r4 & r4) == 0) {
+        r11 = 15;
+        r0 = LD8((sp - 44));
+        if (!(((r0 & 255) & 15) == 9)) {
+            r0 = GCALL0(0x060A4F6A);
+            r0 = GCALL4(0x06095622, 0, 0, 4, 15);
+            ST32(sp - 56, r0);
+            if ((r0 & r0) == 0) {
+                r10 = r12;
+                r9 = 0x060AE8B0;
+                while (1) {
+                    r6 = R(6);
+                    r7 = R(7);
+                    SETIN(0, r0);
+                    r0 = GCALL6(r9, 0, -1, r6, r7, LD32((sp - 56)), LD32((sp - 52)));
+                    ST32(sp - 56, r0);
+                    if ((r0 & r0) == 0) {
+                        r3 = LD32(r14);
+                        ST32(r3 + 60, 0x00030000);
+                        while (1) {
+                            r0 = GCALL6(0x060A8B72, 64, 0, 0, 0, LD32((sp - 56)), LD32((sp - 52)));
+                            if ((r0 & r0) == 0) {
+                                POLL();
+                                r1 = LD32(r14);
+                                r3 = LD32(r1 + 60);
+                                r3 = r3 - 1;
+                                ST32(r1 + 60, r3);
+                                if (!((r3 & r3) == 0)) {
+                                    continue;
+                                } else {
+                                    r0 = -2;
+                                    break;
+                                }
+                            } else {
+                                r3 = LD32(r14);
+                                ST32(r3 + 60, r12);
+                                r0 = GCALL6(0x060958F2, -25, 0, 0, 0, LD32((sp - 56)), LD32((sp - 52)));
+                                r8 = -1025;
+                                r9 = r12;
+                                r10 = r12;
+                                while (1) {
+                                    if ((r10 & r10) == 0) {
+                                        POLL();
+                                        r0 = GCALL6(0x060A8B72, 0x400, 0, 0, 0, LD32((sp - 56)), LD32((sp - 52)));
+                                        if ((r0 & r0) == 0) {
+                                            continue;
+                                        } else {
+                                            r0 = GCALL6(0x060958F2, r8, 0, 0, 0, LD32((sp - 56)), LD32((sp - 52)));
+                                            r9 = r9 + 1;
+                                            if (!(r9 > 0x258)) {
+                                                r0 = GCALL6(0x060A7C3E, (sp - 44), 0, 0, 0, LD32((sp - 56)), LD32((sp - 52)));
+                                                r0 = LD32(r13);
+                                                if ((r0 & r0) == 0) {
+                                                    r0 = LD8((sp - 44));
+                                                    r0 = (r0 & 255) & r11;
+                                                    if (r0 == 1) {
+                                                        r10 = 1;
+                                                        continue;
+                                                    } else {
+                                                        if (r0 == 2) {
+                                                            r10 = 1;
+                                                            continue;
+                                                        } else {
+                                                            if (r0 == 9) {
+                                                                r0 = -10;
+                                                                break;
+                                                            } else {
+                                                                continue;
+                                                            }
+                                                        }
+                                                    }
+                                                } else {
+                                                    r0 = LD32(r13);
+                                                    break;
+                                                }
+                                            } else {
+                                                r0 = -2;
+                                                break;
+                                            }
+                                        }
+                                    } else {
+                                        r0 = GCALL6(0x06095716, (sp - 56), 0, 0, 0, LD32((sp - 56)), LD32((sp - 52)));
+                                        r11 = LD32(0x060FA8BC);
+                                        r11 = r11 + 0x460;
+                                        r0 = GCALL6(0x0609559C, r11, 0, 0, 0, LD32((sp - 56)), LD32((sp - 52)));
+                                        ST32(sp - 56, r0);
+                                        if ((r0 & r0) == 0) {
+                                            r0 = GCALL6(0x060955E0, 0, (sp - 48), 0, 0, LD32((sp - 56)), LD32((sp - 52)));
+                                            r4 = LD8((sp - 48));
+                                            r0 = GCALL6(0x060955E0, (r4 & 255), (sp - 48), 0, 0, LD32((sp - 56)), LD32((sp - 52)));
+                                            r0 = LD8((sp - 48));
+                                            r3 = LD32((((r0 & 255) - 1) << 2) + r11);
+                                            if (!((r3 & 0x40000000) == 0)) {
+                                                r0 = GCALL6(0x060AE676, 252, 255, 0, 0, LD32((sp - 56)), LD32((sp - 52)));
+                                                ST32(sp - 56, r0);
+                                                r3 = LD32(r14);
+                                                ST32(r3 + 60, 0x00030000);
+                                                while (1) {
+                                                    r0 = GCALL6(0x060A8B72, 64, 0, 0, 0, LD32((sp - 56)), LD32((sp - 52)));
+                                                    if ((r0 & r0) == 0) {
+                                                        POLL();
+                                                        r1 = LD32(r14);
+                                                        r3 = LD32(r1 + 60);
+                                                        r3 = r3 - 1;
+                                                        ST32(r1 + 60, r3);
+                                                        if (!((r3 & r3) == 0)) {
+                                                            continue;
+                                                        } else {
+                                                            r0 = -2;
+                                                            break;
+                                                        }
+                                                    } else {
+                                                        r3 = LD32(r14);
+                                                        ST32(r3 + 60, r12);
+                                                        r4 = LD32(r14);
+                                                        r0 = GCALL6(0x060A7C3E, (r4 + 64), 0, 0, 0, LD32((sp - 56)), LD32((sp - 52)));
+                                                        r0 = LD32(r13);
+                                                        break;
+                                                    }
+                                                }
+                                                break;
+                                            } else {
+                                                r0 = -15;
+                                                break;
+                                            }
+                                        } else {
+                                            r0 = -2;
+                                            break;
+                                        }
+                                    }
+                                }
+                                break;
+                            }
+                        }
+                        break;
+                    } else {
+                        r0 = LD32(sp - 56);
+                        if (!(r0 == -1)) {
+                            r0 = -2;
+                            break;
+                        } else {
+                            if (!(r10 > 0x00030000)) {
+                                r10 = r10 + 1;
+                                POLL();
+                                continue;
+                            } else {
+                                r0 = -2;
+                                break;
+                            }
+                        }
+                    }
+                    POLL();
+                }
+            } else {
+                r0 = -2;
+            }
+        } else {
+            r0 = -10;
+        }
+    } else {
+        r0 = r4;
+    }
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A780A(int r4)
+{
+    int r0, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    r14 = r4;
+    r4 = 0x060FC080;
+    r0 = LD32(0x060FC080);
+    if (r0 == -16) {
+        ST32(r4, 0);
+    }
+    if (!(r14 >= 0)) {
+        SETPR(LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        return -6;
+    } else {
+        if (!(r14 >= 24)) {
+            r0 = LD32(0x060FC084);
+            r0 = LD8(r0 + r14);
+            if (r0 == 1) {
+                SETSP((sp - 8));
+                r0 = GCALL3(0x060A7BB0, r14, 0, -1);
+                SETSP((sp - 8));
+                GCALL1(0x060A81FE, 0x00030000);
+                while (1) {
+                    SETR(14, r14);
+                    SETSP((sp - 8));
+                    SETPR(0x060A7852);
+                    r0 = GCALL0(0x060A805C);
+                    r4 = r0;
+                    if (!(r0 == 3)) {
+                        if (!(r4 == 2)) {
+                            SETSP((sp - 8));
+                            r0 = GCALL1(0x060A7C20, r14);
+                            if (!(r0 == 1)) {
+                                POLL();
+                                continue;
+                            } else {
+                                SETSP((sp - 8));
+                                GCALL1(0x060A81FE, 0);
+                                r0 = LD32(0x060FC084);
+                                ST8(r0 + r14, 0);
+                                SETPR(LD32((sp - 8)));
+                                SETSP((sp - 4));
+                                SETR(14, LD32((sp - 4)));
+                                SETSP(sp);
+                                return 0;
+                            }
+                        } else {
+                            SETPR(LD32((sp - 8)));
+                            SETSP((sp - 4));
+                            SETR(14, LD32((sp - 4)));
+                            SETSP(sp);
+                            return -16;
+                        }
+                    } else {
+                        SETPR(LD32((sp - 8)));
+                        SETSP((sp - 4));
+                        SETR(14, LD32((sp - 4)));
+                        SETSP(sp);
+                        return -12;
+                    }
+                    POLL();
+                }
+            } else {
+                SETPR(LD32((sp - 8)));
+                SETSP((sp - 4));
+                SETR(14, LD32((sp - 4)));
+                SETSP(sp);
+                return -7;
+            }
+        } else {
+            SETPR(LD32((sp - 8)));
+            SETSP((sp - 4));
+            SETR(14, LD32((sp - 4)));
+            SETSP(sp);
+            return -6;
+        }
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A7F4E(int r4, int r5)
+{
+    int r0, r1, r2, r3, r12, r13, r14;
+    FRAME(sp, 28);
+
+    r14 = r4;
+    r13 = r5;
+    r0 = GCALL3(0x060A4EA0, (sp - 28), (sp - 24), (sp - 20));
+    if ((r0 & r0) == 0) {
+        r3 = LD32(sp - 28);
+        if (!(r14 >= r3)) {
+            r0 = GCALL2(0x060A4E78, 23, r14);
+            if ((r0 & r0) == 0) {
+                r12 = 0x200;
+                do {
+                    r0 = GCALL1(0x060A8B72, r12);
+                } while (AGAIN((r0 & r0) == 0));
+                r0 = GCALL3(0x060A4EA0, (sp - 28), (sp - 24), (sp - 20));
+                if (!((r0 & r0) == 0)) {
+                    r0 = -11;
+                } else {
+                    r3 = LD32(sp - 28);
+                    if (r14 >= r3) {
+                        r0 = GCALL2(0x060A4EF0, r14, r13);
+                        if ((r0 & r0) == 0) {
+                            r0 = LD8(r13 + 11);
+                            if (!(((r0 & 255) & 2) == 0)) {
+                                r0 = LD8(r13 + 11);
+                                ST8(r13 + 11, (r0 | 128));
+                            }
+                            r1 = LD32(sp - 20);
+                            if (!((r1 & r1) == 0)) {
+                                r3 = LD32(sp - 24);
+                                r2 = LD32(sp - 28);
+                                if (((r2 + r3) - 1) == r14) {
+                                    r0 = LD8(r13 + 11);
+                                    ST8(r13 + 11, (r0 | 1));
+                                }
+                            }
+                            r0 = GCALL0(0x060A8C10);
+                            r0 = 0;
+                        } else {
+                            r0 = -11;
+                        }
+                    } else {
+                        r3 = LD32(sp - 24);
+                        r2 = LD32(sp - 28);
+                        if ((r2 + r3) > r14) {
+                            r0 = GCALL2(0x060A4EF0, r14, r13);
+                            if ((r0 & r0) == 0) {
+                                r0 = LD8(r13 + 11);
+                                if (!(((r0 & 255) & 2) == 0)) {
+                                    r0 = LD8(r13 + 11);
+                                    ST8(r13 + 11, (r0 | 128));
+                                }
+                                r1 = LD32(sp - 20);
+                                if (!((r1 & r1) == 0)) {
+                                    r3 = LD32(sp - 24);
+                                    r2 = LD32(sp - 28);
+                                    if (((r2 + r3) - 1) == r14) {
+                                        r0 = LD8(r13 + 11);
+                                        ST8(r13 + 11, (r0 | 1));
+                                    }
+                                }
+                                r0 = GCALL0(0x060A8C10);
+                                r0 = 0;
+                            } else {
+                                r0 = -11;
+                            }
+                        } else {
+                            r0 = -11;
+                        }
+                    }
+                }
+            } else {
+                r0 = -11;
+            }
+        } else {
+            r3 = LD32(sp - 24);
+            r2 = LD32(sp - 28);
+            if ((r2 + r3) > r14) {
+                r0 = GCALL2(0x060A4EF0, r14, r13);
+                if ((r0 & r0) == 0) {
+                    r0 = LD8(r13 + 11);
+                    if (!(((r0 & 255) & 2) == 0)) {
+                        r0 = LD8(r13 + 11);
+                        ST8(r13 + 11, (r0 | 128));
+                    }
+                    r1 = LD32(sp - 20);
+                    if (!((r1 & r1) == 0)) {
+                        r3 = LD32(sp - 24);
+                        r2 = LD32(sp - 28);
+                        if (((r2 + r3) - 1) == r14) {
+                            r0 = LD8(r13 + 11);
+                            ST8(r13 + 11, (r0 | 1));
+                        }
+                    }
+                    r0 = GCALL0(0x060A8C10);
+                    r0 = 0;
+                } else {
+                    r0 = -11;
+                }
+            } else {
+                r0 = GCALL2(0x060A4E78, 23, r14);
+                if ((r0 & r0) == 0) {
+                    r12 = 0x200;
+                    do {
+                        r0 = GCALL1(0x060A8B72, r12);
+                    } while (AGAIN((r0 & r0) == 0));
+                    r0 = GCALL3(0x060A4EA0, (sp - 28), (sp - 24), (sp - 20));
+                    if (!((r0 & r0) == 0)) {
+                        r0 = -11;
+                    } else {
+                        r3 = LD32(sp - 28);
+                        if (r14 >= r3) {
+                            r0 = GCALL2(0x060A4EF0, r14, r13);
+                            if ((r0 & r0) == 0) {
+                                r0 = LD8(r13 + 11);
+                                if (!(((r0 & 255) & 2) == 0)) {
+                                    r0 = LD8(r13 + 11);
+                                    ST8(r13 + 11, (r0 | 128));
+                                }
+                                r1 = LD32(sp - 20);
+                                if (!((r1 & r1) == 0)) {
+                                    r3 = LD32(sp - 24);
+                                    r2 = LD32(sp - 28);
+                                    if (((r2 + r3) - 1) == r14) {
+                                        r0 = LD8(r13 + 11);
+                                        ST8(r13 + 11, (r0 | 1));
+                                    }
+                                }
+                                r0 = GCALL0(0x060A8C10);
+                                r0 = 0;
+                            } else {
+                                r0 = -11;
+                            }
+                        } else {
+                            r3 = LD32(sp - 24);
+                            r2 = LD32(sp - 28);
+                            if ((r2 + r3) > r14) {
+                                r0 = GCALL2(0x060A4EF0, r14, r13);
+                                if ((r0 & r0) == 0) {
+                                    r0 = LD8(r13 + 11);
+                                    if (!(((r0 & 255) & 2) == 0)) {
+                                        r0 = LD8(r13 + 11);
+                                        ST8(r13 + 11, (r0 | 128));
+                                    }
+                                    r1 = LD32(sp - 20);
+                                    if (!((r1 & r1) == 0)) {
+                                        r3 = LD32(sp - 24);
+                                        r2 = LD32(sp - 28);
+                                        if (((r2 + r3) - 1) == r14) {
+                                            r0 = LD8(r13 + 11);
+                                            ST8(r13 + 11, (r0 | 1));
+                                        }
+                                    }
+                                    r0 = GCALL0(0x060A8C10);
+                                    r0 = 0;
+                                } else {
+                                    r0 = -11;
+                                }
+                            } else {
+                                r0 = -11;
+                            }
+                        }
+                    }
+                } else {
+                    r0 = -11;
+                }
+            }
+        }
+    } else {
+        r0 = -11;
+    }
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A81A0(int r4, int r5, int r6, int r7)
+{
+    int r0, r1, r2, r3, r8, r9, r10, r11, r12, r13, r14, c46, c47, c50, c51, c53, c63, c64, c67, c1098, c1107, c1129;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r13 = R(13);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    r0 = r4;
+    r14 = r5;
+    if (r0 == 0) {
+        r4 = r14;
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        ST32((sp - 4), r14);
+        ST32((sp - 8), R(13));
+        SETSP((sp - 8));
+        ST32((sp - 12), R(12));
+        SETSP((sp - 12));
+        ST32((sp - 16), R(11));
+        SETSP((sp - 16));
+        r12 = 1;
+        r14 = 0x060FC084;
+        r11 = r4;
+        ST32((sp - 20), R(10));
+        SETSP((sp - 20));
+        r10 = 0;
+        ST32((sp - 24), R(9));
+        SETSP((sp - 24));
+        r9 = 3;
+        ST32((sp - 28), R(8));
+        SETSP((sp - 28));
+        ST32((sp - 32), PR());
+        SETSP((sp - 32));
+        r13 = 0;
+        while (1) {
+            r3 = LD32(r14);
+            r2 = LD32(84 + r3);
+            if (!(r13 >= r2)) {
+                POLL();
+                r0 = LD32(r14);
+                r0 = LD32(r0 + 88);
+                if (!(r0 == 1)) {
+                    r0 = LD32(r14);
+                    r0 = LD32(r0 + 88);
+                    if (!(r0 == 2)) {
+                        r0 = LD32(r14);
+                        r0 = LD32(r0 + 88);
+                        if (!(r0 == 3)) {
+                            r13 = r13 + 1;
+                            continue;
+                        } else {
+                            r8 = LD32(r14);
+                            r8 = (r8 + 92) + ((r13 << 2) << 2);
+                            r6 = LD32(r8 + 12);
+                            r5 = LD32(r8 + 8);
+                            r4 = LD8(r8);
+                            SETSP((sp - 32));
+                            r0 = GCALL3(0x060AE478, (r4 & 255), r5, r6);
+                            if (!((r0 & r0) == 0)) {
+                                break;
+                            } else {
+                                SETSP((sp - 32));
+                                r0 = GCALL0(0x060A8C10);
+                                r3 = LD32(r11);
+                                ST32(r11, (r3 + 1));
+                                r2 = LD32(r14);
+                                ST32(88 + r2, r12);
+                                r13 = r13 + 1;
+                                continue;
+                            }
+                        }
+                    } else {
+                        r8 = LD32(r14);
+                        r8 = (r8 + 92) + ((r13 << 2) << 2);
+                        r4 = LD8(r8);
+                        SETSP((sp - 32));
+                        r0 = GCALL2(0x060AE4F2, (r4 & 255), (r8 + 2));
+                        if (!((r0 & r0) == 0)) {
+                            break;
+                        } else {
+                            SETSP((sp - 32));
+                            r0 = GCALL0(0x060A8C10);
+                            r3 = LD32(r11);
+                            ST32(r11, (r3 + 1));
+                            r2 = LD32(r14);
+                            r0 = LD32((((r13 << 2) << 2) + (r2 + 92)) + 12);
+                            if ((r0 & r0) == 0) {
+                                r2 = LD32(r14);
+                                ST32(88 + r2, r12);
+                            } else {
+                                r1 = LD32(r14);
+                                ST32(88 + r1, r9);
+                            }
+                            r0 = LD32(r14);
+                            r0 = LD32(r0 + 88);
+                            if (!(r0 == 3)) {
+                                r13 = r13 + 1;
+                                continue;
+                            } else {
+                                r8 = LD32(r14);
+                                r8 = (r8 + 92) + ((r13 << 2) << 2);
+                                r6 = LD32(r8 + 12);
+                                r5 = LD32(r8 + 8);
+                                r4 = LD8(r8);
+                                SETSP((sp - 32));
+                                r0 = GCALL3(0x060AE478, (r4 & 255), r5, r6);
+                                if (!((r0 & r0) == 0)) {
+                                    break;
+                                } else {
+                                    SETSP((sp - 32));
+                                    r0 = GCALL0(0x060A8C10);
+                                    r3 = LD32(r11);
+                                    ST32(r11, (r3 + 1));
+                                    r2 = LD32(r14);
+                                    ST32(88 + r2, r12);
+                                    r13 = r13 + 1;
+                                    continue;
+                                }
+                            }
+                        }
+                    }
+                } else {
+                    r8 = LD32(r14);
+                    r8 = (r8 + 92) + ((r13 << 2) << 2);
+                    r0 = LD8(r8 + 1);
+                    r4 = LD8(r8);
+                    SETSP((sp - 32));
+                    r0 = GCALL2(0x060AE586, (r4 & 255), (r0 & 255));
+                    if (!((r0 & r0) == 0)) {
+                        break;
+                    } else {
+                        SETSP((sp - 32));
+                        r0 = GCALL0(0x060A8C10);
+                        r3 = LD32(r11);
+                        ST32(r11, (r3 + 1));
+                        r2 = LD32(r14);
+                        ST32(88 + r2, 2);
+                        r0 = LD32(r14);
+                        r0 = LD32(r0 + 88);
+                        if (!(r0 == 2)) {
+                            r0 = LD32(r14);
+                            r0 = LD32(r0 + 88);
+                            if (!(r0 == 3)) {
+                                r13 = r13 + 1;
+                                continue;
+                            } else {
+                                r8 = LD32(r14);
+                                r8 = (r8 + 92) + ((r13 << 2) << 2);
+                                r6 = LD32(r8 + 12);
+                                r5 = LD32(r8 + 8);
+                                r4 = LD8(r8);
+                                SETSP((sp - 32));
+                                r0 = GCALL3(0x060AE478, (r4 & 255), r5, r6);
+                                if (!((r0 & r0) == 0)) {
+                                    break;
+                                } else {
+                                    SETSP((sp - 32));
+                                    r0 = GCALL0(0x060A8C10);
+                                    r3 = LD32(r11);
+                                    ST32(r11, (r3 + 1));
+                                    r2 = LD32(r14);
+                                    ST32(88 + r2, r12);
+                                    r13 = r13 + 1;
+                                    continue;
+                                }
+                            }
+                        } else {
+                            r8 = LD32(r14);
+                            r8 = (r8 + 92) + ((r13 << 2) << 2);
+                            r4 = LD8(r8);
+                            SETSP((sp - 32));
+                            r0 = GCALL2(0x060AE4F2, (r4 & 255), (r8 + 2));
+                            if (!((r0 & r0) == 0)) {
+                                break;
+                            } else {
+                                SETSP((sp - 32));
+                                r0 = GCALL0(0x060A8C10);
+                                r3 = LD32(r11);
+                                ST32(r11, (r3 + 1));
+                                r2 = LD32(r14);
+                                r0 = LD32((((r13 << 2) << 2) + (r2 + 92)) + 12);
+                                if ((r0 & r0) == 0) {
+                                    r2 = LD32(r14);
+                                    ST32(88 + r2, r12);
+                                } else {
+                                    r1 = LD32(r14);
+                                    ST32(88 + r1, r9);
+                                }
+                                r0 = LD32(r14);
+                                r0 = LD32(r0 + 88);
+                                if (!(r0 == 3)) {
+                                    r13 = r13 + 1;
+                                    continue;
+                                } else {
+                                    r8 = LD32(r14);
+                                    r8 = (r8 + 92) + ((r13 << 2) << 2);
+                                    r6 = LD32(r8 + 12);
+                                    r5 = LD32(r8 + 8);
+                                    r4 = LD8(r8);
+                                    SETSP((sp - 32));
+                                    r0 = GCALL3(0x060AE478, (r4 & 255), r5, r6);
+                                    if (!((r0 & r0) == 0)) {
+                                        break;
+                                    } else {
+                                        SETSP((sp - 32));
+                                        r0 = GCALL0(0x060A8C10);
+                                        r3 = LD32(r11);
+                                        ST32(r11, (r3 + 1));
+                                        r2 = LD32(r14);
+                                        ST32(88 + r2, r12);
+                                        r13 = r13 + 1;
+                                        continue;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            } else {
+                break;
+            }
+        }
+        r1 = LD32(r14);
+        r3 = LD32(84 + r1);
+        if (!(r13 >= r3)) {
+            r4 = r10;
+            while (1) {
+                r2 = LD32(r14);
+                r3 = LD32(84 + r2);
+                if (!(r13 >= r3)) {
+                    POLL();
+                    r5 = LD32(r14);
+                    SETSP((sp - 32));
+                    r0 = COPYW(0x06094450, (((r4 << 2) << 2) + (r5 + 92)), (((r13 << 2) << 2) + (r5 + 92)), 16);
+                    r13 = r13 + 1;
+                    r4 = r4 + 1;
+                    continue;
+                } else {
+                    break;
+                }
+            }
+            r1 = LD32(r14);
+            ST32(84 + r1, r4);
+            SETSP((sp - 32));
+            r0 = GCALL1(0x060A8B72, 64);
+            if (!((r0 & r0) == 0)) {
+                r3 = LD32(r14);
+                r0 = LD32(84 + r3);
+                if ((r0 & r0) == 0) {
+                    r2 = LD32(r14);
+                    ST32(88 + r2, r10);
+                }
+            }
+            r0 = LD32(r14);
+            SETPR(LD32((sp - 32)));
+            SETSP((sp - 28));
+            r0 = LD32(r0 + 84);
+            SETR(8, LD32((sp - 28)));
+            SETSP((sp - 24));
+            SETR(9, LD32((sp - 24)));
+            SETSP((sp - 20));
+            SETR(10, LD32((sp - 20)));
+            SETSP((sp - 16));
+            SETR(11, LD32((sp - 16)));
+            SETSP((sp - 12));
+            SETR(12, LD32((sp - 12)));
+            SETSP((sp - 8));
+            SETR(13, LD32((sp - 8)));
+            SETSP((sp - 4));
+            SETR(14, LD32((sp - 4)));
+            SETSP(sp);
+            return r0;
+        } else {
+            r1 = LD32(r14);
+            ST32(84 + r1, r10);
+            SETSP((sp - 32));
+            r0 = GCALL1(0x060A8B72, 64);
+            if (!((r0 & r0) == 0)) {
+                r3 = LD32(r14);
+                r0 = LD32(84 + r3);
+                if ((r0 & r0) == 0) {
+                    r2 = LD32(r14);
+                    ST32(88 + r2, r10);
+                }
+            }
+            r0 = LD32(r14);
+            SETPR(LD32((sp - 32)));
+            SETSP((sp - 28));
+            r0 = LD32(r0 + 84);
+            SETR(8, LD32((sp - 28)));
+            SETSP((sp - 24));
+            SETR(9, LD32((sp - 24)));
+            SETSP((sp - 20));
+            SETR(10, LD32((sp - 20)));
+            SETSP((sp - 16));
+            SETR(11, LD32((sp - 16)));
+            SETSP((sp - 12));
+            SETR(12, LD32((sp - 12)));
+            SETSP((sp - 8));
+            SETR(13, LD32((sp - 8)));
+            SETSP((sp - 4));
+            SETR(14, LD32((sp - 4)));
+            SETSP(sp);
+            return r0;
+        }
+    } else {
+        if (r0 == 1) {
+            r4 = r14;
+            SETR(14, LD32((sp - 4)));
+            SETSP(sp);
+            ST32((sp - 4), r14);
+            ST32((sp - 8), r13);
+            ST32((sp - 12), PR());
+            SETSP((sp - 12));
+            SETSP((sp - 16));
+            r14 = 0x060FC084;
+            ST32(sp - 16, r4);
+            r13 = LD32(0x060FC084);
+            r0 = LD32(0x304 + r13);
+            if (r0 == 1) {
+                r4 = LD32(0x308 + r13);
+                SETSP((sp - 16));
+                r0 = GCALL1(0x060AE3D4, r4);
+                r2 = LD32(sp - 16);
+                r3 = LD32(r2);
+                ST32(r2, (r3 + 1));
+                if ((r0 & r0) == 0) {
+                    r2 = LD32(r14);
+                    ST32(0x304 + r2, 2);
+                }
+                SETSP((sp - 16));
+                r0 = GCALL0(0x060A8C10);
+            }
+            r0 = LD32(r14);
+            r0 = LD32(r0 + 0x304);
+            if (r0 == 2) {
+                SETSP((sp - 16));
+                r0 = GCALL1(0x060A8B72, 64);
+                if (!((r0 & r0) == 0)) {
+                    r3 = LD32(r14);
+                    ST32(0x304 + r3, 0);
+                }
+            }
+            r0 = LD32(r14);
+            r0 = LD32(r0 + 0x304);
+            SETSP((sp - 12));
+            SETPR(LD32((sp - 12)));
+            SETSP((sp - 8));
+            SETR(13, LD32((sp - 8)));
+            SETSP((sp - 4));
+            SETR(14, LD32((sp - 4)));
+            SETSP(sp);
+            return r0;
+        } else {
+            if (r0 == 2) {
+                r4 = r14;
+                SETR(14, LD32((sp - 4)));
+                SETSP(sp);
+                ST32((sp - 4), r14);
+                ST32((sp - 8), r13);
+                ST32((sp - 12), r12);
+                ST32((sp - 16), r11);
+                r12 = r4;
+                r14 = 0x060FC084;
+                ST32((sp - 20), PR());
+                SETSP((sp - 20));
+                SETSP((sp - 28));
+                r11 = LD32(0x060FC084);
+                r0 = LD32(0x30C + r11);
+                r13 = 0;
+                if (!(r0 == 1)) {
+                    r0 = LD32(r14);
+                    r0 = LD32(r0 + 0x30C);
+                    if (!(r0 == 2)) {
+                        r0 = LD32(r14);
+                        r0 = LD32(r0 + 0x30C);
+                        if (!(r0 == 3)) {
+                            r0 = 1;
+                        } else {
+                            SETSP((sp - 28));
+                            r0 = GCALL1(0x060AE76C, (sp - 24));
+                            if ((r0 & r0) == 0) {
+                                SETSP((sp - 28));
+                                r0 = GCALL0(0x060A8C10);
+                                r2 = LD32(r12);
+                                ST32(r12, (r2 + 1));
+                                r3 = LD32(r14);
+                                ST32(0x30C + r3, r13);
+                                r3 = LD32(r14);
+                                r1 = LD32(sp - 24);
+                                r2 = LD32(0x324 + r3);
+                                ST32(r2, (r1 << 1));
+                                r3 = LD32(r14);
+                                ST32(r3 + 52, -1);
+                                r0 = r13;
+                            } else {
+                                r0 = 1;
+                            }
+                        }
+                    } else {
+                        r0 = LD32(r14);
+                        r0 = LD32(r0 + 52);
+                        if (r0 == -1) {
+                            r2 = LD32(r14);
+                            r1 = LD32(0x310 + r2);
+                            ST32(r2 + 52, r1);
+                            r6 = LD32(r14);
+                            r5 = LD32(r14);
+                            r6 = LD32(0x320 + r6);
+                            r4 = LD32(r14);
+                            r6 = LD32(r6);
+                            r5 = LD32(0x314 + r5);
+                            r4 = LD32(0x310 + r4);
+                            SETSP((sp - 28));
+                            r0 = GCALL3(0x060AE73E, r4, r5, r6);
+                            if ((r0 & r0) == 0) {
+                                SETSP((sp - 28));
+                                r0 = GCALL0(0x060A8C10);
+                                r2 = LD32(r12);
+                                ST32(r12, (r2 + 1));
+                                r3 = LD32(r14);
+                                ST32(0x30C + r3, 3);
+                                r0 = LD32(r14);
+                                r0 = LD32(r0 + 0x30C);
+                                if (!(r0 == 3)) {
+                                    r0 = 1;
+                                } else {
+                                    SETSP((sp - 28));
+                                    r0 = GCALL1(0x060AE76C, (sp - 24));
+                                    if ((r0 & r0) == 0) {
+                                        SETSP((sp - 28));
+                                        r0 = GCALL0(0x060A8C10);
+                                        r2 = LD32(r12);
+                                        ST32(r12, (r2 + 1));
+                                        r3 = LD32(r14);
+                                        ST32(0x30C + r3, r13);
+                                        r3 = LD32(r14);
+                                        r1 = LD32(sp - 24);
+                                        r2 = LD32(0x324 + r3);
+                                        ST32(r2, (r1 << 1));
+                                        r3 = LD32(r14);
+                                        ST32(r3 + 52, -1);
+                                        r0 = r13;
+                                    } else {
+                                        r0 = 1;
+                                    }
+                                }
+                            } else {
+                                r0 = 2;
+                            }
+                        } else {
+                            r0 = 2;
+                        }
+                    }
+                } else {
+                    r4 = LD32(0x310 + r11);
+                    SETSP((sp - 28));
+                    r0 = GCALL2(0x060AE6FA, r4, (sp - 28));
+                    SETSP((sp - 28));
+                    r0 = GCALL0(0x060A8C10);
+                    r3 = LD32(r12);
+                    ST32(r12, (r3 + 1));
+                    r2 = LD32(r14);
+                    r3 = LD32(0x314 + r2);
+                    r1 = LD32(sp - 28);
+                    r1 = r1 - r3;
+                    ST32(sp - 28, r1);
+                    r4 = LD32(r14);
+                    r4 = LD32(0x318 + r4);
+                    if (r1 >= r4) {
+                        r2 = r4;
+                    } else {
+                        r2 = LD32(sp - 28);
+                    }
+                    ST32(sp - 28, r2);
+                    r3 = LD32(r14);
+                    r2 = LD32(0x320 + r3);
+                    r1 = LD32(sp - 28);
+                    ST32(r2, r1);
+                    r3 = LD32(r14);
+                    r0 = LD32(0x324 + r3);
+                    if (!((r0 & r0) == 0)) {
+                        r3 = LD32(sp - 28);
+                        if (r3 > 0) {
+                            r3 = LD32(r14);
+                            ST32(0x30C + r3, 2);
+                            r0 = LD32(r14);
+                            r0 = LD32(r0 + 0x30C);
+                            if (!(r0 == 2)) {
+                                r0 = LD32(r14);
+                                r0 = LD32(r0 + 0x30C);
+                                if (!(r0 == 3)) {
+                                    r0 = 1;
+                                } else {
+                                    SETSP((sp - 28));
+                                    r0 = GCALL1(0x060AE76C, (sp - 24));
+                                    if ((r0 & r0) == 0) {
+                                        SETSP((sp - 28));
+                                        r0 = GCALL0(0x060A8C10);
+                                        r2 = LD32(r12);
+                                        ST32(r12, (r2 + 1));
+                                        r3 = LD32(r14);
+                                        ST32(0x30C + r3, r13);
+                                        r3 = LD32(r14);
+                                        r1 = LD32(sp - 24);
+                                        r2 = LD32(0x324 + r3);
+                                        ST32(r2, (r1 << 1));
+                                        r3 = LD32(r14);
+                                        ST32(r3 + 52, -1);
+                                        r0 = r13;
+                                    } else {
+                                        r0 = 1;
+                                    }
+                                }
+                            } else {
+                                r0 = LD32(r14);
+                                r0 = LD32(r0 + 52);
+                                if (r0 == -1) {
+                                    r2 = LD32(r14);
+                                    r1 = LD32(0x310 + r2);
+                                    ST32(r2 + 52, r1);
+                                    r6 = LD32(r14);
+                                    r5 = LD32(r14);
+                                    r6 = LD32(0x320 + r6);
+                                    r4 = LD32(r14);
+                                    r6 = LD32(r6);
+                                    r5 = LD32(0x314 + r5);
+                                    r4 = LD32(0x310 + r4);
+                                    SETSP((sp - 28));
+                                    r0 = GCALL3(0x060AE73E, r4, r5, r6);
+                                    if ((r0 & r0) == 0) {
+                                        SETSP((sp - 28));
+                                        r0 = GCALL0(0x060A8C10);
+                                        r2 = LD32(r12);
+                                        ST32(r12, (r2 + 1));
+                                        r3 = LD32(r14);
+                                        ST32(0x30C + r3, 3);
+                                        r0 = LD32(r14);
+                                        r0 = LD32(r0 + 0x30C);
+                                        if (!(r0 == 3)) {
+                                            r0 = 1;
+                                        } else {
+                                            SETSP((sp - 28));
+                                            r0 = GCALL1(0x060AE76C, (sp - 24));
+                                            if ((r0 & r0) == 0) {
+                                                SETSP((sp - 28));
+                                                r0 = GCALL0(0x060A8C10);
+                                                r2 = LD32(r12);
+                                                ST32(r12, (r2 + 1));
+                                                r3 = LD32(r14);
+                                                ST32(0x30C + r3, r13);
+                                                r3 = LD32(r14);
+                                                r1 = LD32(sp - 24);
+                                                r2 = LD32(0x324 + r3);
+                                                ST32(r2, (r1 << 1));
+                                                r3 = LD32(r14);
+                                                ST32(r3 + 52, -1);
+                                                r0 = r13;
+                                            } else {
+                                                r0 = 1;
+                                            }
+                                        }
+                                    } else {
+                                        r0 = 2;
+                                    }
+                                } else {
+                                    r0 = 2;
+                                }
+                            }
+                        } else {
+                            r1 = LD32(r14);
+                            ST32(0x30C + r1, r13);
+                            r3 = LD32(r14);
+                            r2 = LD32(0x324 + r3);
+                            ST32(r2, r13);
+                            r0 = r13;
+                        }
+                    } else {
+                        r2 = LD32(r14);
+                        ST32(0x30C + r2, r13);
+                        r0 = r13;
+                    }
+                }
+                SETSP((sp - 20));
+                SETPR(LD32((sp - 20)));
+                SETSP((sp - 16));
+                SETR(11, LD32((sp - 16)));
+                SETSP((sp - 12));
+                SETR(12, LD32((sp - 12)));
+                SETSP((sp - 8));
+                SETR(13, LD32((sp - 8)));
+                SETSP((sp - 4));
+                SETR(14, LD32((sp - 4)));
+                SETSP(sp);
+                return r0;
+            } else {
+                if (r0 == 3) {
+                    r4 = r14;
+                    SETR(14, LD32((sp - 4)));
+                    SETSP(sp);
+                    ST32((sp - 4), r14);
+                    ST32((sp - 8), r13);
+                    ST32((sp - 12), PR());
+                    SETSP((sp - 12));
+                    r13 = 0x060FC084;
+                    SETSP((sp - 16));
+                    ST32(sp - 16, r4);
+                    r14 = LD32(0x060FC084);
+                    r0 = LD32(0x328 + r14);
+                    if (!(r0 == 1)) {
+                        r0 = LD32(r13);
+                        r0 = LD32(r0 + 0x328);
+                        if (!(r0 == 2)) {
+                            r0 = 1;
+                        } else {
+                            SETSP((sp - 16));
+                            r0 = GCALL1(0x060956CC, 0);
+                            if (!((r0 & r0) == 0)) {
+                                r0 = 1;
+                            } else {
+                                r3 = LD32(r13);
+                                ST32(0x328 + r3, 0);
+                                r0 = 0;
+                            }
+                        }
+                    } else {
+                        r6 = LD32(0x334 + r14);
+                        r5 = LD32(0x330 + r14);
+                        r4 = LD32(0x32C + r14);
+                        SETSP((sp - 16));
+                        r0 = GCALL3(0x060AE8DA, r4, r5, r6);
+                        if ((r0 & r0) == 0) {
+                            SETSP((sp - 16));
+                            r0 = GCALL0(0x060A8C10);
+                            r2 = LD32(sp - 16);
+                            r3 = LD32(r2);
+                            ST32(r2, (r3 + 1));
+                            r2 = LD32(r13);
+                            ST32(0x328 + r2, 2);
+                            r0 = LD32(r13);
+                            r0 = LD32(r0 + 0x328);
+                            if (!(r0 == 2)) {
+                                r0 = 1;
+                            } else {
+                                SETSP((sp - 16));
+                                r0 = GCALL1(0x060956CC, 0);
+                                if (!((r0 & r0) == 0)) {
+                                    r0 = 1;
+                                } else {
+                                    r3 = LD32(r13);
+                                    ST32(0x328 + r3, 0);
+                                    r0 = 0;
+                                }
+                            }
+                        } else {
+                            r0 = 1;
+                        }
+                    }
+                    SETSP((sp - 12));
+                    SETPR(LD32((sp - 12)));
+                    SETSP((sp - 8));
+                    SETR(13, LD32((sp - 8)));
+                    SETSP((sp - 4));
+                    SETR(14, LD32((sp - 4)));
+                    SETSP(sp);
+                    return r0;
+                } else {
+                    if (r0 == 4) {
+                        SETR(14, LD32((sp - 4)));
+                        SETSP(sp);
+                        UNFRAME(sp);
+                        r0 = GJUMP1(0x060A85E4, r14);
+                        return r0;
+                    } else {
+                        if (r0 == 5) {
+                            r4 = r14;
+                            SETR(14, LD32((sp - 4)));
+                            SETSP(sp);
+                            ST32((sp - 4), r14);
+                            ST32((sp - 8), r13);
+                            ST32((sp - 12), r12);
+                            ST32((sp - 16), PR());
+                            SETSP((sp - 16));
+                            r14 = 0x060FC084;
+                            r12 = LD32(0x060FC084);
+                            r0 = LD32(0x348 + r12);
+                            r13 = r4;
+                            if (!(r0 == 1)) {
+                                r0 = LD32(r14);
+                                r0 = LD32(r0 + 0x348);
+                                if (!(r0 == 2)) {
+                                    r0 = LD32(r14);
+                                    r0 = LD32(r0 + 0x348);
+                                    if (r0 == 3) {
+                                        SETSP((sp - 16));
+                                        r0 = GCALL1(0x060A8B72, 0x100);
+                                        if (!((r0 & r0) == 0)) {
+                                            r3 = LD32(r14);
+                                            ST32(0x348 + r3, 4);
+                                        }
+                                    }
+                                    r0 = LD32(r14);
+                                    r0 = LD32(r0 + 0x348);
+                                    if (!(r0 == 4)) {
+                                        r0 = LD32(r14);
+                                        r0 = LD32(r0 + 0x348);
+                                        c46 = r0 == 5;
+                                        c1098 = c46;
+                                        if (c46) {
+                                            SETSP((sp - 16));
+                                            r0 = GCALL1(0x060A8B72, 64);
+                                            c47 = r0 == 1;
+                                            c1098 = c47;
+                                            if (c47) {
+                                                r2 = LD32(r14);
+                                                ST32(0x348 + r2, 0);
+                                                c1098 = 1;
+                                            }
+                                        }
+                                        r0 = LD32(r14);
+                                        r0 = LD32(r0 + 0x348);
+                                    } else {
+                                        r5 = LD32(r14);
+                                        r5 = LD32(0x35C + r5);
+                                        r4 = LD32(r14);
+                                        r4 = LD32(0x34C + r4);
+                                        SETSP((sp - 16));
+                                        r0 = GCALL2(0x060AE586, r4, r5);
+                                        if ((r0 & r0) == 0) {
+                                            r3 = LD32(r13);
+                                            ST32(r13, (r3 + 1));
+                                            r2 = LD32(r14);
+                                            ST32(0x348 + r2, 5);
+                                            r0 = LD32(r14);
+                                            r0 = LD32(r0 + 0x348);
+                                            c46 = r0 == 5;
+                                            c1098 = c46;
+                                            if (c46) {
+                                                SETSP((sp - 16));
+                                                r0 = GCALL1(0x060A8B72, 64);
+                                                c47 = r0 == 1;
+                                                c1098 = c47;
+                                                if (c47) {
+                                                    r2 = LD32(r14);
+                                                    ST32(0x348 + r2, 0);
+                                                    c1098 = 1;
+                                                }
+                                            }
+                                            r0 = LD32(r14);
+                                            r0 = LD32(r0 + 0x348);
+                                        } else {
+                                            r0 = 1;
+                                        }
+                                    }
+                                } else {
+                                    r7 = LD32(r14);
+                                    r6 = LD32(r14);
+                                    r7 = LD32(0x34C + r7);
+                                    r5 = LD32(r14);
+                                    r4 = LD32(r14);
+                                    r6 = LD32(0x358 + r6);
+                                    r5 = LD32(0x354 + r5);
+                                    r4 = LD32(0x350 + r4);
+                                    SETSP((sp - 16));
+                                    r0 = GCALL4(0x060AE9C2, r4, r5, r6, r7);
+                                    if ((r0 & r0) == 0) {
+                                        SETSP((sp - 16));
+                                        r0 = GCALL0(0x060A8C10);
+                                        r2 = LD32(r13);
+                                        ST32(r13, (r2 + 1));
+                                        r3 = LD32(r14);
+                                        ST32(0x348 + r3, 3);
+                                        r0 = LD32(r14);
+                                        r0 = LD32(r0 + 0x348);
+                                        if (r0 == 3) {
+                                            SETSP((sp - 16));
+                                            r0 = GCALL1(0x060A8B72, 0x100);
+                                            if (!((r0 & r0) == 0)) {
+                                                r3 = LD32(r14);
+                                                ST32(0x348 + r3, 4);
+                                            }
+                                        }
+                                        r0 = LD32(r14);
+                                        r0 = LD32(r0 + 0x348);
+                                        if (!(r0 == 4)) {
+                                            r0 = LD32(r14);
+                                            r0 = LD32(r0 + 0x348);
+                                            c46 = r0 == 5;
+                                            c1098 = c46;
+                                            if (c46) {
+                                                SETSP((sp - 16));
+                                                r0 = GCALL1(0x060A8B72, 64);
+                                                c47 = r0 == 1;
+                                                c1098 = c47;
+                                                if (c47) {
+                                                    r2 = LD32(r14);
+                                                    ST32(0x348 + r2, 0);
+                                                    c1098 = 1;
+                                                }
+                                            }
+                                            r0 = LD32(r14);
+                                            r0 = LD32(r0 + 0x348);
+                                        } else {
+                                            r5 = LD32(r14);
+                                            r5 = LD32(0x35C + r5);
+                                            r4 = LD32(r14);
+                                            r4 = LD32(0x34C + r4);
+                                            SETSP((sp - 16));
+                                            r0 = GCALL2(0x060AE586, r4, r5);
+                                            if ((r0 & r0) == 0) {
+                                                r3 = LD32(r13);
+                                                ST32(r13, (r3 + 1));
+                                                r2 = LD32(r14);
+                                                ST32(0x348 + r2, 5);
+                                                r0 = LD32(r14);
+                                                r0 = LD32(r0 + 0x348);
+                                                c46 = r0 == 5;
+                                                c1098 = c46;
+                                                if (c46) {
+                                                    SETSP((sp - 16));
+                                                    r0 = GCALL1(0x060A8B72, 64);
+                                                    c47 = r0 == 1;
+                                                    c1098 = c47;
+                                                    if (c47) {
+                                                        r2 = LD32(r14);
+                                                        ST32(0x348 + r2, 0);
+                                                        c1098 = 1;
+                                                    }
+                                                }
+                                                r0 = LD32(r14);
+                                                r0 = LD32(r0 + 0x348);
+                                            } else {
+                                                r0 = 1;
+                                            }
+                                        }
+                                    } else {
+                                        r0 = 1;
+                                    }
+                                }
+                            } else {
+                                r4 = LD32(0x34C + r12);
+                                SETSP((sp - 16));
+                                r0 = GCALL2(0x060AE5B0, r4, (0x35C + r12));
+                                r2 = LD32(r13);
+                                ST32(r13, (r2 + 1));
+                                SETSP((sp - 16));
+                                r0 = GCALL0(0x060A8C10);
+                                r4 = LD32(r14);
+                                r4 = LD32(0x34C + r4);
+                                SETSP((sp - 16));
+                                r0 = GCALL2(0x060AE586, r4, 0);
+                                if ((r0 & r0) == 0) {
+                                    SETSP((sp - 16));
+                                    r0 = GCALL0(0x060A8C10);
+                                    r2 = LD32(r13);
+                                    ST32(r13, (r2 + 1));
+                                    r3 = LD32(r14);
+                                    ST32(0x348 + r3, 2);
+                                    r0 = LD32(r14);
+                                    r0 = LD32(r0 + 0x348);
+                                    if (!(r0 == 2)) {
+                                        r0 = LD32(r14);
+                                        r0 = LD32(r0 + 0x348);
+                                        if (r0 == 3) {
+                                            SETSP((sp - 16));
+                                            r0 = GCALL1(0x060A8B72, 0x100);
+                                            if (!((r0 & r0) == 0)) {
+                                                r3 = LD32(r14);
+                                                ST32(0x348 + r3, 4);
+                                            }
+                                        }
+                                        r0 = LD32(r14);
+                                        r0 = LD32(r0 + 0x348);
+                                        if (!(r0 == 4)) {
+                                            r0 = LD32(r14);
+                                            r0 = LD32(r0 + 0x348);
+                                            c46 = r0 == 5;
+                                            c1098 = c46;
+                                            if (c46) {
+                                                SETSP((sp - 16));
+                                                r0 = GCALL1(0x060A8B72, 64);
+                                                c47 = r0 == 1;
+                                                c1098 = c47;
+                                                if (c47) {
+                                                    r2 = LD32(r14);
+                                                    ST32(0x348 + r2, 0);
+                                                    c1098 = 1;
+                                                }
+                                            }
+                                            r0 = LD32(r14);
+                                            r0 = LD32(r0 + 0x348);
+                                        } else {
+                                            r5 = LD32(r14);
+                                            r5 = LD32(0x35C + r5);
+                                            r4 = LD32(r14);
+                                            r4 = LD32(0x34C + r4);
+                                            SETSP((sp - 16));
+                                            r0 = GCALL2(0x060AE586, r4, r5);
+                                            if ((r0 & r0) == 0) {
+                                                r3 = LD32(r13);
+                                                ST32(r13, (r3 + 1));
+                                                r2 = LD32(r14);
+                                                ST32(0x348 + r2, 5);
+                                                r0 = LD32(r14);
+                                                r0 = LD32(r0 + 0x348);
+                                                c46 = r0 == 5;
+                                                c1098 = c46;
+                                                if (c46) {
+                                                    SETSP((sp - 16));
+                                                    r0 = GCALL1(0x060A8B72, 64);
+                                                    c47 = r0 == 1;
+                                                    c1098 = c47;
+                                                    if (c47) {
+                                                        r2 = LD32(r14);
+                                                        ST32(0x348 + r2, 0);
+                                                        c1098 = 1;
+                                                    }
+                                                }
+                                                r0 = LD32(r14);
+                                                r0 = LD32(r0 + 0x348);
+                                            } else {
+                                                r0 = 1;
+                                            }
+                                        }
+                                    } else {
+                                        r7 = LD32(r14);
+                                        r6 = LD32(r14);
+                                        r7 = LD32(0x34C + r7);
+                                        r5 = LD32(r14);
+                                        r4 = LD32(r14);
+                                        r6 = LD32(0x358 + r6);
+                                        r5 = LD32(0x354 + r5);
+                                        r4 = LD32(0x350 + r4);
+                                        SETSP((sp - 16));
+                                        r0 = GCALL4(0x060AE9C2, r4, r5, r6, r7);
+                                        if ((r0 & r0) == 0) {
+                                            SETSP((sp - 16));
+                                            r0 = GCALL0(0x060A8C10);
+                                            r2 = LD32(r13);
+                                            ST32(r13, (r2 + 1));
+                                            r3 = LD32(r14);
+                                            ST32(0x348 + r3, 3);
+                                            r0 = LD32(r14);
+                                            r0 = LD32(r0 + 0x348);
+                                            if (r0 == 3) {
+                                                SETSP((sp - 16));
+                                                r0 = GCALL1(0x060A8B72, 0x100);
+                                                if (!((r0 & r0) == 0)) {
+                                                    r3 = LD32(r14);
+                                                    ST32(0x348 + r3, 4);
+                                                }
+                                            }
+                                            r0 = LD32(r14);
+                                            r0 = LD32(r0 + 0x348);
+                                            if (!(r0 == 4)) {
+                                                r0 = LD32(r14);
+                                                r0 = LD32(r0 + 0x348);
+                                                c46 = r0 == 5;
+                                                c1098 = c46;
+                                                if (c46) {
+                                                    SETSP((sp - 16));
+                                                    r0 = GCALL1(0x060A8B72, 64);
+                                                    c47 = r0 == 1;
+                                                    c1098 = c47;
+                                                    if (c47) {
+                                                        r2 = LD32(r14);
+                                                        ST32(0x348 + r2, 0);
+                                                        c1098 = 1;
+                                                    }
+                                                }
+                                                r0 = LD32(r14);
+                                                r0 = LD32(r0 + 0x348);
+                                            } else {
+                                                r5 = LD32(r14);
+                                                r5 = LD32(0x35C + r5);
+                                                r4 = LD32(r14);
+                                                r4 = LD32(0x34C + r4);
+                                                SETSP((sp - 16));
+                                                r0 = GCALL2(0x060AE586, r4, r5);
+                                                if ((r0 & r0) == 0) {
+                                                    r3 = LD32(r13);
+                                                    ST32(r13, (r3 + 1));
+                                                    r2 = LD32(r14);
+                                                    ST32(0x348 + r2, 5);
+                                                    r0 = LD32(r14);
+                                                    r0 = LD32(r0 + 0x348);
+                                                    c46 = r0 == 5;
+                                                    c1098 = c46;
+                                                    if (c46) {
+                                                        SETSP((sp - 16));
+                                                        r0 = GCALL1(0x060A8B72, 64);
+                                                        c47 = r0 == 1;
+                                                        c1098 = c47;
+                                                        if (c47) {
+                                                            r2 = LD32(r14);
+                                                            ST32(0x348 + r2, 0);
+                                                            c1098 = 1;
+                                                        }
+                                                    }
+                                                    r0 = LD32(r14);
+                                                    r0 = LD32(r0 + 0x348);
+                                                } else {
+                                                    r0 = 1;
+                                                }
+                                            }
+                                        } else {
+                                            r0 = 1;
+                                        }
+                                    }
+                                } else {
+                                    r0 = 1;
+                                }
+                            }
+                            SETPR(LD32((sp - 16)));
+                            SETSP((sp - 12));
+                            SETR(12, LD32((sp - 12)));
+                            SETSP((sp - 8));
+                            SETR(13, LD32((sp - 8)));
+                            SETSP((sp - 4));
+                            SETR(14, LD32((sp - 4)));
+                            SETSP(sp);
+                            return r0;
+                        } else {
+                            if (r0 == 6) {
+                                r4 = r14;
+                                SETR(14, LD32((sp - 4)));
+                                SETSP(sp);
+                                ST32((sp - 4), r14);
+                                ST32((sp - 8), r13);
+                                ST32((sp - 12), r12);
+                                r12 = 0;
+                                r14 = 0x060FC084;
+                                ST32((sp - 16), r11);
+                                ST32((sp - 20), r10);
+                                r10 = 1;
+                                r11 = 255;
+                                ST32((sp - 24), r9);
+                                ST32((sp - 28), r8);
+                                r9 = 2;
+                                ST32((sp - 32), PR());
+                                SETSP((sp - 32));
+                                SETSP((sp - 36));
+                                r8 = 0x060AE5F4;
+                                ST32(sp - 36, r4);
+                                r13 = 0;
+                                while (1) {
+                                    r3 = LD32(r14);
+                                    r2 = LD32(0x1DC + r3);
+                                    if (!(r13 >= r2)) {
+                                        POLL();
+                                        r0 = LD32(r14);
+                                        r0 = LD32(((r0 + 0x1E4) + ((short)(((r13 << 1) + r13) << 2))) + 4);
+                                        c67 = r0 == -2;
+                                        r0 = LD32(r14);
+                                        if (!(c67)) {
+                                            r5 = r10;
+                                            r6 = LD32(r14);
+                                            r6 = LD32(((r6 + 0x1E4) + ((short)(((r13 << 1) + r13) << 2))) + 4);
+                                        } else {
+                                            r5 = r12;
+                                            r6 = r11;
+                                        }
+                                        r0 = LD32(((r0 + 0x1E4) + ((short)(((r13 << 1) + r13) << 2))) + 8);
+                                        r4 = LD32(r14);
+                                        if (!(r0 == -2)) {
+                                            r7 = LD32(r14);
+                                            r5 = r5 | r9;
+                                            r7 = LD32(((r7 + 0x1E4) + ((short)(((r13 << 1) + r13) << 2))) + 8);
+                                        } else {
+                                            r7 = r11;
+                                        }
+                                        r4 = LD32(((r4 + 0x1E4) + ((short)(((r13 << 1) + r13) << 2))));
+                                        SETR(8, r8);
+                                        SETR(9, r9);
+                                        SETR(10, r10);
+                                        SETR(11, r11);
+                                        SETR(12, r12);
+                                        SETR(13, r13);
+                                        SETR(14, r14);
+                                        SETSP((sp - 36));
+                                        SETPR(0x060A8A9E);
+                                        SETIN(0, r0);
+                                        r0 = GCALL4(r8, r4, r5, r6, r7);
+                                        if (!((r0 & r0) == 0)) {
+                                            break;
+                                        } else {
+                                            SETSP((sp - 36));
+                                            r0 = GCALL0(0x060A8C10);
+                                            r3 = LD32(sp - 36);
+                                            r13 = r13 + 1;
+                                            r2 = LD32(r3);
+                                            ST32(r3, (r2 + 1));
+                                            continue;
+                                        }
+                                    } else {
+                                        break;
+                                    }
+                                }
+                                r1 = LD32(r14);
+                                r3 = LD32(0x1DC + r1);
+                                if (!(r13 >= r3)) {
+                                    r4 = r12;
+                                    while (1) {
+                                        r2 = LD32(r14);
+                                        r3 = LD32(0x1DC + r2);
+                                        if (!(r13 >= r3)) {
+                                            POLL();
+                                            r7 = LD32(r14);
+                                            r7 = r7 + 0x1E4;
+                                            r5 = (short)(((r4 << 1) + r4) << 2);
+                                            r6 = (short)(((r13 << 1) + r13) << 2);
+                                            r2 = LD32(r7 + r6);
+                                            ST32((r7 + r5), r2);
+                                            r7 = LD32(r14);
+                                            r7 = r7 + 0x1E4;
+                                            r0 = LD32((r7 + r6) + 4);
+                                            ST32((r7 + r5) + 4, r0);
+                                            r7 = LD32(r14);
+                                            r7 = r7 + 0x1E4;
+                                            r3 = LD32((r6 + r7) + 8);
+                                            r13 = r13 + 1;
+                                            ST32((r5 + r7) + 8, r3);
+                                            r4 = r4 + 1;
+                                            continue;
+                                        } else {
+                                            break;
+                                        }
+                                    }
+                                    r1 = LD32(r14);
+                                    ST32(0x1DC + r1, r4);
+                                    SETSP((sp - 36));
+                                    r0 = GCALL1(0x060A8B72, 64);
+                                    if (!((r0 & r0) == 0)) {
+                                        r3 = LD32(r14);
+                                        r0 = LD32(0x1DC + r3);
+                                        if ((r0 & r0) == 0) {
+                                            r2 = LD32(r14);
+                                            ST32(0x1E0 + r2, r12);
+                                        }
+                                    }
+                                    r0 = LD32(r14);
+                                    r0 = LD32(r0 + 0x1DC);
+                                    SETSP((sp - 32));
+                                    SETPR(LD32((sp - 32)));
+                                    SETSP((sp - 28));
+                                    SETR(8, LD32((sp - 28)));
+                                    SETSP((sp - 24));
+                                    SETR(9, LD32((sp - 24)));
+                                    SETSP((sp - 20));
+                                    SETR(10, LD32((sp - 20)));
+                                    SETSP((sp - 16));
+                                    SETR(11, LD32((sp - 16)));
+                                    SETSP((sp - 12));
+                                    SETR(12, LD32((sp - 12)));
+                                    SETSP((sp - 8));
+                                    SETR(13, LD32((sp - 8)));
+                                    SETSP((sp - 4));
+                                    SETR(14, LD32((sp - 4)));
+                                    SETSP(sp);
+                                    return r0;
+                                } else {
+                                    r1 = LD32(r14);
+                                    ST32(0x1DC + r1, r12);
+                                    SETSP((sp - 36));
+                                    r0 = GCALL1(0x060A8B72, 64);
+                                    if (!((r0 & r0) == 0)) {
+                                        r3 = LD32(r14);
+                                        r0 = LD32(0x1DC + r3);
+                                        if ((r0 & r0) == 0) {
+                                            r2 = LD32(r14);
+                                            ST32(0x1E0 + r2, r12);
+                                        }
+                                    }
+                                    r0 = LD32(r14);
+                                    r0 = LD32(r0 + 0x1DC);
+                                    SETSP((sp - 32));
+                                    SETPR(LD32((sp - 32)));
+                                    SETSP((sp - 28));
+                                    SETR(8, LD32((sp - 28)));
+                                    SETSP((sp - 24));
+                                    SETR(9, LD32((sp - 24)));
+                                    SETSP((sp - 20));
+                                    SETR(10, LD32((sp - 20)));
+                                    SETSP((sp - 16));
+                                    SETR(11, LD32((sp - 16)));
+                                    SETSP((sp - 12));
+                                    SETR(12, LD32((sp - 12)));
+                                    SETSP((sp - 8));
+                                    SETR(13, LD32((sp - 8)));
+                                    SETSP((sp - 4));
+                                    SETR(14, LD32((sp - 4)));
+                                    SETSP(sp);
+                                    return r0;
+                                }
+                            } else {
+                                if (r0 == 7) {
+                                    r4 = r14;
+                                    SETR(14, LD32((sp - 4)));
+                                    SETSP(sp);
+                                    ST32((sp - 4), r14);
+                                    ST32((sp - 8), r13);
+                                    ST32((sp - 12), r12);
+                                    r12 = -1;
+                                    r14 = 0x060FC084;
+                                    ST32((sp - 16), r11);
+                                    ST32((sp - 20), r10);
+                                    r11 = r4;
+                                    ST32((sp - 24), PR());
+                                    SETSP((sp - 24));
+                                    r10 = 0x060A4EA0;
+                                    SETSP((sp - 48));
+                                    r0 = LD32(0x060FC084);
+                                    r0 = LD32(r0 + 0x360);
+                                    r13 = 0;
+                                    if (!(r0 == 1)) {
+                                        r0 = LD32(r14);
+                                        r0 = LD32(r0 + 0x360);
+                                        if (!(r0 == 2)) {
+                                            r0 = LD32(r14);
+                                            r0 = LD32(r0 + 0x360);
+                                            if (!(r0 == 3)) {
+                                                r0 = LD32(r14);
+                                                r0 = LD32(r0 + 0x360);
+                                                c63 = r0 == 4;
+                                                c1129 = c63;
+                                                if (!(c63)) {
+                                                    r0 = LD32(r14);
+                                                    r0 = LD32(r0 + 0x360);
+                                                } else {
+                                                    SETSP((sp - 48));
+                                                    r0 = GCALL1(0x060A8B72, 0x200);
+                                                    c64 = (r0 & r0) == 0;
+                                                    c1129 = c64;
+                                                    if (c64) {
+                                                        r0 = LD32(r14);
+                                                        r0 = LD32(r0 + 0x360);
+                                                    } else {
+                                                        r3 = LD32(r14);
+                                                        ST32(0x360 + r3, r13);
+                                                        SETR(12, r12);
+                                                        SETR(13, r13);
+                                                        SETR(14, r14);
+                                                        SETSP((sp - 48));
+                                                        SETPR(0x060A89AA);
+                                                        SETIN(0, 0x360);
+                                                        r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                        if ((r0 & r0) == 0) {
+                                                            r3 = LD32(r14);
+                                                            r1 = LD32(sp - 44);
+                                                            r2 = LD32(0x368 + r3);
+                                                            ST32(r2, r1);
+                                                            c1129 = 1;
+                                                            r0 = LD32(r14);
+                                                            r0 = LD32(r0 + 0x360);
+                                                        } else {
+                                                            r3 = LD32(r14);
+                                                            ST32(0x360 + r3, r13);
+                                                            r3 = LD32(r14);
+                                                            r2 = LD32(0x368 + r3);
+                                                            ST32(r2, r12);
+                                                            r0 = -11;
+                                                        }
+                                                    }
+                                                }
+                                            } else {
+                                                SETSP((sp - 48));
+                                                r0 = GCALL1(0x060A7C3E, (sp - 36));
+                                                r4 = LD32(0x060FC080);
+                                                if ((r4 & r4) == 0) {
+                                                    r5 = LD32(r14);
+                                                    r4 = LD32(r14);
+                                                    r5 = LD16(0x364 + r5);
+                                                    r4 = LD16(0x366 + r4);
+                                                    SETSP((sp - 48));
+                                                    r0 = GCALL2(0x060A4E50, r4, r5);
+                                                    if ((r0 & r0) == 0) {
+                                                        SETSP((sp - 48));
+                                                        r0 = GCALL0(0x060A8C10);
+                                                        r2 = LD32(r11);
+                                                        ST32(r11, (r2 + 1));
+                                                        r3 = LD32(r14);
+                                                        ST32(0x360 + r3, 4);
+                                                        r0 = LD32(r14);
+                                                        r0 = LD32(r0 + 0x360);
+                                                        c63 = r0 == 4;
+                                                        c1129 = c63;
+                                                        if (!(c63)) {
+                                                            r0 = LD32(r14);
+                                                            r0 = LD32(r0 + 0x360);
+                                                        } else {
+                                                            SETSP((sp - 48));
+                                                            r0 = GCALL1(0x060A8B72, 0x200);
+                                                            c64 = (r0 & r0) == 0;
+                                                            c1129 = c64;
+                                                            if (c64) {
+                                                                r0 = LD32(r14);
+                                                                r0 = LD32(r0 + 0x360);
+                                                            } else {
+                                                                r3 = LD32(r14);
+                                                                ST32(0x360 + r3, r13);
+                                                                SETR(12, r12);
+                                                                SETR(13, r13);
+                                                                SETR(14, r14);
+                                                                SETSP((sp - 48));
+                                                                SETPR(0x060A89AA);
+                                                                SETIN(0, 0x360);
+                                                                r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                if ((r0 & r0) == 0) {
+                                                                    r3 = LD32(r14);
+                                                                    r1 = LD32(sp - 44);
+                                                                    r2 = LD32(0x368 + r3);
+                                                                    ST32(r2, r1);
+                                                                    c1129 = 1;
+                                                                    r0 = LD32(r14);
+                                                                    r0 = LD32(r0 + 0x360);
+                                                                } else {
+                                                                    r3 = LD32(r14);
+                                                                    ST32(0x360 + r3, r13);
+                                                                    r3 = LD32(r14);
+                                                                    r2 = LD32(0x368 + r3);
+                                                                    ST32(r2, r12);
+                                                                    r0 = -11;
+                                                                }
+                                                            }
+                                                        }
+                                                    } else {
+                                                        r0 = 1;
+                                                    }
+                                                } else {
+                                                    r0 = r4;
+                                                }
+                                            }
+                                        } else {
+                                            SETSP((sp - 48));
+                                            r0 = GCALL1(0x060A8B72, 0x200);
+                                            if ((r0 & r0) == 0) {
+                                                r0 = LD32(r14);
+                                                r0 = LD32(r0 + 0x360);
+                                                if (!(r0 == 3)) {
+                                                    r0 = LD32(r14);
+                                                    r0 = LD32(r0 + 0x360);
+                                                    c63 = r0 == 4;
+                                                    c1129 = c63;
+                                                    if (!(c63)) {
+                                                        r0 = LD32(r14);
+                                                        r0 = LD32(r0 + 0x360);
+                                                    } else {
+                                                        SETSP((sp - 48));
+                                                        r0 = GCALL1(0x060A8B72, 0x200);
+                                                        c64 = (r0 & r0) == 0;
+                                                        c1129 = c64;
+                                                        if (c64) {
+                                                            r0 = LD32(r14);
+                                                            r0 = LD32(r0 + 0x360);
+                                                        } else {
+                                                            r3 = LD32(r14);
+                                                            ST32(0x360 + r3, r13);
+                                                            SETR(12, r12);
+                                                            SETR(13, r13);
+                                                            SETR(14, r14);
+                                                            SETSP((sp - 48));
+                                                            SETPR(0x060A89AA);
+                                                            SETIN(0, 0x360);
+                                                            r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                            if ((r0 & r0) == 0) {
+                                                                r3 = LD32(r14);
+                                                                r1 = LD32(sp - 44);
+                                                                r2 = LD32(0x368 + r3);
+                                                                ST32(r2, r1);
+                                                                c1129 = 1;
+                                                                r0 = LD32(r14);
+                                                                r0 = LD32(r0 + 0x360);
+                                                            } else {
+                                                                r3 = LD32(r14);
+                                                                ST32(0x360 + r3, r13);
+                                                                r3 = LD32(r14);
+                                                                r2 = LD32(0x368 + r3);
+                                                                ST32(r2, r12);
+                                                                r0 = -11;
+                                                            }
+                                                        }
+                                                    }
+                                                } else {
+                                                    SETSP((sp - 48));
+                                                    r0 = GCALL1(0x060A7C3E, (sp - 36));
+                                                    r4 = LD32(0x060FC080);
+                                                    if ((r4 & r4) == 0) {
+                                                        r5 = LD32(r14);
+                                                        r4 = LD32(r14);
+                                                        r5 = LD16(0x364 + r5);
+                                                        r4 = LD16(0x366 + r4);
+                                                        SETSP((sp - 48));
+                                                        r0 = GCALL2(0x060A4E50, r4, r5);
+                                                        if ((r0 & r0) == 0) {
+                                                            SETSP((sp - 48));
+                                                            r0 = GCALL0(0x060A8C10);
+                                                            r2 = LD32(r11);
+                                                            ST32(r11, (r2 + 1));
+                                                            r3 = LD32(r14);
+                                                            ST32(0x360 + r3, 4);
+                                                            r0 = LD32(r14);
+                                                            r0 = LD32(r0 + 0x360);
+                                                            c63 = r0 == 4;
+                                                            c1129 = c63;
+                                                            if (!(c63)) {
+                                                                r0 = LD32(r14);
+                                                                r0 = LD32(r0 + 0x360);
+                                                            } else {
+                                                                SETSP((sp - 48));
+                                                                r0 = GCALL1(0x060A8B72, 0x200);
+                                                                c64 = (r0 & r0) == 0;
+                                                                c1129 = c64;
+                                                                if (c64) {
+                                                                    r0 = LD32(r14);
+                                                                    r0 = LD32(r0 + 0x360);
+                                                                } else {
+                                                                    r3 = LD32(r14);
+                                                                    ST32(0x360 + r3, r13);
+                                                                    SETR(12, r12);
+                                                                    SETR(13, r13);
+                                                                    SETR(14, r14);
+                                                                    SETSP((sp - 48));
+                                                                    SETPR(0x060A89AA);
+                                                                    SETIN(0, 0x360);
+                                                                    r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                    if ((r0 & r0) == 0) {
+                                                                        r3 = LD32(r14);
+                                                                        r1 = LD32(sp - 44);
+                                                                        r2 = LD32(0x368 + r3);
+                                                                        ST32(r2, r1);
+                                                                        c1129 = 1;
+                                                                        r0 = LD32(r14);
+                                                                        r0 = LD32(r0 + 0x360);
+                                                                    } else {
+                                                                        r3 = LD32(r14);
+                                                                        ST32(0x360 + r3, r13);
+                                                                        r3 = LD32(r14);
+                                                                        r2 = LD32(0x368 + r3);
+                                                                        ST32(r2, r12);
+                                                                        r0 = -11;
+                                                                    }
+                                                                }
+                                                            }
+                                                        } else {
+                                                            r0 = 1;
+                                                        }
+                                                    } else {
+                                                        r0 = r4;
+                                                    }
+                                                }
+                                            } else {
+                                                SETR(10, r10);
+                                                SETR(11, r11);
+                                                SETR(12, r12);
+                                                SETR(13, r13);
+                                                SETR(14, r14);
+                                                SETSP((sp - 48));
+                                                SETPR(0x060A88FC);
+                                                SETIN(0, r0);
+                                                r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                if (!((r0 & r0) == 0)) {
+                                                    r3 = LD32(r14);
+                                                    ST32(0x360 + r3, r13);
+                                                    r3 = LD32(r14);
+                                                    r2 = LD32(0x368 + r3);
+                                                    ST32(r2, r12);
+                                                    r0 = -11;
+                                                } else {
+                                                    r2 = 0x060FC084;
+                                                    r3 = LD32(0x060FC084);
+                                                    r1 = LD16(0x364 + r3);
+                                                    r3 = LD32(sp - 48);
+                                                    if (r1 >= r3) {
+                                                        r3 = LD32(r14);
+                                                        ST32(0x360 + r3, 3);
+                                                        r0 = LD32(r14);
+                                                        r0 = LD32(r0 + 0x360);
+                                                        if (!(r0 == 3)) {
+                                                            r0 = LD32(r14);
+                                                            r0 = LD32(r0 + 0x360);
+                                                            c63 = r0 == 4;
+                                                            c1129 = c63;
+                                                            if (!(c63)) {
+                                                                r0 = LD32(r14);
+                                                                r0 = LD32(r0 + 0x360);
+                                                            } else {
+                                                                SETSP((sp - 48));
+                                                                r0 = GCALL1(0x060A8B72, 0x200);
+                                                                c64 = (r0 & r0) == 0;
+                                                                c1129 = c64;
+                                                                if (c64) {
+                                                                    r0 = LD32(r14);
+                                                                    r0 = LD32(r0 + 0x360);
+                                                                } else {
+                                                                    r3 = LD32(r14);
+                                                                    ST32(0x360 + r3, r13);
+                                                                    SETR(12, r12);
+                                                                    SETR(13, r13);
+                                                                    SETR(14, r14);
+                                                                    SETSP((sp - 48));
+                                                                    SETPR(0x060A89AA);
+                                                                    SETIN(0, 0x360);
+                                                                    r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                    if ((r0 & r0) == 0) {
+                                                                        r3 = LD32(r14);
+                                                                        r1 = LD32(sp - 44);
+                                                                        r2 = LD32(0x368 + r3);
+                                                                        ST32(r2, r1);
+                                                                        c1129 = 1;
+                                                                        r0 = LD32(r14);
+                                                                        r0 = LD32(r0 + 0x360);
+                                                                    } else {
+                                                                        r3 = LD32(r14);
+                                                                        ST32(0x360 + r3, r13);
+                                                                        r3 = LD32(r14);
+                                                                        r2 = LD32(0x368 + r3);
+                                                                        ST32(r2, r12);
+                                                                        r0 = -11;
+                                                                    }
+                                                                }
+                                                            }
+                                                        } else {
+                                                            SETSP((sp - 48));
+                                                            r0 = GCALL1(0x060A7C3E, (sp - 36));
+                                                            r4 = LD32(0x060FC080);
+                                                            if ((r4 & r4) == 0) {
+                                                                r5 = LD32(r14);
+                                                                r4 = LD32(r14);
+                                                                r5 = LD16(0x364 + r5);
+                                                                r4 = LD16(0x366 + r4);
+                                                                SETSP((sp - 48));
+                                                                r0 = GCALL2(0x060A4E50, r4, r5);
+                                                                if ((r0 & r0) == 0) {
+                                                                    SETSP((sp - 48));
+                                                                    r0 = GCALL0(0x060A8C10);
+                                                                    r2 = LD32(r11);
+                                                                    ST32(r11, (r2 + 1));
+                                                                    r3 = LD32(r14);
+                                                                    ST32(0x360 + r3, 4);
+                                                                    r0 = LD32(r14);
+                                                                    r0 = LD32(r0 + 0x360);
+                                                                    c63 = r0 == 4;
+                                                                    c1129 = c63;
+                                                                    if (!(c63)) {
+                                                                        r0 = LD32(r14);
+                                                                        r0 = LD32(r0 + 0x360);
+                                                                    } else {
+                                                                        SETSP((sp - 48));
+                                                                        r0 = GCALL1(0x060A8B72, 0x200);
+                                                                        c64 = (r0 & r0) == 0;
+                                                                        c1129 = c64;
+                                                                        if (c64) {
+                                                                            r0 = LD32(r14);
+                                                                            r0 = LD32(r0 + 0x360);
+                                                                        } else {
+                                                                            r3 = LD32(r14);
+                                                                            ST32(0x360 + r3, r13);
+                                                                            SETR(12, r12);
+                                                                            SETR(13, r13);
+                                                                            SETR(14, r14);
+                                                                            SETSP((sp - 48));
+                                                                            SETPR(0x060A89AA);
+                                                                            SETIN(0, 0x360);
+                                                                            r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                            if ((r0 & r0) == 0) {
+                                                                                r3 = LD32(r14);
+                                                                                r1 = LD32(sp - 44);
+                                                                                r2 = LD32(0x368 + r3);
+                                                                                ST32(r2, r1);
+                                                                                c1129 = 1;
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                            } else {
+                                                                                r3 = LD32(r14);
+                                                                                ST32(0x360 + r3, r13);
+                                                                                r3 = LD32(r14);
+                                                                                r2 = LD32(0x368 + r3);
+                                                                                ST32(r2, r12);
+                                                                                r0 = -11;
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                } else {
+                                                                    r0 = 1;
+                                                                }
+                                                            } else {
+                                                                r0 = r4;
+                                                            }
+                                                        }
+                                                    } else {
+                                                        r3 = LD32(sp - 44);
+                                                        r1 = LD32(sp - 48);
+                                                        r0 = LD32(r2);
+                                                        r1 = r1 + r3;
+                                                        r3 = LD16(r0 + 0x364);
+                                                        if (r1 > r3) {
+                                                            r3 = LD32(r14);
+                                                            ST32(0x360 + r3, 3);
+                                                            r0 = LD32(r14);
+                                                            r0 = LD32(r0 + 0x360);
+                                                            if (!(r0 == 3)) {
+                                                                r0 = LD32(r14);
+                                                                r0 = LD32(r0 + 0x360);
+                                                                c63 = r0 == 4;
+                                                                c1129 = c63;
+                                                                if (!(c63)) {
+                                                                    r0 = LD32(r14);
+                                                                    r0 = LD32(r0 + 0x360);
+                                                                } else {
+                                                                    SETSP((sp - 48));
+                                                                    r0 = GCALL1(0x060A8B72, 0x200);
+                                                                    c64 = (r0 & r0) == 0;
+                                                                    c1129 = c64;
+                                                                    if (c64) {
+                                                                        r0 = LD32(r14);
+                                                                        r0 = LD32(r0 + 0x360);
+                                                                    } else {
+                                                                        r3 = LD32(r14);
+                                                                        ST32(0x360 + r3, r13);
+                                                                        SETR(12, r12);
+                                                                        SETR(13, r13);
+                                                                        SETR(14, r14);
+                                                                        SETSP((sp - 48));
+                                                                        SETPR(0x060A89AA);
+                                                                        SETIN(0, 0x360);
+                                                                        r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                        if ((r0 & r0) == 0) {
+                                                                            r3 = LD32(r14);
+                                                                            r1 = LD32(sp - 44);
+                                                                            r2 = LD32(0x368 + r3);
+                                                                            ST32(r2, r1);
+                                                                            c1129 = 1;
+                                                                            r0 = LD32(r14);
+                                                                            r0 = LD32(r0 + 0x360);
+                                                                        } else {
+                                                                            r3 = LD32(r14);
+                                                                            ST32(0x360 + r3, r13);
+                                                                            r3 = LD32(r14);
+                                                                            r2 = LD32(0x368 + r3);
+                                                                            ST32(r2, r12);
+                                                                            r0 = -11;
+                                                                        }
+                                                                    }
+                                                                }
+                                                            } else {
+                                                                SETSP((sp - 48));
+                                                                r0 = GCALL1(0x060A7C3E, (sp - 36));
+                                                                r4 = LD32(0x060FC080);
+                                                                if ((r4 & r4) == 0) {
+                                                                    r5 = LD32(r14);
+                                                                    r4 = LD32(r14);
+                                                                    r5 = LD16(0x364 + r5);
+                                                                    r4 = LD16(0x366 + r4);
+                                                                    SETSP((sp - 48));
+                                                                    r0 = GCALL2(0x060A4E50, r4, r5);
+                                                                    if ((r0 & r0) == 0) {
+                                                                        SETSP((sp - 48));
+                                                                        r0 = GCALL0(0x060A8C10);
+                                                                        r2 = LD32(r11);
+                                                                        ST32(r11, (r2 + 1));
+                                                                        r3 = LD32(r14);
+                                                                        ST32(0x360 + r3, 4);
+                                                                        r0 = LD32(r14);
+                                                                        r0 = LD32(r0 + 0x360);
+                                                                        c63 = r0 == 4;
+                                                                        c1129 = c63;
+                                                                        if (!(c63)) {
+                                                                            r0 = LD32(r14);
+                                                                            r0 = LD32(r0 + 0x360);
+                                                                        } else {
+                                                                            SETSP((sp - 48));
+                                                                            r0 = GCALL1(0x060A8B72, 0x200);
+                                                                            c64 = (r0 & r0) == 0;
+                                                                            c1129 = c64;
+                                                                            if (c64) {
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                            } else {
+                                                                                r3 = LD32(r14);
+                                                                                ST32(0x360 + r3, r13);
+                                                                                SETR(12, r12);
+                                                                                SETR(13, r13);
+                                                                                SETR(14, r14);
+                                                                                SETSP((sp - 48));
+                                                                                SETPR(0x060A89AA);
+                                                                                SETIN(0, 0x360);
+                                                                                r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                if ((r0 & r0) == 0) {
+                                                                                    r3 = LD32(r14);
+                                                                                    r1 = LD32(sp - 44);
+                                                                                    r2 = LD32(0x368 + r3);
+                                                                                    ST32(r2, r1);
+                                                                                    c1129 = 1;
+                                                                                    r0 = LD32(r14);
+                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                } else {
+                                                                                    r3 = LD32(r14);
+                                                                                    ST32(0x360 + r3, r13);
+                                                                                    r3 = LD32(r14);
+                                                                                    r2 = LD32(0x368 + r3);
+                                                                                    ST32(r2, r12);
+                                                                                    r0 = -11;
+                                                                                }
+                                                                            }
+                                                                        }
+                                                                    } else {
+                                                                        r0 = 1;
+                                                                    }
+                                                                } else {
+                                                                    r0 = r4;
+                                                                }
+                                                            }
+                                                        } else {
+                                                            r3 = LD32(r14);
+                                                            ST32(0x360 + r3, r13);
+                                                            r3 = LD32(r14);
+                                                            r2 = LD32(0x368 + r3);
+                                                            ST32(r2, r12);
+                                                            r0 = -11;
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    } else {
+                                        SETR(10, r10);
+                                        SETR(11, r11);
+                                        SETR(12, r12);
+                                        SETR(13, r13);
+                                        SETR(14, r14);
+                                        SETSP((sp - 48));
+                                        SETPR(0x060A884C);
+                                        SETIN(0, r0);
+                                        r0 = GCALL4(r10, (sp - 48), (sp - 44), (sp - 40), r7);
+                                        if ((r0 & r0) == 0) {
+                                            r3 = LD32(r11);
+                                            ST32(r11, (r3 + 1));
+                                            r4 = LD32(r14);
+                                            r4 = LD16(0x364 + r4);
+                                            c50 = (r4 & r4) == 0;
+                                            c1107 = c50;
+                                            if (c50) {
+                                                r3 = LD32(r14);
+                                                ST32(0x360 + r3, 3);
+                                                r0 = LD32(r14);
+                                                r0 = LD32(r0 + 0x360);
+                                                if (!(r0 == 2)) {
+                                                    r0 = LD32(r14);
+                                                    r0 = LD32(r0 + 0x360);
+                                                    if (!(r0 == 3)) {
+                                                        r0 = LD32(r14);
+                                                        r0 = LD32(r0 + 0x360);
+                                                        c63 = r0 == 4;
+                                                        c1129 = c63;
+                                                        if (!(c63)) {
+                                                            r0 = LD32(r14);
+                                                            r0 = LD32(r0 + 0x360);
+                                                        } else {
+                                                            SETSP((sp - 48));
+                                                            r0 = GCALL1(0x060A8B72, 0x200);
+                                                            c64 = (r0 & r0) == 0;
+                                                            c1129 = c64;
+                                                            if (c64) {
+                                                                r0 = LD32(r14);
+                                                                r0 = LD32(r0 + 0x360);
+                                                            } else {
+                                                                r3 = LD32(r14);
+                                                                ST32(0x360 + r3, r13);
+                                                                SETR(12, r12);
+                                                                SETR(13, r13);
+                                                                SETR(14, r14);
+                                                                SETSP((sp - 48));
+                                                                SETPR(0x060A89AA);
+                                                                SETIN(0, 0x360);
+                                                                r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                if ((r0 & r0) == 0) {
+                                                                    r3 = LD32(r14);
+                                                                    r1 = LD32(sp - 44);
+                                                                    r2 = LD32(0x368 + r3);
+                                                                    ST32(r2, r1);
+                                                                    c1129 = 1;
+                                                                    r0 = LD32(r14);
+                                                                    r0 = LD32(r0 + 0x360);
+                                                                } else {
+                                                                    r3 = LD32(r14);
+                                                                    ST32(0x360 + r3, r13);
+                                                                    r3 = LD32(r14);
+                                                                    r2 = LD32(0x368 + r3);
+                                                                    ST32(r2, r12);
+                                                                    r0 = -11;
+                                                                }
+                                                            }
+                                                        }
+                                                    } else {
+                                                        SETSP((sp - 48));
+                                                        r0 = GCALL1(0x060A7C3E, (sp - 36));
+                                                        r4 = LD32(0x060FC080);
+                                                        if ((r4 & r4) == 0) {
+                                                            r5 = LD32(r14);
+                                                            r4 = LD32(r14);
+                                                            r5 = LD16(0x364 + r5);
+                                                            r4 = LD16(0x366 + r4);
+                                                            SETSP((sp - 48));
+                                                            r0 = GCALL2(0x060A4E50, r4, r5);
+                                                            if ((r0 & r0) == 0) {
+                                                                SETSP((sp - 48));
+                                                                r0 = GCALL0(0x060A8C10);
+                                                                r2 = LD32(r11);
+                                                                ST32(r11, (r2 + 1));
+                                                                r3 = LD32(r14);
+                                                                ST32(0x360 + r3, 4);
+                                                                r0 = LD32(r14);
+                                                                r0 = LD32(r0 + 0x360);
+                                                                c63 = r0 == 4;
+                                                                c1129 = c63;
+                                                                if (!(c63)) {
+                                                                    r0 = LD32(r14);
+                                                                    r0 = LD32(r0 + 0x360);
+                                                                } else {
+                                                                    SETSP((sp - 48));
+                                                                    r0 = GCALL1(0x060A8B72, 0x200);
+                                                                    c64 = (r0 & r0) == 0;
+                                                                    c1129 = c64;
+                                                                    if (c64) {
+                                                                        r0 = LD32(r14);
+                                                                        r0 = LD32(r0 + 0x360);
+                                                                    } else {
+                                                                        r3 = LD32(r14);
+                                                                        ST32(0x360 + r3, r13);
+                                                                        SETR(12, r12);
+                                                                        SETR(13, r13);
+                                                                        SETR(14, r14);
+                                                                        SETSP((sp - 48));
+                                                                        SETPR(0x060A89AA);
+                                                                        SETIN(0, 0x360);
+                                                                        r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                        if ((r0 & r0) == 0) {
+                                                                            r3 = LD32(r14);
+                                                                            r1 = LD32(sp - 44);
+                                                                            r2 = LD32(0x368 + r3);
+                                                                            ST32(r2, r1);
+                                                                            c1129 = 1;
+                                                                            r0 = LD32(r14);
+                                                                            r0 = LD32(r0 + 0x360);
+                                                                        } else {
+                                                                            r3 = LD32(r14);
+                                                                            ST32(0x360 + r3, r13);
+                                                                            r3 = LD32(r14);
+                                                                            r2 = LD32(0x368 + r3);
+                                                                            ST32(r2, r12);
+                                                                            r0 = -11;
+                                                                        }
+                                                                    }
+                                                                }
+                                                            } else {
+                                                                r0 = 1;
+                                                            }
+                                                        } else {
+                                                            r0 = r4;
+                                                        }
+                                                    }
+                                                } else {
+                                                    SETSP((sp - 48));
+                                                    r0 = GCALL1(0x060A8B72, 0x200);
+                                                    if ((r0 & r0) == 0) {
+                                                        r0 = LD32(r14);
+                                                        r0 = LD32(r0 + 0x360);
+                                                        if (!(r0 == 3)) {
+                                                            r0 = LD32(r14);
+                                                            r0 = LD32(r0 + 0x360);
+                                                            c63 = r0 == 4;
+                                                            c1129 = c63;
+                                                            if (!(c63)) {
+                                                                r0 = LD32(r14);
+                                                                r0 = LD32(r0 + 0x360);
+                                                            } else {
+                                                                SETSP((sp - 48));
+                                                                r0 = GCALL1(0x060A8B72, 0x200);
+                                                                c64 = (r0 & r0) == 0;
+                                                                c1129 = c64;
+                                                                if (c64) {
+                                                                    r0 = LD32(r14);
+                                                                    r0 = LD32(r0 + 0x360);
+                                                                } else {
+                                                                    r3 = LD32(r14);
+                                                                    ST32(0x360 + r3, r13);
+                                                                    SETR(12, r12);
+                                                                    SETR(13, r13);
+                                                                    SETR(14, r14);
+                                                                    SETSP((sp - 48));
+                                                                    SETPR(0x060A89AA);
+                                                                    SETIN(0, 0x360);
+                                                                    r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                    if ((r0 & r0) == 0) {
+                                                                        r3 = LD32(r14);
+                                                                        r1 = LD32(sp - 44);
+                                                                        r2 = LD32(0x368 + r3);
+                                                                        ST32(r2, r1);
+                                                                        c1129 = 1;
+                                                                        r0 = LD32(r14);
+                                                                        r0 = LD32(r0 + 0x360);
+                                                                    } else {
+                                                                        r3 = LD32(r14);
+                                                                        ST32(0x360 + r3, r13);
+                                                                        r3 = LD32(r14);
+                                                                        r2 = LD32(0x368 + r3);
+                                                                        ST32(r2, r12);
+                                                                        r0 = -11;
+                                                                    }
+                                                                }
+                                                            }
+                                                        } else {
+                                                            SETSP((sp - 48));
+                                                            r0 = GCALL1(0x060A7C3E, (sp - 36));
+                                                            r4 = LD32(0x060FC080);
+                                                            if ((r4 & r4) == 0) {
+                                                                r5 = LD32(r14);
+                                                                r4 = LD32(r14);
+                                                                r5 = LD16(0x364 + r5);
+                                                                r4 = LD16(0x366 + r4);
+                                                                SETSP((sp - 48));
+                                                                r0 = GCALL2(0x060A4E50, r4, r5);
+                                                                if ((r0 & r0) == 0) {
+                                                                    SETSP((sp - 48));
+                                                                    r0 = GCALL0(0x060A8C10);
+                                                                    r2 = LD32(r11);
+                                                                    ST32(r11, (r2 + 1));
+                                                                    r3 = LD32(r14);
+                                                                    ST32(0x360 + r3, 4);
+                                                                    r0 = LD32(r14);
+                                                                    r0 = LD32(r0 + 0x360);
+                                                                    c63 = r0 == 4;
+                                                                    c1129 = c63;
+                                                                    if (!(c63)) {
+                                                                        r0 = LD32(r14);
+                                                                        r0 = LD32(r0 + 0x360);
+                                                                    } else {
+                                                                        SETSP((sp - 48));
+                                                                        r0 = GCALL1(0x060A8B72, 0x200);
+                                                                        c64 = (r0 & r0) == 0;
+                                                                        c1129 = c64;
+                                                                        if (c64) {
+                                                                            r0 = LD32(r14);
+                                                                            r0 = LD32(r0 + 0x360);
+                                                                        } else {
+                                                                            r3 = LD32(r14);
+                                                                            ST32(0x360 + r3, r13);
+                                                                            SETR(12, r12);
+                                                                            SETR(13, r13);
+                                                                            SETR(14, r14);
+                                                                            SETSP((sp - 48));
+                                                                            SETPR(0x060A89AA);
+                                                                            SETIN(0, 0x360);
+                                                                            r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                            if ((r0 & r0) == 0) {
+                                                                                r3 = LD32(r14);
+                                                                                r1 = LD32(sp - 44);
+                                                                                r2 = LD32(0x368 + r3);
+                                                                                ST32(r2, r1);
+                                                                                c1129 = 1;
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                            } else {
+                                                                                r3 = LD32(r14);
+                                                                                ST32(0x360 + r3, r13);
+                                                                                r3 = LD32(r14);
+                                                                                r2 = LD32(0x368 + r3);
+                                                                                ST32(r2, r12);
+                                                                                r0 = -11;
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                } else {
+                                                                    r0 = 1;
+                                                                }
+                                                            } else {
+                                                                r0 = r4;
+                                                            }
+                                                        }
+                                                    } else {
+                                                        SETR(10, r10);
+                                                        SETR(11, r11);
+                                                        SETR(12, r12);
+                                                        SETR(13, r13);
+                                                        SETR(14, r14);
+                                                        SETSP((sp - 48));
+                                                        SETPR(0x060A88FC);
+                                                        SETIN(0, r0);
+                                                        r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                        if (!((r0 & r0) == 0)) {
+                                                            r3 = LD32(r14);
+                                                            ST32(0x360 + r3, r13);
+                                                            r3 = LD32(r14);
+                                                            r2 = LD32(0x368 + r3);
+                                                            ST32(r2, r12);
+                                                            r0 = -11;
+                                                        } else {
+                                                            r2 = 0x060FC084;
+                                                            r3 = LD32(0x060FC084);
+                                                            r1 = LD16(0x364 + r3);
+                                                            r3 = LD32(sp - 48);
+                                                            if (r1 >= r3) {
+                                                                r3 = LD32(r14);
+                                                                ST32(0x360 + r3, 3);
+                                                                r0 = LD32(r14);
+                                                                r0 = LD32(r0 + 0x360);
+                                                                if (!(r0 == 3)) {
+                                                                    r0 = LD32(r14);
+                                                                    r0 = LD32(r0 + 0x360);
+                                                                    c63 = r0 == 4;
+                                                                    c1129 = c63;
+                                                                    if (!(c63)) {
+                                                                        r0 = LD32(r14);
+                                                                        r0 = LD32(r0 + 0x360);
+                                                                    } else {
+                                                                        SETSP((sp - 48));
+                                                                        r0 = GCALL1(0x060A8B72, 0x200);
+                                                                        c64 = (r0 & r0) == 0;
+                                                                        c1129 = c64;
+                                                                        if (c64) {
+                                                                            r0 = LD32(r14);
+                                                                            r0 = LD32(r0 + 0x360);
+                                                                        } else {
+                                                                            r3 = LD32(r14);
+                                                                            ST32(0x360 + r3, r13);
+                                                                            SETR(12, r12);
+                                                                            SETR(13, r13);
+                                                                            SETR(14, r14);
+                                                                            SETSP((sp - 48));
+                                                                            SETPR(0x060A89AA);
+                                                                            SETIN(0, 0x360);
+                                                                            r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                            if ((r0 & r0) == 0) {
+                                                                                r3 = LD32(r14);
+                                                                                r1 = LD32(sp - 44);
+                                                                                r2 = LD32(0x368 + r3);
+                                                                                ST32(r2, r1);
+                                                                                c1129 = 1;
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                            } else {
+                                                                                r3 = LD32(r14);
+                                                                                ST32(0x360 + r3, r13);
+                                                                                r3 = LD32(r14);
+                                                                                r2 = LD32(0x368 + r3);
+                                                                                ST32(r2, r12);
+                                                                                r0 = -11;
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                } else {
+                                                                    SETSP((sp - 48));
+                                                                    r0 = GCALL1(0x060A7C3E, (sp - 36));
+                                                                    r4 = LD32(0x060FC080);
+                                                                    if ((r4 & r4) == 0) {
+                                                                        r5 = LD32(r14);
+                                                                        r4 = LD32(r14);
+                                                                        r5 = LD16(0x364 + r5);
+                                                                        r4 = LD16(0x366 + r4);
+                                                                        SETSP((sp - 48));
+                                                                        r0 = GCALL2(0x060A4E50, r4, r5);
+                                                                        if ((r0 & r0) == 0) {
+                                                                            SETSP((sp - 48));
+                                                                            r0 = GCALL0(0x060A8C10);
+                                                                            r2 = LD32(r11);
+                                                                            ST32(r11, (r2 + 1));
+                                                                            r3 = LD32(r14);
+                                                                            ST32(0x360 + r3, 4);
+                                                                            r0 = LD32(r14);
+                                                                            r0 = LD32(r0 + 0x360);
+                                                                            c63 = r0 == 4;
+                                                                            c1129 = c63;
+                                                                            if (!(c63)) {
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                            } else {
+                                                                                SETSP((sp - 48));
+                                                                                r0 = GCALL1(0x060A8B72, 0x200);
+                                                                                c64 = (r0 & r0) == 0;
+                                                                                c1129 = c64;
+                                                                                if (c64) {
+                                                                                    r0 = LD32(r14);
+                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                } else {
+                                                                                    r3 = LD32(r14);
+                                                                                    ST32(0x360 + r3, r13);
+                                                                                    SETR(12, r12);
+                                                                                    SETR(13, r13);
+                                                                                    SETR(14, r14);
+                                                                                    SETSP((sp - 48));
+                                                                                    SETPR(0x060A89AA);
+                                                                                    SETIN(0, 0x360);
+                                                                                    r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                    if ((r0 & r0) == 0) {
+                                                                                        r3 = LD32(r14);
+                                                                                        r1 = LD32(sp - 44);
+                                                                                        r2 = LD32(0x368 + r3);
+                                                                                        ST32(r2, r1);
+                                                                                        c1129 = 1;
+                                                                                        r0 = LD32(r14);
+                                                                                        r0 = LD32(r0 + 0x360);
+                                                                                    } else {
+                                                                                        r3 = LD32(r14);
+                                                                                        ST32(0x360 + r3, r13);
+                                                                                        r3 = LD32(r14);
+                                                                                        r2 = LD32(0x368 + r3);
+                                                                                        ST32(r2, r12);
+                                                                                        r0 = -11;
+                                                                                    }
+                                                                                }
+                                                                            }
+                                                                        } else {
+                                                                            r0 = 1;
+                                                                        }
+                                                                    } else {
+                                                                        r0 = r4;
+                                                                    }
+                                                                }
+                                                            } else {
+                                                                r3 = LD32(sp - 44);
+                                                                r1 = LD32(sp - 48);
+                                                                r0 = LD32(r2);
+                                                                r1 = r1 + r3;
+                                                                r3 = LD16(r0 + 0x364);
+                                                                if (r1 > r3) {
+                                                                    r3 = LD32(r14);
+                                                                    ST32(0x360 + r3, 3);
+                                                                    r0 = LD32(r14);
+                                                                    r0 = LD32(r0 + 0x360);
+                                                                    if (!(r0 == 3)) {
+                                                                        r0 = LD32(r14);
+                                                                        r0 = LD32(r0 + 0x360);
+                                                                        c63 = r0 == 4;
+                                                                        c1129 = c63;
+                                                                        if (!(c63)) {
+                                                                            r0 = LD32(r14);
+                                                                            r0 = LD32(r0 + 0x360);
+                                                                        } else {
+                                                                            SETSP((sp - 48));
+                                                                            r0 = GCALL1(0x060A8B72, 0x200);
+                                                                            c64 = (r0 & r0) == 0;
+                                                                            c1129 = c64;
+                                                                            if (c64) {
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                            } else {
+                                                                                r3 = LD32(r14);
+                                                                                ST32(0x360 + r3, r13);
+                                                                                SETR(12, r12);
+                                                                                SETR(13, r13);
+                                                                                SETR(14, r14);
+                                                                                SETSP((sp - 48));
+                                                                                SETPR(0x060A89AA);
+                                                                                SETIN(0, 0x360);
+                                                                                r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                if ((r0 & r0) == 0) {
+                                                                                    r3 = LD32(r14);
+                                                                                    r1 = LD32(sp - 44);
+                                                                                    r2 = LD32(0x368 + r3);
+                                                                                    ST32(r2, r1);
+                                                                                    c1129 = 1;
+                                                                                    r0 = LD32(r14);
+                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                } else {
+                                                                                    r3 = LD32(r14);
+                                                                                    ST32(0x360 + r3, r13);
+                                                                                    r3 = LD32(r14);
+                                                                                    r2 = LD32(0x368 + r3);
+                                                                                    ST32(r2, r12);
+                                                                                    r0 = -11;
+                                                                                }
+                                                                            }
+                                                                        }
+                                                                    } else {
+                                                                        SETSP((sp - 48));
+                                                                        r0 = GCALL1(0x060A7C3E, (sp - 36));
+                                                                        r4 = LD32(0x060FC080);
+                                                                        if ((r4 & r4) == 0) {
+                                                                            r5 = LD32(r14);
+                                                                            r4 = LD32(r14);
+                                                                            r5 = LD16(0x364 + r5);
+                                                                            r4 = LD16(0x366 + r4);
+                                                                            SETSP((sp - 48));
+                                                                            r0 = GCALL2(0x060A4E50, r4, r5);
+                                                                            if ((r0 & r0) == 0) {
+                                                                                SETSP((sp - 48));
+                                                                                r0 = GCALL0(0x060A8C10);
+                                                                                r2 = LD32(r11);
+                                                                                ST32(r11, (r2 + 1));
+                                                                                r3 = LD32(r14);
+                                                                                ST32(0x360 + r3, 4);
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                                c63 = r0 == 4;
+                                                                                c1129 = c63;
+                                                                                if (!(c63)) {
+                                                                                    r0 = LD32(r14);
+                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                } else {
+                                                                                    SETSP((sp - 48));
+                                                                                    r0 = GCALL1(0x060A8B72, 0x200);
+                                                                                    c64 = (r0 & r0) == 0;
+                                                                                    c1129 = c64;
+                                                                                    if (c64) {
+                                                                                        r0 = LD32(r14);
+                                                                                        r0 = LD32(r0 + 0x360);
+                                                                                    } else {
+                                                                                        r3 = LD32(r14);
+                                                                                        ST32(0x360 + r3, r13);
+                                                                                        SETR(12, r12);
+                                                                                        SETR(13, r13);
+                                                                                        SETR(14, r14);
+                                                                                        SETSP((sp - 48));
+                                                                                        SETPR(0x060A89AA);
+                                                                                        SETIN(0, 0x360);
+                                                                                        r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                        if ((r0 & r0) == 0) {
+                                                                                            r3 = LD32(r14);
+                                                                                            r1 = LD32(sp - 44);
+                                                                                            r2 = LD32(0x368 + r3);
+                                                                                            ST32(r2, r1);
+                                                                                            c1129 = 1;
+                                                                                            r0 = LD32(r14);
+                                                                                            r0 = LD32(r0 + 0x360);
+                                                                                        } else {
+                                                                                            r3 = LD32(r14);
+                                                                                            ST32(0x360 + r3, r13);
+                                                                                            r3 = LD32(r14);
+                                                                                            r2 = LD32(0x368 + r3);
+                                                                                            ST32(r2, r12);
+                                                                                            r0 = -11;
+                                                                                        }
+                                                                                    }
+                                                                                }
+                                                                            } else {
+                                                                                r0 = 1;
+                                                                            }
+                                                                        } else {
+                                                                            r0 = r4;
+                                                                        }
+                                                                    }
+                                                                } else {
+                                                                    r3 = LD32(r14);
+                                                                    ST32(0x360 + r3, r13);
+                                                                    r3 = LD32(r14);
+                                                                    r2 = LD32(0x368 + r3);
+                                                                    ST32(r2, r12);
+                                                                    r0 = -11;
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            } else {
+                                                c51 = r4 == 1;
+                                                c1107 = c51;
+                                                if (c51) {
+                                                    r3 = LD32(r14);
+                                                    ST32(0x360 + r3, 3);
+                                                    r0 = LD32(r14);
+                                                    r0 = LD32(r0 + 0x360);
+                                                    if (!(r0 == 2)) {
+                                                        r0 = LD32(r14);
+                                                        r0 = LD32(r0 + 0x360);
+                                                        if (!(r0 == 3)) {
+                                                            r0 = LD32(r14);
+                                                            r0 = LD32(r0 + 0x360);
+                                                            c63 = r0 == 4;
+                                                            c1129 = c63;
+                                                            if (!(c63)) {
+                                                                r0 = LD32(r14);
+                                                                r0 = LD32(r0 + 0x360);
+                                                            } else {
+                                                                SETSP((sp - 48));
+                                                                r0 = GCALL1(0x060A8B72, 0x200);
+                                                                c64 = (r0 & r0) == 0;
+                                                                c1129 = c64;
+                                                                if (c64) {
+                                                                    r0 = LD32(r14);
+                                                                    r0 = LD32(r0 + 0x360);
+                                                                } else {
+                                                                    r3 = LD32(r14);
+                                                                    ST32(0x360 + r3, r13);
+                                                                    SETR(12, r12);
+                                                                    SETR(13, r13);
+                                                                    SETR(14, r14);
+                                                                    SETSP((sp - 48));
+                                                                    SETPR(0x060A89AA);
+                                                                    SETIN(0, 0x360);
+                                                                    r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                    if ((r0 & r0) == 0) {
+                                                                        r3 = LD32(r14);
+                                                                        r1 = LD32(sp - 44);
+                                                                        r2 = LD32(0x368 + r3);
+                                                                        ST32(r2, r1);
+                                                                        c1129 = 1;
+                                                                        r0 = LD32(r14);
+                                                                        r0 = LD32(r0 + 0x360);
+                                                                    } else {
+                                                                        r3 = LD32(r14);
+                                                                        ST32(0x360 + r3, r13);
+                                                                        r3 = LD32(r14);
+                                                                        r2 = LD32(0x368 + r3);
+                                                                        ST32(r2, r12);
+                                                                        r0 = -11;
+                                                                    }
+                                                                }
+                                                            }
+                                                        } else {
+                                                            SETSP((sp - 48));
+                                                            r0 = GCALL1(0x060A7C3E, (sp - 36));
+                                                            r4 = LD32(0x060FC080);
+                                                            if ((r4 & r4) == 0) {
+                                                                r5 = LD32(r14);
+                                                                r4 = LD32(r14);
+                                                                r5 = LD16(0x364 + r5);
+                                                                r4 = LD16(0x366 + r4);
+                                                                SETSP((sp - 48));
+                                                                r0 = GCALL2(0x060A4E50, r4, r5);
+                                                                if ((r0 & r0) == 0) {
+                                                                    SETSP((sp - 48));
+                                                                    r0 = GCALL0(0x060A8C10);
+                                                                    r2 = LD32(r11);
+                                                                    ST32(r11, (r2 + 1));
+                                                                    r3 = LD32(r14);
+                                                                    ST32(0x360 + r3, 4);
+                                                                    r0 = LD32(r14);
+                                                                    r0 = LD32(r0 + 0x360);
+                                                                    c63 = r0 == 4;
+                                                                    c1129 = c63;
+                                                                    if (!(c63)) {
+                                                                        r0 = LD32(r14);
+                                                                        r0 = LD32(r0 + 0x360);
+                                                                    } else {
+                                                                        SETSP((sp - 48));
+                                                                        r0 = GCALL1(0x060A8B72, 0x200);
+                                                                        c64 = (r0 & r0) == 0;
+                                                                        c1129 = c64;
+                                                                        if (c64) {
+                                                                            r0 = LD32(r14);
+                                                                            r0 = LD32(r0 + 0x360);
+                                                                        } else {
+                                                                            r3 = LD32(r14);
+                                                                            ST32(0x360 + r3, r13);
+                                                                            SETR(12, r12);
+                                                                            SETR(13, r13);
+                                                                            SETR(14, r14);
+                                                                            SETSP((sp - 48));
+                                                                            SETPR(0x060A89AA);
+                                                                            SETIN(0, 0x360);
+                                                                            r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                            if ((r0 & r0) == 0) {
+                                                                                r3 = LD32(r14);
+                                                                                r1 = LD32(sp - 44);
+                                                                                r2 = LD32(0x368 + r3);
+                                                                                ST32(r2, r1);
+                                                                                c1129 = 1;
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                            } else {
+                                                                                r3 = LD32(r14);
+                                                                                ST32(0x360 + r3, r13);
+                                                                                r3 = LD32(r14);
+                                                                                r2 = LD32(0x368 + r3);
+                                                                                ST32(r2, r12);
+                                                                                r0 = -11;
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                } else {
+                                                                    r0 = 1;
+                                                                }
+                                                            } else {
+                                                                r0 = r4;
+                                                            }
+                                                        }
+                                                    } else {
+                                                        SETSP((sp - 48));
+                                                        r0 = GCALL1(0x060A8B72, 0x200);
+                                                        if ((r0 & r0) == 0) {
+                                                            r0 = LD32(r14);
+                                                            r0 = LD32(r0 + 0x360);
+                                                            if (!(r0 == 3)) {
+                                                                r0 = LD32(r14);
+                                                                r0 = LD32(r0 + 0x360);
+                                                                c63 = r0 == 4;
+                                                                c1129 = c63;
+                                                                if (!(c63)) {
+                                                                    r0 = LD32(r14);
+                                                                    r0 = LD32(r0 + 0x360);
+                                                                } else {
+                                                                    SETSP((sp - 48));
+                                                                    r0 = GCALL1(0x060A8B72, 0x200);
+                                                                    c64 = (r0 & r0) == 0;
+                                                                    c1129 = c64;
+                                                                    if (c64) {
+                                                                        r0 = LD32(r14);
+                                                                        r0 = LD32(r0 + 0x360);
+                                                                    } else {
+                                                                        r3 = LD32(r14);
+                                                                        ST32(0x360 + r3, r13);
+                                                                        SETR(12, r12);
+                                                                        SETR(13, r13);
+                                                                        SETR(14, r14);
+                                                                        SETSP((sp - 48));
+                                                                        SETPR(0x060A89AA);
+                                                                        SETIN(0, 0x360);
+                                                                        r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                        if ((r0 & r0) == 0) {
+                                                                            r3 = LD32(r14);
+                                                                            r1 = LD32(sp - 44);
+                                                                            r2 = LD32(0x368 + r3);
+                                                                            ST32(r2, r1);
+                                                                            c1129 = 1;
+                                                                            r0 = LD32(r14);
+                                                                            r0 = LD32(r0 + 0x360);
+                                                                        } else {
+                                                                            r3 = LD32(r14);
+                                                                            ST32(0x360 + r3, r13);
+                                                                            r3 = LD32(r14);
+                                                                            r2 = LD32(0x368 + r3);
+                                                                            ST32(r2, r12);
+                                                                            r0 = -11;
+                                                                        }
+                                                                    }
+                                                                }
+                                                            } else {
+                                                                SETSP((sp - 48));
+                                                                r0 = GCALL1(0x060A7C3E, (sp - 36));
+                                                                r4 = LD32(0x060FC080);
+                                                                if ((r4 & r4) == 0) {
+                                                                    r5 = LD32(r14);
+                                                                    r4 = LD32(r14);
+                                                                    r5 = LD16(0x364 + r5);
+                                                                    r4 = LD16(0x366 + r4);
+                                                                    SETSP((sp - 48));
+                                                                    r0 = GCALL2(0x060A4E50, r4, r5);
+                                                                    if ((r0 & r0) == 0) {
+                                                                        SETSP((sp - 48));
+                                                                        r0 = GCALL0(0x060A8C10);
+                                                                        r2 = LD32(r11);
+                                                                        ST32(r11, (r2 + 1));
+                                                                        r3 = LD32(r14);
+                                                                        ST32(0x360 + r3, 4);
+                                                                        r0 = LD32(r14);
+                                                                        r0 = LD32(r0 + 0x360);
+                                                                        c63 = r0 == 4;
+                                                                        c1129 = c63;
+                                                                        if (!(c63)) {
+                                                                            r0 = LD32(r14);
+                                                                            r0 = LD32(r0 + 0x360);
+                                                                        } else {
+                                                                            SETSP((sp - 48));
+                                                                            r0 = GCALL1(0x060A8B72, 0x200);
+                                                                            c64 = (r0 & r0) == 0;
+                                                                            c1129 = c64;
+                                                                            if (c64) {
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                            } else {
+                                                                                r3 = LD32(r14);
+                                                                                ST32(0x360 + r3, r13);
+                                                                                SETR(12, r12);
+                                                                                SETR(13, r13);
+                                                                                SETR(14, r14);
+                                                                                SETSP((sp - 48));
+                                                                                SETPR(0x060A89AA);
+                                                                                SETIN(0, 0x360);
+                                                                                r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                if ((r0 & r0) == 0) {
+                                                                                    r3 = LD32(r14);
+                                                                                    r1 = LD32(sp - 44);
+                                                                                    r2 = LD32(0x368 + r3);
+                                                                                    ST32(r2, r1);
+                                                                                    c1129 = 1;
+                                                                                    r0 = LD32(r14);
+                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                } else {
+                                                                                    r3 = LD32(r14);
+                                                                                    ST32(0x360 + r3, r13);
+                                                                                    r3 = LD32(r14);
+                                                                                    r2 = LD32(0x368 + r3);
+                                                                                    ST32(r2, r12);
+                                                                                    r0 = -11;
+                                                                                }
+                                                                            }
+                                                                        }
+                                                                    } else {
+                                                                        r0 = 1;
+                                                                    }
+                                                                } else {
+                                                                    r0 = r4;
+                                                                }
+                                                            }
+                                                        } else {
+                                                            SETR(10, r10);
+                                                            SETR(11, r11);
+                                                            SETR(12, r12);
+                                                            SETR(13, r13);
+                                                            SETR(14, r14);
+                                                            SETSP((sp - 48));
+                                                            SETPR(0x060A88FC);
+                                                            SETIN(0, r0);
+                                                            r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                            if (!((r0 & r0) == 0)) {
+                                                                r3 = LD32(r14);
+                                                                ST32(0x360 + r3, r13);
+                                                                r3 = LD32(r14);
+                                                                r2 = LD32(0x368 + r3);
+                                                                ST32(r2, r12);
+                                                                r0 = -11;
+                                                            } else {
+                                                                r2 = 0x060FC084;
+                                                                r3 = LD32(0x060FC084);
+                                                                r1 = LD16(0x364 + r3);
+                                                                r3 = LD32(sp - 48);
+                                                                if (r1 >= r3) {
+                                                                    r3 = LD32(r14);
+                                                                    ST32(0x360 + r3, 3);
+                                                                    r0 = LD32(r14);
+                                                                    r0 = LD32(r0 + 0x360);
+                                                                    if (!(r0 == 3)) {
+                                                                        r0 = LD32(r14);
+                                                                        r0 = LD32(r0 + 0x360);
+                                                                        c63 = r0 == 4;
+                                                                        c1129 = c63;
+                                                                        if (!(c63)) {
+                                                                            r0 = LD32(r14);
+                                                                            r0 = LD32(r0 + 0x360);
+                                                                        } else {
+                                                                            SETSP((sp - 48));
+                                                                            r0 = GCALL1(0x060A8B72, 0x200);
+                                                                            c64 = (r0 & r0) == 0;
+                                                                            c1129 = c64;
+                                                                            if (c64) {
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                            } else {
+                                                                                r3 = LD32(r14);
+                                                                                ST32(0x360 + r3, r13);
+                                                                                SETR(12, r12);
+                                                                                SETR(13, r13);
+                                                                                SETR(14, r14);
+                                                                                SETSP((sp - 48));
+                                                                                SETPR(0x060A89AA);
+                                                                                SETIN(0, 0x360);
+                                                                                r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                if ((r0 & r0) == 0) {
+                                                                                    r3 = LD32(r14);
+                                                                                    r1 = LD32(sp - 44);
+                                                                                    r2 = LD32(0x368 + r3);
+                                                                                    ST32(r2, r1);
+                                                                                    c1129 = 1;
+                                                                                    r0 = LD32(r14);
+                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                } else {
+                                                                                    r3 = LD32(r14);
+                                                                                    ST32(0x360 + r3, r13);
+                                                                                    r3 = LD32(r14);
+                                                                                    r2 = LD32(0x368 + r3);
+                                                                                    ST32(r2, r12);
+                                                                                    r0 = -11;
+                                                                                }
+                                                                            }
+                                                                        }
+                                                                    } else {
+                                                                        SETSP((sp - 48));
+                                                                        r0 = GCALL1(0x060A7C3E, (sp - 36));
+                                                                        r4 = LD32(0x060FC080);
+                                                                        if ((r4 & r4) == 0) {
+                                                                            r5 = LD32(r14);
+                                                                            r4 = LD32(r14);
+                                                                            r5 = LD16(0x364 + r5);
+                                                                            r4 = LD16(0x366 + r4);
+                                                                            SETSP((sp - 48));
+                                                                            r0 = GCALL2(0x060A4E50, r4, r5);
+                                                                            if ((r0 & r0) == 0) {
+                                                                                SETSP((sp - 48));
+                                                                                r0 = GCALL0(0x060A8C10);
+                                                                                r2 = LD32(r11);
+                                                                                ST32(r11, (r2 + 1));
+                                                                                r3 = LD32(r14);
+                                                                                ST32(0x360 + r3, 4);
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                                c63 = r0 == 4;
+                                                                                c1129 = c63;
+                                                                                if (!(c63)) {
+                                                                                    r0 = LD32(r14);
+                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                } else {
+                                                                                    SETSP((sp - 48));
+                                                                                    r0 = GCALL1(0x060A8B72, 0x200);
+                                                                                    c64 = (r0 & r0) == 0;
+                                                                                    c1129 = c64;
+                                                                                    if (c64) {
+                                                                                        r0 = LD32(r14);
+                                                                                        r0 = LD32(r0 + 0x360);
+                                                                                    } else {
+                                                                                        r3 = LD32(r14);
+                                                                                        ST32(0x360 + r3, r13);
+                                                                                        SETR(12, r12);
+                                                                                        SETR(13, r13);
+                                                                                        SETR(14, r14);
+                                                                                        SETSP((sp - 48));
+                                                                                        SETPR(0x060A89AA);
+                                                                                        SETIN(0, 0x360);
+                                                                                        r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                        if ((r0 & r0) == 0) {
+                                                                                            r3 = LD32(r14);
+                                                                                            r1 = LD32(sp - 44);
+                                                                                            r2 = LD32(0x368 + r3);
+                                                                                            ST32(r2, r1);
+                                                                                            c1129 = 1;
+                                                                                            r0 = LD32(r14);
+                                                                                            r0 = LD32(r0 + 0x360);
+                                                                                        } else {
+                                                                                            r3 = LD32(r14);
+                                                                                            ST32(0x360 + r3, r13);
+                                                                                            r3 = LD32(r14);
+                                                                                            r2 = LD32(0x368 + r3);
+                                                                                            ST32(r2, r12);
+                                                                                            r0 = -11;
+                                                                                        }
+                                                                                    }
+                                                                                }
+                                                                            } else {
+                                                                                r0 = 1;
+                                                                            }
+                                                                        } else {
+                                                                            r0 = r4;
+                                                                        }
+                                                                    }
+                                                                } else {
+                                                                    r3 = LD32(sp - 44);
+                                                                    r1 = LD32(sp - 48);
+                                                                    r0 = LD32(r2);
+                                                                    r1 = r1 + r3;
+                                                                    r3 = LD16(r0 + 0x364);
+                                                                    if (r1 > r3) {
+                                                                        r3 = LD32(r14);
+                                                                        ST32(0x360 + r3, 3);
+                                                                        r0 = LD32(r14);
+                                                                        r0 = LD32(r0 + 0x360);
+                                                                        if (!(r0 == 3)) {
+                                                                            r0 = LD32(r14);
+                                                                            r0 = LD32(r0 + 0x360);
+                                                                            c63 = r0 == 4;
+                                                                            c1129 = c63;
+                                                                            if (!(c63)) {
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                            } else {
+                                                                                SETSP((sp - 48));
+                                                                                r0 = GCALL1(0x060A8B72, 0x200);
+                                                                                c64 = (r0 & r0) == 0;
+                                                                                c1129 = c64;
+                                                                                if (c64) {
+                                                                                    r0 = LD32(r14);
+                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                } else {
+                                                                                    r3 = LD32(r14);
+                                                                                    ST32(0x360 + r3, r13);
+                                                                                    SETR(12, r12);
+                                                                                    SETR(13, r13);
+                                                                                    SETR(14, r14);
+                                                                                    SETSP((sp - 48));
+                                                                                    SETPR(0x060A89AA);
+                                                                                    SETIN(0, 0x360);
+                                                                                    r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                    if ((r0 & r0) == 0) {
+                                                                                        r3 = LD32(r14);
+                                                                                        r1 = LD32(sp - 44);
+                                                                                        r2 = LD32(0x368 + r3);
+                                                                                        ST32(r2, r1);
+                                                                                        c1129 = 1;
+                                                                                        r0 = LD32(r14);
+                                                                                        r0 = LD32(r0 + 0x360);
+                                                                                    } else {
+                                                                                        r3 = LD32(r14);
+                                                                                        ST32(0x360 + r3, r13);
+                                                                                        r3 = LD32(r14);
+                                                                                        r2 = LD32(0x368 + r3);
+                                                                                        ST32(r2, r12);
+                                                                                        r0 = -11;
+                                                                                    }
+                                                                                }
+                                                                            }
+                                                                        } else {
+                                                                            SETSP((sp - 48));
+                                                                            r0 = GCALL1(0x060A7C3E, (sp - 36));
+                                                                            r4 = LD32(0x060FC080);
+                                                                            if ((r4 & r4) == 0) {
+                                                                                r5 = LD32(r14);
+                                                                                r4 = LD32(r14);
+                                                                                r5 = LD16(0x364 + r5);
+                                                                                r4 = LD16(0x366 + r4);
+                                                                                SETSP((sp - 48));
+                                                                                r0 = GCALL2(0x060A4E50, r4, r5);
+                                                                                if ((r0 & r0) == 0) {
+                                                                                    SETSP((sp - 48));
+                                                                                    r0 = GCALL0(0x060A8C10);
+                                                                                    r2 = LD32(r11);
+                                                                                    ST32(r11, (r2 + 1));
+                                                                                    r3 = LD32(r14);
+                                                                                    ST32(0x360 + r3, 4);
+                                                                                    r0 = LD32(r14);
+                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                    c63 = r0 == 4;
+                                                                                    c1129 = c63;
+                                                                                    if (!(c63)) {
+                                                                                        r0 = LD32(r14);
+                                                                                        r0 = LD32(r0 + 0x360);
+                                                                                    } else {
+                                                                                        SETSP((sp - 48));
+                                                                                        r0 = GCALL1(0x060A8B72, 0x200);
+                                                                                        c64 = (r0 & r0) == 0;
+                                                                                        c1129 = c64;
+                                                                                        if (c64) {
+                                                                                            r0 = LD32(r14);
+                                                                                            r0 = LD32(r0 + 0x360);
+                                                                                        } else {
+                                                                                            r3 = LD32(r14);
+                                                                                            ST32(0x360 + r3, r13);
+                                                                                            SETR(12, r12);
+                                                                                            SETR(13, r13);
+                                                                                            SETR(14, r14);
+                                                                                            SETSP((sp - 48));
+                                                                                            SETPR(0x060A89AA);
+                                                                                            SETIN(0, 0x360);
+                                                                                            r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                            if ((r0 & r0) == 0) {
+                                                                                                r3 = LD32(r14);
+                                                                                                r1 = LD32(sp - 44);
+                                                                                                r2 = LD32(0x368 + r3);
+                                                                                                ST32(r2, r1);
+                                                                                                c1129 = 1;
+                                                                                                r0 = LD32(r14);
+                                                                                                r0 = LD32(r0 + 0x360);
+                                                                                            } else {
+                                                                                                r3 = LD32(r14);
+                                                                                                ST32(0x360 + r3, r13);
+                                                                                                r3 = LD32(r14);
+                                                                                                r2 = LD32(0x368 + r3);
+                                                                                                ST32(r2, r12);
+                                                                                                r0 = -11;
+                                                                                            }
+                                                                                        }
+                                                                                    }
+                                                                                } else {
+                                                                                    r0 = 1;
+                                                                                }
+                                                                            } else {
+                                                                                r0 = r4;
+                                                                            }
+                                                                        }
+                                                                    } else {
+                                                                        r3 = LD32(r14);
+                                                                        ST32(0x360 + r3, r13);
+                                                                        r3 = LD32(r14);
+                                                                        r2 = LD32(0x368 + r3);
+                                                                        ST32(r2, r12);
+                                                                        r0 = -11;
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                } else {
+                                                    r2 = LD32(sp - 48);
+                                                    if (r2 > r4) {
+                                                        r5 = LD32(r14);
+                                                        r5 = LD16(0x364 + r5);
+                                                        SETSP((sp - 48));
+                                                        r0 = GCALL2(0x060A4E78, 23, r5);
+                                                        if ((r0 & r0) == 0) {
+                                                            r3 = LD32(r11);
+                                                            ST32(r11, (r3 + 1));
+                                                            r2 = LD32(r14);
+                                                            ST32(0x360 + r2, 2);
+                                                            r0 = LD32(r14);
+                                                            r0 = LD32(r0 + 0x360);
+                                                            if (!(r0 == 2)) {
+                                                                r0 = LD32(r14);
+                                                                r0 = LD32(r0 + 0x360);
+                                                                if (!(r0 == 3)) {
+                                                                    r0 = LD32(r14);
+                                                                    r0 = LD32(r0 + 0x360);
+                                                                    c63 = r0 == 4;
+                                                                    c1129 = c63;
+                                                                    if (!(c63)) {
+                                                                        r0 = LD32(r14);
+                                                                        r0 = LD32(r0 + 0x360);
+                                                                    } else {
+                                                                        SETSP((sp - 48));
+                                                                        r0 = GCALL1(0x060A8B72, 0x200);
+                                                                        c64 = (r0 & r0) == 0;
+                                                                        c1129 = c64;
+                                                                        if (c64) {
+                                                                            r0 = LD32(r14);
+                                                                            r0 = LD32(r0 + 0x360);
+                                                                        } else {
+                                                                            r3 = LD32(r14);
+                                                                            ST32(0x360 + r3, r13);
+                                                                            SETR(12, r12);
+                                                                            SETR(13, r13);
+                                                                            SETR(14, r14);
+                                                                            SETSP((sp - 48));
+                                                                            SETPR(0x060A89AA);
+                                                                            SETIN(0, 0x360);
+                                                                            r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                            if ((r0 & r0) == 0) {
+                                                                                r3 = LD32(r14);
+                                                                                r1 = LD32(sp - 44);
+                                                                                r2 = LD32(0x368 + r3);
+                                                                                ST32(r2, r1);
+                                                                                c1129 = 1;
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                            } else {
+                                                                                r3 = LD32(r14);
+                                                                                ST32(0x360 + r3, r13);
+                                                                                r3 = LD32(r14);
+                                                                                r2 = LD32(0x368 + r3);
+                                                                                ST32(r2, r12);
+                                                                                r0 = -11;
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                } else {
+                                                                    SETSP((sp - 48));
+                                                                    r0 = GCALL1(0x060A7C3E, (sp - 36));
+                                                                    r4 = LD32(0x060FC080);
+                                                                    if ((r4 & r4) == 0) {
+                                                                        r5 = LD32(r14);
+                                                                        r4 = LD32(r14);
+                                                                        r5 = LD16(0x364 + r5);
+                                                                        r4 = LD16(0x366 + r4);
+                                                                        SETSP((sp - 48));
+                                                                        r0 = GCALL2(0x060A4E50, r4, r5);
+                                                                        if ((r0 & r0) == 0) {
+                                                                            SETSP((sp - 48));
+                                                                            r0 = GCALL0(0x060A8C10);
+                                                                            r2 = LD32(r11);
+                                                                            ST32(r11, (r2 + 1));
+                                                                            r3 = LD32(r14);
+                                                                            ST32(0x360 + r3, 4);
+                                                                            r0 = LD32(r14);
+                                                                            r0 = LD32(r0 + 0x360);
+                                                                            c63 = r0 == 4;
+                                                                            c1129 = c63;
+                                                                            if (!(c63)) {
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                            } else {
+                                                                                SETSP((sp - 48));
+                                                                                r0 = GCALL1(0x060A8B72, 0x200);
+                                                                                c64 = (r0 & r0) == 0;
+                                                                                c1129 = c64;
+                                                                                if (c64) {
+                                                                                    r0 = LD32(r14);
+                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                } else {
+                                                                                    r3 = LD32(r14);
+                                                                                    ST32(0x360 + r3, r13);
+                                                                                    SETR(12, r12);
+                                                                                    SETR(13, r13);
+                                                                                    SETR(14, r14);
+                                                                                    SETSP((sp - 48));
+                                                                                    SETPR(0x060A89AA);
+                                                                                    SETIN(0, 0x360);
+                                                                                    r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                    if ((r0 & r0) == 0) {
+                                                                                        r3 = LD32(r14);
+                                                                                        r1 = LD32(sp - 44);
+                                                                                        r2 = LD32(0x368 + r3);
+                                                                                        ST32(r2, r1);
+                                                                                        c1129 = 1;
+                                                                                        r0 = LD32(r14);
+                                                                                        r0 = LD32(r0 + 0x360);
+                                                                                    } else {
+                                                                                        r3 = LD32(r14);
+                                                                                        ST32(0x360 + r3, r13);
+                                                                                        r3 = LD32(r14);
+                                                                                        r2 = LD32(0x368 + r3);
+                                                                                        ST32(r2, r12);
+                                                                                        r0 = -11;
+                                                                                    }
+                                                                                }
+                                                                            }
+                                                                        } else {
+                                                                            r0 = 1;
+                                                                        }
+                                                                    } else {
+                                                                        r0 = r4;
+                                                                    }
+                                                                }
+                                                            } else {
+                                                                SETSP((sp - 48));
+                                                                r0 = GCALL1(0x060A8B72, 0x200);
+                                                                if ((r0 & r0) == 0) {
+                                                                    r0 = LD32(r14);
+                                                                    r0 = LD32(r0 + 0x360);
+                                                                    if (!(r0 == 3)) {
+                                                                        r0 = LD32(r14);
+                                                                        r0 = LD32(r0 + 0x360);
+                                                                        c63 = r0 == 4;
+                                                                        c1129 = c63;
+                                                                        if (!(c63)) {
+                                                                            r0 = LD32(r14);
+                                                                            r0 = LD32(r0 + 0x360);
+                                                                        } else {
+                                                                            SETSP((sp - 48));
+                                                                            r0 = GCALL1(0x060A8B72, 0x200);
+                                                                            c64 = (r0 & r0) == 0;
+                                                                            c1129 = c64;
+                                                                            if (c64) {
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                            } else {
+                                                                                r3 = LD32(r14);
+                                                                                ST32(0x360 + r3, r13);
+                                                                                SETR(12, r12);
+                                                                                SETR(13, r13);
+                                                                                SETR(14, r14);
+                                                                                SETSP((sp - 48));
+                                                                                SETPR(0x060A89AA);
+                                                                                SETIN(0, 0x360);
+                                                                                r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                if ((r0 & r0) == 0) {
+                                                                                    r3 = LD32(r14);
+                                                                                    r1 = LD32(sp - 44);
+                                                                                    r2 = LD32(0x368 + r3);
+                                                                                    ST32(r2, r1);
+                                                                                    c1129 = 1;
+                                                                                    r0 = LD32(r14);
+                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                } else {
+                                                                                    r3 = LD32(r14);
+                                                                                    ST32(0x360 + r3, r13);
+                                                                                    r3 = LD32(r14);
+                                                                                    r2 = LD32(0x368 + r3);
+                                                                                    ST32(r2, r12);
+                                                                                    r0 = -11;
+                                                                                }
+                                                                            }
+                                                                        }
+                                                                    } else {
+                                                                        SETSP((sp - 48));
+                                                                        r0 = GCALL1(0x060A7C3E, (sp - 36));
+                                                                        r4 = LD32(0x060FC080);
+                                                                        if ((r4 & r4) == 0) {
+                                                                            r5 = LD32(r14);
+                                                                            r4 = LD32(r14);
+                                                                            r5 = LD16(0x364 + r5);
+                                                                            r4 = LD16(0x366 + r4);
+                                                                            SETSP((sp - 48));
+                                                                            r0 = GCALL2(0x060A4E50, r4, r5);
+                                                                            if ((r0 & r0) == 0) {
+                                                                                SETSP((sp - 48));
+                                                                                r0 = GCALL0(0x060A8C10);
+                                                                                r2 = LD32(r11);
+                                                                                ST32(r11, (r2 + 1));
+                                                                                r3 = LD32(r14);
+                                                                                ST32(0x360 + r3, 4);
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                                c63 = r0 == 4;
+                                                                                c1129 = c63;
+                                                                                if (!(c63)) {
+                                                                                    r0 = LD32(r14);
+                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                } else {
+                                                                                    SETSP((sp - 48));
+                                                                                    r0 = GCALL1(0x060A8B72, 0x200);
+                                                                                    c64 = (r0 & r0) == 0;
+                                                                                    c1129 = c64;
+                                                                                    if (c64) {
+                                                                                        r0 = LD32(r14);
+                                                                                        r0 = LD32(r0 + 0x360);
+                                                                                    } else {
+                                                                                        r3 = LD32(r14);
+                                                                                        ST32(0x360 + r3, r13);
+                                                                                        SETR(12, r12);
+                                                                                        SETR(13, r13);
+                                                                                        SETR(14, r14);
+                                                                                        SETSP((sp - 48));
+                                                                                        SETPR(0x060A89AA);
+                                                                                        SETIN(0, 0x360);
+                                                                                        r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                        if ((r0 & r0) == 0) {
+                                                                                            r3 = LD32(r14);
+                                                                                            r1 = LD32(sp - 44);
+                                                                                            r2 = LD32(0x368 + r3);
+                                                                                            ST32(r2, r1);
+                                                                                            c1129 = 1;
+                                                                                            r0 = LD32(r14);
+                                                                                            r0 = LD32(r0 + 0x360);
+                                                                                        } else {
+                                                                                            r3 = LD32(r14);
+                                                                                            ST32(0x360 + r3, r13);
+                                                                                            r3 = LD32(r14);
+                                                                                            r2 = LD32(0x368 + r3);
+                                                                                            ST32(r2, r12);
+                                                                                            r0 = -11;
+                                                                                        }
+                                                                                    }
+                                                                                }
+                                                                            } else {
+                                                                                r0 = 1;
+                                                                            }
+                                                                        } else {
+                                                                            r0 = r4;
+                                                                        }
+                                                                    }
+                                                                } else {
+                                                                    SETR(10, r10);
+                                                                    SETR(11, r11);
+                                                                    SETR(12, r12);
+                                                                    SETR(13, r13);
+                                                                    SETR(14, r14);
+                                                                    SETSP((sp - 48));
+                                                                    SETPR(0x060A88FC);
+                                                                    SETIN(0, r0);
+                                                                    r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                    if (!((r0 & r0) == 0)) {
+                                                                        r3 = LD32(r14);
+                                                                        ST32(0x360 + r3, r13);
+                                                                        r3 = LD32(r14);
+                                                                        r2 = LD32(0x368 + r3);
+                                                                        ST32(r2, r12);
+                                                                        r0 = -11;
+                                                                    } else {
+                                                                        r2 = 0x060FC084;
+                                                                        r3 = LD32(0x060FC084);
+                                                                        r1 = LD16(0x364 + r3);
+                                                                        r3 = LD32(sp - 48);
+                                                                        if (r1 >= r3) {
+                                                                            r3 = LD32(r14);
+                                                                            ST32(0x360 + r3, 3);
+                                                                            r0 = LD32(r14);
+                                                                            r0 = LD32(r0 + 0x360);
+                                                                            if (!(r0 == 3)) {
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                                c63 = r0 == 4;
+                                                                                c1129 = c63;
+                                                                                if (!(c63)) {
+                                                                                    r0 = LD32(r14);
+                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                } else {
+                                                                                    SETSP((sp - 48));
+                                                                                    r0 = GCALL1(0x060A8B72, 0x200);
+                                                                                    c64 = (r0 & r0) == 0;
+                                                                                    c1129 = c64;
+                                                                                    if (c64) {
+                                                                                        r0 = LD32(r14);
+                                                                                        r0 = LD32(r0 + 0x360);
+                                                                                    } else {
+                                                                                        r3 = LD32(r14);
+                                                                                        ST32(0x360 + r3, r13);
+                                                                                        SETR(12, r12);
+                                                                                        SETR(13, r13);
+                                                                                        SETR(14, r14);
+                                                                                        SETSP((sp - 48));
+                                                                                        SETPR(0x060A89AA);
+                                                                                        SETIN(0, 0x360);
+                                                                                        r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                        if ((r0 & r0) == 0) {
+                                                                                            r3 = LD32(r14);
+                                                                                            r1 = LD32(sp - 44);
+                                                                                            r2 = LD32(0x368 + r3);
+                                                                                            ST32(r2, r1);
+                                                                                            c1129 = 1;
+                                                                                            r0 = LD32(r14);
+                                                                                            r0 = LD32(r0 + 0x360);
+                                                                                        } else {
+                                                                                            r3 = LD32(r14);
+                                                                                            ST32(0x360 + r3, r13);
+                                                                                            r3 = LD32(r14);
+                                                                                            r2 = LD32(0x368 + r3);
+                                                                                            ST32(r2, r12);
+                                                                                            r0 = -11;
+                                                                                        }
+                                                                                    }
+                                                                                }
+                                                                            } else {
+                                                                                SETSP((sp - 48));
+                                                                                r0 = GCALL1(0x060A7C3E, (sp - 36));
+                                                                                r4 = LD32(0x060FC080);
+                                                                                if ((r4 & r4) == 0) {
+                                                                                    r5 = LD32(r14);
+                                                                                    r4 = LD32(r14);
+                                                                                    r5 = LD16(0x364 + r5);
+                                                                                    r4 = LD16(0x366 + r4);
+                                                                                    SETSP((sp - 48));
+                                                                                    r0 = GCALL2(0x060A4E50, r4, r5);
+                                                                                    if ((r0 & r0) == 0) {
+                                                                                        SETSP((sp - 48));
+                                                                                        r0 = GCALL0(0x060A8C10);
+                                                                                        r2 = LD32(r11);
+                                                                                        ST32(r11, (r2 + 1));
+                                                                                        r3 = LD32(r14);
+                                                                                        ST32(0x360 + r3, 4);
+                                                                                        r0 = LD32(r14);
+                                                                                        r0 = LD32(r0 + 0x360);
+                                                                                        c63 = r0 == 4;
+                                                                                        c1129 = c63;
+                                                                                        if (!(c63)) {
+                                                                                            r0 = LD32(r14);
+                                                                                            r0 = LD32(r0 + 0x360);
+                                                                                        } else {
+                                                                                            SETSP((sp - 48));
+                                                                                            r0 = GCALL1(0x060A8B72, 0x200);
+                                                                                            c64 = (r0 & r0) == 0;
+                                                                                            c1129 = c64;
+                                                                                            if (c64) {
+                                                                                                r0 = LD32(r14);
+                                                                                                r0 = LD32(r0 + 0x360);
+                                                                                            } else {
+                                                                                                r3 = LD32(r14);
+                                                                                                ST32(0x360 + r3, r13);
+                                                                                                SETR(12, r12);
+                                                                                                SETR(13, r13);
+                                                                                                SETR(14, r14);
+                                                                                                SETSP((sp - 48));
+                                                                                                SETPR(0x060A89AA);
+                                                                                                SETIN(0, 0x360);
+                                                                                                r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                                if ((r0 & r0) == 0) {
+                                                                                                    r3 = LD32(r14);
+                                                                                                    r1 = LD32(sp - 44);
+                                                                                                    r2 = LD32(0x368 + r3);
+                                                                                                    ST32(r2, r1);
+                                                                                                    c1129 = 1;
+                                                                                                    r0 = LD32(r14);
+                                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                                } else {
+                                                                                                    r3 = LD32(r14);
+                                                                                                    ST32(0x360 + r3, r13);
+                                                                                                    r3 = LD32(r14);
+                                                                                                    r2 = LD32(0x368 + r3);
+                                                                                                    ST32(r2, r12);
+                                                                                                    r0 = -11;
+                                                                                                }
+                                                                                            }
+                                                                                        }
+                                                                                    } else {
+                                                                                        r0 = 1;
+                                                                                    }
+                                                                                } else {
+                                                                                    r0 = r4;
+                                                                                }
+                                                                            }
+                                                                        } else {
+                                                                            r3 = LD32(sp - 44);
+                                                                            r1 = LD32(sp - 48);
+                                                                            r0 = LD32(r2);
+                                                                            r1 = r1 + r3;
+                                                                            r3 = LD16(r0 + 0x364);
+                                                                            if (r1 > r3) {
+                                                                                r3 = LD32(r14);
+                                                                                ST32(0x360 + r3, 3);
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                                if (!(r0 == 3)) {
+                                                                                    r0 = LD32(r14);
+                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                    c63 = r0 == 4;
+                                                                                    c1129 = c63;
+                                                                                    if (!(c63)) {
+                                                                                        r0 = LD32(r14);
+                                                                                        r0 = LD32(r0 + 0x360);
+                                                                                    } else {
+                                                                                        SETSP((sp - 48));
+                                                                                        r0 = GCALL1(0x060A8B72, 0x200);
+                                                                                        c64 = (r0 & r0) == 0;
+                                                                                        c1129 = c64;
+                                                                                        if (c64) {
+                                                                                            r0 = LD32(r14);
+                                                                                            r0 = LD32(r0 + 0x360);
+                                                                                        } else {
+                                                                                            r3 = LD32(r14);
+                                                                                            ST32(0x360 + r3, r13);
+                                                                                            SETR(12, r12);
+                                                                                            SETR(13, r13);
+                                                                                            SETR(14, r14);
+                                                                                            SETSP((sp - 48));
+                                                                                            SETPR(0x060A89AA);
+                                                                                            SETIN(0, 0x360);
+                                                                                            r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                            if ((r0 & r0) == 0) {
+                                                                                                r3 = LD32(r14);
+                                                                                                r1 = LD32(sp - 44);
+                                                                                                r2 = LD32(0x368 + r3);
+                                                                                                ST32(r2, r1);
+                                                                                                c1129 = 1;
+                                                                                                r0 = LD32(r14);
+                                                                                                r0 = LD32(r0 + 0x360);
+                                                                                            } else {
+                                                                                                r3 = LD32(r14);
+                                                                                                ST32(0x360 + r3, r13);
+                                                                                                r3 = LD32(r14);
+                                                                                                r2 = LD32(0x368 + r3);
+                                                                                                ST32(r2, r12);
+                                                                                                r0 = -11;
+                                                                                            }
+                                                                                        }
+                                                                                    }
+                                                                                } else {
+                                                                                    SETSP((sp - 48));
+                                                                                    r0 = GCALL1(0x060A7C3E, (sp - 36));
+                                                                                    r4 = LD32(0x060FC080);
+                                                                                    if ((r4 & r4) == 0) {
+                                                                                        r5 = LD32(r14);
+                                                                                        r4 = LD32(r14);
+                                                                                        r5 = LD16(0x364 + r5);
+                                                                                        r4 = LD16(0x366 + r4);
+                                                                                        SETSP((sp - 48));
+                                                                                        r0 = GCALL2(0x060A4E50, r4, r5);
+                                                                                        if ((r0 & r0) == 0) {
+                                                                                            SETSP((sp - 48));
+                                                                                            r0 = GCALL0(0x060A8C10);
+                                                                                            r2 = LD32(r11);
+                                                                                            ST32(r11, (r2 + 1));
+                                                                                            r3 = LD32(r14);
+                                                                                            ST32(0x360 + r3, 4);
+                                                                                            r0 = LD32(r14);
+                                                                                            r0 = LD32(r0 + 0x360);
+                                                                                            c63 = r0 == 4;
+                                                                                            c1129 = c63;
+                                                                                            if (!(c63)) {
+                                                                                                r0 = LD32(r14);
+                                                                                                r0 = LD32(r0 + 0x360);
+                                                                                            } else {
+                                                                                                SETSP((sp - 48));
+                                                                                                r0 = GCALL1(0x060A8B72, 0x200);
+                                                                                                c64 = (r0 & r0) == 0;
+                                                                                                c1129 = c64;
+                                                                                                if (c64) {
+                                                                                                    r0 = LD32(r14);
+                                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                                } else {
+                                                                                                    r3 = LD32(r14);
+                                                                                                    ST32(0x360 + r3, r13);
+                                                                                                    SETR(12, r12);
+                                                                                                    SETR(13, r13);
+                                                                                                    SETR(14, r14);
+                                                                                                    SETSP((sp - 48));
+                                                                                                    SETPR(0x060A89AA);
+                                                                                                    SETIN(0, 0x360);
+                                                                                                    r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                                    if ((r0 & r0) == 0) {
+                                                                                                        r3 = LD32(r14);
+                                                                                                        r1 = LD32(sp - 44);
+                                                                                                        r2 = LD32(0x368 + r3);
+                                                                                                        ST32(r2, r1);
+                                                                                                        c1129 = 1;
+                                                                                                        r0 = LD32(r14);
+                                                                                                        r0 = LD32(r0 + 0x360);
+                                                                                                    } else {
+                                                                                                        r3 = LD32(r14);
+                                                                                                        ST32(0x360 + r3, r13);
+                                                                                                        r3 = LD32(r14);
+                                                                                                        r2 = LD32(0x368 + r3);
+                                                                                                        ST32(r2, r12);
+                                                                                                        r0 = -11;
+                                                                                                    }
+                                                                                                }
+                                                                                            }
+                                                                                        } else {
+                                                                                            r0 = 1;
+                                                                                        }
+                                                                                    } else {
+                                                                                        r0 = r4;
+                                                                                    }
+                                                                                }
+                                                                            } else {
+                                                                                r3 = LD32(r14);
+                                                                                ST32(0x360 + r3, r13);
+                                                                                r3 = LD32(r14);
+                                                                                r2 = LD32(0x368 + r3);
+                                                                                ST32(r2, r12);
+                                                                                r0 = -11;
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        } else {
+                                                            r3 = LD32(r14);
+                                                            ST32(0x360 + r3, r13);
+                                                            r3 = LD32(r14);
+                                                            r2 = LD32(0x368 + r3);
+                                                            ST32(r2, r12);
+                                                            r0 = -11;
+                                                        }
+                                                    } else {
+                                                        r3 = LD32(sp - 44);
+                                                        r1 = LD32(sp - 48);
+                                                        c53 = r4 >= (r1 + r3);
+                                                        c1107 = c53;
+                                                        if (c53) {
+                                                            r5 = LD32(r14);
+                                                            r5 = LD16(0x364 + r5);
+                                                            SETSP((sp - 48));
+                                                            r0 = GCALL2(0x060A4E78, 23, r5);
+                                                            if ((r0 & r0) == 0) {
+                                                                r3 = LD32(r11);
+                                                                ST32(r11, (r3 + 1));
+                                                                r2 = LD32(r14);
+                                                                ST32(0x360 + r2, 2);
+                                                                r0 = LD32(r14);
+                                                                r0 = LD32(r0 + 0x360);
+                                                                if (!(r0 == 2)) {
+                                                                    r0 = LD32(r14);
+                                                                    r0 = LD32(r0 + 0x360);
+                                                                    if (!(r0 == 3)) {
+                                                                        r0 = LD32(r14);
+                                                                        r0 = LD32(r0 + 0x360);
+                                                                        c63 = r0 == 4;
+                                                                        c1129 = c63;
+                                                                        if (!(c63)) {
+                                                                            r0 = LD32(r14);
+                                                                            r0 = LD32(r0 + 0x360);
+                                                                        } else {
+                                                                            SETSP((sp - 48));
+                                                                            r0 = GCALL1(0x060A8B72, 0x200);
+                                                                            c64 = (r0 & r0) == 0;
+                                                                            c1129 = c64;
+                                                                            if (c64) {
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                            } else {
+                                                                                r3 = LD32(r14);
+                                                                                ST32(0x360 + r3, r13);
+                                                                                SETR(12, r12);
+                                                                                SETR(13, r13);
+                                                                                SETR(14, r14);
+                                                                                SETSP((sp - 48));
+                                                                                SETPR(0x060A89AA);
+                                                                                SETIN(0, 0x360);
+                                                                                r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                if ((r0 & r0) == 0) {
+                                                                                    r3 = LD32(r14);
+                                                                                    r1 = LD32(sp - 44);
+                                                                                    r2 = LD32(0x368 + r3);
+                                                                                    ST32(r2, r1);
+                                                                                    c1129 = 1;
+                                                                                    r0 = LD32(r14);
+                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                } else {
+                                                                                    r3 = LD32(r14);
+                                                                                    ST32(0x360 + r3, r13);
+                                                                                    r3 = LD32(r14);
+                                                                                    r2 = LD32(0x368 + r3);
+                                                                                    ST32(r2, r12);
+                                                                                    r0 = -11;
+                                                                                }
+                                                                            }
+                                                                        }
+                                                                    } else {
+                                                                        SETSP((sp - 48));
+                                                                        r0 = GCALL1(0x060A7C3E, (sp - 36));
+                                                                        r4 = LD32(0x060FC080);
+                                                                        if ((r4 & r4) == 0) {
+                                                                            r5 = LD32(r14);
+                                                                            r4 = LD32(r14);
+                                                                            r5 = LD16(0x364 + r5);
+                                                                            r4 = LD16(0x366 + r4);
+                                                                            SETSP((sp - 48));
+                                                                            r0 = GCALL2(0x060A4E50, r4, r5);
+                                                                            if ((r0 & r0) == 0) {
+                                                                                SETSP((sp - 48));
+                                                                                r0 = GCALL0(0x060A8C10);
+                                                                                r2 = LD32(r11);
+                                                                                ST32(r11, (r2 + 1));
+                                                                                r3 = LD32(r14);
+                                                                                ST32(0x360 + r3, 4);
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                                c63 = r0 == 4;
+                                                                                c1129 = c63;
+                                                                                if (!(c63)) {
+                                                                                    r0 = LD32(r14);
+                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                } else {
+                                                                                    SETSP((sp - 48));
+                                                                                    r0 = GCALL1(0x060A8B72, 0x200);
+                                                                                    c64 = (r0 & r0) == 0;
+                                                                                    c1129 = c64;
+                                                                                    if (c64) {
+                                                                                        r0 = LD32(r14);
+                                                                                        r0 = LD32(r0 + 0x360);
+                                                                                    } else {
+                                                                                        r3 = LD32(r14);
+                                                                                        ST32(0x360 + r3, r13);
+                                                                                        SETR(12, r12);
+                                                                                        SETR(13, r13);
+                                                                                        SETR(14, r14);
+                                                                                        SETSP((sp - 48));
+                                                                                        SETPR(0x060A89AA);
+                                                                                        SETIN(0, 0x360);
+                                                                                        r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                        if ((r0 & r0) == 0) {
+                                                                                            r3 = LD32(r14);
+                                                                                            r1 = LD32(sp - 44);
+                                                                                            r2 = LD32(0x368 + r3);
+                                                                                            ST32(r2, r1);
+                                                                                            c1129 = 1;
+                                                                                            r0 = LD32(r14);
+                                                                                            r0 = LD32(r0 + 0x360);
+                                                                                        } else {
+                                                                                            r3 = LD32(r14);
+                                                                                            ST32(0x360 + r3, r13);
+                                                                                            r3 = LD32(r14);
+                                                                                            r2 = LD32(0x368 + r3);
+                                                                                            ST32(r2, r12);
+                                                                                            r0 = -11;
+                                                                                        }
+                                                                                    }
+                                                                                }
+                                                                            } else {
+                                                                                r0 = 1;
+                                                                            }
+                                                                        } else {
+                                                                            r0 = r4;
+                                                                        }
+                                                                    }
+                                                                } else {
+                                                                    SETSP((sp - 48));
+                                                                    r0 = GCALL1(0x060A8B72, 0x200);
+                                                                    if ((r0 & r0) == 0) {
+                                                                        r0 = LD32(r14);
+                                                                        r0 = LD32(r0 + 0x360);
+                                                                        if (!(r0 == 3)) {
+                                                                            r0 = LD32(r14);
+                                                                            r0 = LD32(r0 + 0x360);
+                                                                            c63 = r0 == 4;
+                                                                            c1129 = c63;
+                                                                            if (!(c63)) {
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                            } else {
+                                                                                SETSP((sp - 48));
+                                                                                r0 = GCALL1(0x060A8B72, 0x200);
+                                                                                c64 = (r0 & r0) == 0;
+                                                                                c1129 = c64;
+                                                                                if (c64) {
+                                                                                    r0 = LD32(r14);
+                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                } else {
+                                                                                    r3 = LD32(r14);
+                                                                                    ST32(0x360 + r3, r13);
+                                                                                    SETR(12, r12);
+                                                                                    SETR(13, r13);
+                                                                                    SETR(14, r14);
+                                                                                    SETSP((sp - 48));
+                                                                                    SETPR(0x060A89AA);
+                                                                                    SETIN(0, 0x360);
+                                                                                    r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                    if ((r0 & r0) == 0) {
+                                                                                        r3 = LD32(r14);
+                                                                                        r1 = LD32(sp - 44);
+                                                                                        r2 = LD32(0x368 + r3);
+                                                                                        ST32(r2, r1);
+                                                                                        c1129 = 1;
+                                                                                        r0 = LD32(r14);
+                                                                                        r0 = LD32(r0 + 0x360);
+                                                                                    } else {
+                                                                                        r3 = LD32(r14);
+                                                                                        ST32(0x360 + r3, r13);
+                                                                                        r3 = LD32(r14);
+                                                                                        r2 = LD32(0x368 + r3);
+                                                                                        ST32(r2, r12);
+                                                                                        r0 = -11;
+                                                                                    }
+                                                                                }
+                                                                            }
+                                                                        } else {
+                                                                            SETSP((sp - 48));
+                                                                            r0 = GCALL1(0x060A7C3E, (sp - 36));
+                                                                            r4 = LD32(0x060FC080);
+                                                                            if ((r4 & r4) == 0) {
+                                                                                r5 = LD32(r14);
+                                                                                r4 = LD32(r14);
+                                                                                r5 = LD16(0x364 + r5);
+                                                                                r4 = LD16(0x366 + r4);
+                                                                                SETSP((sp - 48));
+                                                                                r0 = GCALL2(0x060A4E50, r4, r5);
+                                                                                if ((r0 & r0) == 0) {
+                                                                                    SETSP((sp - 48));
+                                                                                    r0 = GCALL0(0x060A8C10);
+                                                                                    r2 = LD32(r11);
+                                                                                    ST32(r11, (r2 + 1));
+                                                                                    r3 = LD32(r14);
+                                                                                    ST32(0x360 + r3, 4);
+                                                                                    r0 = LD32(r14);
+                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                    c63 = r0 == 4;
+                                                                                    c1129 = c63;
+                                                                                    if (!(c63)) {
+                                                                                        r0 = LD32(r14);
+                                                                                        r0 = LD32(r0 + 0x360);
+                                                                                    } else {
+                                                                                        SETSP((sp - 48));
+                                                                                        r0 = GCALL1(0x060A8B72, 0x200);
+                                                                                        c64 = (r0 & r0) == 0;
+                                                                                        c1129 = c64;
+                                                                                        if (c64) {
+                                                                                            r0 = LD32(r14);
+                                                                                            r0 = LD32(r0 + 0x360);
+                                                                                        } else {
+                                                                                            r3 = LD32(r14);
+                                                                                            ST32(0x360 + r3, r13);
+                                                                                            SETR(12, r12);
+                                                                                            SETR(13, r13);
+                                                                                            SETR(14, r14);
+                                                                                            SETSP((sp - 48));
+                                                                                            SETPR(0x060A89AA);
+                                                                                            SETIN(0, 0x360);
+                                                                                            r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                            if ((r0 & r0) == 0) {
+                                                                                                r3 = LD32(r14);
+                                                                                                r1 = LD32(sp - 44);
+                                                                                                r2 = LD32(0x368 + r3);
+                                                                                                ST32(r2, r1);
+                                                                                                c1129 = 1;
+                                                                                                r0 = LD32(r14);
+                                                                                                r0 = LD32(r0 + 0x360);
+                                                                                            } else {
+                                                                                                r3 = LD32(r14);
+                                                                                                ST32(0x360 + r3, r13);
+                                                                                                r3 = LD32(r14);
+                                                                                                r2 = LD32(0x368 + r3);
+                                                                                                ST32(r2, r12);
+                                                                                                r0 = -11;
+                                                                                            }
+                                                                                        }
+                                                                                    }
+                                                                                } else {
+                                                                                    r0 = 1;
+                                                                                }
+                                                                            } else {
+                                                                                r0 = r4;
+                                                                            }
+                                                                        }
+                                                                    } else {
+                                                                        SETR(10, r10);
+                                                                        SETR(11, r11);
+                                                                        SETR(12, r12);
+                                                                        SETR(13, r13);
+                                                                        SETR(14, r14);
+                                                                        SETSP((sp - 48));
+                                                                        SETPR(0x060A88FC);
+                                                                        SETIN(0, r0);
+                                                                        r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                        if (!((r0 & r0) == 0)) {
+                                                                            r3 = LD32(r14);
+                                                                            ST32(0x360 + r3, r13);
+                                                                            r3 = LD32(r14);
+                                                                            r2 = LD32(0x368 + r3);
+                                                                            ST32(r2, r12);
+                                                                            r0 = -11;
+                                                                        } else {
+                                                                            r2 = 0x060FC084;
+                                                                            r3 = LD32(0x060FC084);
+                                                                            r1 = LD16(0x364 + r3);
+                                                                            r3 = LD32(sp - 48);
+                                                                            if (r1 >= r3) {
+                                                                                r3 = LD32(r14);
+                                                                                ST32(0x360 + r3, 3);
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                                if (!(r0 == 3)) {
+                                                                                    r0 = LD32(r14);
+                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                    c63 = r0 == 4;
+                                                                                    c1129 = c63;
+                                                                                    if (!(c63)) {
+                                                                                        r0 = LD32(r14);
+                                                                                        r0 = LD32(r0 + 0x360);
+                                                                                    } else {
+                                                                                        SETSP((sp - 48));
+                                                                                        r0 = GCALL1(0x060A8B72, 0x200);
+                                                                                        c64 = (r0 & r0) == 0;
+                                                                                        c1129 = c64;
+                                                                                        if (c64) {
+                                                                                            r0 = LD32(r14);
+                                                                                            r0 = LD32(r0 + 0x360);
+                                                                                        } else {
+                                                                                            r3 = LD32(r14);
+                                                                                            ST32(0x360 + r3, r13);
+                                                                                            SETR(12, r12);
+                                                                                            SETR(13, r13);
+                                                                                            SETR(14, r14);
+                                                                                            SETSP((sp - 48));
+                                                                                            SETPR(0x060A89AA);
+                                                                                            SETIN(0, 0x360);
+                                                                                            r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                            if ((r0 & r0) == 0) {
+                                                                                                r3 = LD32(r14);
+                                                                                                r1 = LD32(sp - 44);
+                                                                                                r2 = LD32(0x368 + r3);
+                                                                                                ST32(r2, r1);
+                                                                                                c1129 = 1;
+                                                                                                r0 = LD32(r14);
+                                                                                                r0 = LD32(r0 + 0x360);
+                                                                                            } else {
+                                                                                                r3 = LD32(r14);
+                                                                                                ST32(0x360 + r3, r13);
+                                                                                                r3 = LD32(r14);
+                                                                                                r2 = LD32(0x368 + r3);
+                                                                                                ST32(r2, r12);
+                                                                                                r0 = -11;
+                                                                                            }
+                                                                                        }
+                                                                                    }
+                                                                                } else {
+                                                                                    SETSP((sp - 48));
+                                                                                    r0 = GCALL1(0x060A7C3E, (sp - 36));
+                                                                                    r4 = LD32(0x060FC080);
+                                                                                    if ((r4 & r4) == 0) {
+                                                                                        r5 = LD32(r14);
+                                                                                        r4 = LD32(r14);
+                                                                                        r5 = LD16(0x364 + r5);
+                                                                                        r4 = LD16(0x366 + r4);
+                                                                                        SETSP((sp - 48));
+                                                                                        r0 = GCALL2(0x060A4E50, r4, r5);
+                                                                                        if ((r0 & r0) == 0) {
+                                                                                            SETSP((sp - 48));
+                                                                                            r0 = GCALL0(0x060A8C10);
+                                                                                            r2 = LD32(r11);
+                                                                                            ST32(r11, (r2 + 1));
+                                                                                            r3 = LD32(r14);
+                                                                                            ST32(0x360 + r3, 4);
+                                                                                            r0 = LD32(r14);
+                                                                                            r0 = LD32(r0 + 0x360);
+                                                                                            c63 = r0 == 4;
+                                                                                            c1129 = c63;
+                                                                                            if (!(c63)) {
+                                                                                                r0 = LD32(r14);
+                                                                                                r0 = LD32(r0 + 0x360);
+                                                                                            } else {
+                                                                                                SETSP((sp - 48));
+                                                                                                r0 = GCALL1(0x060A8B72, 0x200);
+                                                                                                c64 = (r0 & r0) == 0;
+                                                                                                c1129 = c64;
+                                                                                                if (c64) {
+                                                                                                    r0 = LD32(r14);
+                                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                                } else {
+                                                                                                    r3 = LD32(r14);
+                                                                                                    ST32(0x360 + r3, r13);
+                                                                                                    SETR(12, r12);
+                                                                                                    SETR(13, r13);
+                                                                                                    SETR(14, r14);
+                                                                                                    SETSP((sp - 48));
+                                                                                                    SETPR(0x060A89AA);
+                                                                                                    SETIN(0, 0x360);
+                                                                                                    r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                                    if ((r0 & r0) == 0) {
+                                                                                                        r3 = LD32(r14);
+                                                                                                        r1 = LD32(sp - 44);
+                                                                                                        r2 = LD32(0x368 + r3);
+                                                                                                        ST32(r2, r1);
+                                                                                                        c1129 = 1;
+                                                                                                        r0 = LD32(r14);
+                                                                                                        r0 = LD32(r0 + 0x360);
+                                                                                                    } else {
+                                                                                                        r3 = LD32(r14);
+                                                                                                        ST32(0x360 + r3, r13);
+                                                                                                        r3 = LD32(r14);
+                                                                                                        r2 = LD32(0x368 + r3);
+                                                                                                        ST32(r2, r12);
+                                                                                                        r0 = -11;
+                                                                                                    }
+                                                                                                }
+                                                                                            }
+                                                                                        } else {
+                                                                                            r0 = 1;
+                                                                                        }
+                                                                                    } else {
+                                                                                        r0 = r4;
+                                                                                    }
+                                                                                }
+                                                                            } else {
+                                                                                r3 = LD32(sp - 44);
+                                                                                r1 = LD32(sp - 48);
+                                                                                r0 = LD32(r2);
+                                                                                r1 = r1 + r3;
+                                                                                r3 = LD16(r0 + 0x364);
+                                                                                if (r1 > r3) {
+                                                                                    r3 = LD32(r14);
+                                                                                    ST32(0x360 + r3, 3);
+                                                                                    r0 = LD32(r14);
+                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                    if (!(r0 == 3)) {
+                                                                                        r0 = LD32(r14);
+                                                                                        r0 = LD32(r0 + 0x360);
+                                                                                        c63 = r0 == 4;
+                                                                                        c1129 = c63;
+                                                                                        if (!(c63)) {
+                                                                                            r0 = LD32(r14);
+                                                                                            r0 = LD32(r0 + 0x360);
+                                                                                        } else {
+                                                                                            SETSP((sp - 48));
+                                                                                            r0 = GCALL1(0x060A8B72, 0x200);
+                                                                                            c64 = (r0 & r0) == 0;
+                                                                                            c1129 = c64;
+                                                                                            if (c64) {
+                                                                                                r0 = LD32(r14);
+                                                                                                r0 = LD32(r0 + 0x360);
+                                                                                            } else {
+                                                                                                r3 = LD32(r14);
+                                                                                                ST32(0x360 + r3, r13);
+                                                                                                SETR(12, r12);
+                                                                                                SETR(13, r13);
+                                                                                                SETR(14, r14);
+                                                                                                SETSP((sp - 48));
+                                                                                                SETPR(0x060A89AA);
+                                                                                                SETIN(0, 0x360);
+                                                                                                r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                                if ((r0 & r0) == 0) {
+                                                                                                    r3 = LD32(r14);
+                                                                                                    r1 = LD32(sp - 44);
+                                                                                                    r2 = LD32(0x368 + r3);
+                                                                                                    ST32(r2, r1);
+                                                                                                    c1129 = 1;
+                                                                                                    r0 = LD32(r14);
+                                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                                } else {
+                                                                                                    r3 = LD32(r14);
+                                                                                                    ST32(0x360 + r3, r13);
+                                                                                                    r3 = LD32(r14);
+                                                                                                    r2 = LD32(0x368 + r3);
+                                                                                                    ST32(r2, r12);
+                                                                                                    r0 = -11;
+                                                                                                }
+                                                                                            }
+                                                                                        }
+                                                                                    } else {
+                                                                                        SETSP((sp - 48));
+                                                                                        r0 = GCALL1(0x060A7C3E, (sp - 36));
+                                                                                        r4 = LD32(0x060FC080);
+                                                                                        if ((r4 & r4) == 0) {
+                                                                                            r5 = LD32(r14);
+                                                                                            r4 = LD32(r14);
+                                                                                            r5 = LD16(0x364 + r5);
+                                                                                            r4 = LD16(0x366 + r4);
+                                                                                            SETSP((sp - 48));
+                                                                                            r0 = GCALL2(0x060A4E50, r4, r5);
+                                                                                            if ((r0 & r0) == 0) {
+                                                                                                SETSP((sp - 48));
+                                                                                                r0 = GCALL0(0x060A8C10);
+                                                                                                r2 = LD32(r11);
+                                                                                                ST32(r11, (r2 + 1));
+                                                                                                r3 = LD32(r14);
+                                                                                                ST32(0x360 + r3, 4);
+                                                                                                r0 = LD32(r14);
+                                                                                                r0 = LD32(r0 + 0x360);
+                                                                                                c63 = r0 == 4;
+                                                                                                c1129 = c63;
+                                                                                                if (!(c63)) {
+                                                                                                    r0 = LD32(r14);
+                                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                                } else {
+                                                                                                    SETSP((sp - 48));
+                                                                                                    r0 = GCALL1(0x060A8B72, 0x200);
+                                                                                                    c64 = (r0 & r0) == 0;
+                                                                                                    c1129 = c64;
+                                                                                                    if (c64) {
+                                                                                                        r0 = LD32(r14);
+                                                                                                        r0 = LD32(r0 + 0x360);
+                                                                                                    } else {
+                                                                                                        r3 = LD32(r14);
+                                                                                                        ST32(0x360 + r3, r13);
+                                                                                                        SETR(12, r12);
+                                                                                                        SETR(13, r13);
+                                                                                                        SETR(14, r14);
+                                                                                                        SETSP((sp - 48));
+                                                                                                        SETPR(0x060A89AA);
+                                                                                                        SETIN(0, 0x360);
+                                                                                                        r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                                        if ((r0 & r0) == 0) {
+                                                                                                            r3 = LD32(r14);
+                                                                                                            r1 = LD32(sp - 44);
+                                                                                                            r2 = LD32(0x368 + r3);
+                                                                                                            ST32(r2, r1);
+                                                                                                            c1129 = 1;
+                                                                                                            r0 = LD32(r14);
+                                                                                                            r0 = LD32(r0 + 0x360);
+                                                                                                        } else {
+                                                                                                            r3 = LD32(r14);
+                                                                                                            ST32(0x360 + r3, r13);
+                                                                                                            r3 = LD32(r14);
+                                                                                                            r2 = LD32(0x368 + r3);
+                                                                                                            ST32(r2, r12);
+                                                                                                            r0 = -11;
+                                                                                                        }
+                                                                                                    }
+                                                                                                }
+                                                                                            } else {
+                                                                                                r0 = 1;
+                                                                                            }
+                                                                                        } else {
+                                                                                            r0 = r4;
+                                                                                        }
+                                                                                    }
+                                                                                } else {
+                                                                                    r3 = LD32(r14);
+                                                                                    ST32(0x360 + r3, r13);
+                                                                                    r3 = LD32(r14);
+                                                                                    r2 = LD32(0x368 + r3);
+                                                                                    ST32(r2, r12);
+                                                                                    r0 = -11;
+                                                                                }
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                }
+                                                            } else {
+                                                                r3 = LD32(r14);
+                                                                ST32(0x360 + r3, r13);
+                                                                r3 = LD32(r14);
+                                                                r2 = LD32(0x368 + r3);
+                                                                ST32(r2, r12);
+                                                                r0 = -11;
+                                                            }
+                                                        } else {
+                                                            r3 = LD32(r14);
+                                                            ST32(0x360 + r3, 3);
+                                                            r0 = LD32(r14);
+                                                            r0 = LD32(r0 + 0x360);
+                                                            if (!(r0 == 2)) {
+                                                                r0 = LD32(r14);
+                                                                r0 = LD32(r0 + 0x360);
+                                                                if (!(r0 == 3)) {
+                                                                    r0 = LD32(r14);
+                                                                    r0 = LD32(r0 + 0x360);
+                                                                    c63 = r0 == 4;
+                                                                    c1129 = c63;
+                                                                    if (!(c63)) {
+                                                                        r0 = LD32(r14);
+                                                                        r0 = LD32(r0 + 0x360);
+                                                                    } else {
+                                                                        SETSP((sp - 48));
+                                                                        r0 = GCALL1(0x060A8B72, 0x200);
+                                                                        c64 = (r0 & r0) == 0;
+                                                                        c1129 = c64;
+                                                                        if (c64) {
+                                                                            r0 = LD32(r14);
+                                                                            r0 = LD32(r0 + 0x360);
+                                                                        } else {
+                                                                            r3 = LD32(r14);
+                                                                            ST32(0x360 + r3, r13);
+                                                                            SETR(12, r12);
+                                                                            SETR(13, r13);
+                                                                            SETR(14, r14);
+                                                                            SETSP((sp - 48));
+                                                                            SETPR(0x060A89AA);
+                                                                            SETIN(0, 0x360);
+                                                                            r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                            if ((r0 & r0) == 0) {
+                                                                                r3 = LD32(r14);
+                                                                                r1 = LD32(sp - 44);
+                                                                                r2 = LD32(0x368 + r3);
+                                                                                ST32(r2, r1);
+                                                                                c1129 = 1;
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                            } else {
+                                                                                r3 = LD32(r14);
+                                                                                ST32(0x360 + r3, r13);
+                                                                                r3 = LD32(r14);
+                                                                                r2 = LD32(0x368 + r3);
+                                                                                ST32(r2, r12);
+                                                                                r0 = -11;
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                } else {
+                                                                    SETSP((sp - 48));
+                                                                    r0 = GCALL1(0x060A7C3E, (sp - 36));
+                                                                    r4 = LD32(0x060FC080);
+                                                                    if ((r4 & r4) == 0) {
+                                                                        r5 = LD32(r14);
+                                                                        r4 = LD32(r14);
+                                                                        r5 = LD16(0x364 + r5);
+                                                                        r4 = LD16(0x366 + r4);
+                                                                        SETSP((sp - 48));
+                                                                        r0 = GCALL2(0x060A4E50, r4, r5);
+                                                                        if ((r0 & r0) == 0) {
+                                                                            SETSP((sp - 48));
+                                                                            r0 = GCALL0(0x060A8C10);
+                                                                            r2 = LD32(r11);
+                                                                            ST32(r11, (r2 + 1));
+                                                                            r3 = LD32(r14);
+                                                                            ST32(0x360 + r3, 4);
+                                                                            r0 = LD32(r14);
+                                                                            r0 = LD32(r0 + 0x360);
+                                                                            c63 = r0 == 4;
+                                                                            c1129 = c63;
+                                                                            if (!(c63)) {
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                            } else {
+                                                                                SETSP((sp - 48));
+                                                                                r0 = GCALL1(0x060A8B72, 0x200);
+                                                                                c64 = (r0 & r0) == 0;
+                                                                                c1129 = c64;
+                                                                                if (c64) {
+                                                                                    r0 = LD32(r14);
+                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                } else {
+                                                                                    r3 = LD32(r14);
+                                                                                    ST32(0x360 + r3, r13);
+                                                                                    SETR(12, r12);
+                                                                                    SETR(13, r13);
+                                                                                    SETR(14, r14);
+                                                                                    SETSP((sp - 48));
+                                                                                    SETPR(0x060A89AA);
+                                                                                    SETIN(0, 0x360);
+                                                                                    r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                    if ((r0 & r0) == 0) {
+                                                                                        r3 = LD32(r14);
+                                                                                        r1 = LD32(sp - 44);
+                                                                                        r2 = LD32(0x368 + r3);
+                                                                                        ST32(r2, r1);
+                                                                                        c1129 = 1;
+                                                                                        r0 = LD32(r14);
+                                                                                        r0 = LD32(r0 + 0x360);
+                                                                                    } else {
+                                                                                        r3 = LD32(r14);
+                                                                                        ST32(0x360 + r3, r13);
+                                                                                        r3 = LD32(r14);
+                                                                                        r2 = LD32(0x368 + r3);
+                                                                                        ST32(r2, r12);
+                                                                                        r0 = -11;
+                                                                                    }
+                                                                                }
+                                                                            }
+                                                                        } else {
+                                                                            r0 = 1;
+                                                                        }
+                                                                    } else {
+                                                                        r0 = r4;
+                                                                    }
+                                                                }
+                                                            } else {
+                                                                SETSP((sp - 48));
+                                                                r0 = GCALL1(0x060A8B72, 0x200);
+                                                                if ((r0 & r0) == 0) {
+                                                                    r0 = LD32(r14);
+                                                                    r0 = LD32(r0 + 0x360);
+                                                                    if (!(r0 == 3)) {
+                                                                        r0 = LD32(r14);
+                                                                        r0 = LD32(r0 + 0x360);
+                                                                        c63 = r0 == 4;
+                                                                        c1129 = c63;
+                                                                        if (!(c63)) {
+                                                                            r0 = LD32(r14);
+                                                                            r0 = LD32(r0 + 0x360);
+                                                                        } else {
+                                                                            SETSP((sp - 48));
+                                                                            r0 = GCALL1(0x060A8B72, 0x200);
+                                                                            c64 = (r0 & r0) == 0;
+                                                                            c1129 = c64;
+                                                                            if (c64) {
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                            } else {
+                                                                                r3 = LD32(r14);
+                                                                                ST32(0x360 + r3, r13);
+                                                                                SETR(12, r12);
+                                                                                SETR(13, r13);
+                                                                                SETR(14, r14);
+                                                                                SETSP((sp - 48));
+                                                                                SETPR(0x060A89AA);
+                                                                                SETIN(0, 0x360);
+                                                                                r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                if ((r0 & r0) == 0) {
+                                                                                    r3 = LD32(r14);
+                                                                                    r1 = LD32(sp - 44);
+                                                                                    r2 = LD32(0x368 + r3);
+                                                                                    ST32(r2, r1);
+                                                                                    c1129 = 1;
+                                                                                    r0 = LD32(r14);
+                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                } else {
+                                                                                    r3 = LD32(r14);
+                                                                                    ST32(0x360 + r3, r13);
+                                                                                    r3 = LD32(r14);
+                                                                                    r2 = LD32(0x368 + r3);
+                                                                                    ST32(r2, r12);
+                                                                                    r0 = -11;
+                                                                                }
+                                                                            }
+                                                                        }
+                                                                    } else {
+                                                                        SETSP((sp - 48));
+                                                                        r0 = GCALL1(0x060A7C3E, (sp - 36));
+                                                                        r4 = LD32(0x060FC080);
+                                                                        if ((r4 & r4) == 0) {
+                                                                            r5 = LD32(r14);
+                                                                            r4 = LD32(r14);
+                                                                            r5 = LD16(0x364 + r5);
+                                                                            r4 = LD16(0x366 + r4);
+                                                                            SETSP((sp - 48));
+                                                                            r0 = GCALL2(0x060A4E50, r4, r5);
+                                                                            if ((r0 & r0) == 0) {
+                                                                                SETSP((sp - 48));
+                                                                                r0 = GCALL0(0x060A8C10);
+                                                                                r2 = LD32(r11);
+                                                                                ST32(r11, (r2 + 1));
+                                                                                r3 = LD32(r14);
+                                                                                ST32(0x360 + r3, 4);
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                                c63 = r0 == 4;
+                                                                                c1129 = c63;
+                                                                                if (!(c63)) {
+                                                                                    r0 = LD32(r14);
+                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                } else {
+                                                                                    SETSP((sp - 48));
+                                                                                    r0 = GCALL1(0x060A8B72, 0x200);
+                                                                                    c64 = (r0 & r0) == 0;
+                                                                                    c1129 = c64;
+                                                                                    if (c64) {
+                                                                                        r0 = LD32(r14);
+                                                                                        r0 = LD32(r0 + 0x360);
+                                                                                    } else {
+                                                                                        r3 = LD32(r14);
+                                                                                        ST32(0x360 + r3, r13);
+                                                                                        SETR(12, r12);
+                                                                                        SETR(13, r13);
+                                                                                        SETR(14, r14);
+                                                                                        SETSP((sp - 48));
+                                                                                        SETPR(0x060A89AA);
+                                                                                        SETIN(0, 0x360);
+                                                                                        r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                        if ((r0 & r0) == 0) {
+                                                                                            r3 = LD32(r14);
+                                                                                            r1 = LD32(sp - 44);
+                                                                                            r2 = LD32(0x368 + r3);
+                                                                                            ST32(r2, r1);
+                                                                                            c1129 = 1;
+                                                                                            r0 = LD32(r14);
+                                                                                            r0 = LD32(r0 + 0x360);
+                                                                                        } else {
+                                                                                            r3 = LD32(r14);
+                                                                                            ST32(0x360 + r3, r13);
+                                                                                            r3 = LD32(r14);
+                                                                                            r2 = LD32(0x368 + r3);
+                                                                                            ST32(r2, r12);
+                                                                                            r0 = -11;
+                                                                                        }
+                                                                                    }
+                                                                                }
+                                                                            } else {
+                                                                                r0 = 1;
+                                                                            }
+                                                                        } else {
+                                                                            r0 = r4;
+                                                                        }
+                                                                    }
+                                                                } else {
+                                                                    SETR(10, r10);
+                                                                    SETR(11, r11);
+                                                                    SETR(12, r12);
+                                                                    SETR(13, r13);
+                                                                    SETR(14, r14);
+                                                                    SETSP((sp - 48));
+                                                                    SETPR(0x060A88FC);
+                                                                    SETIN(0, r0);
+                                                                    r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                    if (!((r0 & r0) == 0)) {
+                                                                        r3 = LD32(r14);
+                                                                        ST32(0x360 + r3, r13);
+                                                                        r3 = LD32(r14);
+                                                                        r2 = LD32(0x368 + r3);
+                                                                        ST32(r2, r12);
+                                                                        r0 = -11;
+                                                                    } else {
+                                                                        r2 = 0x060FC084;
+                                                                        r3 = LD32(0x060FC084);
+                                                                        r1 = LD16(0x364 + r3);
+                                                                        r3 = LD32(sp - 48);
+                                                                        if (r1 >= r3) {
+                                                                            r3 = LD32(r14);
+                                                                            ST32(0x360 + r3, 3);
+                                                                            r0 = LD32(r14);
+                                                                            r0 = LD32(r0 + 0x360);
+                                                                            if (!(r0 == 3)) {
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                                c63 = r0 == 4;
+                                                                                c1129 = c63;
+                                                                                if (!(c63)) {
+                                                                                    r0 = LD32(r14);
+                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                } else {
+                                                                                    SETSP((sp - 48));
+                                                                                    r0 = GCALL1(0x060A8B72, 0x200);
+                                                                                    c64 = (r0 & r0) == 0;
+                                                                                    c1129 = c64;
+                                                                                    if (c64) {
+                                                                                        r0 = LD32(r14);
+                                                                                        r0 = LD32(r0 + 0x360);
+                                                                                    } else {
+                                                                                        r3 = LD32(r14);
+                                                                                        ST32(0x360 + r3, r13);
+                                                                                        SETR(12, r12);
+                                                                                        SETR(13, r13);
+                                                                                        SETR(14, r14);
+                                                                                        SETSP((sp - 48));
+                                                                                        SETPR(0x060A89AA);
+                                                                                        SETIN(0, 0x360);
+                                                                                        r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                        if ((r0 & r0) == 0) {
+                                                                                            r3 = LD32(r14);
+                                                                                            r1 = LD32(sp - 44);
+                                                                                            r2 = LD32(0x368 + r3);
+                                                                                            ST32(r2, r1);
+                                                                                            c1129 = 1;
+                                                                                            r0 = LD32(r14);
+                                                                                            r0 = LD32(r0 + 0x360);
+                                                                                        } else {
+                                                                                            r3 = LD32(r14);
+                                                                                            ST32(0x360 + r3, r13);
+                                                                                            r3 = LD32(r14);
+                                                                                            r2 = LD32(0x368 + r3);
+                                                                                            ST32(r2, r12);
+                                                                                            r0 = -11;
+                                                                                        }
+                                                                                    }
+                                                                                }
+                                                                            } else {
+                                                                                SETSP((sp - 48));
+                                                                                r0 = GCALL1(0x060A7C3E, (sp - 36));
+                                                                                r4 = LD32(0x060FC080);
+                                                                                if ((r4 & r4) == 0) {
+                                                                                    r5 = LD32(r14);
+                                                                                    r4 = LD32(r14);
+                                                                                    r5 = LD16(0x364 + r5);
+                                                                                    r4 = LD16(0x366 + r4);
+                                                                                    SETSP((sp - 48));
+                                                                                    r0 = GCALL2(0x060A4E50, r4, r5);
+                                                                                    if ((r0 & r0) == 0) {
+                                                                                        SETSP((sp - 48));
+                                                                                        r0 = GCALL0(0x060A8C10);
+                                                                                        r2 = LD32(r11);
+                                                                                        ST32(r11, (r2 + 1));
+                                                                                        r3 = LD32(r14);
+                                                                                        ST32(0x360 + r3, 4);
+                                                                                        r0 = LD32(r14);
+                                                                                        r0 = LD32(r0 + 0x360);
+                                                                                        c63 = r0 == 4;
+                                                                                        c1129 = c63;
+                                                                                        if (!(c63)) {
+                                                                                            r0 = LD32(r14);
+                                                                                            r0 = LD32(r0 + 0x360);
+                                                                                        } else {
+                                                                                            SETSP((sp - 48));
+                                                                                            r0 = GCALL1(0x060A8B72, 0x200);
+                                                                                            c64 = (r0 & r0) == 0;
+                                                                                            c1129 = c64;
+                                                                                            if (c64) {
+                                                                                                r0 = LD32(r14);
+                                                                                                r0 = LD32(r0 + 0x360);
+                                                                                            } else {
+                                                                                                r3 = LD32(r14);
+                                                                                                ST32(0x360 + r3, r13);
+                                                                                                SETR(12, r12);
+                                                                                                SETR(13, r13);
+                                                                                                SETR(14, r14);
+                                                                                                SETSP((sp - 48));
+                                                                                                SETPR(0x060A89AA);
+                                                                                                SETIN(0, 0x360);
+                                                                                                r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                                if ((r0 & r0) == 0) {
+                                                                                                    r3 = LD32(r14);
+                                                                                                    r1 = LD32(sp - 44);
+                                                                                                    r2 = LD32(0x368 + r3);
+                                                                                                    ST32(r2, r1);
+                                                                                                    c1129 = 1;
+                                                                                                    r0 = LD32(r14);
+                                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                                } else {
+                                                                                                    r3 = LD32(r14);
+                                                                                                    ST32(0x360 + r3, r13);
+                                                                                                    r3 = LD32(r14);
+                                                                                                    r2 = LD32(0x368 + r3);
+                                                                                                    ST32(r2, r12);
+                                                                                                    r0 = -11;
+                                                                                                }
+                                                                                            }
+                                                                                        }
+                                                                                    } else {
+                                                                                        r0 = 1;
+                                                                                    }
+                                                                                } else {
+                                                                                    r0 = r4;
+                                                                                }
+                                                                            }
+                                                                        } else {
+                                                                            r3 = LD32(sp - 44);
+                                                                            r1 = LD32(sp - 48);
+                                                                            r0 = LD32(r2);
+                                                                            r1 = r1 + r3;
+                                                                            r3 = LD16(r0 + 0x364);
+                                                                            if (r1 > r3) {
+                                                                                r3 = LD32(r14);
+                                                                                ST32(0x360 + r3, 3);
+                                                                                r0 = LD32(r14);
+                                                                                r0 = LD32(r0 + 0x360);
+                                                                                if (!(r0 == 3)) {
+                                                                                    r0 = LD32(r14);
+                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                    c63 = r0 == 4;
+                                                                                    c1129 = c63;
+                                                                                    if (!(c63)) {
+                                                                                        r0 = LD32(r14);
+                                                                                        r0 = LD32(r0 + 0x360);
+                                                                                    } else {
+                                                                                        SETSP((sp - 48));
+                                                                                        r0 = GCALL1(0x060A8B72, 0x200);
+                                                                                        c64 = (r0 & r0) == 0;
+                                                                                        c1129 = c64;
+                                                                                        if (c64) {
+                                                                                            r0 = LD32(r14);
+                                                                                            r0 = LD32(r0 + 0x360);
+                                                                                        } else {
+                                                                                            r3 = LD32(r14);
+                                                                                            ST32(0x360 + r3, r13);
+                                                                                            SETR(12, r12);
+                                                                                            SETR(13, r13);
+                                                                                            SETR(14, r14);
+                                                                                            SETSP((sp - 48));
+                                                                                            SETPR(0x060A89AA);
+                                                                                            SETIN(0, 0x360);
+                                                                                            r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                            if ((r0 & r0) == 0) {
+                                                                                                r3 = LD32(r14);
+                                                                                                r1 = LD32(sp - 44);
+                                                                                                r2 = LD32(0x368 + r3);
+                                                                                                ST32(r2, r1);
+                                                                                                c1129 = 1;
+                                                                                                r0 = LD32(r14);
+                                                                                                r0 = LD32(r0 + 0x360);
+                                                                                            } else {
+                                                                                                r3 = LD32(r14);
+                                                                                                ST32(0x360 + r3, r13);
+                                                                                                r3 = LD32(r14);
+                                                                                                r2 = LD32(0x368 + r3);
+                                                                                                ST32(r2, r12);
+                                                                                                r0 = -11;
+                                                                                            }
+                                                                                        }
+                                                                                    }
+                                                                                } else {
+                                                                                    SETSP((sp - 48));
+                                                                                    r0 = GCALL1(0x060A7C3E, (sp - 36));
+                                                                                    r4 = LD32(0x060FC080);
+                                                                                    if ((r4 & r4) == 0) {
+                                                                                        r5 = LD32(r14);
+                                                                                        r4 = LD32(r14);
+                                                                                        r5 = LD16(0x364 + r5);
+                                                                                        r4 = LD16(0x366 + r4);
+                                                                                        SETSP((sp - 48));
+                                                                                        r0 = GCALL2(0x060A4E50, r4, r5);
+                                                                                        if ((r0 & r0) == 0) {
+                                                                                            SETSP((sp - 48));
+                                                                                            r0 = GCALL0(0x060A8C10);
+                                                                                            r2 = LD32(r11);
+                                                                                            ST32(r11, (r2 + 1));
+                                                                                            r3 = LD32(r14);
+                                                                                            ST32(0x360 + r3, 4);
+                                                                                            r0 = LD32(r14);
+                                                                                            r0 = LD32(r0 + 0x360);
+                                                                                            c63 = r0 == 4;
+                                                                                            c1129 = c63;
+                                                                                            if (!(c63)) {
+                                                                                                r0 = LD32(r14);
+                                                                                                r0 = LD32(r0 + 0x360);
+                                                                                            } else {
+                                                                                                SETSP((sp - 48));
+                                                                                                r0 = GCALL1(0x060A8B72, 0x200);
+                                                                                                c64 = (r0 & r0) == 0;
+                                                                                                c1129 = c64;
+                                                                                                if (c64) {
+                                                                                                    r0 = LD32(r14);
+                                                                                                    r0 = LD32(r0 + 0x360);
+                                                                                                } else {
+                                                                                                    r3 = LD32(r14);
+                                                                                                    ST32(0x360 + r3, r13);
+                                                                                                    SETR(12, r12);
+                                                                                                    SETR(13, r13);
+                                                                                                    SETR(14, r14);
+                                                                                                    SETSP((sp - 48));
+                                                                                                    SETPR(0x060A89AA);
+                                                                                                    SETIN(0, 0x360);
+                                                                                                    r0 = GCALL3(r10, (sp - 48), (sp - 44), (sp - 40));
+                                                                                                    if ((r0 & r0) == 0) {
+                                                                                                        r3 = LD32(r14);
+                                                                                                        r1 = LD32(sp - 44);
+                                                                                                        r2 = LD32(0x368 + r3);
+                                                                                                        ST32(r2, r1);
+                                                                                                        c1129 = 1;
+                                                                                                        r0 = LD32(r14);
+                                                                                                        r0 = LD32(r0 + 0x360);
+                                                                                                    } else {
+                                                                                                        r3 = LD32(r14);
+                                                                                                        ST32(0x360 + r3, r13);
+                                                                                                        r3 = LD32(r14);
+                                                                                                        r2 = LD32(0x368 + r3);
+                                                                                                        ST32(r2, r12);
+                                                                                                        r0 = -11;
+                                                                                                    }
+                                                                                                }
+                                                                                            }
+                                                                                        } else {
+                                                                                            r0 = 1;
+                                                                                        }
+                                                                                    } else {
+                                                                                        r0 = r4;
+                                                                                    }
+                                                                                }
+                                                                            } else {
+                                                                                r3 = LD32(r14);
+                                                                                ST32(0x360 + r3, r13);
+                                                                                r3 = LD32(r14);
+                                                                                r2 = LD32(0x368 + r3);
+                                                                                ST32(r2, r12);
+                                                                                r0 = -11;
+                                                                            }
+                                                                        }
+                                                                    }
+                                                                }
+                                                            }
+                                                        }
+                                                    }
+                                                }
+                                            }
+                                        } else {
+                                            r3 = LD32(r14);
+                                            ST32(0x360 + r3, r13);
+                                            r3 = LD32(r14);
+                                            r2 = LD32(0x368 + r3);
+                                            ST32(r2, r12);
+                                            r0 = -11;
+                                        }
+                                    }
+                                    SETSP((sp - 24));
+                                    SETPR(LD32((sp - 24)));
+                                    SETSP((sp - 20));
+                                    SETR(10, LD32((sp - 20)));
+                                    SETSP((sp - 16));
+                                    SETR(11, LD32((sp - 16)));
+                                    SETSP((sp - 12));
+                                    SETR(12, LD32((sp - 12)));
+                                    SETSP((sp - 8));
+                                    SETR(13, LD32((sp - 8)));
+                                    SETSP((sp - 4));
+                                    SETR(14, LD32((sp - 4)));
+                                    SETSP(sp);
+                                    return r0;
+                                } else {
+                                    SETR(14, LD32((sp - 4)));
+                                    SETSP(sp);
+                                    SETR(8, r8);
+                                    SETR(9, r9);
+                                    SETR(10, r10);
+                                    SETR(11, r11);
+                                    SETR(12, r12);
+                                    SETR(13, r13);
+                                    return r0;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060AA0A4(int r4, int r5, int r6, int r7)
+{
+    int r0, r1, r2, r3, r8, r9, r10, r11, r12, r13;
+    int v36;
+    int v40;
+    int v44;
+    int v48;
+    int v52;
+    int v56;
+    int v60;
+    int v64;
+    int v68;
+    int v72;
+    int v76;
+
+    v68 = r4;
+    r0 = LD32(0x060BB8F8);
+    if (r0 == 1) {
+        POLL();
+        r10 = 0;
+        r0 = GCALL5(0x060A8FCC, v68, r5, r6, r7, v68);
+        r13 = r0;
+        r5 = R(5);
+        r6 = R(6);
+        r7 = R(7);
+        r0 = GCALL5(0x060A9068, v68, 0, 0, 0, v68);
+        r11 = r0;
+        r12 = ((signed char)((((signed char)r10) << 2) + (((((signed char)r10) << 2) << 2) << 1))) + 0x060FC09C;
+        r9 = LD32(r12);
+        r8 = r12 + 4;
+        r3 = LD32(r8);
+        v56 = r3;
+        r3 = r12 + 12;
+        v68 = r3;
+        r1 = LD32(r3);
+        v44 = r1;
+        r1 = r12 + 16;
+        v52 = r1;
+        r2 = LD32(r1);
+        v48 = r2;
+        r2 = r12 + 24;
+        v36 = r2;
+        r3 = LD32(r2);
+        v60 = r3;
+        r3 = r12 + 28;
+        v40 = r3;
+        r1 = LD32(r3);
+        v64 = r1;
+        r0 = GCALL8(0x060980B4, r9, r11, 0, 0, v68, v64, v60, v56);
+        v72 = r0;
+        r0 = GCALL8(0x060980B4, v56, r13, 0, 0, v72, v68, v64, v60);
+        ST32(r12, (r0 + v72));
+        r0 = GCALL8(0x060980B4, r9, r13, 0, 0, v68, v64, v60, v56);
+        v72 = -r0;
+        r0 = GCALL8(0x060980B4, v56, r11, 0, 0, v72, v68, v64, v60);
+        ST32(r8, (r0 + v72));
+        v72 = v68;
+        r0 = GCALL8(0x060980B4, v44, r11, 0, 0, v72, v68, v64, v60);
+        v76 = r0;
+        r0 = GCALL8(0x060980B4, v48, r13, 0, 0, v76, v72, v68, v64);
+        ST32(v72, (r0 + v76));
+        v72 = v52;
+        r0 = GCALL8(0x060980B4, v44, r13, 0, 0, v72, v68, v64, v60);
+        v76 = -r0;
+        r0 = GCALL8(0x060980B4, v48, r11, 0, 0, v76, v72, v68, v64);
+        ST32(v72, (r0 + v76));
+        v72 = v36;
+        r0 = GCALL8(0x060980B4, v60, r11, 0, 0, v72, v68, v64, v60);
+        v76 = r0;
+        r0 = GCALL8(0x060980B4, v64, r13, 0, 0, v76, v72, v68, v64);
+        ST32(v72, (r0 + v76));
+        v72 = v40;
+        r0 = GCALL8(0x060980B4, v60, r13, 0, 0, v72, v68, v64, v60);
+        r5 = r11;
+        v76 = -r0;
+        r0 = GCALL8(0x060980B4, v64, r5, 0, 0, v76, v72, v68, v64);
+        r0 = r0 + v76;
+        ST32(v72, r0);
+        r4 = (((((r10 & 0xFFFF) << 2) << 2) << 2) << 1) + 0x060FAA80;
+        r2 = LD32(r12);
+        ST32(r4 + 28, r2);
+        r3 = LD32(r8);
+        ST32(r4 + 32, r3);
+        r3 = LD32(v68);
+        ST32(r4 + 40, r3);
+        r3 = LD32(v52);
+        ST32(r4 + 44, r3);
+    } else {
+        if (r0 == 2) {
+            POLL();
+            r10 = 1;
+            r0 = GCALL5(0x060A8FCC, v68, r5, r6, r7, v68);
+            r13 = r0;
+            r5 = R(5);
+            r6 = R(6);
+            r7 = R(7);
+            r0 = GCALL5(0x060A9068, v68, 0, 0, 0, v68);
+            r11 = r0;
+            r12 = ((signed char)((((signed char)r10) << 2) + (((((signed char)r10) << 2) << 2) << 1))) + 0x060FC09C;
+            r9 = LD32(r12);
+            r8 = r12 + 4;
+            r3 = LD32(r8);
+            v56 = r3;
+            r3 = r12 + 12;
+            v68 = r3;
+            r1 = LD32(r3);
+            v44 = r1;
+            r1 = r12 + 16;
+            v52 = r1;
+            r2 = LD32(r1);
+            v48 = r2;
+            r2 = r12 + 24;
+            v36 = r2;
+            r3 = LD32(r2);
+            v60 = r3;
+            r3 = r12 + 28;
+            v40 = r3;
+            r1 = LD32(r3);
+            v64 = r1;
+            r0 = GCALL8(0x060980B4, r9, r11, 0, 0, v68, v64, v60, v56);
+            v72 = r0;
+            r0 = GCALL8(0x060980B4, v56, r13, 0, 0, v72, v68, v64, v60);
+            ST32(r12, (r0 + v72));
+            r0 = GCALL8(0x060980B4, r9, r13, 0, 0, v68, v64, v60, v56);
+            v72 = -r0;
+            r0 = GCALL8(0x060980B4, v56, r11, 0, 0, v72, v68, v64, v60);
+            ST32(r8, (r0 + v72));
+            v72 = v68;
+            r0 = GCALL8(0x060980B4, v44, r11, 0, 0, v72, v68, v64, v60);
+            v76 = r0;
+            r0 = GCALL8(0x060980B4, v48, r13, 0, 0, v76, v72, v68, v64);
+            ST32(v72, (r0 + v76));
+            v72 = v52;
+            r0 = GCALL8(0x060980B4, v44, r13, 0, 0, v72, v68, v64, v60);
+            v76 = -r0;
+            r0 = GCALL8(0x060980B4, v48, r11, 0, 0, v76, v72, v68, v64);
+            ST32(v72, (r0 + v76));
+            v72 = v36;
+            r0 = GCALL8(0x060980B4, v60, r11, 0, 0, v72, v68, v64, v60);
+            v76 = r0;
+            r0 = GCALL8(0x060980B4, v64, r13, 0, 0, v76, v72, v68, v64);
+            ST32(v72, (r0 + v76));
+            v72 = v40;
+            r0 = GCALL8(0x060980B4, v60, r13, 0, 0, v72, v68, v64, v60);
+            r5 = r11;
+            v76 = -r0;
+            r0 = GCALL8(0x060980B4, v64, r5, 0, 0, v76, v72, v68, v64);
+            r0 = r0 + v76;
+            ST32(v72, r0);
+            r4 = (((((r10 & 0xFFFF) << 2) << 2) << 2) << 1) + 0x060FAA80;
+            r2 = LD32(r12);
+            ST32(r4 + 28, r2);
+            r3 = LD32(r8);
+            ST32(r4 + 32, r3);
+            r3 = LD32(v68);
+            ST32(r4 + 40, r3);
+            r3 = LD32(v52);
+            ST32(r4 + 44, r3);
+        } else {
+            POLL();
+        }
+    }
+    SETR(5, r5);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060AA218(int r4, int r5, int r6, int r7)
+{
+    int r0, r1, r2, r3, r8, r9, r11, r12, r13, r14;
+    int v36;
+    int v40;
+    int v44;
+    int v48;
+    int v52;
+
+    r8 = 0;
+    r11 = 0x060FB888;
+    r0 = LD32(0x060BB8F8);
+    if (r0 == 1) {
+        POLL();
+        r14 = r8 & 0xFFFF;
+        r5 = (r14 & 0xFFFF) << 2;
+        r0 = LD32((0x060FB864 + r5));
+        if ((r0 & r0) == 0) {
+            r5 = ((r14 & 0xFFFF) << 2) + r11;
+            r3 = LD32(r5);
+            r3 = r3 + r4;
+            ST32(r5, r3);
+            if (r3 >= 0x01680000) {
+                r0 = (r14 & 0xFFFF) << 2;
+                r2 = LD32(r0 + r11);
+                ST32(r0 + r11, (r2 - 0x01680000));
+            }
+            r3 = LD32(((r14 & 0xFFFF) << 2) + r11);
+            if (!(r3 >= 0)) {
+                r0 = (r14 & 0xFFFF) << 2;
+                r2 = LD32(r0 + r11);
+                ST32(r0 + r11, (r2 + 0x01680000));
+            }
+            r9 = (r14 & 0xFFFF) << 2;
+            r13 = r9 + r11;
+            r12 = (((((r14 & 0xFFFF) << 2) << 2) << 2) << 1) + 0x060FAA80;
+            r3 = 0x060FC08C + r9;
+            v40 = r3;
+            r2 = LD32(r3);
+            v36 = r2;
+            r4 = LD32(r13);
+            r0 = GCALL4(0x060A9068, r4, r5, r6, r7);
+            r5 = v36;
+            r0 = GCALL2(0x060980B4, r0, r5);
+            v48 = v36 - r0;
+            r3 = 0x060FC094 + r9;
+            v44 = r3;
+            r1 = LD32(r3);
+            v52 = r1;
+            r4 = LD32(r13);
+            r6 = R(6);
+            r7 = R(7);
+            r0 = GCALL8(0x060A8FCC, r4, r5, 0, 0, v52, v48, v44, v40);
+            r0 = GCALL8(0x060980B4, (-r0), v52, 0, 0, v48, v44, v40, v36);
+            ST32(r12, (v48 - r0));
+            r3 = LD32(v44);
+            v48 = r3;
+            r5 = v40;
+            r1 = LD32(r5);
+            v52 = r1;
+            r4 = LD32(r13);
+            r6 = R(6);
+            r7 = R(7);
+            r0 = GCALL8(0x060A8FCC, r4, r5, 0, 0, v52, v48, v44, v40);
+            r0 = GCALL8(0x060980B4, r0, v52, 0, 0, v48, v44, v40, v36);
+            v48 = v48 - r0;
+            r5 = v44;
+            r1 = LD32(r5);
+            v52 = r1;
+            r4 = LD32(r13);
+            r6 = R(6);
+            r7 = R(7);
+            r0 = GCALL8(0x060A9068, r4, r5, 0, 0, v52, v48, v44, v40);
+            r5 = v52;
+            r0 = GCALL8(0x060980B4, r0, r5, 0, 0, v48, v44, v40, v36);
+            ST32(r12 + 4, (v48 - r0));
+            ST32(r12 + 8, r8);
+            r4 = LD32(r13);
+            r6 = R(6);
+            r7 = R(7);
+            r0 = GCALL7(0x060A8FCC, r4, r5, 0, 0, v44, v40, v36);
+            ST32(r12 + 12, (-r0));
+            r4 = LD32(r13);
+            r5 = R(5);
+            r6 = R(6);
+            r7 = R(7);
+            r0 = GCALL7(0x060A9068, r4, 0, 0, 0, v44, v40, v36);
+            ST32(r12 + 16, r0);
+            r4 = LD32(r13);
+            r5 = R(5);
+            r6 = R(6);
+            r7 = R(7);
+            r0 = GCALL7(0x060A9068, r4, 0, 0, 0, v44, v40, v36);
+            ST32(r12 + 20, r0);
+            r4 = LD32(r13);
+            r5 = R(5);
+            r6 = R(6);
+            r7 = R(7);
+            r0 = GCALL7(0x060A8FCC, r4, 0, 0, 0, v44, v40, v36);
+            ST32(r12 + 24, r0);
+        } else {
+            r0 = LD32((0x060FB878 + r5));
+            if (!((r0 & r0) == 0)) {
+                r0 = (r14 & 0xFFFF) << 2;
+                ST32(r0 + r11, r8);
+            } else {
+                r0 = LD32((0x060FB890 + r5));
+                if ((r0 & r0) == 0) {
+                    r5 = ((r14 & 0xFFFF) << 2) + r11;
+                    r3 = LD32(r5);
+                    r3 = r3 + r4;
+                    ST32(r5, r3);
+                    if (r3 >= 0x01680000) {
+                        r0 = (r14 & 0xFFFF) << 2;
+                        r2 = LD32(r0 + r11);
+                        ST32(r0 + r11, (r2 - 0x01680000));
+                    }
+                    r3 = LD32(((r14 & 0xFFFF) << 2) + r11);
+                    if (!(r3 >= 0)) {
+                        r0 = (r14 & 0xFFFF) << 2;
+                        r2 = LD32(r0 + r11);
+                        ST32(r0 + r11, (r2 + 0x01680000));
+                    }
+                    r9 = (r14 & 0xFFFF) << 2;
+                    r13 = r9 + r11;
+                    r12 = (((((r14 & 0xFFFF) << 2) << 2) << 2) << 1) + 0x060FAA80;
+                    r3 = 0x060FC08C + r9;
+                    v40 = r3;
+                    r2 = LD32(r3);
+                    v36 = r2;
+                    r4 = LD32(r13);
+                    r0 = GCALL4(0x060A9068, r4, r5, r6, r7);
+                    r5 = v36;
+                    r0 = GCALL2(0x060980B4, r0, r5);
+                    v48 = v36 - r0;
+                    r3 = 0x060FC094 + r9;
+                    v44 = r3;
+                    r1 = LD32(r3);
+                    v52 = r1;
+                    r4 = LD32(r13);
+                    r6 = R(6);
+                    r7 = R(7);
+                    r0 = GCALL8(0x060A8FCC, r4, r5, 0, 0, v52, v48, v44, v40);
+                    r0 = GCALL8(0x060980B4, (-r0), v52, 0, 0, v48, v44, v40, v36);
+                    ST32(r12, (v48 - r0));
+                    r3 = LD32(v44);
+                    v48 = r3;
+                    r5 = v40;
+                    r1 = LD32(r5);
+                    v52 = r1;
+                    r4 = LD32(r13);
+                    r6 = R(6);
+                    r7 = R(7);
+                    r0 = GCALL8(0x060A8FCC, r4, r5, 0, 0, v52, v48, v44, v40);
+                    r0 = GCALL8(0x060980B4, r0, v52, 0, 0, v48, v44, v40, v36);
+                    v48 = v48 - r0;
+                    r5 = v44;
+                    r1 = LD32(r5);
+                    v52 = r1;
+                    r4 = LD32(r13);
+                    r6 = R(6);
+                    r7 = R(7);
+                    r0 = GCALL8(0x060A9068, r4, r5, 0, 0, v52, v48, v44, v40);
+                    r5 = v52;
+                    r0 = GCALL8(0x060980B4, r0, r5, 0, 0, v48, v44, v40, v36);
+                    ST32(r12 + 4, (v48 - r0));
+                    ST32(r12 + 8, r8);
+                    r4 = LD32(r13);
+                    r6 = R(6);
+                    r7 = R(7);
+                    r0 = GCALL7(0x060A8FCC, r4, r5, 0, 0, v44, v40, v36);
+                    ST32(r12 + 12, (-r0));
+                    r4 = LD32(r13);
+                    r5 = R(5);
+                    r6 = R(6);
+                    r7 = R(7);
+                    r0 = GCALL7(0x060A9068, r4, 0, 0, 0, v44, v40, v36);
+                    ST32(r12 + 16, r0);
+                    r4 = LD32(r13);
+                    r5 = R(5);
+                    r6 = R(6);
+                    r7 = R(7);
+                    r0 = GCALL7(0x060A9068, r4, 0, 0, 0, v44, v40, v36);
+                    ST32(r12 + 20, r0);
+                    r4 = LD32(r13);
+                    r5 = R(5);
+                    r6 = R(6);
+                    r7 = R(7);
+                    r0 = GCALL7(0x060A8FCC, r4, 0, 0, 0, v44, v40, v36);
+                    ST32(r12 + 24, r0);
+                } else {
+                    r0 = (r14 & 0xFFFF) << 2;
+                    ST32(r0 + r11, r8);
+                }
+            }
+        }
+    } else {
+        if (r0 == 2) {
+            POLL();
+            r14 = 1;
+            r5 = (r14 & 0xFFFF) << 2;
+            r0 = LD32((0x060FB864 + r5));
+            if ((r0 & r0) == 0) {
+                r5 = ((r14 & 0xFFFF) << 2) + r11;
+                r3 = LD32(r5);
+                r3 = r3 + r4;
+                ST32(r5, r3);
+                if (r3 >= 0x01680000) {
+                    r0 = (r14 & 0xFFFF) << 2;
+                    r2 = LD32(r0 + r11);
+                    ST32(r0 + r11, (r2 - 0x01680000));
+                }
+                r3 = LD32(((r14 & 0xFFFF) << 2) + r11);
+                if (!(r3 >= 0)) {
+                    r0 = (r14 & 0xFFFF) << 2;
+                    r2 = LD32(r0 + r11);
+                    ST32(r0 + r11, (r2 + 0x01680000));
+                }
+                r9 = (r14 & 0xFFFF) << 2;
+                r13 = r9 + r11;
+                r12 = (((((r14 & 0xFFFF) << 2) << 2) << 2) << 1) + 0x060FAA80;
+                r3 = 0x060FC08C + r9;
+                v40 = r3;
+                r2 = LD32(r3);
+                v36 = r2;
+                r4 = LD32(r13);
+                r0 = GCALL4(0x060A9068, r4, r5, r6, r7);
+                r5 = v36;
+                r0 = GCALL2(0x060980B4, r0, r5);
+                v48 = v36 - r0;
+                r3 = 0x060FC094 + r9;
+                v44 = r3;
+                r1 = LD32(r3);
+                v52 = r1;
+                r4 = LD32(r13);
+                r6 = R(6);
+                r7 = R(7);
+                r0 = GCALL8(0x060A8FCC, r4, r5, 0, 0, v52, v48, v44, v40);
+                r0 = GCALL8(0x060980B4, (-r0), v52, 0, 0, v48, v44, v40, v36);
+                ST32(r12, (v48 - r0));
+                r3 = LD32(v44);
+                v48 = r3;
+                r5 = v40;
+                r1 = LD32(r5);
+                v52 = r1;
+                r4 = LD32(r13);
+                r6 = R(6);
+                r7 = R(7);
+                r0 = GCALL8(0x060A8FCC, r4, r5, 0, 0, v52, v48, v44, v40);
+                r0 = GCALL8(0x060980B4, r0, v52, 0, 0, v48, v44, v40, v36);
+                v48 = v48 - r0;
+                r5 = v44;
+                r1 = LD32(r5);
+                v52 = r1;
+                r4 = LD32(r13);
+                r6 = R(6);
+                r7 = R(7);
+                r0 = GCALL8(0x060A9068, r4, r5, 0, 0, v52, v48, v44, v40);
+                r5 = v52;
+                r0 = GCALL8(0x060980B4, r0, r5, 0, 0, v48, v44, v40, v36);
+                ST32(r12 + 4, (v48 - r0));
+                ST32(r12 + 8, r8);
+                r4 = LD32(r13);
+                r6 = R(6);
+                r7 = R(7);
+                r0 = GCALL7(0x060A8FCC, r4, r5, 0, 0, v44, v40, v36);
+                ST32(r12 + 12, (-r0));
+                r4 = LD32(r13);
+                r5 = R(5);
+                r6 = R(6);
+                r7 = R(7);
+                r0 = GCALL7(0x060A9068, r4, 0, 0, 0, v44, v40, v36);
+                ST32(r12 + 16, r0);
+                r4 = LD32(r13);
+                r5 = R(5);
+                r6 = R(6);
+                r7 = R(7);
+                r0 = GCALL7(0x060A9068, r4, 0, 0, 0, v44, v40, v36);
+                ST32(r12 + 20, r0);
+                r4 = LD32(r13);
+                r5 = R(5);
+                r6 = R(6);
+                r7 = R(7);
+                r0 = GCALL7(0x060A8FCC, r4, 0, 0, 0, v44, v40, v36);
+                ST32(r12 + 24, r0);
+            } else {
+                r0 = LD32((0x060FB878 + r5));
+                if (!((r0 & r0) == 0)) {
+                    r0 = (r14 & 0xFFFF) << 2;
+                    ST32(r0 + r11, r8);
+                } else {
+                    r0 = LD32((0x060FB890 + r5));
+                    if ((r0 & r0) == 0) {
+                        r5 = ((r14 & 0xFFFF) << 2) + r11;
+                        r3 = LD32(r5);
+                        r3 = r3 + r4;
+                        ST32(r5, r3);
+                        if (r3 >= 0x01680000) {
+                            r0 = (r14 & 0xFFFF) << 2;
+                            r2 = LD32(r0 + r11);
+                            ST32(r0 + r11, (r2 - 0x01680000));
+                        }
+                        r3 = LD32(((r14 & 0xFFFF) << 2) + r11);
+                        if (!(r3 >= 0)) {
+                            r0 = (r14 & 0xFFFF) << 2;
+                            r2 = LD32(r0 + r11);
+                            ST32(r0 + r11, (r2 + 0x01680000));
+                        }
+                        r9 = (r14 & 0xFFFF) << 2;
+                        r13 = r9 + r11;
+                        r12 = (((((r14 & 0xFFFF) << 2) << 2) << 2) << 1) + 0x060FAA80;
+                        r3 = 0x060FC08C + r9;
+                        v40 = r3;
+                        r2 = LD32(r3);
+                        v36 = r2;
+                        r4 = LD32(r13);
+                        r0 = GCALL4(0x060A9068, r4, r5, r6, r7);
+                        r5 = v36;
+                        r0 = GCALL2(0x060980B4, r0, r5);
+                        v48 = v36 - r0;
+                        r3 = 0x060FC094 + r9;
+                        v44 = r3;
+                        r1 = LD32(r3);
+                        v52 = r1;
+                        r4 = LD32(r13);
+                        r6 = R(6);
+                        r7 = R(7);
+                        r0 = GCALL8(0x060A8FCC, r4, r5, 0, 0, v52, v48, v44, v40);
+                        r0 = GCALL8(0x060980B4, (-r0), v52, 0, 0, v48, v44, v40, v36);
+                        ST32(r12, (v48 - r0));
+                        r3 = LD32(v44);
+                        v48 = r3;
+                        r5 = v40;
+                        r1 = LD32(r5);
+                        v52 = r1;
+                        r4 = LD32(r13);
+                        r6 = R(6);
+                        r7 = R(7);
+                        r0 = GCALL8(0x060A8FCC, r4, r5, 0, 0, v52, v48, v44, v40);
+                        r0 = GCALL8(0x060980B4, r0, v52, 0, 0, v48, v44, v40, v36);
+                        v48 = v48 - r0;
+                        r5 = v44;
+                        r1 = LD32(r5);
+                        v52 = r1;
+                        r4 = LD32(r13);
+                        r6 = R(6);
+                        r7 = R(7);
+                        r0 = GCALL8(0x060A9068, r4, r5, 0, 0, v52, v48, v44, v40);
+                        r5 = v52;
+                        r0 = GCALL8(0x060980B4, r0, r5, 0, 0, v48, v44, v40, v36);
+                        ST32(r12 + 4, (v48 - r0));
+                        ST32(r12 + 8, r8);
+                        r4 = LD32(r13);
+                        r6 = R(6);
+                        r7 = R(7);
+                        r0 = GCALL7(0x060A8FCC, r4, r5, 0, 0, v44, v40, v36);
+                        ST32(r12 + 12, (-r0));
+                        r4 = LD32(r13);
+                        r5 = R(5);
+                        r6 = R(6);
+                        r7 = R(7);
+                        r0 = GCALL7(0x060A9068, r4, 0, 0, 0, v44, v40, v36);
+                        ST32(r12 + 16, r0);
+                        r4 = LD32(r13);
+                        r5 = R(5);
+                        r6 = R(6);
+                        r7 = R(7);
+                        r0 = GCALL7(0x060A9068, r4, 0, 0, 0, v44, v40, v36);
+                        ST32(r12 + 20, r0);
+                        r4 = LD32(r13);
+                        r5 = R(5);
+                        r6 = R(6);
+                        r7 = R(7);
+                        r0 = GCALL7(0x060A8FCC, r4, 0, 0, 0, v44, v40, v36);
+                        ST32(r12 + 24, r0);
+                    } else {
+                        r0 = (r14 & 0xFFFF) << 2;
+                        ST32(r0 + r11, r8);
+                    }
+                }
+            }
+        } else {
+            POLL();
+        }
+    }
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060AAD08(int r4, int r5, int r6, int r7)
+{
+    int r0, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    r14 = r6;
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), PR());
+    SETSP((sp - 12));
+    r13 = r5;
+    SETSP((sp - 16));
+    ST32(sp - 16, r4);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETPR(0x060AAD1E);
+    r0 = GCALL3(0x060A70D4, r4, 0x7FFFFFFF, 0);
+    r4 = r0;
+    if ((r13 + r14) > r4) {
+        r14 = r4 - r13;
+    }
+    if (!(r14 > 0)) {
+        SETSP((sp - 12));
+        SETPR(LD32((sp - 12)));
+        SETSP((sp - 8));
+        SETR(13, LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        return r0;
+    } else {
+        r4 = LD32(sp - 16);
+        r4 = LD32(r4 + 32);
+        SETSP((sp - 12));
+        SETPR(LD32((sp - 12)));
+        SETSP((sp - 8));
+        SETR(13, LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        POLL();
+        UNFRAME(sp);
+        r0 = GJUMP3(0x060A7BB0, r4, r13, r14);
+        return r0;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060AC0BA(int r4)
+{
+    int r0, r2, r3, r5, r6, r7, r8, r9, r10, r11, r12, r13, r14;
+    FRAME(sp, 64);
+
+    r12 = R(12);
+    r9 = r4;
+    r8 = 0x060AFEA8;
+    r4 = LD32(r9);
+    r10 = r4;
+    r11 = LD32(0x140 + r4);
+    r14 = r4 + 52;
+    r6 = LD32(r14 + 12);
+    r4 = LD32(r14 + 20);
+    r5 = LD32(100 + r14);
+    r6 = ((r6 << 2) << 2) + (r11 + 64);
+    r2 = LD32(r6);
+    r4 = r4 + r2;
+    if ((unsigned)r4 >= (unsigned)r5) {
+        r3 = LD32(96 + r14);
+        if (!((r4 - r3) >= 0)) {
+            r3 = LD32(96 + r14);
+            r0 = MODU(((-r4) + r3), r5);
+            r13 = -r0;
+        } else {
+            r3 = LD32(96 + r14);
+            r0 = MODU((r4 - r3), r5);
+            r13 = r0;
+        }
+        r3 = LD32(88 + r14);
+        r13 = r13 + r3;
+    } else {
+        r3 = LD32(96 + r14);
+        r13 = r4 - r3;
+        r3 = LD32(88 + r14);
+        r13 = r13 + r3;
+    }
+    r2 = LD32(r6 + 4);
+    ST32(sp - 44, r2);
+    r3 = LD32(72 + r14);
+    if (!((unsigned)(r4 + r2) > (unsigned)r3)) {
+        r0 = LD32(108 + r14);
+        if (!((r0 & r0) == 0)) {
+            r4 = LD32(156 + r14);
+            if (!(r4 == 1)) {
+                if (!(r4 == 2)) {
+                    r0 = LD8(37 + r11);
+                    r0 = r0 & 255;
+                    if (r0 == 1) {
+                        POLL();
+                        r12 = LD32(sp - 44);
+                    } else {
+                        if (r0 == 2) {
+                            POLL();
+                            r12 = LD32(sp - 44);
+                            r12 = r12 >> 1;
+                        }
+                    }
+                    ST32((sp - 60), (sp - 40));
+                    r0 = GCALL5(0x060AFF98, r9, (sp - 52), (sp - 48), (sp - 56), LD32((sp - 60)));
+                    r2 = LD32(sp - 40);
+                    if ((unsigned)r2 >= (unsigned)r12) {
+                        r3 = LD32(sp - 40);
+                        r2 = LD32(112 + r14);
+                        if ((unsigned)r3 > (unsigned)r2) {
+                            r2 = LD32(244 + r14);
+                            ST32(244 + r14, (r2 + 1));
+                        }
+                        r6 = LD32(sp - 44);
+                        r0 = GCALL3(0x060AB268, r9, r13, r6);
+                        r0 = LD32(156 + r14);
+                        if (r0 == 1) {
+                            r2 = LD32(sp - 56);
+                            if ((unsigned)r12 > (unsigned)r2) {
+                                r0 = LD8(37 + r11);
+                                if (!((r0 & 255) == 1)) {
+                                    ST32(172 + r14, 3);
+                                    r3 = LD32(sp - 48);
+                                    ST32(212 + r14, r3);
+                                    ST32(216 + r14, r13);
+                                    r3 = LD32(sp - 56);
+                                    ST32(220 + r14, ((int)((unsigned)r3 >> 2)));
+                                    r3 = LD32(sp - 52);
+                                    ST32(200 + r14, r3);
+                                    ST32(204 + r14, (r12 + r13));
+                                    r3 = LD32(sp - 56);
+                                    ST32(208 + r14, ((int)((unsigned)r3 >> 2)));
+                                } else {
+                                    ST32(172 + r14, 1);
+                                    r3 = LD32(sp - 52);
+                                    ST32(188 + r14, r3);
+                                    ST32(192 + r14, r13);
+                                    r3 = LD32(sp - 56);
+                                    ST32(196 + r14, ((int)((unsigned)r3 >> 2)));
+                                }
+                                r3 = LD32(sp - 56);
+                                r2 = LD32(r10 + 32);
+                                r13 = r13 + r3;
+                                r4 = r12 - r3;
+                                ST32(sp - 52, r2);
+                                r3 = LD32(112 + r14);
+                                ST32(sp - 48, ((((int)((unsigned)r3 >> 1)) << 1) + r2));
+                                r0 = LD8(37 + r11);
+                                if (!((r0 & 255) == 1)) {
+                                    r2 = LD32(sp - 48);
+                                    ST32(188 + r14, r2);
+                                    ST32(192 + r14, r13);
+                                    ST32(196 + r14, ((r4 >> 1) >> 1));
+                                    r3 = LD32(sp - 52);
+                                    ST32(176 + r14, r3);
+                                    r13 = r13 + r12;
+                                } else {
+                                    r2 = LD32(sp - 52);
+                                    ST32(176 + r14, r2);
+                                }
+                                ST32(180 + r14, r13);
+                                ST32(184 + r14, ((r4 >> 1) >> 1));
+                            } else {
+                                r0 = LD8(37 + r11);
+                                if (!((r0 & 255) == 1)) {
+                                    ST32(172 + r14, 1);
+                                    r3 = LD32(sp - 48);
+                                    ST32(188 + r14, r3);
+                                    ST32(192 + r14, r13);
+                                    ST32(196 + r14, ((r12 >> 1) >> 1));
+                                    r3 = LD32(sp - 52);
+                                    ST32(176 + r14, r3);
+                                    ST32(180 + r14, (r13 + r12));
+                                    ST32(184 + r14, ((r12 >> 1) >> 1));
+                                } else {
+                                    ST32(172 + r14, 0);
+                                    r3 = LD32(sp - 52);
+                                    ST32(176 + r14, r3);
+                                    ST32(180 + r14, r13);
+                                    ST32(184 + r14, ((r12 >> 1) >> 1));
+                                }
+                            }
+                            ST32(164 + r14, r12);
+                            r3 = LD32(sp - 44);
+                            ST32(168 + r14, r3);
+                            ST32(160 + r14, 1);
+                            ST32(0x060FC16C, 1);
+                            r13 = LD32(172 + r14);
+                            r13 = ((signed char)((((signed char)r13) << 2) + ((((signed char)r13) << 2) << 1))) + (176 + r14);
+                            r6 = LD32(r13 + 8);
+                            r5 = LD32(r13 + 4);
+                            r4 = LD32(r13);
+                            r0 = GCALL3(0x060AEA3C, r4, r5, r6);
+                        } else {
+                            r2 = LD32(sp - 56);
+                            if ((unsigned)r12 > (unsigned)r2) {
+                                r0 = LD8(37 + r11);
+                                r0 = r0 & 255;
+                                if (!(r0 == 1)) {
+                                    r2 = LD32(sp - 56);
+                                    ST32((sp - 60), r2);
+                                    ST32((sp - 64), r13);
+                                    r7 = LD32(sp - 48);
+                                    SETIN(0, r0);
+                                    r0 = GCALL6(r8, r14, r10, r11, r7, LD32((sp - 64)), LD32((sp - 60)));
+                                    r3 = LD32(sp - 56);
+                                    ST32((sp - 68), r3);
+                                    ST32((sp - 72), (r12 + r13));
+                                    r7 = LD32(sp - 52);
+                                    SETIN(0, r0);
+                                    r0 = GCALL8(r8, r14, r10, r11, r7, LD32((sp - 72)), LD32((sp - 68)), LD32((sp - 64)), LD32((sp - 60)));
+                                } else {
+                                    r2 = LD32(sp - 56);
+                                    ST32((sp - 60), r2);
+                                    ST32((sp - 64), r13);
+                                    r7 = LD32(sp - 52);
+                                    SETIN(0, r0);
+                                    r0 = GCALL6(r8, r14, r10, r11, r7, LD32((sp - 64)), LD32((sp - 60)));
+                                }
+                                r5 = LD32(sp - 56);
+                                r0 = GCALL2(0x060B0030, r9, r5);
+                                r2 = LD32(sp - 56);
+                                r13 = r13 + r2;
+                                ST32(sp - 36, (r12 - r2));
+                                ST32((sp - 60), (sp - 40));
+                                r0 = GCALL5(0x060AFF98, r9, (sp - 52), (sp - 48), (sp - 56), LD32((sp - 60)));
+                                r0 = LD8(37 + r11);
+                                r0 = r0 & 255;
+                                if (!(r0 == 1)) {
+                                    r2 = LD32(sp - 36);
+                                    ST32((sp - 60), r2);
+                                    ST32((sp - 64), r13);
+                                    r7 = LD32(sp - 48);
+                                    SETIN(0, r0);
+                                    r0 = GCALL6(r8, r14, r10, r11, r7, LD32((sp - 64)), LD32((sp - 60)));
+                                    r3 = LD32(sp - 36);
+                                    ST32((sp - 68), r3);
+                                    ST32((sp - 72), (r12 + r13));
+                                    r7 = LD32(sp - 52);
+                                    SETIN(0, r0);
+                                    r0 = GCALL8(r8, r14, r10, r11, r7, LD32((sp - 72)), LD32((sp - 68)), LD32((sp - 64)), LD32((sp - 60)));
+                                } else {
+                                    r2 = LD32(sp - 36);
+                                    ST32((sp - 60), r2);
+                                    ST32((sp - 64), r13);
+                                    r7 = LD32(sp - 52);
+                                    SETIN(0, r0);
+                                    r0 = GCALL6(r8, r14, r10, r11, r7, LD32((sp - 64)), LD32((sp - 60)));
+                                }
+                                r5 = LD32(sp - 36);
+                                r0 = GCALL2(0x060B0030, r9, r5);
+                                r5 = LD32(sp - 44);
+                                r0 = GCALL2(0x060AB2BC, r9, r5);
+                            } else {
+                                r0 = LD8(37 + r11);
+                                r0 = r0 & 255;
+                                if (!(r0 == 1)) {
+                                    ST32((sp - 60), r12);
+                                    ST32((sp - 64), r13);
+                                    r7 = LD32(sp - 48);
+                                    SETIN(0, r0);
+                                    r0 = GCALL6(r8, r14, r10, r11, r7, LD32((sp - 64)), LD32((sp - 60)));
+                                    ST32((sp - 68), r12);
+                                    ST32((sp - 72), (r13 + r12));
+                                    r7 = LD32(sp - 52);
+                                    SETIN(0, r0);
+                                    r0 = GCALL8(r8, r14, r10, r11, r7, LD32((sp - 72)), LD32((sp - 68)), LD32((sp - 64)), LD32((sp - 60)));
+                                } else {
+                                    ST32((sp - 60), r12);
+                                    ST32((sp - 64), r13);
+                                    r7 = LD32(sp - 52);
+                                    SETIN(0, r0);
+                                    r0 = GCALL6(r8, r14, r10, r11, r7, LD32((sp - 64)), LD32((sp - 60)));
+                                }
+                                r0 = GCALL2(0x060B0030, r9, r12);
+                                r5 = LD32(sp - 44);
+                                r0 = GCALL2(0x060AB2BC, r9, r5);
+                            }
+                        }
+                        r0 = 0;
+                    } else {
+                        r2 = LD32(252 + r14);
+                        ST32(252 + r14, (r2 + 1));
+                        r0 = -1;
+                    }
+                } else {
+                    r0 = LD32(0x060FC170);
+                    if ((r0 & r0) == 0) {
+                        r0 = LD8(37 + r11);
+                        r0 = r0 & 255;
+                        if (r0 == 1) {
+                            POLL();
+                            r12 = LD32(sp - 44);
+                        } else {
+                            if (r0 == 2) {
+                                POLL();
+                                r12 = LD32(sp - 44);
+                                r12 = r12 >> 1;
+                            }
+                        }
+                        ST32((sp - 60), (sp - 40));
+                        r0 = GCALL5(0x060AFF98, r9, (sp - 52), (sp - 48), (sp - 56), LD32((sp - 60)));
+                        r2 = LD32(sp - 40);
+                        if ((unsigned)r2 >= (unsigned)r12) {
+                            r3 = LD32(sp - 40);
+                            r2 = LD32(112 + r14);
+                            if ((unsigned)r3 > (unsigned)r2) {
+                                r2 = LD32(244 + r14);
+                                ST32(244 + r14, (r2 + 1));
+                            }
+                            r6 = LD32(sp - 44);
+                            r0 = GCALL3(0x060AB268, r9, r13, r6);
+                            r0 = LD32(156 + r14);
+                            if (r0 == 1) {
+                                r2 = LD32(sp - 56);
+                                if ((unsigned)r12 > (unsigned)r2) {
+                                    r0 = LD8(37 + r11);
+                                    if (!((r0 & 255) == 1)) {
+                                        ST32(172 + r14, 3);
+                                        r3 = LD32(sp - 48);
+                                        ST32(212 + r14, r3);
+                                        ST32(216 + r14, r13);
+                                        r3 = LD32(sp - 56);
+                                        ST32(220 + r14, ((int)((unsigned)r3 >> 2)));
+                                        r3 = LD32(sp - 52);
+                                        ST32(200 + r14, r3);
+                                        ST32(204 + r14, (r12 + r13));
+                                        r3 = LD32(sp - 56);
+                                        ST32(208 + r14, ((int)((unsigned)r3 >> 2)));
+                                    } else {
+                                        ST32(172 + r14, 1);
+                                        r3 = LD32(sp - 52);
+                                        ST32(188 + r14, r3);
+                                        ST32(192 + r14, r13);
+                                        r3 = LD32(sp - 56);
+                                        ST32(196 + r14, ((int)((unsigned)r3 >> 2)));
+                                    }
+                                    r3 = LD32(sp - 56);
+                                    r2 = LD32(r10 + 32);
+                                    r13 = r13 + r3;
+                                    r4 = r12 - r3;
+                                    ST32(sp - 52, r2);
+                                    r3 = LD32(112 + r14);
+                                    ST32(sp - 48, ((((int)((unsigned)r3 >> 1)) << 1) + r2));
+                                    r0 = LD8(37 + r11);
+                                    if (!((r0 & 255) == 1)) {
+                                        r2 = LD32(sp - 48);
+                                        ST32(188 + r14, r2);
+                                        ST32(192 + r14, r13);
+                                        ST32(196 + r14, ((r4 >> 1) >> 1));
+                                        r3 = LD32(sp - 52);
+                                        ST32(176 + r14, r3);
+                                        r13 = r13 + r12;
+                                    } else {
+                                        r2 = LD32(sp - 52);
+                                        ST32(176 + r14, r2);
+                                    }
+                                    ST32(180 + r14, r13);
+                                    ST32(184 + r14, ((r4 >> 1) >> 1));
+                                } else {
+                                    r0 = LD8(37 + r11);
+                                    if (!((r0 & 255) == 1)) {
+                                        ST32(172 + r14, 1);
+                                        r3 = LD32(sp - 48);
+                                        ST32(188 + r14, r3);
+                                        ST32(192 + r14, r13);
+                                        ST32(196 + r14, ((r12 >> 1) >> 1));
+                                        r3 = LD32(sp - 52);
+                                        ST32(176 + r14, r3);
+                                        ST32(180 + r14, (r13 + r12));
+                                        ST32(184 + r14, ((r12 >> 1) >> 1));
+                                    } else {
+                                        ST32(172 + r14, 0);
+                                        r3 = LD32(sp - 52);
+                                        ST32(176 + r14, r3);
+                                        ST32(180 + r14, r13);
+                                        ST32(184 + r14, ((r12 >> 1) >> 1));
+                                    }
+                                }
+                                ST32(164 + r14, r12);
+                                r3 = LD32(sp - 44);
+                                ST32(168 + r14, r3);
+                                ST32(160 + r14, 1);
+                                ST32(0x060FC16C, 1);
+                                r13 = LD32(172 + r14);
+                                r13 = ((signed char)((((signed char)r13) << 2) + ((((signed char)r13) << 2) << 1))) + (176 + r14);
+                                r6 = LD32(r13 + 8);
+                                r5 = LD32(r13 + 4);
+                                r4 = LD32(r13);
+                                r0 = GCALL3(0x060AEA3C, r4, r5, r6);
+                            } else {
+                                r2 = LD32(sp - 56);
+                                if ((unsigned)r12 > (unsigned)r2) {
+                                    r0 = LD8(37 + r11);
+                                    r0 = r0 & 255;
+                                    if (!(r0 == 1)) {
+                                        r2 = LD32(sp - 56);
+                                        ST32((sp - 60), r2);
+                                        ST32((sp - 64), r13);
+                                        r7 = LD32(sp - 48);
+                                        SETIN(0, r0);
+                                        r0 = GCALL6(r8, r14, r10, r11, r7, LD32((sp - 64)), LD32((sp - 60)));
+                                        r3 = LD32(sp - 56);
+                                        ST32((sp - 68), r3);
+                                        ST32((sp - 72), (r12 + r13));
+                                        r7 = LD32(sp - 52);
+                                        SETIN(0, r0);
+                                        r0 = GCALL8(r8, r14, r10, r11, r7, LD32((sp - 72)), LD32((sp - 68)), LD32((sp - 64)), LD32((sp - 60)));
+                                    } else {
+                                        r2 = LD32(sp - 56);
+                                        ST32((sp - 60), r2);
+                                        ST32((sp - 64), r13);
+                                        r7 = LD32(sp - 52);
+                                        SETIN(0, r0);
+                                        r0 = GCALL6(r8, r14, r10, r11, r7, LD32((sp - 64)), LD32((sp - 60)));
+                                    }
+                                    r5 = LD32(sp - 56);
+                                    r0 = GCALL2(0x060B0030, r9, r5);
+                                    r2 = LD32(sp - 56);
+                                    r13 = r13 + r2;
+                                    ST32(sp - 36, (r12 - r2));
+                                    ST32((sp - 60), (sp - 40));
+                                    r0 = GCALL5(0x060AFF98, r9, (sp - 52), (sp - 48), (sp - 56), LD32((sp - 60)));
+                                    r0 = LD8(37 + r11);
+                                    r0 = r0 & 255;
+                                    if (!(r0 == 1)) {
+                                        r2 = LD32(sp - 36);
+                                        ST32((sp - 60), r2);
+                                        ST32((sp - 64), r13);
+                                        r7 = LD32(sp - 48);
+                                        SETIN(0, r0);
+                                        r0 = GCALL6(r8, r14, r10, r11, r7, LD32((sp - 64)), LD32((sp - 60)));
+                                        r3 = LD32(sp - 36);
+                                        ST32((sp - 68), r3);
+                                        ST32((sp - 72), (r12 + r13));
+                                        r7 = LD32(sp - 52);
+                                        SETIN(0, r0);
+                                        r0 = GCALL8(r8, r14, r10, r11, r7, LD32((sp - 72)), LD32((sp - 68)), LD32((sp - 64)), LD32((sp - 60)));
+                                    } else {
+                                        r2 = LD32(sp - 36);
+                                        ST32((sp - 60), r2);
+                                        ST32((sp - 64), r13);
+                                        r7 = LD32(sp - 52);
+                                        SETIN(0, r0);
+                                        r0 = GCALL6(r8, r14, r10, r11, r7, LD32((sp - 64)), LD32((sp - 60)));
+                                    }
+                                    r5 = LD32(sp - 36);
+                                    r0 = GCALL2(0x060B0030, r9, r5);
+                                    r5 = LD32(sp - 44);
+                                    r0 = GCALL2(0x060AB2BC, r9, r5);
+                                } else {
+                                    r0 = LD8(37 + r11);
+                                    r0 = r0 & 255;
+                                    if (!(r0 == 1)) {
+                                        ST32((sp - 60), r12);
+                                        ST32((sp - 64), r13);
+                                        r7 = LD32(sp - 48);
+                                        SETIN(0, r0);
+                                        r0 = GCALL6(r8, r14, r10, r11, r7, LD32((sp - 64)), LD32((sp - 60)));
+                                        ST32((sp - 68), r12);
+                                        ST32((sp - 72), (r13 + r12));
+                                        r7 = LD32(sp - 52);
+                                        SETIN(0, r0);
+                                        r0 = GCALL8(r8, r14, r10, r11, r7, LD32((sp - 72)), LD32((sp - 68)), LD32((sp - 64)), LD32((sp - 60)));
+                                    } else {
+                                        ST32((sp - 60), r12);
+                                        ST32((sp - 64), r13);
+                                        r7 = LD32(sp - 52);
+                                        SETIN(0, r0);
+                                        r0 = GCALL6(r8, r14, r10, r11, r7, LD32((sp - 64)), LD32((sp - 60)));
+                                    }
+                                    r0 = GCALL2(0x060B0030, r9, r12);
+                                    r5 = LD32(sp - 44);
+                                    r0 = GCALL2(0x060AB2BC, r9, r5);
+                                }
+                            }
+                            r0 = 0;
+                        } else {
+                            r2 = LD32(252 + r14);
+                            ST32(252 + r14, (r2 + 1));
+                            r0 = -1;
+                        }
+                    } else {
+                        r3 = LD32(252 + r14);
+                        ST32(252 + r14, (r3 + 1));
+                        r0 = -1;
+                    }
+                }
+            } else {
+                r0 = LD32(0x060FC16C);
+                if (!((r0 & r0) == 0)) {
+                    r3 = LD32(252 + r14);
+                    ST32(252 + r14, (r3 + 1));
+                    r0 = -1;
+                } else {
+                    if (!(r4 == 2)) {
+                        r0 = LD8(37 + r11);
+                        r0 = r0 & 255;
+                        if (r0 == 1) {
+                            POLL();
+                            r12 = LD32(sp - 44);
+                        } else {
+                            if (r0 == 2) {
+                                POLL();
+                                r12 = LD32(sp - 44);
+                                r12 = r12 >> 1;
+                            }
+                        }
+                        ST32((sp - 60), (sp - 40));
+                        r0 = GCALL5(0x060AFF98, r9, (sp - 52), (sp - 48), (sp - 56), LD32((sp - 60)));
+                        r2 = LD32(sp - 40);
+                        if ((unsigned)r2 >= (unsigned)r12) {
+                            r3 = LD32(sp - 40);
+                            r2 = LD32(112 + r14);
+                            if ((unsigned)r3 > (unsigned)r2) {
+                                r2 = LD32(244 + r14);
+                                ST32(244 + r14, (r2 + 1));
+                            }
+                            r6 = LD32(sp - 44);
+                            r0 = GCALL3(0x060AB268, r9, r13, r6);
+                            r0 = LD32(156 + r14);
+                            if (r0 == 1) {
+                                r2 = LD32(sp - 56);
+                                if ((unsigned)r12 > (unsigned)r2) {
+                                    r0 = LD8(37 + r11);
+                                    if (!((r0 & 255) == 1)) {
+                                        ST32(172 + r14, 3);
+                                        r3 = LD32(sp - 48);
+                                        ST32(212 + r14, r3);
+                                        ST32(216 + r14, r13);
+                                        r3 = LD32(sp - 56);
+                                        ST32(220 + r14, ((int)((unsigned)r3 >> 2)));
+                                        r3 = LD32(sp - 52);
+                                        ST32(200 + r14, r3);
+                                        ST32(204 + r14, (r12 + r13));
+                                        r3 = LD32(sp - 56);
+                                        ST32(208 + r14, ((int)((unsigned)r3 >> 2)));
+                                    } else {
+                                        ST32(172 + r14, 1);
+                                        r3 = LD32(sp - 52);
+                                        ST32(188 + r14, r3);
+                                        ST32(192 + r14, r13);
+                                        r3 = LD32(sp - 56);
+                                        ST32(196 + r14, ((int)((unsigned)r3 >> 2)));
+                                    }
+                                    r3 = LD32(sp - 56);
+                                    r2 = LD32(r10 + 32);
+                                    r13 = r13 + r3;
+                                    r4 = r12 - r3;
+                                    ST32(sp - 52, r2);
+                                    r3 = LD32(112 + r14);
+                                    ST32(sp - 48, ((((int)((unsigned)r3 >> 1)) << 1) + r2));
+                                    r0 = LD8(37 + r11);
+                                    if (!((r0 & 255) == 1)) {
+                                        r2 = LD32(sp - 48);
+                                        ST32(188 + r14, r2);
+                                        ST32(192 + r14, r13);
+                                        ST32(196 + r14, ((r4 >> 1) >> 1));
+                                        r3 = LD32(sp - 52);
+                                        ST32(176 + r14, r3);
+                                        r13 = r13 + r12;
+                                    } else {
+                                        r2 = LD32(sp - 52);
+                                        ST32(176 + r14, r2);
+                                    }
+                                    ST32(180 + r14, r13);
+                                    ST32(184 + r14, ((r4 >> 1) >> 1));
+                                } else {
+                                    r0 = LD8(37 + r11);
+                                    if (!((r0 & 255) == 1)) {
+                                        ST32(172 + r14, 1);
+                                        r3 = LD32(sp - 48);
+                                        ST32(188 + r14, r3);
+                                        ST32(192 + r14, r13);
+                                        ST32(196 + r14, ((r12 >> 1) >> 1));
+                                        r3 = LD32(sp - 52);
+                                        ST32(176 + r14, r3);
+                                        ST32(180 + r14, (r13 + r12));
+                                        ST32(184 + r14, ((r12 >> 1) >> 1));
+                                    } else {
+                                        ST32(172 + r14, 0);
+                                        r3 = LD32(sp - 52);
+                                        ST32(176 + r14, r3);
+                                        ST32(180 + r14, r13);
+                                        ST32(184 + r14, ((r12 >> 1) >> 1));
+                                    }
+                                }
+                                ST32(164 + r14, r12);
+                                r3 = LD32(sp - 44);
+                                ST32(168 + r14, r3);
+                                ST32(160 + r14, 1);
+                                ST32(0x060FC16C, 1);
+                                r13 = LD32(172 + r14);
+                                r13 = ((signed char)((((signed char)r13) << 2) + ((((signed char)r13) << 2) << 1))) + (176 + r14);
+                                r6 = LD32(r13 + 8);
+                                r5 = LD32(r13 + 4);
+                                r4 = LD32(r13);
+                                r0 = GCALL3(0x060AEA3C, r4, r5, r6);
+                            } else {
+                                r2 = LD32(sp - 56);
+                                if ((unsigned)r12 > (unsigned)r2) {
+                                    r0 = LD8(37 + r11);
+                                    r0 = r0 & 255;
+                                    if (!(r0 == 1)) {
+                                        r2 = LD32(sp - 56);
+                                        ST32((sp - 60), r2);
+                                        ST32((sp - 64), r13);
+                                        r7 = LD32(sp - 48);
+                                        SETIN(0, r0);
+                                        r0 = GCALL6(r8, r14, r10, r11, r7, LD32((sp - 64)), LD32((sp - 60)));
+                                        r3 = LD32(sp - 56);
+                                        ST32((sp - 68), r3);
+                                        ST32((sp - 72), (r12 + r13));
+                                        r7 = LD32(sp - 52);
+                                        SETIN(0, r0);
+                                        r0 = GCALL8(r8, r14, r10, r11, r7, LD32((sp - 72)), LD32((sp - 68)), LD32((sp - 64)), LD32((sp - 60)));
+                                    } else {
+                                        r2 = LD32(sp - 56);
+                                        ST32((sp - 60), r2);
+                                        ST32((sp - 64), r13);
+                                        r7 = LD32(sp - 52);
+                                        SETIN(0, r0);
+                                        r0 = GCALL6(r8, r14, r10, r11, r7, LD32((sp - 64)), LD32((sp - 60)));
+                                    }
+                                    r5 = LD32(sp - 56);
+                                    r0 = GCALL2(0x060B0030, r9, r5);
+                                    r2 = LD32(sp - 56);
+                                    r13 = r13 + r2;
+                                    ST32(sp - 36, (r12 - r2));
+                                    ST32((sp - 60), (sp - 40));
+                                    r0 = GCALL5(0x060AFF98, r9, (sp - 52), (sp - 48), (sp - 56), LD32((sp - 60)));
+                                    r0 = LD8(37 + r11);
+                                    r0 = r0 & 255;
+                                    if (!(r0 == 1)) {
+                                        r2 = LD32(sp - 36);
+                                        ST32((sp - 60), r2);
+                                        ST32((sp - 64), r13);
+                                        r7 = LD32(sp - 48);
+                                        SETIN(0, r0);
+                                        r0 = GCALL6(r8, r14, r10, r11, r7, LD32((sp - 64)), LD32((sp - 60)));
+                                        r3 = LD32(sp - 36);
+                                        ST32((sp - 68), r3);
+                                        ST32((sp - 72), (r12 + r13));
+                                        r7 = LD32(sp - 52);
+                                        SETIN(0, r0);
+                                        r0 = GCALL8(r8, r14, r10, r11, r7, LD32((sp - 72)), LD32((sp - 68)), LD32((sp - 64)), LD32((sp - 60)));
+                                    } else {
+                                        r2 = LD32(sp - 36);
+                                        ST32((sp - 60), r2);
+                                        ST32((sp - 64), r13);
+                                        r7 = LD32(sp - 52);
+                                        SETIN(0, r0);
+                                        r0 = GCALL6(r8, r14, r10, r11, r7, LD32((sp - 64)), LD32((sp - 60)));
+                                    }
+                                    r5 = LD32(sp - 36);
+                                    r0 = GCALL2(0x060B0030, r9, r5);
+                                    r5 = LD32(sp - 44);
+                                    r0 = GCALL2(0x060AB2BC, r9, r5);
+                                } else {
+                                    r0 = LD8(37 + r11);
+                                    r0 = r0 & 255;
+                                    if (!(r0 == 1)) {
+                                        ST32((sp - 60), r12);
+                                        ST32((sp - 64), r13);
+                                        r7 = LD32(sp - 48);
+                                        SETIN(0, r0);
+                                        r0 = GCALL6(r8, r14, r10, r11, r7, LD32((sp - 64)), LD32((sp - 60)));
+                                        ST32((sp - 68), r12);
+                                        ST32((sp - 72), (r13 + r12));
+                                        r7 = LD32(sp - 52);
+                                        SETIN(0, r0);
+                                        r0 = GCALL8(r8, r14, r10, r11, r7, LD32((sp - 72)), LD32((sp - 68)), LD32((sp - 64)), LD32((sp - 60)));
+                                    } else {
+                                        ST32((sp - 60), r12);
+                                        ST32((sp - 64), r13);
+                                        r7 = LD32(sp - 52);
+                                        SETIN(0, r0);
+                                        r0 = GCALL6(r8, r14, r10, r11, r7, LD32((sp - 64)), LD32((sp - 60)));
+                                    }
+                                    r0 = GCALL2(0x060B0030, r9, r12);
+                                    r5 = LD32(sp - 44);
+                                    r0 = GCALL2(0x060AB2BC, r9, r5);
+                                }
+                            }
+                            r0 = 0;
+                        } else {
+                            r2 = LD32(252 + r14);
+                            ST32(252 + r14, (r2 + 1));
+                            r0 = -1;
+                        }
+                    } else {
+                        r0 = LD32(0x060FC170);
+                        if ((r0 & r0) == 0) {
+                            r0 = LD8(37 + r11);
+                            r0 = r0 & 255;
+                            if (r0 == 1) {
+                                POLL();
+                                r12 = LD32(sp - 44);
+                            } else {
+                                if (r0 == 2) {
+                                    POLL();
+                                    r12 = LD32(sp - 44);
+                                    r12 = r12 >> 1;
+                                }
+                            }
+                            ST32((sp - 60), (sp - 40));
+                            r0 = GCALL5(0x060AFF98, r9, (sp - 52), (sp - 48), (sp - 56), LD32((sp - 60)));
+                            r2 = LD32(sp - 40);
+                            if ((unsigned)r2 >= (unsigned)r12) {
+                                r3 = LD32(sp - 40);
+                                r2 = LD32(112 + r14);
+                                if ((unsigned)r3 > (unsigned)r2) {
+                                    r2 = LD32(244 + r14);
+                                    ST32(244 + r14, (r2 + 1));
+                                }
+                                r6 = LD32(sp - 44);
+                                r0 = GCALL3(0x060AB268, r9, r13, r6);
+                                r0 = LD32(156 + r14);
+                                if (r0 == 1) {
+                                    r2 = LD32(sp - 56);
+                                    if ((unsigned)r12 > (unsigned)r2) {
+                                        r0 = LD8(37 + r11);
+                                        if (!((r0 & 255) == 1)) {
+                                            ST32(172 + r14, 3);
+                                            r3 = LD32(sp - 48);
+                                            ST32(212 + r14, r3);
+                                            ST32(216 + r14, r13);
+                                            r3 = LD32(sp - 56);
+                                            ST32(220 + r14, ((int)((unsigned)r3 >> 2)));
+                                            r3 = LD32(sp - 52);
+                                            ST32(200 + r14, r3);
+                                            ST32(204 + r14, (r12 + r13));
+                                            r3 = LD32(sp - 56);
+                                            ST32(208 + r14, ((int)((unsigned)r3 >> 2)));
+                                        } else {
+                                            ST32(172 + r14, 1);
+                                            r3 = LD32(sp - 52);
+                                            ST32(188 + r14, r3);
+                                            ST32(192 + r14, r13);
+                                            r3 = LD32(sp - 56);
+                                            ST32(196 + r14, ((int)((unsigned)r3 >> 2)));
+                                        }
+                                        r3 = LD32(sp - 56);
+                                        r2 = LD32(r10 + 32);
+                                        r13 = r13 + r3;
+                                        r4 = r12 - r3;
+                                        ST32(sp - 52, r2);
+                                        r3 = LD32(112 + r14);
+                                        ST32(sp - 48, ((((int)((unsigned)r3 >> 1)) << 1) + r2));
+                                        r0 = LD8(37 + r11);
+                                        if (!((r0 & 255) == 1)) {
+                                            r2 = LD32(sp - 48);
+                                            ST32(188 + r14, r2);
+                                            ST32(192 + r14, r13);
+                                            ST32(196 + r14, ((r4 >> 1) >> 1));
+                                            r3 = LD32(sp - 52);
+                                            ST32(176 + r14, r3);
+                                            r13 = r13 + r12;
+                                        } else {
+                                            r2 = LD32(sp - 52);
+                                            ST32(176 + r14, r2);
+                                        }
+                                        ST32(180 + r14, r13);
+                                        ST32(184 + r14, ((r4 >> 1) >> 1));
+                                    } else {
+                                        r0 = LD8(37 + r11);
+                                        if (!((r0 & 255) == 1)) {
+                                            ST32(172 + r14, 1);
+                                            r3 = LD32(sp - 48);
+                                            ST32(188 + r14, r3);
+                                            ST32(192 + r14, r13);
+                                            ST32(196 + r14, ((r12 >> 1) >> 1));
+                                            r3 = LD32(sp - 52);
+                                            ST32(176 + r14, r3);
+                                            ST32(180 + r14, (r13 + r12));
+                                            ST32(184 + r14, ((r12 >> 1) >> 1));
+                                        } else {
+                                            ST32(172 + r14, 0);
+                                            r3 = LD32(sp - 52);
+                                            ST32(176 + r14, r3);
+                                            ST32(180 + r14, r13);
+                                            ST32(184 + r14, ((r12 >> 1) >> 1));
+                                        }
+                                    }
+                                    ST32(164 + r14, r12);
+                                    r3 = LD32(sp - 44);
+                                    ST32(168 + r14, r3);
+                                    ST32(160 + r14, 1);
+                                    ST32(0x060FC16C, 1);
+                                    r13 = LD32(172 + r14);
+                                    r13 = ((signed char)((((signed char)r13) << 2) + ((((signed char)r13) << 2) << 1))) + (176 + r14);
+                                    r6 = LD32(r13 + 8);
+                                    r5 = LD32(r13 + 4);
+                                    r4 = LD32(r13);
+                                    r0 = GCALL3(0x060AEA3C, r4, r5, r6);
+                                } else {
+                                    r2 = LD32(sp - 56);
+                                    if ((unsigned)r12 > (unsigned)r2) {
+                                        r0 = LD8(37 + r11);
+                                        r0 = r0 & 255;
+                                        if (!(r0 == 1)) {
+                                            r2 = LD32(sp - 56);
+                                            ST32((sp - 60), r2);
+                                            ST32((sp - 64), r13);
+                                            r7 = LD32(sp - 48);
+                                            SETIN(0, r0);
+                                            r0 = GCALL6(r8, r14, r10, r11, r7, LD32((sp - 64)), LD32((sp - 60)));
+                                            r3 = LD32(sp - 56);
+                                            ST32((sp - 68), r3);
+                                            ST32((sp - 72), (r12 + r13));
+                                            r7 = LD32(sp - 52);
+                                            SETIN(0, r0);
+                                            r0 = GCALL8(r8, r14, r10, r11, r7, LD32((sp - 72)), LD32((sp - 68)), LD32((sp - 64)), LD32((sp - 60)));
+                                        } else {
+                                            r2 = LD32(sp - 56);
+                                            ST32((sp - 60), r2);
+                                            ST32((sp - 64), r13);
+                                            r7 = LD32(sp - 52);
+                                            SETIN(0, r0);
+                                            r0 = GCALL6(r8, r14, r10, r11, r7, LD32((sp - 64)), LD32((sp - 60)));
+                                        }
+                                        r5 = LD32(sp - 56);
+                                        r0 = GCALL2(0x060B0030, r9, r5);
+                                        r2 = LD32(sp - 56);
+                                        r13 = r13 + r2;
+                                        ST32(sp - 36, (r12 - r2));
+                                        ST32((sp - 60), (sp - 40));
+                                        r0 = GCALL5(0x060AFF98, r9, (sp - 52), (sp - 48), (sp - 56), LD32((sp - 60)));
+                                        r0 = LD8(37 + r11);
+                                        r0 = r0 & 255;
+                                        if (!(r0 == 1)) {
+                                            r2 = LD32(sp - 36);
+                                            ST32((sp - 60), r2);
+                                            ST32((sp - 64), r13);
+                                            r7 = LD32(sp - 48);
+                                            SETIN(0, r0);
+                                            r0 = GCALL6(r8, r14, r10, r11, r7, LD32((sp - 64)), LD32((sp - 60)));
+                                            r3 = LD32(sp - 36);
+                                            ST32((sp - 68), r3);
+                                            ST32((sp - 72), (r12 + r13));
+                                            r7 = LD32(sp - 52);
+                                            SETIN(0, r0);
+                                            r0 = GCALL8(r8, r14, r10, r11, r7, LD32((sp - 72)), LD32((sp - 68)), LD32((sp - 64)), LD32((sp - 60)));
+                                        } else {
+                                            r2 = LD32(sp - 36);
+                                            ST32((sp - 60), r2);
+                                            ST32((sp - 64), r13);
+                                            r7 = LD32(sp - 52);
+                                            SETIN(0, r0);
+                                            r0 = GCALL6(r8, r14, r10, r11, r7, LD32((sp - 64)), LD32((sp - 60)));
+                                        }
+                                        r5 = LD32(sp - 36);
+                                        r0 = GCALL2(0x060B0030, r9, r5);
+                                        r5 = LD32(sp - 44);
+                                        r0 = GCALL2(0x060AB2BC, r9, r5);
+                                    } else {
+                                        r0 = LD8(37 + r11);
+                                        r0 = r0 & 255;
+                                        if (!(r0 == 1)) {
+                                            ST32((sp - 60), r12);
+                                            ST32((sp - 64), r13);
+                                            r7 = LD32(sp - 48);
+                                            SETIN(0, r0);
+                                            r0 = GCALL6(r8, r14, r10, r11, r7, LD32((sp - 64)), LD32((sp - 60)));
+                                            ST32((sp - 68), r12);
+                                            ST32((sp - 72), (r13 + r12));
+                                            r7 = LD32(sp - 52);
+                                            SETIN(0, r0);
+                                            r0 = GCALL8(r8, r14, r10, r11, r7, LD32((sp - 72)), LD32((sp - 68)), LD32((sp - 64)), LD32((sp - 60)));
+                                        } else {
+                                            ST32((sp - 60), r12);
+                                            ST32((sp - 64), r13);
+                                            r7 = LD32(sp - 52);
+                                            SETIN(0, r0);
+                                            r0 = GCALL6(r8, r14, r10, r11, r7, LD32((sp - 64)), LD32((sp - 60)));
+                                        }
+                                        r0 = GCALL2(0x060B0030, r9, r12);
+                                        r5 = LD32(sp - 44);
+                                        r0 = GCALL2(0x060AB2BC, r9, r5);
+                                    }
+                                }
+                                r0 = 0;
+                            } else {
+                                r2 = LD32(252 + r14);
+                                ST32(252 + r14, (r2 + 1));
+                                r0 = -1;
+                            }
+                        } else {
+                            r3 = LD32(252 + r14);
+                            ST32(252 + r14, (r3 + 1));
+                            r0 = -1;
+                        }
+                    }
+                }
+            }
+        } else {
+            r5 = LD32(sp - 44);
+            r0 = GCALL2(0x060AB2BC, r9, r5);
+            r0 = 0;
+        }
+    } else {
+        r2 = LD32(0x100 + r14);
+        ST32(0x100 + r14, (r2 + 1));
+        r0 = -1;
+    }
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060AC69E(int r4)
+{
+    int r0, r2, r3, r5, r6, r8, r9, r10, r11, r12, r13, r14, c1029;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    r12 = r4;
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    SETSP((sp - 52));
+    r11 = LD32(r12);
+    ST32(sp - 48, r11);
+    r14 = r11 + 52;
+    r9 = LD32(0x140 + r11);
+    r0 = LD32(r14 + 8);
+    if (!(r0 == 1)) {
+        r0 = LD32(r14 + 32);
+        if ((r0 & r0) == 0) {
+            r5 = LD32(r14 + 12);
+            r4 = LD32(r14 + 20);
+            r6 = LD32(100 + r14);
+            r5 = ((r5 << 2) << 2) + (r9 + 64);
+            r2 = LD32(r5);
+            r4 = r4 + r2;
+            if ((unsigned)r4 >= (unsigned)r6) {
+                r3 = LD32(96 + r14);
+                if (!((r4 - r3) >= 0)) {
+                    r3 = LD32(96 + r14);
+                    SETSP((sp - 52));
+                    r0 = MODU(((-r4) + r3), r6);
+                    r8 = -r0;
+                } else {
+                    r3 = LD32(96 + r14);
+                    SETSP((sp - 52));
+                    r0 = MODU((r4 - r3), r6);
+                    r8 = r0;
+                }
+                r3 = LD32(88 + r14);
+                r8 = r8 + r3;
+            } else {
+                r3 = LD32(96 + r14);
+                r8 = r4 - r3;
+                r3 = LD32(88 + r14);
+                r8 = r8 + r3;
+            }
+            r10 = LD32(r5 + 4);
+            r13 = LD32(r5 + 8);
+            r2 = LD32(r5 + 12);
+            ST32(sp - 44, r2);
+            if (((((int)0x80000000) & r13) & (((int)0x80000000) & r13)) == 0) {
+                ST32(sp - 36, 1);
+            } else {
+                ST32(sp - 36, 0);
+            }
+            r3 = LD32(72 + r14);
+            r13 = r13 & 0x7FFFFFFF;
+            if (!((unsigned)(r4 + r10) > (unsigned)r3)) {
+                SETSP((sp - 52));
+                r0 = GCALL3(0x060ACCB2, r12, (sp - 52), (sp - 40));
+                r0 = LD32(r14 + 60);
+                if ((r0 & r0) == 0) {
+                    r3 = LD32(sp - 44);
+                    r2 = LD32(sp - 52);
+                    if (!((r3 + r13) >= r2)) {
+                        SETSP((sp - 52));
+                        r0 = GCALL1(0x060AC62E, r12);
+                        if (!((r0 & r0) == 0)) {
+                            SETSP((sp - 52));
+                            r0 = GCALL2(0x060AB2F2, r12, r10);
+                            r2 = LD32(240 + r14);
+                            ST32(240 + r14, (r2 + 1));
+                            r3 = LD32(r14 + 16);
+                            ST32(r14 + 16, (r3 + 1));
+                            r2 = LD32(r14 + 12);
+                            r2 = r2 + 1;
+                            ST32(r14 + 12, r2);
+                            r4 = LD32(r14 + 20);
+                            r6 = LD32(100 + r14);
+                            r5 = ((r2 << 2) << 2) + (r9 + 64);
+                            r2 = LD32(r5);
+                            r4 = r4 + r2;
+                            if ((unsigned)r4 >= (unsigned)r6) {
+                                r3 = LD32(96 + r14);
+                                if (!((r4 - r3) >= 0)) {
+                                    r3 = LD32(96 + r14);
+                                    SETSP((sp - 52));
+                                    r0 = MODU(((-r4) + r3), r6);
+                                    r8 = -r0;
+                                } else {
+                                    r3 = LD32(96 + r14);
+                                    SETSP((sp - 52));
+                                    r0 = MODU((r4 - r3), r6);
+                                    r8 = r0;
+                                }
+                                r3 = LD32(88 + r14);
+                                r8 = r8 + r3;
+                            } else {
+                                r3 = LD32(96 + r14);
+                                r8 = r4 - r3;
+                                r3 = LD32(88 + r14);
+                                r8 = r8 + r3;
+                            }
+                            r10 = LD32(r5 + 4);
+                            r13 = LD32(r5 + 8);
+                            r2 = LD32(r5 + 12);
+                            ST32(sp - 44, r2);
+                            if (((((int)0x80000000) & r13) & (((int)0x80000000) & r13)) == 0) {
+                                ST32(sp - 36, 1);
+                                c1029 = 1;
+                            } else {
+                                ST32(sp - 36, 0);
+                                c1029 = 0;
+                            }
+                            r13 = r13 & 0x7FFFFFFF;
+                        }
+                    }
+                    SETSP((sp - 52));
+                    r0 = GCALL3(0x060AB268, r12, r8, r10);
+                    r2 = LD32(68 + r14);
+                    ST32((sp - 56), r2);
+                    r3 = LD32(r9 + 44);
+                    ST32((sp - 60), r3);
+                    ST32((sp - 64), (0x180 + r11));
+                    r2 = LD32(r14 + 52);
+                    ST32((sp - 68), r2);
+                    r3 = LD8(36 + r9);
+                    ST32((sp - 72), r3);
+                    r6 = LD32(sp - 48);
+                    r5 = LD32(sp - 48);
+                    r6 = LD32(r6 + 16);
+                    r5 = LD32(r5 + 12);
+                    SETR(10, r10);
+                    SETR(12, r12);
+                    SETR(13, r13);
+                    SETR(14, r14);
+                    SETSP((sp - 72));
+                    SETPR(0x060AC8BA);
+                    r0 = GCALL4(0x060AF6C0, r8, r5, r6, (0x1190 + r11));
+                    r4 = r0;
+                    SETSP((sp - 52));
+                    if (!((r4 & r4) == 0)) {
+                        SETSP((sp - 52));
+                        r0 = GCALL1(0x060AAE08, r4);
+                    }
+                    ST32(r14 + 32, 1);
+                    r3 = LD32(sp - 36);
+                    ST32(r14 + 28, r3);
+                    ST32(r14 + 36, r13);
+                    r3 = LD32(sp - 44);
+                    ST32(r14 + 40, r3);
+                    SETSP((sp - 52));
+                    r0 = GCALL1(0x060AB338, r12);
+                    SETSP((sp - 52));
+                    r0 = GCALL2(0x060AB2F2, r12, r10);
+                    r2 = LD32(r14 + 16);
+                    ST32(r14 + 16, (r2 + 1));
+                    r0 = 0;
+                } else {
+                    r3 = LD32(sp - 52);
+                    if (!(r13 > r3)) {
+                        r3 = LD32(sp - 44);
+                        r2 = LD32(sp - 52);
+                        if (!((r3 + r13) >= r2)) {
+                            SETSP((sp - 52));
+                            r0 = GCALL1(0x060AC62E, r12);
+                            if (!((r0 & r0) == 0)) {
+                                SETSP((sp - 52));
+                                r0 = GCALL2(0x060AB2F2, r12, r10);
+                                r2 = LD32(240 + r14);
+                                ST32(240 + r14, (r2 + 1));
+                                r3 = LD32(r14 + 16);
+                                ST32(r14 + 16, (r3 + 1));
+                                r2 = LD32(r14 + 12);
+                                r2 = r2 + 1;
+                                ST32(r14 + 12, r2);
+                                r4 = LD32(r14 + 20);
+                                r6 = LD32(100 + r14);
+                                r5 = ((r2 << 2) << 2) + (r9 + 64);
+                                r2 = LD32(r5);
+                                r4 = r4 + r2;
+                                if ((unsigned)r4 >= (unsigned)r6) {
+                                    r3 = LD32(96 + r14);
+                                    if (!((r4 - r3) >= 0)) {
+                                        r3 = LD32(96 + r14);
+                                        SETSP((sp - 52));
+                                        r0 = MODU(((-r4) + r3), r6);
+                                        r8 = -r0;
+                                    } else {
+                                        r3 = LD32(96 + r14);
+                                        SETSP((sp - 52));
+                                        r0 = MODU((r4 - r3), r6);
+                                        r8 = r0;
+                                    }
+                                    r3 = LD32(88 + r14);
+                                    r8 = r8 + r3;
+                                } else {
+                                    r3 = LD32(96 + r14);
+                                    r8 = r4 - r3;
+                                    r3 = LD32(88 + r14);
+                                    r8 = r8 + r3;
+                                }
+                                r10 = LD32(r5 + 4);
+                                r13 = LD32(r5 + 8);
+                                r2 = LD32(r5 + 12);
+                                ST32(sp - 44, r2);
+                                if (((((int)0x80000000) & r13) & (((int)0x80000000) & r13)) == 0) {
+                                    ST32(sp - 36, 1);
+                                    c1029 = 1;
+                                } else {
+                                    ST32(sp - 36, 0);
+                                    c1029 = 0;
+                                }
+                                r13 = r13 & 0x7FFFFFFF;
+                            }
+                        }
+                        SETSP((sp - 52));
+                        r0 = GCALL3(0x060AB268, r12, r8, r10);
+                        r2 = LD32(68 + r14);
+                        ST32((sp - 56), r2);
+                        r3 = LD32(r9 + 44);
+                        ST32((sp - 60), r3);
+                        ST32((sp - 64), (0x180 + r11));
+                        r2 = LD32(r14 + 52);
+                        ST32((sp - 68), r2);
+                        r3 = LD8(36 + r9);
+                        ST32((sp - 72), r3);
+                        r6 = LD32(sp - 48);
+                        r5 = LD32(sp - 48);
+                        r6 = LD32(r6 + 16);
+                        r5 = LD32(r5 + 12);
+                        SETR(10, r10);
+                        SETR(12, r12);
+                        SETR(13, r13);
+                        SETR(14, r14);
+                        SETSP((sp - 72));
+                        SETPR(0x060AC8BA);
+                        r0 = GCALL4(0x060AF6C0, r8, r5, r6, (0x1190 + r11));
+                        r4 = r0;
+                        SETSP((sp - 52));
+                        if (!((r4 & r4) == 0)) {
+                            SETSP((sp - 52));
+                            r0 = GCALL1(0x060AAE08, r4);
+                        }
+                        ST32(r14 + 32, 1);
+                        r3 = LD32(sp - 36);
+                        ST32(r14 + 28, r3);
+                        ST32(r14 + 36, r13);
+                        r3 = LD32(sp - 44);
+                        ST32(r14 + 40, r3);
+                        SETSP((sp - 52));
+                        r0 = GCALL1(0x060AB338, r12);
+                        SETSP((sp - 52));
+                        r0 = GCALL2(0x060AB2F2, r12, r10);
+                        r2 = LD32(r14 + 16);
+                        ST32(r14 + 16, (r2 + 1));
+                        r0 = 0;
+                    } else {
+                        r2 = LD32(252 + r14);
+                        ST32(252 + r14, (r2 + 1));
+                        r0 = -1;
+                    }
+                }
+            } else {
+                r2 = LD32(0x100 + r14);
+                ST32(0x100 + r14, (r2 + 1));
+                r0 = -1;
+            }
+        } else {
+            r3 = LD32(252 + r14);
+            ST32(252 + r14, (r3 + 1));
+            r0 = -1;
+        }
+    } else {
+        r2 = LD32(252 + r14);
+        ST32(252 + r14, (r2 + 1));
+        r0 = -1;
+    }
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060AE110(int r4, int r5, int r6, int r7)
+{
+    int r0, r2, r3, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    r10 = r5;
+    ST32((sp - 24), PR());
+    SETSP((sp - 24));
+    r4 = LD32(r4);
+    r12 = r4 + 4;
+    r13 = r4 + 48;
+    r4 = LD32(r10);
+    r14 = r4 + 48;
+    r0 = LD32(r14 + 4);
+    r11 = r4 + 4;
+    if ((r0 & r0) == 0) {
+        SETSP((sp - 24));
+        GCALL1(0x060ADC82, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 24));
+        SETPR(0x060AE14A);
+        r0 = GCALL4(0x060ADEE4, r10, r5, r6, r7);
+        if ((r0 & r0) == 0) {
+            r3 = LD32(r12 + 20);
+            r2 = LD32(r11 + 20);
+            if (!(r3 == r2)) {
+                SETSP((sp - 24));
+                r0 = GCALL1(0x060AD62C, 0x602);
+                r0 = -1;
+            } else {
+                r2 = LD32(r12 + 8);
+                r3 = LD32(r11 + 8);
+                if (!(r2 == r3)) {
+                    SETSP((sp - 24));
+                    r0 = GCALL1(0x060AD62C, 0x602);
+                    r0 = -1;
+                } else {
+                    r3 = LD32(r12 + 12);
+                    r2 = LD32(r11 + 12);
+                    if (!(r3 == r2)) {
+                        SETSP((sp - 24));
+                        r0 = GCALL1(0x060AD62C, 0x602);
+                        r0 = -1;
+                    } else {
+                        r2 = LD32(r13 + 36);
+                        r3 = LD32(r14 + 36);
+                        if (!(r2 == r3)) {
+                            SETSP((sp - 24));
+                            r0 = GCALL1(0x060AD62C, 0x602);
+                            r0 = -1;
+                        } else {
+                            r3 = LD32(r13 + 40);
+                            r2 = LD32(r14 + 40);
+                            if (!(r3 == r2)) {
+                                SETSP((sp - 24));
+                                r0 = GCALL1(0x060AD62C, 0x602);
+                                r0 = -1;
+                            } else {
+                                r2 = LD32(r13 + 44);
+                                r3 = LD32(r14 + 44);
+                                if (r2 == r3) {
+                                    r2 = LD32(r12 + 24);
+                                    ST32(r11 + 24, r2);
+                                    r3 = LD32(r12 + 28);
+                                    ST32(r11 + 28, r3);
+                                    r2 = LD32(96 + r13);
+                                    ST32(96 + r14, r2);
+                                    r3 = LD32(108 + r13);
+                                    ST32(108 + r14, r3);
+                                    r3 = LD32(116 + r13);
+                                    ST32(116 + r14, r3);
+                                    r3 = LD32(108 + r14);
+                                    ST32(112 + r14, r3);
+                                    r3 = LD32(0x060FC184);
+                                    ST32(0x12C + r14, r3);
+                                    r3 = LD32(0x134 + r13);
+                                    ST32(0x134 + r14, r3);
+                                    r3 = LD32(100 + r13);
+                                    ST32(100 + r14, r3);
+                                    r3 = LD32(120 + r13);
+                                    ST32(120 + r14, r3);
+                                    r3 = LD32(124 + r13);
+                                    ST32(124 + r14, r3);
+                                    ST32(r14 + 4, 4);
+                                    r0 = 0;
+                                } else {
+                                    SETSP((sp - 24));
+                                    r0 = GCALL1(0x060AD62C, 0x602);
+                                    r0 = -1;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        } else {
+            r0 = -1;
+        }
+    } else {
+        SETSP((sp - 24));
+        r0 = GCALL4(0x060AD62C, 0x601, 0, r6, r7);
+        r0 = -1;
+    }
+    SETPR(LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060AE32A(int r4, int r5, int r6, int r7)
+{
+    int r0, r2, r3, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    r14 = r4;
+    ST32((sp - 12), PR());
+    SETSP((sp - 12));
+    SETSP((sp - 16));
+    r13 = LD32(r14);
+    r0 = 0x144;
+    r13 = r13 + 48;
+    r3 = LD32(0x144 + r13);
+    ST32(0x144 + r13, (r3 + 1));
+    r4 = LD32(r13 + 4);
+    if (r4 > 1) {
+        if (!(r4 >= 5)) {
+            r0 = LD32(0x060FC224);
+            if ((r0 & r0) == 0) {
+                r0 = LD32(r13 + 4);
+                if (!(r0 == 2)) {
+                    r3 = LD32(0x138 + r13);
+                    SETR(13, r13);
+                    SETR(14, r14);
+                    SETSP((sp - 16));
+                    SETPR(0x060AE386);
+                    SETIN(0, 0x138);
+                    r0 = GCALL1(r3, r14);
+                    r0 = LD32(r13 + 4);
+                    if (r0 == 4) {
+                        SETSP((sp - 16));
+                        r0 = GCALL1(0x060AE2FC, r14);
+                        if (!((r0 & r0) == 0)) {
+                            SETSP((sp - 16));
+                            r0 = GCALL2(0x060AD5C8, r14, (sp - 16));
+                            r2 = LD32(r14);
+                            r3 = LD32(sp - 16);
+                            r2 = LD32(r2 + 44);
+                            r3 = r3 + r2;
+                            r2 = LD32(108 + r13);
+                            if (r3 > r2) {
+                                SETR(13, r13);
+                                SETR(14, r14);
+                                SETSP((sp - 16));
+                                SETPR(0x060AE3B0);
+                                r0 = GCALL1(0x060AE29C, r14);
+                            }
+                        }
+                    }
+                    r0 = LD32(r13 + 4);
+                    if (r0 == 3) {
+                        SETSP((sp - 16));
+                        r0 = GCALL1(0x060ADFAA, r14);
+                    }
+                } else {
+                    SETR(13, r13);
+                    SETR(14, r14);
+                    SETSP((sp - 16));
+                    SETPR(0x060AE376);
+                    r0 = GCALL4(0x060ADEE4, r14, r5, r6, r7);
+                    if ((r0 & r0) == 0) {
+                        r3 = LD32(0x138 + r13);
+                        SETR(13, r13);
+                        SETR(14, r14);
+                        SETSP((sp - 16));
+                        SETPR(0x060AE386);
+                        SETIN(0, 0x138);
+                        r0 = GCALL1(r3, r14);
+                        r0 = LD32(r13 + 4);
+                        if (r0 == 4) {
+                            SETSP((sp - 16));
+                            r0 = GCALL1(0x060AE2FC, r14);
+                            if (!((r0 & r0) == 0)) {
+                                SETSP((sp - 16));
+                                r0 = GCALL2(0x060AD5C8, r14, (sp - 16));
+                                r2 = LD32(r14);
+                                r3 = LD32(sp - 16);
+                                r2 = LD32(r2 + 44);
+                                r3 = r3 + r2;
+                                r2 = LD32(108 + r13);
+                                if (r3 > r2) {
+                                    SETR(13, r13);
+                                    SETR(14, r14);
+                                    SETSP((sp - 16));
+                                    SETPR(0x060AE3B0);
+                                    r0 = GCALL1(0x060AE29C, r14);
+                                }
+                            }
+                        }
+                        r0 = LD32(r13 + 4);
+                        if (r0 == 3) {
+                            SETSP((sp - 16));
+                            r0 = GCALL1(0x060ADFAA, r14);
+                        }
+                    }
+                }
+            } else {
+                SETSP((sp - 16));
+                r0 = GCALL1(0x060ADC8C, r14);
+                ST32(r13 + 4, -1);
+            }
+        }
+    }
+    SETSP((sp - 12));
+    SETPR(LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060AEB7A(int r4, int r5)
+{
+    int r0, r1, r2, r3, r6, r7, r8, r9, r10, r11, r12, r13, r14;
+    int v36;
+
+    r9 = R(9);
+    r11 = 32;
+    r7 = (int)0x80000000;
+    r6 = 0x060FC6F8;
+    r13 = LD16(r4);
+    r0 = LD16(r4 + 2);
+    r13 = (((r13 << 16) & -65536) | (0xFFFF & r0)) & 0x00FFFFFF;
+    r0 = DIVS((r13 - 4), 6);
+    r14 = r0;
+    if (r14 > 0) {
+        r0 = LD8(r4);
+        r0 = r0 & 255;
+        if (!(r0 == 32)) {
+            if (!(r0 == 34)) {
+                POLL();
+                r8 = r13 + r4;
+                r4 = r4 + 4;
+                r10 = 0;
+                while (1) {
+                    if ((r10 & r10) == 0) {
+                        r14 = LD8(r4);
+                        r4 = r4 + 1;
+                        r2 = LD8(r4);
+                        r4 = r4 + 1;
+                        r14 = (((r14 & 255) << 8) | (r2 & 255)) << 8;
+                        r3 = r4;
+                        r4 = r4 + 1;
+                        r2 = LD8(r3);
+                        r9 = LD8(r4);
+                        r4 = r4 + 1;
+                        r9 = (r9 & 255) | ((r14 | (r2 & 255)) << 8);
+                        r10 = r11;
+                    }
+                    if (!((unsigned)(r4 + 6) > (unsigned)r8)) {
+                        if (r9 >= 0) {
+                            r5 = r5 + 16;
+                        } else {
+                            r0 = LD8(r4 + 5);
+                            r14 = r0 << 1;
+                            r0 = LD8(r4 + 4);
+                            r13 = r0 + r0;
+                            r12 = (r0 + r14) >> 1;
+                            r2 = LD8(r4);
+                            r2 = r2 & 255;
+                            r4 = r4 + 1;
+                            r3 = LD32(((r13 + r2) << 2) + r6);
+                            r1 = LD32(((r2 - r12) << 2) + r6);
+                            r3 = (r3 << 16) | (r1 << 8);
+                            r1 = LD32(((r14 + r2) << 2) + r6);
+                            ST32(r5, ((r3 | r1) | r7));
+                            r5 = r5 + 4;
+                            r2 = LD8(r4);
+                            r2 = r2 & 255;
+                            r4 = r4 + 1;
+                            r3 = LD32(((r13 + r2) << 2) + r6);
+                            r1 = LD32(((r2 - r12) << 2) + r6);
+                            r3 = (r3 << 16) | (r1 << 8);
+                            r1 = LD32(((r14 + r2) << 2) + r6);
+                            ST32(r5, ((r3 | r1) | r7));
+                            r5 = r5 + 4;
+                            r2 = LD8(r4);
+                            r2 = r2 & 255;
+                            r4 = r4 + 1;
+                            r3 = LD32(((r13 + r2) << 2) + r6);
+                            r1 = LD32(((r2 - r12) << 2) + r6);
+                            r3 = (r3 << 16) | (r1 << 8);
+                            r1 = LD32(((r14 + r2) << 2) + r6);
+                            ST32(r5, ((r3 | r1) | r7));
+                            r5 = r5 + 4;
+                            r2 = LD8(r4);
+                            r2 = r2 & 255;
+                            r3 = LD32(((r13 + r2) << 2) + r6);
+                            r1 = LD32(((r2 - r12) << 2) + r6);
+                            r3 = (r3 << 16) | (r1 << 8);
+                            r0 = (r14 + r2) << 2;
+                            r1 = LD32(r0 + r6);
+                            ST32(r5, ((r3 | r1) | r7));
+                            r5 = r5 + 4;
+                            r4 = r4 + 3;
+                        }
+                        r9 = r9 << 1;
+                        r10 = r10 - 1;
+                        POLL();
+                        continue;
+                    } else {
+                        break;
+                    }
+                    POLL();
+                }
+                return r0;
+            } else {
+                POLL();
+                r10 = r14;
+                r4 = r4 + 4;
+                if ((unsigned)r10 > (unsigned)0) {
+                    do {
+                        r0 = LD8(r4 + 5);
+                        r14 = r0 << 1;
+                        r0 = LD8(r4 + 4);
+                        r13 = r0 + r0;
+                        r12 = (r0 + r14) >> 1;
+                        r9 = LD8(r4);
+                        r4 = r4 + 1;
+                        r9 = r9 & 255;
+                        r3 = LD32(((r13 + r9) << 2) + r6);
+                        r2 = LD32(((r9 - r12) << 2) + r6);
+                        r3 = (r3 << 16) | (r2 << 8);
+                        r2 = LD32(((r14 + r9) << 2) + r6);
+                        ST32(r5, ((r3 | r2) | r7));
+                        r5 = r5 + 4;
+                        r9 = LD8(r4);
+                        r4 = r4 + 1;
+                        r9 = r9 & 255;
+                        r3 = LD32(((r13 + r9) << 2) + r6);
+                        r2 = LD32(((r9 - r12) << 2) + r6);
+                        r3 = (r3 << 16) | (r2 << 8);
+                        r2 = LD32(((r14 + r9) << 2) + r6);
+                        ST32(r5, ((r3 | r2) | r7));
+                        r5 = r5 + 4;
+                        r9 = LD8(r4);
+                        r4 = r4 + 1;
+                        r9 = r9 & 255;
+                        r3 = LD32(((r13 + r9) << 2) + r6);
+                        r2 = LD32(((r9 - r12) << 2) + r6);
+                        r3 = (r3 << 16) | (r2 << 8);
+                        r2 = LD32(((r14 + r9) << 2) + r6);
+                        ST32(r5, ((r3 | r2) | r7));
+                        r5 = r5 + 4;
+                        r9 = LD8(r4);
+                        r9 = r9 & 255;
+                        r3 = LD32(((r13 + r9) << 2) + r6);
+                        r2 = LD32(((r9 - r12) << 2) + r6);
+                        r3 = (r3 << 16) | (r2 << 8);
+                        r0 = (r14 + r9) << 2;
+                        r2 = LD32(r0 + r6);
+                        ST32(r5, ((r3 | r2) | r7));
+                        r10 = r10 - 1;
+                        r5 = r5 + 4;
+                        r4 = r4 + 3;
+                    } while (AGAIN((unsigned)r10 > (unsigned)0));
+                }
+                return r0;
+            }
+        } else {
+            POLL();
+            r10 = r14;
+            r4 = r4 + 4;
+            if ((unsigned)r10 > (unsigned)0) {
+                do {
+                    r0 = LD8(r4 + 5);
+                    r14 = r0 << 1;
+                    r0 = LD8(r4 + 4);
+                    r13 = r0 + r0;
+                    r12 = (r0 + r14) >> 1;
+                    r9 = LD8(r4);
+                    r4 = r4 + 1;
+                    r9 = r9 & 255;
+                    r3 = LD32(((r13 + r9) << 2) + r6);
+                    r2 = LD32(((r9 - r12) << 2) + r6);
+                    r3 = (r3 << 16) | (r2 << 8);
+                    r2 = LD32(((r14 + r9) << 2) + r6);
+                    ST32(r5, ((r3 | r2) | r7));
+                    r5 = r5 + 4;
+                    r9 = LD8(r4);
+                    r4 = r4 + 1;
+                    r9 = r9 & 255;
+                    r3 = LD32(((r13 + r9) << 2) + r6);
+                    r2 = LD32(((r9 - r12) << 2) + r6);
+                    r3 = (r3 << 16) | (r2 << 8);
+                    r2 = LD32(((r14 + r9) << 2) + r6);
+                    ST32(r5, ((r3 | r2) | r7));
+                    r5 = r5 + 4;
+                    r9 = LD8(r4);
+                    r4 = r4 + 1;
+                    r9 = r9 & 255;
+                    r3 = LD32(((r13 + r9) << 2) + r6);
+                    r2 = LD32(((r9 - r12) << 2) + r6);
+                    r3 = (r3 << 16) | (r2 << 8);
+                    r2 = LD32(((r14 + r9) << 2) + r6);
+                    ST32(r5, ((r3 | r2) | r7));
+                    r5 = r5 + 4;
+                    r9 = LD8(r4);
+                    r9 = r9 & 255;
+                    r3 = LD32(((r13 + r9) << 2) + r6);
+                    r2 = LD32(((r9 - r12) << 2) + r6);
+                    r3 = (r3 << 16) | (r2 << 8);
+                    r0 = (r14 + r9) << 2;
+                    r2 = LD32(r0 + r6);
+                    ST32(r5, ((r3 | r2) | r7));
+                    r10 = r10 - 1;
+                    r5 = r5 + 4;
+                    r4 = r4 + 3;
+                } while (AGAIN((unsigned)r10 > (unsigned)0));
+            }
+            return r0;
+        }
+    } else {
+        return r0;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060AEE04(int r4, int r5)
+{
+    int r0, r1, r2, r3, r6, r7, r8, r9, r10, r11, r12, r13, r14;
+    int v36;
+
+    r9 = R(9);
+    r11 = 32;
+    r7 = 0x8000;
+    r6 = 0x060FC278;
+    r13 = LD16(r4);
+    r0 = LD16(r4 + 2);
+    r13 = (((r13 << 16) & -65536) | (0xFFFF & r0)) & 0x00FFFFFF;
+    r0 = DIVS((r13 - 4), 6);
+    r14 = r0;
+    if (r14 > 0) {
+        r0 = LD8(r4);
+        r0 = r0 & 255;
+        if (!(r0 == 32)) {
+            if (!(r0 == 34)) {
+                POLL();
+                r8 = r13 + r4;
+                r4 = r4 + 4;
+                r10 = 0;
+                while (1) {
+                    if ((r10 & r10) == 0) {
+                        r14 = LD8(r4);
+                        r4 = r4 + 1;
+                        r2 = LD8(r4);
+                        r4 = r4 + 1;
+                        r14 = (((r14 & 255) << 8) | (r2 & 255)) << 8;
+                        r3 = r4;
+                        r4 = r4 + 1;
+                        r2 = LD8(r3);
+                        r9 = LD8(r4);
+                        r4 = r4 + 1;
+                        r9 = (r9 & 255) | ((r14 | (r2 & 255)) << 8);
+                        r10 = r11;
+                    }
+                    if (!((unsigned)(r4 + 6) > (unsigned)r8)) {
+                        if (!(r9 >= 0)) {
+                            r0 = LD8(r4 + 5);
+                            r2 = LD8(r4);
+                            r2 = r2 & 255;
+                            r14 = r0 << 1;
+                            r0 = LD8(r4 + 4);
+                            r4 = r4 + 1;
+                            r13 = r0 + r0;
+                            r12 = (r0 + r14) >> 1;
+                            r3 = LD16((((((r13 + r2) >> 1) >> 1) >> 1) << 1) + r6);
+                            r1 = LD16((((((r2 - r12) >> 1) >> 1) >> 1) << 1) + r6);
+                            r3 = (((r3 & 0xFFFF) << 8) << 2) | ((((r1 & 0xFFFF) << 2) << 2) << 1);
+                            r1 = LD16((((((r14 + r2) >> 1) >> 1) >> 1) << 1) + r6);
+                            ST16(r5, ((r3 | (r1 & 0xFFFF)) | r7));
+                            r5 = r5 + 2;
+                            r2 = LD8(r4);
+                            r2 = r2 & 255;
+                            r4 = r4 + 1;
+                            r3 = LD16((((((r13 + r2) >> 1) >> 1) >> 1) << 1) + r6);
+                            r1 = LD16((((((r2 - r12) >> 1) >> 1) >> 1) << 1) + r6);
+                            r3 = (((r3 & 0xFFFF) << 8) << 2) | ((((r1 & 0xFFFF) << 2) << 2) << 1);
+                            r1 = LD16((((((r14 + r2) >> 1) >> 1) >> 1) << 1) + r6);
+                            ST16(r5, ((r3 | (r1 & 0xFFFF)) | r7));
+                            r5 = r5 + 2;
+                            r2 = LD8(r4);
+                            r2 = r2 & 255;
+                            r4 = r4 + 1;
+                            r3 = LD16((((((r13 + r2) >> 1) >> 1) >> 1) << 1) + r6);
+                            r1 = LD16((((((r2 - r12) >> 1) >> 1) >> 1) << 1) + r6);
+                            r3 = (((r3 & 0xFFFF) << 8) << 2) | ((((r1 & 0xFFFF) << 2) << 2) << 1);
+                            r1 = LD16((((((r14 + r2) >> 1) >> 1) >> 1) << 1) + r6);
+                            ST16(r5, ((r3 | (r1 & 0xFFFF)) | r7));
+                            r5 = r5 + 2;
+                            r2 = LD8(r4);
+                            r2 = r2 & 255;
+                            r3 = LD16((((((r13 + r2) >> 1) >> 1) >> 1) << 1) + r6);
+                            r1 = LD16((((((r2 - r12) >> 1) >> 1) >> 1) << 1) + r6);
+                            r3 = (((r3 & 0xFFFF) << 8) << 2) | ((((r1 & 0xFFFF) << 2) << 2) << 1);
+                            r0 = ((((r14 + r2) >> 1) >> 1) >> 1) << 1;
+                            r1 = LD16(r0 + r6);
+                            ST16(r5, (((r3 | (r1 & 0xFFFF)) | r7) & 0xFFFF));
+                            r5 = r5 + 2;
+                            r4 = r4 + 3;
+                        } else {
+                            r5 = r5 + 8;
+                        }
+                        r9 = r9 << 1;
+                        r10 = r10 - 1;
+                        POLL();
+                        continue;
+                    } else {
+                        break;
+                    }
+                    POLL();
+                }
+                return r0;
+            } else {
+                POLL();
+                r10 = r14;
+                r4 = r4 + 4;
+                if ((unsigned)r10 > (unsigned)0) {
+                    while (1) {
+                        r0 = LD8(r4 + 5);
+                        r9 = LD8(r4);
+                        r9 = r9 & 255;
+                        r14 = r0 << 1;
+                        r0 = LD8(r4 + 4);
+                        r4 = r4 + 1;
+                        r13 = r0 + r0;
+                        r12 = (r0 + r14) >> 1;
+                        r3 = LD16((((((r13 + r9) >> 1) >> 1) >> 1) << 1) + r6);
+                        r2 = LD16((((((r9 - r12) >> 1) >> 1) >> 1) << 1) + r6);
+                        r3 = (((r3 & 0xFFFF) << 8) << 2) | ((((r2 & 0xFFFF) << 2) << 2) << 1);
+                        r2 = LD16((((((r14 + r9) >> 1) >> 1) >> 1) << 1) + r6);
+                        ST16(r5, ((r3 | (r2 & 0xFFFF)) | r7));
+                        r5 = r5 + 2;
+                        r9 = LD8(r4);
+                        r4 = r4 + 1;
+                        r9 = r9 & 255;
+                        r3 = LD16((((((r13 + r9) >> 1) >> 1) >> 1) << 1) + r6);
+                        r2 = LD16((((((r9 - r12) >> 1) >> 1) >> 1) << 1) + r6);
+                        r3 = (((r3 & 0xFFFF) << 8) << 2) | ((((r2 & 0xFFFF) << 2) << 2) << 1);
+                        r2 = LD16((((((r14 + r9) >> 1) >> 1) >> 1) << 1) + r6);
+                        ST16(r5, ((r3 | (r2 & 0xFFFF)) | r7));
+                        r5 = r5 + 2;
+                        r9 = LD8(r4);
+                        r4 = r4 + 1;
+                        r9 = r9 & 255;
+                        r3 = LD16((((((r13 + r9) >> 1) >> 1) >> 1) << 1) + r6);
+                        r2 = LD16((((((r9 - r12) >> 1) >> 1) >> 1) << 1) + r6);
+                        r3 = (((r3 & 0xFFFF) << 8) << 2) | ((((r2 & 0xFFFF) << 2) << 2) << 1);
+                        r2 = LD16((((((r14 + r9) >> 1) >> 1) >> 1) << 1) + r6);
+                        ST16(r5, ((r3 | (r2 & 0xFFFF)) | r7));
+                        r5 = r5 + 2;
+                        r9 = LD8(r4);
+                        r9 = r9 & 255;
+                        r3 = LD16((((((r13 + r9) >> 1) >> 1) >> 1) << 1) + r6);
+                        r2 = LD16((((((r9 - r12) >> 1) >> 1) >> 1) << 1) + r6);
+                        r3 = (((r3 & 0xFFFF) << 8) << 2) | ((((r2 & 0xFFFF) << 2) << 2) << 1);
+                        r0 = ((((r14 + r9) >> 1) >> 1) >> 1) << 1;
+                        r2 = LD16(r0 + r6);
+                        ST16(r5, (((r3 | (r2 & 0xFFFF)) | r7) & 0xFFFF));
+                        r5 = r5 + 2;
+                        r10 = r10 - 1;
+                        r4 = r4 + 3;
+                        if (!((unsigned)r10 > (unsigned)0)) {
+                            break;
+                        }
+                        POLL();
+                    }
+                }
+                return r0;
+            }
+        } else {
+            POLL();
+            r10 = r14;
+            r4 = r4 + 4;
+            if ((unsigned)r10 > (unsigned)0) {
+                while (1) {
+                    r0 = LD8(r4 + 5);
+                    r9 = LD8(r4);
+                    r9 = r9 & 255;
+                    r14 = r0 << 1;
+                    r0 = LD8(r4 + 4);
+                    r4 = r4 + 1;
+                    r13 = r0 + r0;
+                    r12 = (r0 + r14) >> 1;
+                    r3 = LD16((((((r13 + r9) >> 1) >> 1) >> 1) << 1) + r6);
+                    r2 = LD16((((((r9 - r12) >> 1) >> 1) >> 1) << 1) + r6);
+                    r3 = (((r3 & 0xFFFF) << 8) << 2) | ((((r2 & 0xFFFF) << 2) << 2) << 1);
+                    r2 = LD16((((((r14 + r9) >> 1) >> 1) >> 1) << 1) + r6);
+                    ST16(r5, ((r3 | (r2 & 0xFFFF)) | r7));
+                    r5 = r5 + 2;
+                    r9 = LD8(r4);
+                    r4 = r4 + 1;
+                    r9 = r9 & 255;
+                    r3 = LD16((((((r13 + r9) >> 1) >> 1) >> 1) << 1) + r6);
+                    r2 = LD16((((((r9 - r12) >> 1) >> 1) >> 1) << 1) + r6);
+                    r3 = (((r3 & 0xFFFF) << 8) << 2) | ((((r2 & 0xFFFF) << 2) << 2) << 1);
+                    r2 = LD16((((((r14 + r9) >> 1) >> 1) >> 1) << 1) + r6);
+                    ST16(r5, ((r3 | (r2 & 0xFFFF)) | r7));
+                    r5 = r5 + 2;
+                    r9 = LD8(r4);
+                    r4 = r4 + 1;
+                    r9 = r9 & 255;
+                    r3 = LD16((((((r13 + r9) >> 1) >> 1) >> 1) << 1) + r6);
+                    r2 = LD16((((((r9 - r12) >> 1) >> 1) >> 1) << 1) + r6);
+                    r3 = (((r3 & 0xFFFF) << 8) << 2) | ((((r2 & 0xFFFF) << 2) << 2) << 1);
+                    r2 = LD16((((((r14 + r9) >> 1) >> 1) >> 1) << 1) + r6);
+                    ST16(r5, ((r3 | (r2 & 0xFFFF)) | r7));
+                    r5 = r5 + 2;
+                    r9 = LD8(r4);
+                    r9 = r9 & 255;
+                    r3 = LD16((((((r13 + r9) >> 1) >> 1) >> 1) << 1) + r6);
+                    r2 = LD16((((((r9 - r12) >> 1) >> 1) >> 1) << 1) + r6);
+                    r3 = (((r3 & 0xFFFF) << 8) << 2) | ((((r2 & 0xFFFF) << 2) << 2) << 1);
+                    r0 = ((((r14 + r9) >> 1) >> 1) >> 1) << 1;
+                    r2 = LD16(r0 + r6);
+                    ST16(r5, (((r3 | (r2 & 0xFFFF)) | r7) & 0xFFFF));
+                    r5 = r5 + 2;
+                    r10 = r10 - 1;
+                    r4 = r4 + 3;
+                    if (!((unsigned)r10 > (unsigned)0)) {
+                        break;
+                    }
+                    POLL();
+                }
+            }
+            return r0;
+        }
+    } else {
+        return r0;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060AF6C0(int r4, int r5, int r6, int r7)
+{
+    int r0, r1, r2, r3, r8, r9, r10, r11, r12, r13, r14, c1007;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    r14 = r4;
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    ST32((sp - 36), MACL());
+    SETSP((sp - 36));
+    SETSP((sp - 124));
+    r10 = 0xFFFF;
+    r11 = 0x00FFFFFF;
+    r12 = -65536;
+    ST32(sp - 76, r5);
+    ST32(sp - 124, r6);
+    ST32(sp - 88, r7);
+    r0 = LD32(sp - 76);
+    r13 = 0;
+    if (!((r0 & r0) == 0)) {
+        goto L060AF6FC;
+    }
+    r0 = 0;
+    goto L060AF992;
+    L060AF6FC:
+    r3 = LD8(r14);
+    ST8(72 + (sp - 124), r3);
+    r3 = LD8(72 + (sp - 124));
+    if (!((r3 & 255) > 1)) {
+        goto L060AF714;
+    }
+    r0 = 0x401;
+    goto L060AF992;
+    L060AF714:
+    r0 = LD32(128 + (sp - 124));
+    if (!(r0 == 24)) {
+        goto L060AF73A;
+    }
+    ST32(84 + (sp - 124), 0x1000);
+    ST32(sp - 64, 0x2000);
+    ST32(sp - 96, 0x060AEB7A);
+    ST32(sp - 108, 0x060AF17C);
+    ST32(sp - 100, 0x060AF2EA);
+    ST32(sp - 68, 0x060AF4BE);
+    c1007 = 1;
+    goto L060AF754;
+    L060AF73A:
+    ST32(84 + (sp - 124), 0x800);
+    ST32(sp - 64, 0x1000);
+    ST32(sp - 96, 0x060AEE04);
+    ST32(sp - 108, 0x060AF22C);
+    ST32(sp - 100, 0x060951CC);
+    ST32(sp - 68, 0x060952EC);
+    c1007 = 0;
+    L060AF754:
+    r3 = LD16(r14);
+    r0 = LD16(r14 + 2);
+    ST32(sp - 72, (((((r3 << 16) & r12) | (r0 & r10)) & r11) + r14));
+    r0 = LD16(r14 + 8);
+    ST16(64 + (sp - 124), r0);
+    r14 = r14 + 12;
+    ST16(44 + (sp - 124), 0);
+    r4 = LD32(132 + (sp - 124));
+    ST32(68 + (sp - 124), (r4 + 4));
+    r1 = LD32(sp - 88);
+    r0 = LD32(sp - 64);
+    ST32(sp - 92, (r1 + r0));
+    ST32(76 + (sp - 124), (r4 + 8));
+    ST32(80 + (sp - 124), (r4 + 12));
+    goto L060AF97C;
+    L060AF7CC:
+    r2 = LD16(r14);
+    r0 = LD16(r14 + 2);
+    r3 = LD32(sp - 72);
+    r14 = r14 + ((((r2 << 16) & r12) | (r0 & r10)) & r11);
+    if (!((unsigned)r14 >= (unsigned)r3)) {
+        goto L060AF7EA;
+    }
+    r0 = 0x402;
+    goto L060AF992;
+    L060AF7EA:
+    r4 = LD8(r14);
+    r4 = r4 & 255;
+    if (r4 == 16) {
+        goto L060AF7FA;
+    }
+    if (!(r4 == 17)) {
+        POLL();
+        goto L060AF7CC;
+    }
+    L060AF7FA:
+    r0 = LD16(r14 + 6);
+    r5 = r0;
+    r0 = LD16(r14 + 4);
+    r4 = r0;
+    r0 = LD16(r14 + 10);
+    ST32(sp - 120, (r0 - r5));
+    r0 = LD16(r14 + 8);
+    r8 = r0 - r4;
+    if (!((r13 & r13) == 0)) {
+        goto L060AF83C;
+    }
+    r13 = LD32(sp - 124);
+    r2 = LD32(sp - 76);
+    r13 = ((r13 * r4) + (r5 << 1)) + r2;
+    r3 = LD32(sp - 88);
+    ST32(sp - 112, r3);
+    r9 = LD32(132 + (sp - 124));
+    r9 = LD32(r9);
+    r3 = LD32(68 + (sp - 124));
+    r1 = LD32(r3);
+    ST32(sp - 116, r1);
+    goto L060AF86A;
+    L060AF83C:
+    r2 = LD32(sp - 124);
+    r3 = LD8(72 + (sp - 124));
+    r13 = r13 + (r2 * r8);
+    if (!(((r3 & 255) & (r3 & 255)) == 0)) {
+        goto L060AF858;
+    }
+    r6 = LD32(sp - 64);
+    r5 = LD32(sp - 88);
+    r4 = LD32(sp - 92);
+    SETSP((sp - 124));
+    r0 = GCALL3(0x060949E0, r4, r5, r6);
+    L060AF858:
+    r2 = LD32(sp - 92);
+    ST32(sp - 112, r2);
+    r9 = LD32(76 + (sp - 124));
+    r9 = LD32(r9);
+    r3 = LD32(80 + (sp - 124));
+    r2 = LD32(r3);
+    ST32(sp - 116, r2);
+    L060AF86A:
+    r3 = LD32(sp - 112);
+    r2 = LD32(84 + (sp - 124));
+    ST32(sp - 104, (r3 + r2));
+    r1 = LD16(r14);
+    r0 = LD16(r14 + 2);
+    r1 = ((((r1 << 16) & r12) | (r0 & r10)) & r11) + r14;
+    r14 = r14 + 12;
+    ST32(sp - 84, r1);
+    if ((unsigned)r14 >= (unsigned)r1) {
+        goto L060AF972;
+    }
+    L060AF88C:
+    r0 = LD8(r14);
+    r0 = r0 & 255;
+    goto L060AF93E;
+    L060AF892:
+    r2 = LD32(sp - 96);
+    r5 = LD32(sp - 112);
+    SETR(8, r8);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 124));
+    SETPR(0x060AF89A);
+    SETIN(0, r0);
+    r0 = GCALL2(r2, r14, r5);
+    r3 = LD32(136 + (sp - 124));
+    if (((r3 & ((int)0x80000000)) & (r3 & ((int)0x80000000))) == 0) {
+        goto L060AF95A;
+    }
+    r3 = LD32(sp - 108);
+    r6 = LD32(sp - 112);
+    r5 = LD32(140 + (sp - 124));
+    r4 = LD32(136 + (sp - 124));
+    SETR(8, r8);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 124));
+    SETPR(0x060AF8B4);
+    SETIN(0, 136);
+    r0 = GCALL3(r3, r4, r5, r6);
+    goto L060AF95A;
+    L060AF8B8:
+    r2 = LD32(sp - 96);
+    r5 = LD32(sp - 104);
+    SETR(8, r8);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 124));
+    SETPR(0x060AF8C0);
+    SETIN(0, r0);
+    r0 = GCALL2(r2, r14, r5);
+    r3 = LD32(136 + (sp - 124));
+    if (((r3 & ((int)0x80000000)) & (r3 & ((int)0x80000000))) == 0) {
+        goto L060AF95A;
+    }
+    r3 = LD32(sp - 108);
+    r6 = LD32(sp - 104);
+    r5 = LD32(140 + (sp - 124));
+    r4 = LD32(136 + (sp - 124));
+    SETR(8, r8);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 124));
+    SETPR(0x060AF8DA);
+    SETIN(0, 136);
+    r0 = GCALL3(r3, r4, r5, r6);
+    goto L060AF95A;
+    L060AF8EC:
+    r2 = LD32(sp - 100);
+    ST32((sp - 128), 1);
+    r1 = LD32(sp - 116);
+    ST32((sp - 132), r1);
+    ST32((sp - 136), r9);
+    ST32((sp - 140), (r14 + 4));
+    goto L060AF914;
+    L060AF902:
+    r2 = LD32(sp - 100);
+    ST32((sp - 128), 0);
+    r1 = LD32(sp - 116);
+    ST32((sp - 132), r1);
+    ST32((sp - 136), r9);
+    ST32((sp - 140), (r14 + 4));
+    L060AF914:
+    r6 = LD32(sp - 120);
+    r5 = LD32(sp - 124);
+    SETR(8, r8);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 140));
+    SETPR(0x060AF91E);
+    SETIN(0, r0);
+    r0 = GCALL4(r2, r13, r5, r6, r8);
+    SETSP((sp - 124));
+    goto L060AF95A;
+    L060AF922:
+    r2 = LD32(sp - 68);
+    r3 = LD32(sp - 116);
+    ST32((sp - 128), r3);
+    ST32((sp - 132), r9);
+    ST32((sp - 136), (r14 + 4));
+    r6 = LD32(sp - 120);
+    r5 = LD32(sp - 124);
+    SETR(8, r8);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 136));
+    SETPR(0x060AF93A);
+    SETIN(0, r0);
+    r0 = GCALL4(r2, r13, r5, r6, r8);
+    SETSP((sp - 124));
+    goto L060AF95A;
+    L060AF93E:
+    if (r0 == 32) {
+        POLL();
+        goto L060AF892;
+    }
+    if (r0 == 33) {
+        POLL();
+        goto L060AF892;
+    }
+    if (r0 == 34) {
+        POLL();
+        goto L060AF8B8;
+    }
+    if (r0 == 35) {
+        POLL();
+        goto L060AF8B8;
+    }
+    if (r0 == 48) {
+        POLL();
+        goto L060AF8EC;
+    }
+    if (r0 == 49) {
+        POLL();
+        goto L060AF922;
+    }
+    if (r0 == 50) {
+        POLL();
+        goto L060AF902;
+    }
+    L060AF95A:
+    r2 = LD16(r14);
+    r0 = LD16(r14 + 2);
+    r3 = LD32(sp - 84);
+    r14 = r14 + ((((r2 << 16) & r12) | (r0 & r10)) & r11);
+    if (!((unsigned)r14 >= (unsigned)r3)) {
+        POLL();
+        goto L060AF88C;
+    }
+    L060AF972:
+    r2 = LD16(44 + (sp - 124));
+    ST16(44 + (sp - 124), (r2 + 1));
+    L060AF97C:
+    r3 = LD16(44 + (sp - 124));
+    r2 = LD16(64 + (sp - 124));
+    if ((r3 & 0xFFFF) >= (r2 & 0xFFFF)) {
+        goto L060AF990;
+    }
+    POLL();
+    goto L060AF7EA;
+    L060AF990:
+    r0 = 0;
+    L060AF992:
+    SETSP((sp - 36));
+    SETMACL(LD32((sp - 36)));
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060AFA3E(void)
+{
+    int r0, r1, r2, r3, r4, r5, r6, r7, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r13 = R(13);
+    r14 = R(14);
+    ST32((sp - 4), r14);
+    ST32((sp - 8), r13);
+    ST32((sp - 12), r11);
+    ST32((sp - 16), r10);
+    ST32((sp - 20), PR());
+    SETSP((sp - 20));
+    r11 = 0x060FCEF8;
+    r13 = 0x25A000A0;
+    r14 = 0x25A00404;
+    r4 = 0;
+    r5 = 0;
+    r7 = 0x060BBB1C;
+    r0 = 0;
+    r6 = 0x060FCEF8;
+    do {
+        r1 = LD32(r14);
+        r2 = LD8((r5 + r11));
+        r3 = LD8((((r5 << 1) + r1) + r13));
+        if (!((r2 & 255) == (r3 & 255))) {
+            r3 = LD32(r14);
+            r2 = LD8(((r3 + r0) + r13));
+            ST8(r6, r2);
+            r3 = LD8(r7);
+            r4 = r4 | (r3 & 255);
+        }
+        r5 = r5 + 1;
+        r7 = r7 + 1;
+        r0 = r0 + 2;
+        r6 = r6 + 1;
+    } while (AGAIN(!(r5 >= 8)));
+    r4 = r4 & 255;
+    if ((r4 & r4) == 0) {
+        SETPR(LD32((sp - 20)));
+        SETSP((sp - 16));
+        SETR(10, LD32((sp - 16)));
+        SETSP((sp - 12));
+        SETR(11, LD32((sp - 12)));
+        SETSP((sp - 8));
+        SETR(13, LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        return r0;
+    } else {
+        SETPR(LD32((sp - 20)));
+        SETSP((sp - 16));
+        SETR(10, LD32((sp - 16)));
+        SETSP((sp - 12));
+        SETR(11, LD32((sp - 12)));
+        SETSP((sp - 8));
+        SETR(13, LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        POLL();
+        ST32((sp - 4), R(14));
+        SETSP((sp - 4));
+        ST32((sp - 8), R(13));
+        SETSP((sp - 8));
+        ST32((sp - 12), R(12));
+        SETSP((sp - 12));
+        ST32((sp - 16), R(11));
+        SETSP((sp - 16));
+        ST32((sp - 20), R(10));
+        SETSP((sp - 20));
+        ST32((sp - 24), PR());
+        SETSP((sp - 24));
+        r11 = 0x060BBB1C;
+        r12 = 0x060ABD4E;
+        r13 = 0x060ACB74;
+        r10 = r4;
+        r14 = 0;
+        while (!((unsigned)r14 >= (unsigned)32)) {
+            POLL();
+            SETSP((sp - 24));
+            SETIN(0, r0);
+            r0 = GCALL1(r12, r14);
+            r4 = r0;
+            if (!((r4 & r4) == 0)) {
+                r5 = LD32(r4);
+                r6 = r5;
+                r5 = r5 + 52;
+                r0 = LD32(r5 + 4);
+                if (r0 == 4) {
+                    r2 = LD32(r6 + 28);
+                    r3 = LD8((r2 + r11));
+                    if (!((((r3 & 255) & (r10 & 255)) & ((r3 & 255) & (r10 & 255))) == 0)) {
+                        r3 = LD32(128 + r5);
+                        ST32(128 + r5, (r3 + 1));
+                        SETR(10, r10);
+                        SETR(11, r11);
+                        SETR(12, r12);
+                        SETR(13, r13);
+                        SETR(14, r14);
+                        SETSP((sp - 24));
+                        SETPR(0x060AFA04);
+                        SETIN(0, 128);
+                        r0 = GCALL3(r13, r4, r5, r6);
+                    }
+                }
+            }
+            r14 = r14 + 1;
+        }
+        SETPR(LD32((sp - 24)));
+        SETSP((sp - 20));
+        SETR(10, LD32((sp - 20)));
+        SETSP((sp - 16));
+        SETR(11, LD32((sp - 16)));
+        SETSP((sp - 12));
+        SETR(12, LD32((sp - 12)));
+        SETSP((sp - 8));
+        SETR(13, LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        return r0;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A1102(int r4, int r5, int r6, int r7)
+{
+    int r0, r1;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    SETSP((sp - 8));
+    ST32(sp - 8, r4);
+    GCALL1(0x060A11E2, 0x309);
+    r0 = LD32(sp - 8);
+    if ((r0 & r0) == 0) {
+        SETSP((sp - 8));
+        r0 = GCALL1(0x060A11EA, -11);
+        SETSP((sp - 8));
+        SETPR(0x060A111C);
+        r0 = GCALL4(0x060A1256, 0, 0, r6, r7);
+    }
+    r4 = LD32(sp - 8);
+    r4 = LD32(r4 + 4);
+    SETSP((sp - 8));
+    SETPR(0x060A1122);
+    r0 = GCALL1(0x060A0A60, r4);
+    r0 = LD32(0x060FC00C);
+    r1 = LD32(r0 + 28);
+    if ((r1 & r1) == 0) {
+        r0 = 0;
+    } else {
+        r0 = 1;
+    }
+    if (r0 == 1) {
+        SETSP((sp - 8));
+        SETPR(0x060A113A);
+        r0 = GCALL0(0x060A1256);
+    }
+    SETSP((sp - 4));
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP0(0x060A1200);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A1592(int r4)
+{
+    int r0, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    SETPR(0x060A159A);
+    r0 = GCALL1(0x060A1558, r4);
+    if (!((r0 & r0) == 0)) {
+        r14 = 0x104;
+        do {
+            SETR(14, r14);
+            SETSP((sp - 8));
+            SETPR(0x060A15AE);
+            r0 = GCALL0(0x060A21B2);
+        } while (AGAIN(!(r0 == r14)));
+        SETPR(LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        return 1;
+    } else {
+        SETPR(LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        return 0;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A42F0(int r4, int r5, int r6, int r7)
+{
+    int r0, r3, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    r14 = r4;
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    r4 = LD32(r14);
+    r5 = LD32(0x1A8 + r4);
+    r3 = LD32(0x1A4 + r4);
+    r5 = r5 - r3;
+    if (!(r5 > 0)) {
+        SETPR(LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        UNFRAME(sp);
+        r0 = GJUMP1(0x060ADC82, r14);
+        return r0;
+    } else {
+        r4 = LD32(r14);
+        r4 = LD32(0x190 + r4);
+        SETR(14, r14);
+        SETSP((sp - 8));
+        SETPR(0x060A4310);
+        r0 = GCALL4(0x06096408, r4, r5, r6, r7);
+        if (r0 >= 0) {
+            SETPR(LD32((sp - 8)));
+            SETSP((sp - 4));
+            SETR(14, LD32((sp - 4)));
+            SETSP(sp);
+            UNFRAME(sp);
+            r0 = GJUMP1(0x060ADC82, r14);
+            return r0;
+        } else {
+            SETPR(LD32((sp - 8)));
+            SETSP((sp - 4));
+            SETR(14, LD32((sp - 4)));
+            SETSP(sp);
+            UNFRAME(sp);
+            r0 = GJUMP1(0x060AD62C, 0x901);
+            return r0;
+        }
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A4C6C(int r4, int r5, int r6, int r7)
+{
+    int r0, r2, r3;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    r0 = SR();
+    SETSP((sp - 8));
+    ST32(sp - 8, r4);
+    r0 = (r0 & -241) | 240;
+    SETSR(r0);
+    r2 = LD32(0x06000340);
+    SETPR(0x060A4C86);
+    SETIN(0, r0);
+    r0 = GCALL4(r2, 0xBFFF, r5, r6, r7);
+    r3 = LD32(sp - 8);
+    if (!(r3 >= 0)) {
+        while (1) {
+            POLL();
+        }
+    }
+    r0 = LD32(sp - 8);
+    if (!(r0 == 1)) {
+        if (r0 == 2) {
+            SETSP((sp - 8));
+            SETPR(0x060A4CA2);
+            r0 = GCALL0(0x060A4CBE);
+        } else {
+            r0 = LD8(0x06000CCC);
+            r0 = r0 & 255;
+            if (r0 == 1) {
+                SETSP((sp - 8));
+                SETPR(0x060A4CB4);
+                r0 = GCALL0(0x060A4CBE);
+            }
+        }
+    }
+    r2 = LD32(0x0600026C);
+    SETSP((sp - 4));
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    SETIN(0, r0);
+    UNFRAME(sp);
+    r0 = GJUMP0(r2);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A70BC(int r4, int r5, int r6, int r7)
+{
+    int r0;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    SETSP((sp - 8));
+    ST32(sp - 8, r4);
+    r4 = LD32(r4 + 4);
+    SETPR(0x060A70C8);
+    r0 = GCALL1(0x060A780A, r4);
+    r4 = LD32(sp - 8);
+    r4 = LD32(r4 + 12);
+    SETSP((sp - 4));
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP1(0x060A77B0, r4);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A723C(int r4, int r5, int r6, int r7)
+{
+    int r0, r1, r3, r11, r12, r13, r14, c7, c8, c13, c1015, c1025;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    r13 = r5;
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), PR());
+    SETSP((sp - 20));
+    r11 = r4;
+    SETSP((sp - 24));
+    ST32(sp - 24, r6);
+    r14 = r11 + 28;
+    if (!(r13 >= 0)) {
+        r13 = 0;
+    }
+    r0 = LD32(sp - 24);
+    if (!(r0 == 1)) {
+        SETSP((sp - 24));
+        r0 = GCALL1(0x060A71E4, r14);
+        if (!(r0 == r13)) {
+            SETR(11, r11);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 24));
+            SETPR(0x060A727A);
+            r0 = GCALL1(0x060A71EC, r14);
+            r12 = r0;
+            if (r12 >= 0) {
+                r1 = LD32(76 + r11);
+                if (!((r1 & r1) == 0)) {
+                    r0 = LD32(76 + r11);
+                    if (!(r0 == 1)) {
+                        SETSP((sp - 20));
+                        SETPR(LD32((sp - 20)));
+                        SETSP((sp - 16));
+                        SETR(11, LD32((sp - 16)));
+                        SETSP((sp - 12));
+                        SETR(12, LD32((sp - 12)));
+                        SETSP((sp - 8));
+                        SETR(13, LD32((sp - 8)));
+                        SETSP((sp - 4));
+                        SETR(14, LD32((sp - 4)));
+                        SETSP(sp);
+                        UNFRAME(sp);
+                        r0 = GJUMP1(0x060A71E4, r14);
+                        return r0;
+                    } else {
+                        r0 = LD32(sp - 24);
+                        if (!(r0 == 1)) {
+                            r4 = LD32(r14 + 32);
+                            if (!(r13 >= r4)) {
+                                SETR(13, r13);
+                                SETR(14, r14);
+                                SETSP((sp - 24));
+                                SETPR(0x060A72F2);
+                                r0 = GCALL1(0x060A71CC, r14);
+                                if ((r0 & r0) == 0) {
+                                    ST32(r14 + 32, r13);
+                                    c1025 = 1;
+                                    r3 = LD32(r14 + 32);
+                                    ST32(r14 + 36, (r13 - r3));
+                                    SETSP((sp - 20));
+                                    SETPR(LD32((sp - 20)));
+                                    SETSP((sp - 16));
+                                    SETR(11, LD32((sp - 16)));
+                                    SETSP((sp - 12));
+                                    SETR(12, LD32((sp - 12)));
+                                    SETSP((sp - 8));
+                                    SETR(13, LD32((sp - 8)));
+                                    SETSP((sp - 4));
+                                    SETR(14, LD32((sp - 4)));
+                                    SETSP(sp);
+                                    UNFRAME(sp);
+                                    r0 = GJUMP1(0x060A71E4, r14);
+                                    return r0;
+                                } else {
+                                    r0 = -1;
+                                    SETSP((sp - 20));
+                                    SETPR(LD32((sp - 20)));
+                                    SETSP((sp - 16));
+                                    SETR(11, LD32((sp - 16)));
+                                    SETSP((sp - 12));
+                                    SETR(12, LD32((sp - 12)));
+                                    SETSP((sp - 8));
+                                    SETR(13, LD32((sp - 8)));
+                                    SETSP((sp - 4));
+                                    SETR(14, LD32((sp - 4)));
+                                    SETSP(sp);
+                                    return r0;
+                                }
+                            } else {
+                                c13 = r13 > ((r12 + r4) + 1);
+                                c1025 = c13;
+                                if (!(c13)) {
+                                    r3 = LD32(r14 + 32);
+                                    ST32(r14 + 36, (r13 - r3));
+                                    SETSP((sp - 20));
+                                    SETPR(LD32((sp - 20)));
+                                    SETSP((sp - 16));
+                                    SETR(11, LD32((sp - 16)));
+                                    SETSP((sp - 12));
+                                    SETR(12, LD32((sp - 12)));
+                                    SETSP((sp - 8));
+                                    SETR(13, LD32((sp - 8)));
+                                    SETSP((sp - 4));
+                                    SETR(14, LD32((sp - 4)));
+                                    SETSP(sp);
+                                    UNFRAME(sp);
+                                    r0 = GJUMP1(0x060A71E4, r14);
+                                    return r0;
+                                } else {
+                                    SETR(13, r13);
+                                    SETR(14, r14);
+                                    SETSP((sp - 24));
+                                    SETPR(0x060A72F2);
+                                    r0 = GCALL1(0x060A71CC, r14);
+                                    if ((r0 & r0) == 0) {
+                                        ST32(r14 + 32, r13);
+                                        c1025 = 1;
+                                        r3 = LD32(r14 + 32);
+                                        ST32(r14 + 36, (r13 - r3));
+                                        SETSP((sp - 20));
+                                        SETPR(LD32((sp - 20)));
+                                        SETSP((sp - 16));
+                                        SETR(11, LD32((sp - 16)));
+                                        SETSP((sp - 12));
+                                        SETR(12, LD32((sp - 12)));
+                                        SETSP((sp - 8));
+                                        SETR(13, LD32((sp - 8)));
+                                        SETSP((sp - 4));
+                                        SETR(14, LD32((sp - 4)));
+                                        SETSP(sp);
+                                        UNFRAME(sp);
+                                        r0 = GJUMP1(0x060A71E4, r14);
+                                        return r0;
+                                    } else {
+                                        r0 = -1;
+                                        SETSP((sp - 20));
+                                        SETPR(LD32((sp - 20)));
+                                        SETSP((sp - 16));
+                                        SETR(11, LD32((sp - 16)));
+                                        SETSP((sp - 12));
+                                        SETR(12, LD32((sp - 12)));
+                                        SETSP((sp - 8));
+                                        SETR(13, LD32((sp - 8)));
+                                        SETSP((sp - 4));
+                                        SETR(14, LD32((sp - 4)));
+                                        SETSP(sp);
+                                        return r0;
+                                    }
+                                }
+                            }
+                        } else {
+                            SETR(13, r13);
+                            SETR(14, r14);
+                            SETSP((sp - 24));
+                            SETPR(0x060A72D6);
+                            r0 = GCALL1(0x060A71EC, r14);
+                            r12 = r0;
+                            if (r12 >= 0) {
+                                r4 = LD32(r14 + 32);
+                                if (!(r13 >= r4)) {
+                                    SETR(13, r13);
+                                    SETR(14, r14);
+                                    SETSP((sp - 24));
+                                    SETPR(0x060A72F2);
+                                    r0 = GCALL1(0x060A71CC, r14);
+                                    if ((r0 & r0) == 0) {
+                                        ST32(r14 + 32, r13);
+                                        c1025 = 1;
+                                        r3 = LD32(r14 + 32);
+                                        ST32(r14 + 36, (r13 - r3));
+                                        SETSP((sp - 20));
+                                        SETPR(LD32((sp - 20)));
+                                        SETSP((sp - 16));
+                                        SETR(11, LD32((sp - 16)));
+                                        SETSP((sp - 12));
+                                        SETR(12, LD32((sp - 12)));
+                                        SETSP((sp - 8));
+                                        SETR(13, LD32((sp - 8)));
+                                        SETSP((sp - 4));
+                                        SETR(14, LD32((sp - 4)));
+                                        SETSP(sp);
+                                        UNFRAME(sp);
+                                        r0 = GJUMP1(0x060A71E4, r14);
+                                        return r0;
+                                    } else {
+                                        r0 = -1;
+                                        SETSP((sp - 20));
+                                        SETPR(LD32((sp - 20)));
+                                        SETSP((sp - 16));
+                                        SETR(11, LD32((sp - 16)));
+                                        SETSP((sp - 12));
+                                        SETR(12, LD32((sp - 12)));
+                                        SETSP((sp - 8));
+                                        SETR(13, LD32((sp - 8)));
+                                        SETSP((sp - 4));
+                                        SETR(14, LD32((sp - 4)));
+                                        SETSP(sp);
+                                        return r0;
+                                    }
+                                } else {
+                                    c13 = r13 > ((r12 + r4) + 1);
+                                    c1025 = c13;
+                                    if (!(c13)) {
+                                        r3 = LD32(r14 + 32);
+                                        ST32(r14 + 36, (r13 - r3));
+                                        SETSP((sp - 20));
+                                        SETPR(LD32((sp - 20)));
+                                        SETSP((sp - 16));
+                                        SETR(11, LD32((sp - 16)));
+                                        SETSP((sp - 12));
+                                        SETR(12, LD32((sp - 12)));
+                                        SETSP((sp - 8));
+                                        SETR(13, LD32((sp - 8)));
+                                        SETSP((sp - 4));
+                                        SETR(14, LD32((sp - 4)));
+                                        SETSP(sp);
+                                        UNFRAME(sp);
+                                        r0 = GJUMP1(0x060A71E4, r14);
+                                        return r0;
+                                    } else {
+                                        SETR(13, r13);
+                                        SETR(14, r14);
+                                        SETSP((sp - 24));
+                                        SETPR(0x060A72F2);
+                                        r0 = GCALL1(0x060A71CC, r14);
+                                        if ((r0 & r0) == 0) {
+                                            ST32(r14 + 32, r13);
+                                            c1025 = 1;
+                                            r3 = LD32(r14 + 32);
+                                            ST32(r14 + 36, (r13 - r3));
+                                            SETSP((sp - 20));
+                                            SETPR(LD32((sp - 20)));
+                                            SETSP((sp - 16));
+                                            SETR(11, LD32((sp - 16)));
+                                            SETSP((sp - 12));
+                                            SETR(12, LD32((sp - 12)));
+                                            SETSP((sp - 8));
+                                            SETR(13, LD32((sp - 8)));
+                                            SETSP((sp - 4));
+                                            SETR(14, LD32((sp - 4)));
+                                            SETSP(sp);
+                                            UNFRAME(sp);
+                                            r0 = GJUMP1(0x060A71E4, r14);
+                                            return r0;
+                                        } else {
+                                            r0 = -1;
+                                            SETSP((sp - 20));
+                                            SETPR(LD32((sp - 20)));
+                                            SETSP((sp - 16));
+                                            SETR(11, LD32((sp - 16)));
+                                            SETSP((sp - 12));
+                                            SETR(12, LD32((sp - 12)));
+                                            SETSP((sp - 8));
+                                            SETR(13, LD32((sp - 8)));
+                                            SETSP((sp - 4));
+                                            SETR(14, LD32((sp - 4)));
+                                            SETSP(sp);
+                                            return r0;
+                                        }
+                                    }
+                                }
+                            } else {
+                                r0 = -1;
+                                SETSP((sp - 20));
+                                SETPR(LD32((sp - 20)));
+                                SETSP((sp - 16));
+                                SETR(11, LD32((sp - 16)));
+                                SETSP((sp - 12));
+                                SETR(12, LD32((sp - 12)));
+                                SETSP((sp - 8));
+                                SETR(13, LD32((sp - 8)));
+                                SETSP((sp - 4));
+                                SETR(14, LD32((sp - 4)));
+                                SETSP(sp);
+                                return r0;
+                            }
+                        }
+                    }
+                } else {
+                    r3 = LD32(r14 + 32);
+                    if (!(r3 > r13)) {
+                        SETSP((sp - 24));
+                        r0 = GCALL1(0x060A71E4, r14);
+                        if (!(r13 >= r0)) {
+                            r3 = LD32(r14 + 32);
+                            r12 = r13 - r3;
+                        }
+                    }
+                    c7 = r12 > 0;
+                    c1015 = c7;
+                    if (!(c7)) {
+                        ST32(r14 + 32, r13);
+                        ST32(r14 + 36, 0);
+                        SETSP((sp - 20));
+                        SETPR(LD32((sp - 20)));
+                        SETSP((sp - 16));
+                        SETR(11, LD32((sp - 16)));
+                        SETSP((sp - 12));
+                        SETR(12, LD32((sp - 12)));
+                        SETSP((sp - 8));
+                        SETR(13, LD32((sp - 8)));
+                        SETSP((sp - 4));
+                        SETR(14, LD32((sp - 4)));
+                        SETSP(sp);
+                        UNFRAME(sp);
+                        r0 = GJUMP1(0x060A71E4, r14);
+                        return r0;
+                    } else {
+                        r4 = LD32(r14 + 4);
+                        SETSP((sp - 24));
+                        r0 = GCALL3(0x060A7BB0, r4, 0, r12);
+                        SETR(13, r13);
+                        SETR(14, r14);
+                        SETSP((sp - 24));
+                        SETPR(0x060A72B4);
+                        r0 = GCALL0(0x060A8206);
+                        c8 = (r0 & r0) == 0;
+                        c1015 = c8;
+                        if (c8) {
+                            ST32(r14 + 32, r13);
+                            ST32(r14 + 36, 0);
+                            SETSP((sp - 20));
+                            SETPR(LD32((sp - 20)));
+                            SETSP((sp - 16));
+                            SETR(11, LD32((sp - 16)));
+                            SETSP((sp - 12));
+                            SETR(12, LD32((sp - 12)));
+                            SETSP((sp - 8));
+                            SETR(13, LD32((sp - 8)));
+                            SETSP((sp - 4));
+                            SETR(14, LD32((sp - 4)));
+                            SETSP(sp);
+                            UNFRAME(sp);
+                            r0 = GJUMP1(0x060A71E4, r14);
+                            return r0;
+                        } else {
+                            r0 = -1;
+                            SETSP((sp - 20));
+                            SETPR(LD32((sp - 20)));
+                            SETSP((sp - 16));
+                            SETR(11, LD32((sp - 16)));
+                            SETSP((sp - 12));
+                            SETR(12, LD32((sp - 12)));
+                            SETSP((sp - 8));
+                            SETR(13, LD32((sp - 8)));
+                            SETSP((sp - 4));
+                            SETR(14, LD32((sp - 4)));
+                            SETSP(sp);
+                            return r0;
+                        }
+                    }
+                }
+            } else {
+                r0 = -1;
+                SETSP((sp - 20));
+                SETPR(LD32((sp - 20)));
+                SETSP((sp - 16));
+                SETR(11, LD32((sp - 16)));
+                SETSP((sp - 12));
+                SETR(12, LD32((sp - 12)));
+                SETSP((sp - 8));
+                SETR(13, LD32((sp - 8)));
+                SETSP((sp - 4));
+                SETR(14, LD32((sp - 4)));
+                SETSP(sp);
+                return r0;
+            }
+        } else {
+            r0 = r13;
+            SETSP((sp - 20));
+            SETPR(LD32((sp - 20)));
+            SETSP((sp - 16));
+            SETR(11, LD32((sp - 16)));
+            SETSP((sp - 12));
+            SETR(12, LD32((sp - 12)));
+            SETSP((sp - 8));
+            SETR(13, LD32((sp - 8)));
+            SETSP((sp - 4));
+            SETR(14, LD32((sp - 4)));
+            SETSP(sp);
+            return r0;
+        }
+    } else {
+        r12 = r13;
+        SETSP((sp - 24));
+        r0 = GCALL1(0x060A71E4, r14);
+        r13 = r0 + r12;
+        r1 = LD32(76 + r11);
+        if (!((r1 & r1) == 0)) {
+            r0 = LD32(76 + r11);
+            if (!(r0 == 1)) {
+                SETSP((sp - 20));
+                SETPR(LD32((sp - 20)));
+                SETSP((sp - 16));
+                SETR(11, LD32((sp - 16)));
+                SETSP((sp - 12));
+                SETR(12, LD32((sp - 12)));
+                SETSP((sp - 8));
+                SETR(13, LD32((sp - 8)));
+                SETSP((sp - 4));
+                SETR(14, LD32((sp - 4)));
+                SETSP(sp);
+                UNFRAME(sp);
+                r0 = GJUMP1(0x060A71E4, r14);
+                return r0;
+            } else {
+                r0 = LD32(sp - 24);
+                if (!(r0 == 1)) {
+                    r4 = LD32(r14 + 32);
+                    if (!(r13 >= r4)) {
+                        SETR(13, r13);
+                        SETR(14, r14);
+                        SETSP((sp - 24));
+                        SETPR(0x060A72F2);
+                        r0 = GCALL1(0x060A71CC, r14);
+                        if ((r0 & r0) == 0) {
+                            ST32(r14 + 32, r13);
+                            c1025 = 1;
+                            r3 = LD32(r14 + 32);
+                            ST32(r14 + 36, (r13 - r3));
+                            SETSP((sp - 20));
+                            SETPR(LD32((sp - 20)));
+                            SETSP((sp - 16));
+                            SETR(11, LD32((sp - 16)));
+                            SETSP((sp - 12));
+                            SETR(12, LD32((sp - 12)));
+                            SETSP((sp - 8));
+                            SETR(13, LD32((sp - 8)));
+                            SETSP((sp - 4));
+                            SETR(14, LD32((sp - 4)));
+                            SETSP(sp);
+                            UNFRAME(sp);
+                            r0 = GJUMP1(0x060A71E4, r14);
+                            return r0;
+                        } else {
+                            r0 = -1;
+                            SETSP((sp - 20));
+                            SETPR(LD32((sp - 20)));
+                            SETSP((sp - 16));
+                            SETR(11, LD32((sp - 16)));
+                            SETSP((sp - 12));
+                            SETR(12, LD32((sp - 12)));
+                            SETSP((sp - 8));
+                            SETR(13, LD32((sp - 8)));
+                            SETSP((sp - 4));
+                            SETR(14, LD32((sp - 4)));
+                            SETSP(sp);
+                            return r0;
+                        }
+                    } else {
+                        c13 = r13 > ((r12 + r4) + 1);
+                        c1025 = c13;
+                        if (!(c13)) {
+                            r3 = LD32(r14 + 32);
+                            ST32(r14 + 36, (r13 - r3));
+                            SETSP((sp - 20));
+                            SETPR(LD32((sp - 20)));
+                            SETSP((sp - 16));
+                            SETR(11, LD32((sp - 16)));
+                            SETSP((sp - 12));
+                            SETR(12, LD32((sp - 12)));
+                            SETSP((sp - 8));
+                            SETR(13, LD32((sp - 8)));
+                            SETSP((sp - 4));
+                            SETR(14, LD32((sp - 4)));
+                            SETSP(sp);
+                            UNFRAME(sp);
+                            r0 = GJUMP1(0x060A71E4, r14);
+                            return r0;
+                        } else {
+                            SETR(13, r13);
+                            SETR(14, r14);
+                            SETSP((sp - 24));
+                            SETPR(0x060A72F2);
+                            r0 = GCALL1(0x060A71CC, r14);
+                            if ((r0 & r0) == 0) {
+                                ST32(r14 + 32, r13);
+                                c1025 = 1;
+                                r3 = LD32(r14 + 32);
+                                ST32(r14 + 36, (r13 - r3));
+                                SETSP((sp - 20));
+                                SETPR(LD32((sp - 20)));
+                                SETSP((sp - 16));
+                                SETR(11, LD32((sp - 16)));
+                                SETSP((sp - 12));
+                                SETR(12, LD32((sp - 12)));
+                                SETSP((sp - 8));
+                                SETR(13, LD32((sp - 8)));
+                                SETSP((sp - 4));
+                                SETR(14, LD32((sp - 4)));
+                                SETSP(sp);
+                                UNFRAME(sp);
+                                r0 = GJUMP1(0x060A71E4, r14);
+                                return r0;
+                            } else {
+                                r0 = -1;
+                                SETSP((sp - 20));
+                                SETPR(LD32((sp - 20)));
+                                SETSP((sp - 16));
+                                SETR(11, LD32((sp - 16)));
+                                SETSP((sp - 12));
+                                SETR(12, LD32((sp - 12)));
+                                SETSP((sp - 8));
+                                SETR(13, LD32((sp - 8)));
+                                SETSP((sp - 4));
+                                SETR(14, LD32((sp - 4)));
+                                SETSP(sp);
+                                return r0;
+                            }
+                        }
+                    }
+                } else {
+                    SETR(13, r13);
+                    SETR(14, r14);
+                    SETSP((sp - 24));
+                    SETPR(0x060A72D6);
+                    r0 = GCALL1(0x060A71EC, r14);
+                    r12 = r0;
+                    if (r12 >= 0) {
+                        r4 = LD32(r14 + 32);
+                        if (!(r13 >= r4)) {
+                            SETR(13, r13);
+                            SETR(14, r14);
+                            SETSP((sp - 24));
+                            SETPR(0x060A72F2);
+                            r0 = GCALL1(0x060A71CC, r14);
+                            if ((r0 & r0) == 0) {
+                                ST32(r14 + 32, r13);
+                                c1025 = 1;
+                                r3 = LD32(r14 + 32);
+                                ST32(r14 + 36, (r13 - r3));
+                                SETSP((sp - 20));
+                                SETPR(LD32((sp - 20)));
+                                SETSP((sp - 16));
+                                SETR(11, LD32((sp - 16)));
+                                SETSP((sp - 12));
+                                SETR(12, LD32((sp - 12)));
+                                SETSP((sp - 8));
+                                SETR(13, LD32((sp - 8)));
+                                SETSP((sp - 4));
+                                SETR(14, LD32((sp - 4)));
+                                SETSP(sp);
+                                UNFRAME(sp);
+                                r0 = GJUMP1(0x060A71E4, r14);
+                                return r0;
+                            } else {
+                                r0 = -1;
+                                SETSP((sp - 20));
+                                SETPR(LD32((sp - 20)));
+                                SETSP((sp - 16));
+                                SETR(11, LD32((sp - 16)));
+                                SETSP((sp - 12));
+                                SETR(12, LD32((sp - 12)));
+                                SETSP((sp - 8));
+                                SETR(13, LD32((sp - 8)));
+                                SETSP((sp - 4));
+                                SETR(14, LD32((sp - 4)));
+                                SETSP(sp);
+                                return r0;
+                            }
+                        } else {
+                            c13 = r13 > ((r12 + r4) + 1);
+                            c1025 = c13;
+                            if (!(c13)) {
+                                r3 = LD32(r14 + 32);
+                                ST32(r14 + 36, (r13 - r3));
+                                SETSP((sp - 20));
+                                SETPR(LD32((sp - 20)));
+                                SETSP((sp - 16));
+                                SETR(11, LD32((sp - 16)));
+                                SETSP((sp - 12));
+                                SETR(12, LD32((sp - 12)));
+                                SETSP((sp - 8));
+                                SETR(13, LD32((sp - 8)));
+                                SETSP((sp - 4));
+                                SETR(14, LD32((sp - 4)));
+                                SETSP(sp);
+                                UNFRAME(sp);
+                                r0 = GJUMP1(0x060A71E4, r14);
+                                return r0;
+                            } else {
+                                SETR(13, r13);
+                                SETR(14, r14);
+                                SETSP((sp - 24));
+                                SETPR(0x060A72F2);
+                                r0 = GCALL1(0x060A71CC, r14);
+                                if ((r0 & r0) == 0) {
+                                    ST32(r14 + 32, r13);
+                                    c1025 = 1;
+                                    r3 = LD32(r14 + 32);
+                                    ST32(r14 + 36, (r13 - r3));
+                                    SETSP((sp - 20));
+                                    SETPR(LD32((sp - 20)));
+                                    SETSP((sp - 16));
+                                    SETR(11, LD32((sp - 16)));
+                                    SETSP((sp - 12));
+                                    SETR(12, LD32((sp - 12)));
+                                    SETSP((sp - 8));
+                                    SETR(13, LD32((sp - 8)));
+                                    SETSP((sp - 4));
+                                    SETR(14, LD32((sp - 4)));
+                                    SETSP(sp);
+                                    UNFRAME(sp);
+                                    r0 = GJUMP1(0x060A71E4, r14);
+                                    return r0;
+                                } else {
+                                    r0 = -1;
+                                    SETSP((sp - 20));
+                                    SETPR(LD32((sp - 20)));
+                                    SETSP((sp - 16));
+                                    SETR(11, LD32((sp - 16)));
+                                    SETSP((sp - 12));
+                                    SETR(12, LD32((sp - 12)));
+                                    SETSP((sp - 8));
+                                    SETR(13, LD32((sp - 8)));
+                                    SETSP((sp - 4));
+                                    SETR(14, LD32((sp - 4)));
+                                    SETSP(sp);
+                                    return r0;
+                                }
+                            }
+                        }
+                    } else {
+                        r0 = -1;
+                        SETSP((sp - 20));
+                        SETPR(LD32((sp - 20)));
+                        SETSP((sp - 16));
+                        SETR(11, LD32((sp - 16)));
+                        SETSP((sp - 12));
+                        SETR(12, LD32((sp - 12)));
+                        SETSP((sp - 8));
+                        SETR(13, LD32((sp - 8)));
+                        SETSP((sp - 4));
+                        SETR(14, LD32((sp - 4)));
+                        SETSP(sp);
+                        return r0;
+                    }
+                }
+            }
+        } else {
+            r3 = LD32(r14 + 32);
+            if (!(r3 > r13)) {
+                SETSP((sp - 24));
+                r0 = GCALL1(0x060A71E4, r14);
+                if (!(r13 >= r0)) {
+                    r3 = LD32(r14 + 32);
+                    r12 = r13 - r3;
+                }
+            }
+            c7 = r12 > 0;
+            c1015 = c7;
+            if (!(c7)) {
+                ST32(r14 + 32, r13);
+                ST32(r14 + 36, 0);
+                SETSP((sp - 20));
+                SETPR(LD32((sp - 20)));
+                SETSP((sp - 16));
+                SETR(11, LD32((sp - 16)));
+                SETSP((sp - 12));
+                SETR(12, LD32((sp - 12)));
+                SETSP((sp - 8));
+                SETR(13, LD32((sp - 8)));
+                SETSP((sp - 4));
+                SETR(14, LD32((sp - 4)));
+                SETSP(sp);
+                UNFRAME(sp);
+                r0 = GJUMP1(0x060A71E4, r14);
+                return r0;
+            } else {
+                r4 = LD32(r14 + 4);
+                SETSP((sp - 24));
+                r0 = GCALL3(0x060A7BB0, r4, 0, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 24));
+                SETPR(0x060A72B4);
+                r0 = GCALL0(0x060A8206);
+                c8 = (r0 & r0) == 0;
+                c1015 = c8;
+                if (c8) {
+                    ST32(r14 + 32, r13);
+                    ST32(r14 + 36, 0);
+                    SETSP((sp - 20));
+                    SETPR(LD32((sp - 20)));
+                    SETSP((sp - 16));
+                    SETR(11, LD32((sp - 16)));
+                    SETSP((sp - 12));
+                    SETR(12, LD32((sp - 12)));
+                    SETSP((sp - 8));
+                    SETR(13, LD32((sp - 8)));
+                    SETSP((sp - 4));
+                    SETR(14, LD32((sp - 4)));
+                    SETSP(sp);
+                    UNFRAME(sp);
+                    r0 = GJUMP1(0x060A71E4, r14);
+                    return r0;
+                } else {
+                    r0 = -1;
+                    SETSP((sp - 20));
+                    SETPR(LD32((sp - 20)));
+                    SETSP((sp - 16));
+                    SETR(11, LD32((sp - 16)));
+                    SETSP((sp - 12));
+                    SETR(12, LD32((sp - 12)));
+                    SETSP((sp - 8));
+                    SETR(13, LD32((sp - 8)));
+                    SETSP((sp - 4));
+                    SETR(14, LD32((sp - 4)));
+                    SETSP(sp);
+                    return r0;
+                }
+            }
+        }
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060A8206(void)
+{
+    int r0, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    GCALL1(0x060A81FE, 0x00030000);
+    do {
+        SETSP((sp - 8));
+        SETPR(0x060A8214);
+        r0 = GCALL0(0x060A805C);
+        r14 = r0;
+    } while (AGAIN(r0 == 1));
+    SETSP((sp - 8));
+    GCALL1(0x060A81FE, 0);
+    SETPR(LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r14;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060AAF44(void)
+{
+    int r0, r2, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    r0 = SR();
+    r14 = ((int)((unsigned)((int)((unsigned)r0 >> 2)) >> 2)) & 15;
+    r0 = SR();
+    SETSR(((r0 & -241) | 240));
+    r2 = LD32(0x060FC0E4);
+    ST32(0x060FC0E4, (r2 + 1));
+    r0 = GCALL0(0x060ACB2C);
+    SETR(14, r14);
+    SETPR(0x060AAF72);
+    r0 = GCALL0(0x060AFA3E);
+    r2 = SR();
+    r0 = (((r14 & 15) << 2) << 2) | (r2 & -241);
+    SETSR(r0);
+    SETPR(LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060AC900(int r4)
+{
+    int r0, r2, r3, r5, r9, r10, r11, r12, r13, r14, c2012;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    r13 = r4;
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), PR());
+    SETSP((sp - 28));
+    SETSP((sp - 36));
+    r9 = 0x060ACCB2;
+    r10 = 0x060FC168;
+    r12 = 0x060AB456;
+    r4 = LD32(r13);
+    r11 = LD32(0x140 + r4);
+    r14 = r4 + 52;
+    r3 = LD32(248 + r14);
+    ST32(248 + r14, (r3 + 1));
+    r0 = GCALL1(0x060AB338, r13);
+    r4 = LD32(r14 + 4);
+    if (r4 > 1) {
+        if (!(r4 >= 5)) {
+            r0 = LD32(r14 + 4);
+            if (!(r0 == 2)) {
+                r0 = LD32(r14 + 56);
+                if ((r0 & r0) == 0) {
+                    r3 = LD32(r14 + 12);
+                    r2 = LD32(r11 + 60);
+                    if (!((unsigned)r3 >= (unsigned)r2)) {
+                        r0 = LD32(r14 + 12);
+                        r0 = LD32((((r0 << 2) << 2) + (r11 + 64)) + 8);
+                        if (r0 == -1) {
+                            SETSP((sp - 36));
+                            c2012 = R(12);
+                            SETR(12, r12);
+                            r0 = GCALL1(0x060AC0BA, r13);
+                            SETR(12, c2012);
+                            if ((r0 & r0) == 0) {
+                                r3 = LD32(r14 + 12);
+                                ST32(r14 + 12, (r3 + 1));
+                            }
+                        }
+                        r2 = LD32(r14 + 12);
+                        r3 = LD32(r11 + 60);
+                        if (!((unsigned)r2 >= (unsigned)r3)) {
+                            r0 = LD32(r14 + 12);
+                            r0 = LD32((((r0 << 2) << 2) + (r11 + 64)) + 8);
+                            if (!(r0 == -1)) {
+                                SETR(9, r9);
+                                SETR(11, r11);
+                                SETR(12, r12);
+                                SETR(13, r13);
+                                SETR(14, r14);
+                                SETSP((sp - 36));
+                                SETPR(0x060ACA92);
+                                r0 = GCALL1(0x060AC69E, r13);
+                                if ((r0 & r0) == 0) {
+                                    r3 = LD32(r14 + 12);
+                                    ST32(r14 + 12, (r3 + 1));
+                                }
+                            }
+                        }
+                        r2 = LD32(r14 + 12);
+                        r3 = LD32(r11 + 60);
+                        if (r2 == r3) {
+                            SETSP((sp - 36));
+                            SETIN(0, r0);
+                            r0 = GCALL1(r12, r13);
+                            SETSP((sp - 36));
+                            r0 = GCALL1(0x060AC500, r13);
+                        }
+                        r0 = LD32(r14 + 32);
+                        if (!((r0 & r0) == 0)) {
+                            SETSP((sp - 36));
+                            SETIN(0, r0);
+                            r0 = GCALL3(r9, r13, (sp - 36), (sp - 32));
+                            r3 = LD32(r14 + 36);
+                            r2 = LD32(sp - 36);
+                            if (!((unsigned)r3 > (unsigned)r2)) {
+                                r5 = LD32(sp - 36);
+                                SETSP((sp - 36));
+                                r0 = GCALL2(0x060ABD84, r14, r5);
+                            } else {
+                                r2 = LD32(252 + r14);
+                                ST32(252 + r14, (r2 + 1));
+                            }
+                        }
+                        r0 = LD32(r14 + 4);
+                        if (r0 == 3) {
+                            r3 = LD32(r14 + 12);
+                            if ((unsigned)r3 > (unsigned)0) {
+                                SETSP((sp - 36));
+                                SETIN(0, r0);
+                                r0 = GCALL1(r12, r13);
+                                SETSP((sp - 36));
+                                r0 = GCALL1(0x060ABA0E, r13);
+                            }
+                        }
+                    } else {
+                        SETSP((sp - 36));
+                        SETIN(0, r0);
+                        r0 = GCALL1(r12, r13);
+                        SETSP((sp - 36));
+                        r0 = GCALL1(0x060AC500, r13);
+                        r0 = LD32(r14 + 32);
+                        if ((r0 & r0) == 0) {
+                            SETSP((sp - 36));
+                            SETIN(0, r0);
+                            r0 = GCALL1(r12, r13);
+                            r0 = LD32(r10);
+                            if (!((r0 & r0) == 0)) {
+                                r0 = LD32(r10);
+                                if ((r0 & r0) == 0) {
+                                    SETSP((sp - 36));
+                                    r0 = GCALL1(0x060AFDF0, r13);
+                                } else {
+                                    r5 = LD32(r10);
+                                    SETSP((sp - 36));
+                                    r0 = GCALL2(0x060ABB80, r13, r5);
+                                    if (!((r0 & r0) == 0)) {
+                                        SETSP((sp - 36));
+                                        r0 = GCALL1(0x060AFDF0, r13);
+                                    }
+                                }
+                                ST32(r14 + 4, 5);
+                                ST32(r10, 0);
+                            } else {
+                                r0 = LD32(r14 + 44);
+                                if ((r0 & r0) == 0) {
+                                    SETSP((sp - 36));
+                                    SETIN(0, r0);
+                                    r0 = GCALL3(r9, r13, (sp - 36), (sp - 32));
+                                    r2 = LD32(sp - 36);
+                                    r0 = 232;
+                                    r3 = LD32(232 + r14);
+                                    if (r2 >= r3) {
+                                        r0 = LD32(r10);
+                                        if ((r0 & r0) == 0) {
+                                            SETSP((sp - 36));
+                                            r0 = GCALL1(0x060AFDF0, r13);
+                                        } else {
+                                            r5 = LD32(r10);
+                                            SETSP((sp - 36));
+                                            r0 = GCALL2(0x060ABB80, r13, r5);
+                                            if (!((r0 & r0) == 0)) {
+                                                SETSP((sp - 36));
+                                                r0 = GCALL1(0x060AFDF0, r13);
+                                            }
+                                        }
+                                        ST32(r14 + 4, 5);
+                                        ST32(r10, 0);
+                                    }
+                                } else {
+                                    SETSP((sp - 36));
+                                    r0 = GCALL3(0x060AD27A, r13, (sp - 36), (sp - 32));
+                                    r2 = LD32(sp - 32);
+                                    r0 = 136;
+                                    r3 = LD32(136 + r14);
+                                    if (r2 >= r3) {
+                                        r0 = LD32(r10);
+                                        if ((r0 & r0) == 0) {
+                                            SETSP((sp - 36));
+                                            r0 = GCALL1(0x060AFDF0, r13);
+                                        } else {
+                                            r5 = LD32(r10);
+                                            SETSP((sp - 36));
+                                            r0 = GCALL2(0x060ABB80, r13, r5);
+                                            if (!((r0 & r0) == 0)) {
+                                                SETSP((sp - 36));
+                                                r0 = GCALL1(0x060AFDF0, r13);
+                                            }
+                                        }
+                                        ST32(r14 + 4, 5);
+                                        ST32(r10, 0);
+                                    }
+                                }
+                            }
+                        } else {
+                            SETSP((sp - 36));
+                            SETIN(0, r0);
+                            r0 = GCALL3(r9, r13, (sp - 36), (sp - 32));
+                            r3 = LD32(r14 + 36);
+                            r2 = LD32(sp - 36);
+                            if (!((unsigned)r3 > (unsigned)r2)) {
+                                r5 = LD32(sp - 36);
+                                SETSP((sp - 36));
+                                r0 = GCALL2(0x060ABD84, r14, r5);
+                            } else {
+                                r2 = LD32(252 + r14);
+                                r0 = 252;
+                                ST32(252 + r14, (r2 + 1));
+                            }
+                        }
+                    }
+                } else {
+                    r0 = LD32(r14 + 24);
+                    if ((r0 & r0) == 0) {
+                        r3 = LD32(r14 + 12);
+                        r2 = LD32(r11 + 60);
+                        if (!((unsigned)r3 >= (unsigned)r2)) {
+                            r0 = LD32(r14 + 12);
+                            r0 = LD32((((r0 << 2) << 2) + (r11 + 64)) + 8);
+                            if (r0 == -1) {
+                                SETSP((sp - 36));
+                                c2012 = R(12);
+                                SETR(12, r12);
+                                r0 = GCALL1(0x060AC0BA, r13);
+                                SETR(12, c2012);
+                                if ((r0 & r0) == 0) {
+                                    r3 = LD32(r14 + 12);
+                                    ST32(r14 + 12, (r3 + 1));
+                                }
+                            }
+                            r2 = LD32(r14 + 12);
+                            r3 = LD32(r11 + 60);
+                            if (!((unsigned)r2 >= (unsigned)r3)) {
+                                r0 = LD32(r14 + 12);
+                                r0 = LD32((((r0 << 2) << 2) + (r11 + 64)) + 8);
+                                if (!(r0 == -1)) {
+                                    SETR(9, r9);
+                                    SETR(11, r11);
+                                    SETR(12, r12);
+                                    SETR(13, r13);
+                                    SETR(14, r14);
+                                    SETSP((sp - 36));
+                                    SETPR(0x060ACA92);
+                                    r0 = GCALL1(0x060AC69E, r13);
+                                    if ((r0 & r0) == 0) {
+                                        r3 = LD32(r14 + 12);
+                                        ST32(r14 + 12, (r3 + 1));
+                                    }
+                                }
+                            }
+                            r2 = LD32(r14 + 12);
+                            r3 = LD32(r11 + 60);
+                            if (r2 == r3) {
+                                SETSP((sp - 36));
+                                SETIN(0, r0);
+                                r0 = GCALL1(r12, r13);
+                                SETSP((sp - 36));
+                                r0 = GCALL1(0x060AC500, r13);
+                            }
+                            r0 = LD32(r14 + 32);
+                            if (!((r0 & r0) == 0)) {
+                                SETSP((sp - 36));
+                                SETIN(0, r0);
+                                r0 = GCALL3(r9, r13, (sp - 36), (sp - 32));
+                                r3 = LD32(r14 + 36);
+                                r2 = LD32(sp - 36);
+                                if (!((unsigned)r3 > (unsigned)r2)) {
+                                    r5 = LD32(sp - 36);
+                                    SETSP((sp - 36));
+                                    r0 = GCALL2(0x060ABD84, r14, r5);
+                                } else {
+                                    r2 = LD32(252 + r14);
+                                    ST32(252 + r14, (r2 + 1));
+                                }
+                            }
+                            r0 = LD32(r14 + 4);
+                            if (r0 == 3) {
+                                r3 = LD32(r14 + 12);
+                                if ((unsigned)r3 > (unsigned)0) {
+                                    SETSP((sp - 36));
+                                    SETIN(0, r0);
+                                    r0 = GCALL1(r12, r13);
+                                    SETSP((sp - 36));
+                                    r0 = GCALL1(0x060ABA0E, r13);
+                                }
+                            }
+                        } else {
+                            SETSP((sp - 36));
+                            SETIN(0, r0);
+                            r0 = GCALL1(r12, r13);
+                            SETSP((sp - 36));
+                            r0 = GCALL1(0x060AC500, r13);
+                            r0 = LD32(r14 + 32);
+                            if ((r0 & r0) == 0) {
+                                SETSP((sp - 36));
+                                SETIN(0, r0);
+                                r0 = GCALL1(r12, r13);
+                                r0 = LD32(r10);
+                                if (!((r0 & r0) == 0)) {
+                                    r0 = LD32(r10);
+                                    if ((r0 & r0) == 0) {
+                                        SETSP((sp - 36));
+                                        r0 = GCALL1(0x060AFDF0, r13);
+                                    } else {
+                                        r5 = LD32(r10);
+                                        SETSP((sp - 36));
+                                        r0 = GCALL2(0x060ABB80, r13, r5);
+                                        if (!((r0 & r0) == 0)) {
+                                            SETSP((sp - 36));
+                                            r0 = GCALL1(0x060AFDF0, r13);
+                                        }
+                                    }
+                                    ST32(r14 + 4, 5);
+                                    ST32(r10, 0);
+                                } else {
+                                    r0 = LD32(r14 + 44);
+                                    if ((r0 & r0) == 0) {
+                                        SETSP((sp - 36));
+                                        SETIN(0, r0);
+                                        r0 = GCALL3(r9, r13, (sp - 36), (sp - 32));
+                                        r2 = LD32(sp - 36);
+                                        r0 = 232;
+                                        r3 = LD32(232 + r14);
+                                        if (r2 >= r3) {
+                                            r0 = LD32(r10);
+                                            if ((r0 & r0) == 0) {
+                                                SETSP((sp - 36));
+                                                r0 = GCALL1(0x060AFDF0, r13);
+                                            } else {
+                                                r5 = LD32(r10);
+                                                SETSP((sp - 36));
+                                                r0 = GCALL2(0x060ABB80, r13, r5);
+                                                if (!((r0 & r0) == 0)) {
+                                                    SETSP((sp - 36));
+                                                    r0 = GCALL1(0x060AFDF0, r13);
+                                                }
+                                            }
+                                            ST32(r14 + 4, 5);
+                                            ST32(r10, 0);
+                                        }
+                                    } else {
+                                        SETSP((sp - 36));
+                                        r0 = GCALL3(0x060AD27A, r13, (sp - 36), (sp - 32));
+                                        r2 = LD32(sp - 32);
+                                        r0 = 136;
+                                        r3 = LD32(136 + r14);
+                                        if (r2 >= r3) {
+                                            r0 = LD32(r10);
+                                            if ((r0 & r0) == 0) {
+                                                SETSP((sp - 36));
+                                                r0 = GCALL1(0x060AFDF0, r13);
+                                            } else {
+                                                r5 = LD32(r10);
+                                                SETSP((sp - 36));
+                                                r0 = GCALL2(0x060ABB80, r13, r5);
+                                                if (!((r0 & r0) == 0)) {
+                                                    SETSP((sp - 36));
+                                                    r0 = GCALL1(0x060AFDF0, r13);
+                                                }
+                                            }
+                                            ST32(r14 + 4, 5);
+                                            ST32(r10, 0);
+                                        }
+                                    }
+                                }
+                            } else {
+                                SETSP((sp - 36));
+                                SETIN(0, r0);
+                                r0 = GCALL3(r9, r13, (sp - 36), (sp - 32));
+                                r3 = LD32(r14 + 36);
+                                r2 = LD32(sp - 36);
+                                if (!((unsigned)r3 > (unsigned)r2)) {
+                                    r5 = LD32(sp - 36);
+                                    SETSP((sp - 36));
+                                    r0 = GCALL2(0x060ABD84, r14, r5);
+                                } else {
+                                    r2 = LD32(252 + r14);
+                                    r0 = 252;
+                                    ST32(252 + r14, (r2 + 1));
+                                }
+                            }
+                        }
+                    } else {
+                        r0 = LD32(r14 + 8);
+                        if (!((r0 & r0) == 0)) {
+                            r3 = LD32(r14 + 12);
+                            r2 = LD32(r11 + 60);
+                            if (!((unsigned)r3 >= (unsigned)r2)) {
+                                r0 = LD32(r14 + 12);
+                                r0 = LD32((((r0 << 2) << 2) + (r11 + 64)) + 8);
+                                if (r0 == -1) {
+                                    SETSP((sp - 36));
+                                    c2012 = R(12);
+                                    SETR(12, r12);
+                                    r0 = GCALL1(0x060AC0BA, r13);
+                                    SETR(12, c2012);
+                                    if ((r0 & r0) == 0) {
+                                        r3 = LD32(r14 + 12);
+                                        ST32(r14 + 12, (r3 + 1));
+                                    }
+                                }
+                                r2 = LD32(r14 + 12);
+                                r3 = LD32(r11 + 60);
+                                if (!((unsigned)r2 >= (unsigned)r3)) {
+                                    r0 = LD32(r14 + 12);
+                                    r0 = LD32((((r0 << 2) << 2) + (r11 + 64)) + 8);
+                                    if (!(r0 == -1)) {
+                                        SETR(9, r9);
+                                        SETR(11, r11);
+                                        SETR(12, r12);
+                                        SETR(13, r13);
+                                        SETR(14, r14);
+                                        SETSP((sp - 36));
+                                        SETPR(0x060ACA92);
+                                        r0 = GCALL1(0x060AC69E, r13);
+                                        if ((r0 & r0) == 0) {
+                                            r3 = LD32(r14 + 12);
+                                            ST32(r14 + 12, (r3 + 1));
+                                        }
+                                    }
+                                }
+                                r2 = LD32(r14 + 12);
+                                r3 = LD32(r11 + 60);
+                                if (r2 == r3) {
+                                    SETSP((sp - 36));
+                                    SETIN(0, r0);
+                                    r0 = GCALL1(r12, r13);
+                                    SETSP((sp - 36));
+                                    r0 = GCALL1(0x060AC500, r13);
+                                }
+                                r0 = LD32(r14 + 32);
+                                if (!((r0 & r0) == 0)) {
+                                    SETSP((sp - 36));
+                                    SETIN(0, r0);
+                                    r0 = GCALL3(r9, r13, (sp - 36), (sp - 32));
+                                    r3 = LD32(r14 + 36);
+                                    r2 = LD32(sp - 36);
+                                    if (!((unsigned)r3 > (unsigned)r2)) {
+                                        r5 = LD32(sp - 36);
+                                        SETSP((sp - 36));
+                                        r0 = GCALL2(0x060ABD84, r14, r5);
+                                    } else {
+                                        r2 = LD32(252 + r14);
+                                        ST32(252 + r14, (r2 + 1));
+                                    }
+                                }
+                                r0 = LD32(r14 + 4);
+                                if (r0 == 3) {
+                                    r3 = LD32(r14 + 12);
+                                    if ((unsigned)r3 > (unsigned)0) {
+                                        SETSP((sp - 36));
+                                        SETIN(0, r0);
+                                        r0 = GCALL1(r12, r13);
+                                        SETSP((sp - 36));
+                                        r0 = GCALL1(0x060ABA0E, r13);
+                                    }
+                                }
+                            } else {
+                                SETSP((sp - 36));
+                                SETIN(0, r0);
+                                r0 = GCALL1(r12, r13);
+                                SETSP((sp - 36));
+                                r0 = GCALL1(0x060AC500, r13);
+                                r0 = LD32(r14 + 32);
+                                if ((r0 & r0) == 0) {
+                                    SETSP((sp - 36));
+                                    SETIN(0, r0);
+                                    r0 = GCALL1(r12, r13);
+                                    r0 = LD32(r10);
+                                    if (!((r0 & r0) == 0)) {
+                                        r0 = LD32(r10);
+                                        if ((r0 & r0) == 0) {
+                                            SETSP((sp - 36));
+                                            r0 = GCALL1(0x060AFDF0, r13);
+                                        } else {
+                                            r5 = LD32(r10);
+                                            SETSP((sp - 36));
+                                            r0 = GCALL2(0x060ABB80, r13, r5);
+                                            if (!((r0 & r0) == 0)) {
+                                                SETSP((sp - 36));
+                                                r0 = GCALL1(0x060AFDF0, r13);
+                                            }
+                                        }
+                                        ST32(r14 + 4, 5);
+                                        ST32(r10, 0);
+                                    } else {
+                                        r0 = LD32(r14 + 44);
+                                        if ((r0 & r0) == 0) {
+                                            SETSP((sp - 36));
+                                            SETIN(0, r0);
+                                            r0 = GCALL3(r9, r13, (sp - 36), (sp - 32));
+                                            r2 = LD32(sp - 36);
+                                            r0 = 232;
+                                            r3 = LD32(232 + r14);
+                                            if (r2 >= r3) {
+                                                r0 = LD32(r10);
+                                                if ((r0 & r0) == 0) {
+                                                    SETSP((sp - 36));
+                                                    r0 = GCALL1(0x060AFDF0, r13);
+                                                } else {
+                                                    r5 = LD32(r10);
+                                                    SETSP((sp - 36));
+                                                    r0 = GCALL2(0x060ABB80, r13, r5);
+                                                    if (!((r0 & r0) == 0)) {
+                                                        SETSP((sp - 36));
+                                                        r0 = GCALL1(0x060AFDF0, r13);
+                                                    }
+                                                }
+                                                ST32(r14 + 4, 5);
+                                                ST32(r10, 0);
+                                            }
+                                        } else {
+                                            SETSP((sp - 36));
+                                            r0 = GCALL3(0x060AD27A, r13, (sp - 36), (sp - 32));
+                                            r2 = LD32(sp - 32);
+                                            r0 = 136;
+                                            r3 = LD32(136 + r14);
+                                            if (r2 >= r3) {
+                                                r0 = LD32(r10);
+                                                if ((r0 & r0) == 0) {
+                                                    SETSP((sp - 36));
+                                                    r0 = GCALL1(0x060AFDF0, r13);
+                                                } else {
+                                                    r5 = LD32(r10);
+                                                    SETSP((sp - 36));
+                                                    r0 = GCALL2(0x060ABB80, r13, r5);
+                                                    if (!((r0 & r0) == 0)) {
+                                                        SETSP((sp - 36));
+                                                        r0 = GCALL1(0x060AFDF0, r13);
+                                                    }
+                                                }
+                                                ST32(r14 + 4, 5);
+                                                ST32(r10, 0);
+                                            }
+                                        }
+                                    }
+                                } else {
+                                    SETSP((sp - 36));
+                                    SETIN(0, r0);
+                                    r0 = GCALL3(r9, r13, (sp - 36), (sp - 32));
+                                    r3 = LD32(r14 + 36);
+                                    r2 = LD32(sp - 36);
+                                    if (!((unsigned)r3 > (unsigned)r2)) {
+                                        r5 = LD32(sp - 36);
+                                        SETSP((sp - 36));
+                                        r0 = GCALL2(0x060ABD84, r14, r5);
+                                    } else {
+                                        r2 = LD32(252 + r14);
+                                        r0 = 252;
+                                        ST32(252 + r14, (r2 + 1));
+                                    }
+                                }
+                            }
+                        } else {
+                            SETSP((sp - 36));
+                            r0 = GCALL1(0x060AB4C6, r13);
+                            ST32(r14 + 56, 0);
+                        }
+                    }
+                }
+            } else {
+                SETSP((sp - 36));
+                r0 = GCALL1(0x060AB804, r13);
+                if ((r0 & r0) == 0) {
+                    r0 = LD32(r14 + 56);
+                    if ((r0 & r0) == 0) {
+                        r3 = LD32(r14 + 12);
+                        r2 = LD32(r11 + 60);
+                        if (!((unsigned)r3 >= (unsigned)r2)) {
+                            r0 = LD32(r14 + 12);
+                            r0 = LD32((((r0 << 2) << 2) + (r11 + 64)) + 8);
+                            if (r0 == -1) {
+                                SETSP((sp - 36));
+                                c2012 = R(12);
+                                SETR(12, r12);
+                                r0 = GCALL1(0x060AC0BA, r13);
+                                SETR(12, c2012);
+                                if ((r0 & r0) == 0) {
+                                    r3 = LD32(r14 + 12);
+                                    ST32(r14 + 12, (r3 + 1));
+                                }
+                            }
+                            r2 = LD32(r14 + 12);
+                            r3 = LD32(r11 + 60);
+                            if (!((unsigned)r2 >= (unsigned)r3)) {
+                                r0 = LD32(r14 + 12);
+                                r0 = LD32((((r0 << 2) << 2) + (r11 + 64)) + 8);
+                                if (!(r0 == -1)) {
+                                    SETR(9, r9);
+                                    SETR(11, r11);
+                                    SETR(12, r12);
+                                    SETR(13, r13);
+                                    SETR(14, r14);
+                                    SETSP((sp - 36));
+                                    SETPR(0x060ACA92);
+                                    r0 = GCALL1(0x060AC69E, r13);
+                                    if ((r0 & r0) == 0) {
+                                        r3 = LD32(r14 + 12);
+                                        ST32(r14 + 12, (r3 + 1));
+                                    }
+                                }
+                            }
+                            r2 = LD32(r14 + 12);
+                            r3 = LD32(r11 + 60);
+                            if (r2 == r3) {
+                                SETSP((sp - 36));
+                                SETIN(0, r0);
+                                r0 = GCALL1(r12, r13);
+                                SETSP((sp - 36));
+                                r0 = GCALL1(0x060AC500, r13);
+                            }
+                            r0 = LD32(r14 + 32);
+                            if (!((r0 & r0) == 0)) {
+                                SETSP((sp - 36));
+                                SETIN(0, r0);
+                                r0 = GCALL3(r9, r13, (sp - 36), (sp - 32));
+                                r3 = LD32(r14 + 36);
+                                r2 = LD32(sp - 36);
+                                if (!((unsigned)r3 > (unsigned)r2)) {
+                                    r5 = LD32(sp - 36);
+                                    SETSP((sp - 36));
+                                    r0 = GCALL2(0x060ABD84, r14, r5);
+                                } else {
+                                    r2 = LD32(252 + r14);
+                                    ST32(252 + r14, (r2 + 1));
+                                }
+                            }
+                            r0 = LD32(r14 + 4);
+                            if (r0 == 3) {
+                                r3 = LD32(r14 + 12);
+                                if ((unsigned)r3 > (unsigned)0) {
+                                    SETSP((sp - 36));
+                                    SETIN(0, r0);
+                                    r0 = GCALL1(r12, r13);
+                                    SETSP((sp - 36));
+                                    r0 = GCALL1(0x060ABA0E, r13);
+                                }
+                            }
+                        } else {
+                            SETSP((sp - 36));
+                            SETIN(0, r0);
+                            r0 = GCALL1(r12, r13);
+                            SETSP((sp - 36));
+                            r0 = GCALL1(0x060AC500, r13);
+                            r0 = LD32(r14 + 32);
+                            if ((r0 & r0) == 0) {
+                                SETSP((sp - 36));
+                                SETIN(0, r0);
+                                r0 = GCALL1(r12, r13);
+                                r0 = LD32(r10);
+                                if (!((r0 & r0) == 0)) {
+                                    r0 = LD32(r10);
+                                    if ((r0 & r0) == 0) {
+                                        SETSP((sp - 36));
+                                        r0 = GCALL1(0x060AFDF0, r13);
+                                    } else {
+                                        r5 = LD32(r10);
+                                        SETSP((sp - 36));
+                                        r0 = GCALL2(0x060ABB80, r13, r5);
+                                        if (!((r0 & r0) == 0)) {
+                                            SETSP((sp - 36));
+                                            r0 = GCALL1(0x060AFDF0, r13);
+                                        }
+                                    }
+                                    ST32(r14 + 4, 5);
+                                    ST32(r10, 0);
+                                } else {
+                                    r0 = LD32(r14 + 44);
+                                    if ((r0 & r0) == 0) {
+                                        SETSP((sp - 36));
+                                        SETIN(0, r0);
+                                        r0 = GCALL3(r9, r13, (sp - 36), (sp - 32));
+                                        r2 = LD32(sp - 36);
+                                        r0 = 232;
+                                        r3 = LD32(232 + r14);
+                                        if (r2 >= r3) {
+                                            r0 = LD32(r10);
+                                            if ((r0 & r0) == 0) {
+                                                SETSP((sp - 36));
+                                                r0 = GCALL1(0x060AFDF0, r13);
+                                            } else {
+                                                r5 = LD32(r10);
+                                                SETSP((sp - 36));
+                                                r0 = GCALL2(0x060ABB80, r13, r5);
+                                                if (!((r0 & r0) == 0)) {
+                                                    SETSP((sp - 36));
+                                                    r0 = GCALL1(0x060AFDF0, r13);
+                                                }
+                                            }
+                                            ST32(r14 + 4, 5);
+                                            ST32(r10, 0);
+                                        }
+                                    } else {
+                                        SETSP((sp - 36));
+                                        r0 = GCALL3(0x060AD27A, r13, (sp - 36), (sp - 32));
+                                        r2 = LD32(sp - 32);
+                                        r0 = 136;
+                                        r3 = LD32(136 + r14);
+                                        if (r2 >= r3) {
+                                            r0 = LD32(r10);
+                                            if ((r0 & r0) == 0) {
+                                                SETSP((sp - 36));
+                                                r0 = GCALL1(0x060AFDF0, r13);
+                                            } else {
+                                                r5 = LD32(r10);
+                                                SETSP((sp - 36));
+                                                r0 = GCALL2(0x060ABB80, r13, r5);
+                                                if (!((r0 & r0) == 0)) {
+                                                    SETSP((sp - 36));
+                                                    r0 = GCALL1(0x060AFDF0, r13);
+                                                }
+                                            }
+                                            ST32(r14 + 4, 5);
+                                            ST32(r10, 0);
+                                        }
+                                    }
+                                }
+                            } else {
+                                SETSP((sp - 36));
+                                SETIN(0, r0);
+                                r0 = GCALL3(r9, r13, (sp - 36), (sp - 32));
+                                r3 = LD32(r14 + 36);
+                                r2 = LD32(sp - 36);
+                                if (!((unsigned)r3 > (unsigned)r2)) {
+                                    r5 = LD32(sp - 36);
+                                    SETSP((sp - 36));
+                                    r0 = GCALL2(0x060ABD84, r14, r5);
+                                } else {
+                                    r2 = LD32(252 + r14);
+                                    r0 = 252;
+                                    ST32(252 + r14, (r2 + 1));
+                                }
+                            }
+                        }
+                    } else {
+                        r0 = LD32(r14 + 24);
+                        if ((r0 & r0) == 0) {
+                            r3 = LD32(r14 + 12);
+                            r2 = LD32(r11 + 60);
+                            if (!((unsigned)r3 >= (unsigned)r2)) {
+                                r0 = LD32(r14 + 12);
+                                r0 = LD32((((r0 << 2) << 2) + (r11 + 64)) + 8);
+                                if (r0 == -1) {
+                                    SETSP((sp - 36));
+                                    c2012 = R(12);
+                                    SETR(12, r12);
+                                    r0 = GCALL1(0x060AC0BA, r13);
+                                    SETR(12, c2012);
+                                    if ((r0 & r0) == 0) {
+                                        r3 = LD32(r14 + 12);
+                                        ST32(r14 + 12, (r3 + 1));
+                                    }
+                                }
+                                r2 = LD32(r14 + 12);
+                                r3 = LD32(r11 + 60);
+                                if (!((unsigned)r2 >= (unsigned)r3)) {
+                                    r0 = LD32(r14 + 12);
+                                    r0 = LD32((((r0 << 2) << 2) + (r11 + 64)) + 8);
+                                    if (!(r0 == -1)) {
+                                        SETR(9, r9);
+                                        SETR(11, r11);
+                                        SETR(12, r12);
+                                        SETR(13, r13);
+                                        SETR(14, r14);
+                                        SETSP((sp - 36));
+                                        SETPR(0x060ACA92);
+                                        r0 = GCALL1(0x060AC69E, r13);
+                                        if ((r0 & r0) == 0) {
+                                            r3 = LD32(r14 + 12);
+                                            ST32(r14 + 12, (r3 + 1));
+                                        }
+                                    }
+                                }
+                                r2 = LD32(r14 + 12);
+                                r3 = LD32(r11 + 60);
+                                if (r2 == r3) {
+                                    SETSP((sp - 36));
+                                    SETIN(0, r0);
+                                    r0 = GCALL1(r12, r13);
+                                    SETSP((sp - 36));
+                                    r0 = GCALL1(0x060AC500, r13);
+                                }
+                                r0 = LD32(r14 + 32);
+                                if (!((r0 & r0) == 0)) {
+                                    SETSP((sp - 36));
+                                    SETIN(0, r0);
+                                    r0 = GCALL3(r9, r13, (sp - 36), (sp - 32));
+                                    r3 = LD32(r14 + 36);
+                                    r2 = LD32(sp - 36);
+                                    if (!((unsigned)r3 > (unsigned)r2)) {
+                                        r5 = LD32(sp - 36);
+                                        SETSP((sp - 36));
+                                        r0 = GCALL2(0x060ABD84, r14, r5);
+                                    } else {
+                                        r2 = LD32(252 + r14);
+                                        ST32(252 + r14, (r2 + 1));
+                                    }
+                                }
+                                r0 = LD32(r14 + 4);
+                                if (r0 == 3) {
+                                    r3 = LD32(r14 + 12);
+                                    if ((unsigned)r3 > (unsigned)0) {
+                                        SETSP((sp - 36));
+                                        SETIN(0, r0);
+                                        r0 = GCALL1(r12, r13);
+                                        SETSP((sp - 36));
+                                        r0 = GCALL1(0x060ABA0E, r13);
+                                    }
+                                }
+                            } else {
+                                SETSP((sp - 36));
+                                SETIN(0, r0);
+                                r0 = GCALL1(r12, r13);
+                                SETSP((sp - 36));
+                                r0 = GCALL1(0x060AC500, r13);
+                                r0 = LD32(r14 + 32);
+                                if ((r0 & r0) == 0) {
+                                    SETSP((sp - 36));
+                                    SETIN(0, r0);
+                                    r0 = GCALL1(r12, r13);
+                                    r0 = LD32(r10);
+                                    if (!((r0 & r0) == 0)) {
+                                        r0 = LD32(r10);
+                                        if ((r0 & r0) == 0) {
+                                            SETSP((sp - 36));
+                                            r0 = GCALL1(0x060AFDF0, r13);
+                                        } else {
+                                            r5 = LD32(r10);
+                                            SETSP((sp - 36));
+                                            r0 = GCALL2(0x060ABB80, r13, r5);
+                                            if (!((r0 & r0) == 0)) {
+                                                SETSP((sp - 36));
+                                                r0 = GCALL1(0x060AFDF0, r13);
+                                            }
+                                        }
+                                        ST32(r14 + 4, 5);
+                                        ST32(r10, 0);
+                                    } else {
+                                        r0 = LD32(r14 + 44);
+                                        if ((r0 & r0) == 0) {
+                                            SETSP((sp - 36));
+                                            SETIN(0, r0);
+                                            r0 = GCALL3(r9, r13, (sp - 36), (sp - 32));
+                                            r2 = LD32(sp - 36);
+                                            r0 = 232;
+                                            r3 = LD32(232 + r14);
+                                            if (r2 >= r3) {
+                                                r0 = LD32(r10);
+                                                if ((r0 & r0) == 0) {
+                                                    SETSP((sp - 36));
+                                                    r0 = GCALL1(0x060AFDF0, r13);
+                                                } else {
+                                                    r5 = LD32(r10);
+                                                    SETSP((sp - 36));
+                                                    r0 = GCALL2(0x060ABB80, r13, r5);
+                                                    if (!((r0 & r0) == 0)) {
+                                                        SETSP((sp - 36));
+                                                        r0 = GCALL1(0x060AFDF0, r13);
+                                                    }
+                                                }
+                                                ST32(r14 + 4, 5);
+                                                ST32(r10, 0);
+                                            }
+                                        } else {
+                                            SETSP((sp - 36));
+                                            r0 = GCALL3(0x060AD27A, r13, (sp - 36), (sp - 32));
+                                            r2 = LD32(sp - 32);
+                                            r0 = 136;
+                                            r3 = LD32(136 + r14);
+                                            if (r2 >= r3) {
+                                                r0 = LD32(r10);
+                                                if ((r0 & r0) == 0) {
+                                                    SETSP((sp - 36));
+                                                    r0 = GCALL1(0x060AFDF0, r13);
+                                                } else {
+                                                    r5 = LD32(r10);
+                                                    SETSP((sp - 36));
+                                                    r0 = GCALL2(0x060ABB80, r13, r5);
+                                                    if (!((r0 & r0) == 0)) {
+                                                        SETSP((sp - 36));
+                                                        r0 = GCALL1(0x060AFDF0, r13);
+                                                    }
+                                                }
+                                                ST32(r14 + 4, 5);
+                                                ST32(r10, 0);
+                                            }
+                                        }
+                                    }
+                                } else {
+                                    SETSP((sp - 36));
+                                    SETIN(0, r0);
+                                    r0 = GCALL3(r9, r13, (sp - 36), (sp - 32));
+                                    r3 = LD32(r14 + 36);
+                                    r2 = LD32(sp - 36);
+                                    if (!((unsigned)r3 > (unsigned)r2)) {
+                                        r5 = LD32(sp - 36);
+                                        SETSP((sp - 36));
+                                        r0 = GCALL2(0x060ABD84, r14, r5);
+                                    } else {
+                                        r2 = LD32(252 + r14);
+                                        r0 = 252;
+                                        ST32(252 + r14, (r2 + 1));
+                                    }
+                                }
+                            }
+                        } else {
+                            r0 = LD32(r14 + 8);
+                            if (!((r0 & r0) == 0)) {
+                                r3 = LD32(r14 + 12);
+                                r2 = LD32(r11 + 60);
+                                if (!((unsigned)r3 >= (unsigned)r2)) {
+                                    r0 = LD32(r14 + 12);
+                                    r0 = LD32((((r0 << 2) << 2) + (r11 + 64)) + 8);
+                                    if (r0 == -1) {
+                                        SETSP((sp - 36));
+                                        c2012 = R(12);
+                                        SETR(12, r12);
+                                        r0 = GCALL1(0x060AC0BA, r13);
+                                        SETR(12, c2012);
+                                        if ((r0 & r0) == 0) {
+                                            r3 = LD32(r14 + 12);
+                                            ST32(r14 + 12, (r3 + 1));
+                                        }
+                                    }
+                                    r2 = LD32(r14 + 12);
+                                    r3 = LD32(r11 + 60);
+                                    if (!((unsigned)r2 >= (unsigned)r3)) {
+                                        r0 = LD32(r14 + 12);
+                                        r0 = LD32((((r0 << 2) << 2) + (r11 + 64)) + 8);
+                                        if (!(r0 == -1)) {
+                                            SETR(9, r9);
+                                            SETR(11, r11);
+                                            SETR(12, r12);
+                                            SETR(13, r13);
+                                            SETR(14, r14);
+                                            SETSP((sp - 36));
+                                            SETPR(0x060ACA92);
+                                            r0 = GCALL1(0x060AC69E, r13);
+                                            if ((r0 & r0) == 0) {
+                                                r3 = LD32(r14 + 12);
+                                                ST32(r14 + 12, (r3 + 1));
+                                            }
+                                        }
+                                    }
+                                    r2 = LD32(r14 + 12);
+                                    r3 = LD32(r11 + 60);
+                                    if (r2 == r3) {
+                                        SETSP((sp - 36));
+                                        SETIN(0, r0);
+                                        r0 = GCALL1(r12, r13);
+                                        SETSP((sp - 36));
+                                        r0 = GCALL1(0x060AC500, r13);
+                                    }
+                                    r0 = LD32(r14 + 32);
+                                    if (!((r0 & r0) == 0)) {
+                                        SETSP((sp - 36));
+                                        SETIN(0, r0);
+                                        r0 = GCALL3(r9, r13, (sp - 36), (sp - 32));
+                                        r3 = LD32(r14 + 36);
+                                        r2 = LD32(sp - 36);
+                                        if (!((unsigned)r3 > (unsigned)r2)) {
+                                            r5 = LD32(sp - 36);
+                                            SETSP((sp - 36));
+                                            r0 = GCALL2(0x060ABD84, r14, r5);
+                                        } else {
+                                            r2 = LD32(252 + r14);
+                                            ST32(252 + r14, (r2 + 1));
+                                        }
+                                    }
+                                    r0 = LD32(r14 + 4);
+                                    if (r0 == 3) {
+                                        r3 = LD32(r14 + 12);
+                                        if ((unsigned)r3 > (unsigned)0) {
+                                            SETSP((sp - 36));
+                                            SETIN(0, r0);
+                                            r0 = GCALL1(r12, r13);
+                                            SETSP((sp - 36));
+                                            r0 = GCALL1(0x060ABA0E, r13);
+                                        }
+                                    }
+                                } else {
+                                    SETSP((sp - 36));
+                                    SETIN(0, r0);
+                                    r0 = GCALL1(r12, r13);
+                                    SETSP((sp - 36));
+                                    r0 = GCALL1(0x060AC500, r13);
+                                    r0 = LD32(r14 + 32);
+                                    if ((r0 & r0) == 0) {
+                                        SETSP((sp - 36));
+                                        SETIN(0, r0);
+                                        r0 = GCALL1(r12, r13);
+                                        r0 = LD32(r10);
+                                        if (!((r0 & r0) == 0)) {
+                                            r0 = LD32(r10);
+                                            if ((r0 & r0) == 0) {
+                                                SETSP((sp - 36));
+                                                r0 = GCALL1(0x060AFDF0, r13);
+                                            } else {
+                                                r5 = LD32(r10);
+                                                SETSP((sp - 36));
+                                                r0 = GCALL2(0x060ABB80, r13, r5);
+                                                if (!((r0 & r0) == 0)) {
+                                                    SETSP((sp - 36));
+                                                    r0 = GCALL1(0x060AFDF0, r13);
+                                                }
+                                            }
+                                            ST32(r14 + 4, 5);
+                                            ST32(r10, 0);
+                                        } else {
+                                            r0 = LD32(r14 + 44);
+                                            if ((r0 & r0) == 0) {
+                                                SETSP((sp - 36));
+                                                SETIN(0, r0);
+                                                r0 = GCALL3(r9, r13, (sp - 36), (sp - 32));
+                                                r2 = LD32(sp - 36);
+                                                r0 = 232;
+                                                r3 = LD32(232 + r14);
+                                                if (r2 >= r3) {
+                                                    r0 = LD32(r10);
+                                                    if ((r0 & r0) == 0) {
+                                                        SETSP((sp - 36));
+                                                        r0 = GCALL1(0x060AFDF0, r13);
+                                                    } else {
+                                                        r5 = LD32(r10);
+                                                        SETSP((sp - 36));
+                                                        r0 = GCALL2(0x060ABB80, r13, r5);
+                                                        if (!((r0 & r0) == 0)) {
+                                                            SETSP((sp - 36));
+                                                            r0 = GCALL1(0x060AFDF0, r13);
+                                                        }
+                                                    }
+                                                    ST32(r14 + 4, 5);
+                                                    ST32(r10, 0);
+                                                }
+                                            } else {
+                                                SETSP((sp - 36));
+                                                r0 = GCALL3(0x060AD27A, r13, (sp - 36), (sp - 32));
+                                                r2 = LD32(sp - 32);
+                                                r0 = 136;
+                                                r3 = LD32(136 + r14);
+                                                if (r2 >= r3) {
+                                                    r0 = LD32(r10);
+                                                    if ((r0 & r0) == 0) {
+                                                        SETSP((sp - 36));
+                                                        r0 = GCALL1(0x060AFDF0, r13);
+                                                    } else {
+                                                        r5 = LD32(r10);
+                                                        SETSP((sp - 36));
+                                                        r0 = GCALL2(0x060ABB80, r13, r5);
+                                                        if (!((r0 & r0) == 0)) {
+                                                            SETSP((sp - 36));
+                                                            r0 = GCALL1(0x060AFDF0, r13);
+                                                        }
+                                                    }
+                                                    ST32(r14 + 4, 5);
+                                                    ST32(r10, 0);
+                                                }
+                                            }
+                                        }
+                                    } else {
+                                        SETSP((sp - 36));
+                                        SETIN(0, r0);
+                                        r0 = GCALL3(r9, r13, (sp - 36), (sp - 32));
+                                        r3 = LD32(r14 + 36);
+                                        r2 = LD32(sp - 36);
+                                        if (!((unsigned)r3 > (unsigned)r2)) {
+                                            r5 = LD32(sp - 36);
+                                            SETSP((sp - 36));
+                                            r0 = GCALL2(0x060ABD84, r14, r5);
+                                        } else {
+                                            r2 = LD32(252 + r14);
+                                            r0 = 252;
+                                            ST32(252 + r14, (r2 + 1));
+                                        }
+                                    }
+                                }
+                            } else {
+                                SETSP((sp - 36));
+                                r0 = GCALL1(0x060AB4C6, r13);
+                                ST32(r14 + 56, 0);
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    SETSP((sp - 28));
+    SETPR(LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060AD7D2(void)
+{
+    int r0, r2, r3;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    SETSP((sp - 8));
+    r0 = SR();
+    ST32(sp - 8, (((int)((unsigned)((int)((unsigned)r0 >> 2)) >> 2)) & 15));
+    r0 = SR();
+    SETSR(((r0 & -241) | 240));
+    r2 = LD32(0x060FC18C);
+    if (r2 == 0x12345678) {
+        r3 = LD32(0x060FC184);
+        ST32(0x060FC184, (r3 + 1));
+        SETSP((sp - 8));
+        r0 = GCALL0(0x060AD3B8);
+        SETSP((sp - 8));
+        SETPR(0x060AD808);
+        r0 = GCALL0(0x060B03B8);
+    }
+    r0 = LD32(sp - 8);
+    r2 = SR();
+    r0 = (((r0 & 15) << 2) << 2) | (r2 & -241);
+    SETSR(r0);
+    SETSP((sp - 4));
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060ADE9E(int r4, int r5, int r6, int r7)
+{
+    int r0, r2, r3, r9, r10, r11, r12, r13, r14;
+    int v4;
+    int v8;
+    int v16;
+    int v32;
+    int v36;
+
+    r13 = R(13);
+    r14 = R(14);
+    r6 = LD32(r4);
+    r6 = r6 + 48;
+    r0 = LD32(r6 + 4);
+    if (r0 == 1) {
+        POLL();
+        r0 = r5;
+        if (!(r0 == 1)) {
+            return r0;
+        } else {
+            POLL();
+            r13 = r4;
+            r14 = LD32(r13);
+            r14 = r14 + 48;
+            r0 = (SR() & ~1) | 1;
+            v16 = ((int)((unsigned)((int)((unsigned)r0 >> 2)) >> 2)) & 15;
+            r0 = (SR() & ~1) | 1;
+            SETSR(((r0 & -241) | 240));
+            r4 = 1;
+            r0 = LD16(0x25F80004);
+            if ((((r0 & 0xFFFF) & 1) & ((r0 & 0xFFFF) & 1)) == 0) {
+                r0 = LD32(0x06000324);
+                if (!((r0 & r0) == 0)) {
+                    r0 = 0x01B4F4F0;
+                } else {
+                    r0 = 0x019A10F4;
+                }
+            } else {
+                r0 = LD32(0x06000324);
+                if (!((r0 & r0) == 0)) {
+                    r0 = 0x01B1EBFC;
+                } else {
+                    r0 = 0x0197380C;
+                }
+            }
+            r0 = HELPER((int)r0 >> 14);
+            ST32((124 + r14), ((r0 + r4) >> 1));
+            r0 = GCALL5(0x060B05B8, r13, 0, 0, 0, v16);
+            r0 = GCALL5(0x060AD428, r13, 0, 0, 0, v16);
+            ST32(r14 + 4, 4);
+            ST32(100 + r14, 0);
+            r3 = LD32(0x060FC184);
+            ST32(0x134 + r14, r3);
+            r3 = LD32(0x134 + r14);
+            r2 = LD32(0x130 + r14);
+            r3 = r3 - r2;
+            r2 = LD32(0x12C + r14);
+            ST32(0x12C + r14, (r2 + r3));
+            r3 = SR();
+            r0 = (((v16 & 15) << 2) << 2) | (r3 & -241);
+            SETSR(r0);
+            return r0;
+        }
+    } else {
+        if (r0 == 4) {
+            POLL();
+            if (!((r5 & r5) == 0)) {
+                return r0;
+            } else {
+                POLL();
+                r13 = r4;
+                r4 = LD32(r13);
+                r12 = 0x060FC21C;
+                r0 = LD32(0x060FC21C);
+                r10 = r4 + 4;
+                r14 = r4 + 48;
+                if (!((r0 & r0) == 0)) {
+                    r11 = 0x060FC220;
+                    r0 = LD32(0x060FC220);
+                    if (!((r0 & r0) == 0)) {
+                        r2 = LD32(0x060FC184);
+                        ST32(0x130 + r14, r2);
+                        r0 = GCALL1(0x060B070E, r13);
+                        r0 = GCALL1(0x060AD4B8, r13);
+                        r2 = LD32((116 + r14));
+                        ST32(116 + r14, (r2 + r0));
+                        r2 = LD32(r14 + 40);
+                        r4 = LD32(108 + r14);
+                        r3 = LD32(116 + r14);
+                        r4 = r4 - r3;
+                        if (r2 > 8) {
+                            r3 = r4 << 1;
+                        } else {
+                            r3 = r4;
+                        }
+                        r13 = LD32(96 + r14);
+                        r4 = LD32(92 + r14);
+                        r0 = MODS(((r13 - r3) + (r4 << 8)), r4);
+                        r13 = r0;
+                        r9 = 0x060B0B08;
+                        r0 = LD32(r14 + 36);
+                        if (!(r0 == 1)) {
+                            v32 = r13;
+                            r6 = LD32(r10 + 8);
+                            r5 = LD32(r11);
+                            r7 = LD32(92 + r14);
+                            r4 = LD32(r12);
+                            SETIN(0, 92);
+                            r0 = GCALL5(r9, r4, r5, r6, r7, v32);
+                            r7 = LD32(92 + r14);
+                            r5 = LD32(r11);
+                            r6 = LD32(88 + r14);
+                            r4 = LD32(r12);
+                            SETIN(0, 88);
+                            r0 = GCALL6(r9, r4, r5, r6, r7, r13, v32);
+                        } else {
+                            r6 = LD32(r10 + 8);
+                            r5 = LD32(r11);
+                            r7 = LD32(92 + r14);
+                            r4 = LD32(r12);
+                            SETIN(0, 92);
+                            r0 = GCALL5(r9, r4, r5, r6, r7, r13);
+                        }
+                        r0 = 96;
+                        r3 = LD32(96 + r14);
+                        r3 = r3 - r13;
+                        ST32(96 + r14, r3);
+                        if (!(r3 >= 0)) {
+                            r2 = LD32(92 + r14);
+                            r0 = 96;
+                            r3 = LD32(96 + r14);
+                            ST32(96 + r14, (r3 + r2));
+                        }
+                        ST32(r14 + 4, 1);
+                        return r0;
+                    } else {
+                        r0 = GJUMP4(0x060AD62C, 0x703, 0, r6, r7);
+                        return r0;
+                    }
+                } else {
+                    r0 = GJUMP4(0x060AD62C, 0x702, 0, r6, r7);
+                    return r0;
+                }
+            }
+        } else {
+            return r0;
+        }
+    }
+}

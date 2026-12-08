@@ -9737,3 +9737,16384 @@ int f0605BEAC(void)
     r0 = GJUMP0(0x0605BEBA);
     return r0;
 }
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06050262(int r4)
+{
+    int r0, r7, r8, r9, r10, r11, r12, r14;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    SETSP((sp - 16));
+    ST16(sp - 16, r4);
+    r14 = LD8(0x060C17B6);
+    r4 = r14 & 255;
+    if ((r4 & r4) == 0) {
+        ST32(sp - 12, 0x060F48B0);
+        ST32((sp - 20), 0x2A0);
+        r7 = LD32(sp - 12);
+        r0 = LD16(sp - 16);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 20));
+        SETPR(0x06050290);
+        r0 = GCALL4(0x0604F9DC, (r14 & 255), (r0 + 2), 0x060B23D8, r7);
+        r14 = r0;
+        SETSP((sp - 16));
+        if (!((r14 & r14) == 0)) {
+            SETSP((sp - 16));
+            r0 = GCALL0(0x06050F4E);
+            SETR(14, r14);
+            SETSP((sp - 16));
+            SETPR(0x060502A2);
+            r0 = GCALL1(0x06050DC0, (0x1D0 + r0));
+        }
+    } else {
+        if (!(r4 == 1)) {
+            r14 = 0;
+        } else {
+            ST32(sp - 12, 0x060F48B0);
+            ST32((sp - 20), 0x2A0);
+            r7 = LD32(sp - 12);
+            r0 = LD16(sp - 16);
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETSP((sp - 20));
+            SETPR(0x06050290);
+            r0 = GCALL4(0x0604F9DC, (r14 & 255), (r0 + 2), 0x060B23D8, r7);
+            r14 = r0;
+            SETSP((sp - 16));
+            if (!((r14 & r14) == 0)) {
+                SETSP((sp - 16));
+                r0 = GCALL0(0x06050F4E);
+                SETR(14, r14);
+                SETSP((sp - 16));
+                SETPR(0x060502A2);
+                r0 = GCALL1(0x06050DC0, (0x1D0 + r0));
+            }
+        }
+    }
+    SETSP((sp - 8));
+    SETPR(LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r14;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060502E0(int r4)
+{
+    int r0, r3, r5, r8, r9, r10, r11, r12, r14;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    SETSP((sp - 16));
+    ST16(sp - 16, r4);
+    ST32(sp - 12, 0x060F48B0);
+    r5 = LD16(sp - 16);
+    r4 = LD8(0x060C17B6);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x060502FA);
+    r0 = GCALL3(0x0604FA28, (r4 & 255), (r5 + 2), 0x060F48B0);
+    r14 = r0;
+    r3 = LD16(0x060FA9A0);
+    if (!(((r3 & 0xFFFF) & 0x8000) == 0)) {
+        if (!((r14 & r14) == 0)) {
+            SETSP((sp - 16));
+            r0 = GCALL0(0x06050F4E);
+            SETR(14, r14);
+            SETSP((sp - 16));
+            SETPR(0x06050316);
+            r0 = GCALL1(0x06050DCE, (0x1D0 + r0));
+        }
+    }
+    SETSP((sp - 8));
+    SETPR(LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r14;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06050320(void)
+{
+    int r0, r1, r3, r4, r5, r8, r9, r10, r11, r12, r13, r14, c2008, c2009, c2011, c2012, c2013;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(9));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(8));
+    SETSP((sp - 24));
+    ST32((sp - 28), PR());
+    SETSP((sp - 28));
+    SETSP((sp - 32));
+    r11 = 0x060C1844;
+    r3 = LD8(0x060C17B6);
+    r9 = 4;
+    if (!((r3 & 255) == 255)) {
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETSP((sp - 32));
+        SETPR(0x0605034A);
+        r0 = GCALL0(0x06039016);
+        r14 = 0x060F48B0;
+        r4 = LD8(0x060C17B6);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(14, 0x060F48B0);
+        SETSP((sp - 32));
+        SETPR(0x06050358);
+        r0 = GCALL2(0x06039544, (r4 & 255), 0x2A0);
+        ST16(sp - 32, r0);
+        r8 = 5;
+        r13 = 0;
+        do {
+            r12 = r13 & 0xFFFF;
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 32));
+            SETPR(0x06050366);
+            r0 = GCALL1(0x0604FA76, (r13 + 2));
+            if (((r0 & 0xFFFF) & (r0 & 0xFFFF)) == 0) {
+                SETSP((sp - 32));
+                r0 = GCALL1(0x06050474, r13);
+                r0 = LD16(sp - 32);
+                r4 = r12 + r11;
+                if ((r0 & r0) == 0) {
+                    ST8(r4, r9);
+                } else {
+                    ST8(r4, r8);
+                    r3 = LD16(sp - 32);
+                    ST16(sp - 32, (r3 - 1));
+                }
+            } else {
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 32));
+                SETPR(0x06050370);
+                c2008 = R(8);
+                SETR(8, r8);
+                c2009 = R(9);
+                SETR(9, r9);
+                c2011 = R(11);
+                SETR(11, r11);
+                c2012 = R(12);
+                SETR(12, r12);
+                c2013 = R(13);
+                SETR(13, r13);
+                r0 = GCALL1(0x060502E0, r13);
+                SETR(8, c2008);
+                SETR(9, c2009);
+                SETR(11, c2011);
+                SETR(12, c2012);
+                SETR(13, c2013);
+                if (!((r0 & r0) == 0)) {
+                    SETSP((sp - 32));
+                    r0 = GCALL1(0x06050474, r13);
+                    r0 = r11;
+                    ST8(r0 + r12, r8);
+                } else {
+                    r5 = 0;
+                    r0 = (signed char)(((r13 << 2) + r13) << 1);
+                    do {
+                        r4 = r5 & 0xFFFF;
+                        r5 = r5 + 1;
+                        r1 = LD8(((r14 + 8) + r4));
+                        ST8(((0x060C181A + r0) + r4), r1);
+                        r1 = LD8(((r14 + 18) + r4));
+                        ST8(((0x060C17FC + r0) + r4), r1);
+                    } while (AGAIN(!((r5 & 0xFFFF) >= 10)));
+                    r0 = LD8(r14 + 4);
+                    ST8((0x060C183E + r12), r0);
+                    r3 = LD8(55 + r14);
+                    r0 = LD8(r14 + 4);
+                    ST8((0x060C1841 + r12), (r0 - r3));
+                    r0 = LD8(r14 + 6);
+                    ST8((0x060C1838 + r12), r0);
+                    r0 = LD8(r14 + 7);
+                    ST8((0x060C183B + r12), r0);
+                    r0 = r11;
+                    ST8(r0 + r12, 6);
+                }
+            }
+            r13 = r13 + 1;
+        } while (AGAIN(!((r13 & 0xFFFF) >= 3)));
+    } else {
+        r14 = 0;
+        do {
+            SETSP((sp - 32));
+            r0 = GCALL1(0x06050474, r14);
+            r0 = r14 & 0xFFFF;
+            r14 = r14 + 1;
+            ST8(r0 + r11, r9);
+        } while (AGAIN(!((r14 & 0xFFFF) >= 3)));
+    }
+    SETSP((sp - 28));
+    SETPR(LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(8, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(9, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605051E(int r4, int r5, int r6, int r7)
+{
+    int r0, r8, r9, r10, r11, r12;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06050526);
+    r0 = GCALL0(0x0600ADCE);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605052C);
+    r0 = GCALL0(0x06030E20);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06050532);
+    r0 = GCALL0(0x06039016);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06050536);
+    r0 = GCALL0(0x060505AA);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605053A);
+    r0 = GCALL1(0x060505EE, 0);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605053E);
+    r0 = GCALL1(0x060505EE, 1);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06050542);
+    r0 = GCALL0(0x060507BE);
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP0(0x0600ADAE);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06050574(void)
+{
+    int r0;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    SETPR(0x0605057C);
+    r0 = GCALL0(0x06039016);
+    ST16(0x060C16A4, 0);
+    ST16(0x060C16A0, 0);
+    ST8(0x060C17B6, 255);
+    ST32(0x060C16F8, 255);
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    ST32(0x060C16F4, 255);
+    return 0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060505AA(void)
+{
+    int r0, r8, r9, r10, r11, r12, r13, r14, c2010, c2011, c2012;
+    ENTRY_SP(sp);
+
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    r13 = 0;
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    r12 = 2;
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), PR());
+    SETSP((sp - 24));
+    r10 = 0x060C16F4;
+    r11 = 0x0603946E;
+    do {
+        if ((r13 & r13) == 0) {
+            r14 = 0;
+        } else {
+            r14 = 1;
+        }
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 24));
+        SETPR(0x060505CC);
+        r0 = GCALL1(r11, r14);
+        r0 = LD32((r14 << 2) + r10);
+        if (r0 == 2) {
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETSP((sp - 24));
+            SETPR(0x060505DA);
+            c2010 = R(10);
+            SETR(10, r10);
+            c2011 = R(11);
+            SETR(11, r11);
+            c2012 = R(12);
+            SETR(12, r12);
+            r0 = GCALL1(0x06050EA0, r14);
+            SETR(10, c2010);
+            SETR(11, c2011);
+            SETR(12, c2012);
+        }
+        r13 = r13 + 1;
+    } while (AGAIN(!((unsigned)r13 >= (unsigned)r12)));
+    SETPR(LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605065C(int r4)
+{
+    int r0, r12, r13, r14, c2013;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    r13 = 5;
+    ST32((sp - 16), PR());
+    SETSP((sp - 16));
+    r12 = 0;
+    SETSP((sp - 32));
+    r14 = 0;
+    ST32(sp - 32, r4);
+    ST8(0x060C17B6, r4);
+    if (!(0 >= 5)) {
+        do {
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 32));
+            SETPR(0x0605067E);
+            r0 = GCALL1(0x0604FA76, r14);
+            if (((r0 & 0xFFFF) & (r0 & 0xFFFF)) == 0) {
+                SETSP((sp - 32));
+                r0 = GCALL1(0x060506B4, r14);
+                r12 = r12 + r0;
+            }
+            r14 = r14 + 1;
+        } while (AGAIN(!((r14 & 0xFFFF) >= r13)));
+    }
+    r4 = LD32(sp - 32);
+    SETR(12, r12);
+    SETSP((sp - 32));
+    SETPR(0x0605069A);
+    c2013 = R(13);
+    SETR(13, r13);
+    r0 = GCALL1(0x060394A0, r4);
+    SETR(13, c2013);
+    if ((unsigned)r0 >= (unsigned)(r12 & 0xFFFF)) {
+        r4 = 0;
+    } else {
+        r4 = r12;
+    }
+    SETSP((sp - 16));
+    SETPR(LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r4;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06050704(void)
+{
+    int r0, r2, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), PR());
+    SETSP((sp - 20));
+    SETSP((sp - 44));
+    ST16(sp - 44, 0x2F8B);
+    r0 = GCALL3(0x06099CDC, 0x25E5FFFE, 1, (sp - 44));
+    r0 = GCALL1(0x06008A96, 0);
+    r14 = (sp - 44) + 4;
+    r0 = GCALL2(0x060381EA, 9, r14);
+    ST16(0x060DFE14, 0x100);
+    r0 = GCALL2(0x06008ECA, 35, 0x100);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(14, r14);
+    SETPR(0x06050744);
+    r0 = GCALL2(0x060586F6, 102, 0);
+    ST32((sp - 48), r14);
+    ST32((sp - 52), 0x1EA);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(14, r14);
+    SETSP((sp - 52));
+    SETPR(0x06050756);
+    r0 = GCALL4(0x060589EC, 87, 0, 16, 24);
+    ST32((sp - 56), (r14 + 2));
+    ST32((sp - 60), 0x1F3);
+    SETSP((sp - 60));
+    r0 = GCALL0(0x060506D0);
+    ST32((sp - 64), r0);
+    ST32((sp - 68), 12);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(14, r14);
+    SETSP((sp - 68));
+    SETPR(0x06050774);
+    r0 = GCALL4(0x060588A0, 102, 0, 28, 56);
+    SETSP((sp - 44));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(14, r14);
+    SETPR(0x0605077E);
+    r0 = GCALL2(0x06029BD0, -1, 30);
+    r11 = 0x06006D36;
+    r13 = 0x800;
+    r12 = 0x260060B0;
+    while (1) {
+        r2 = LD16(r12);
+        if (!(((r2 & 0xFFFF) & r13) == 0)) {
+            break;
+        } else {
+            SETR(9, r9);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 44));
+            SETPR(0x06050790);
+            r0 = GCALL1(r11, 2);
+        }
+        POLL();
+    }
+    SETR(14, r14);
+    SETSP((sp - 44));
+    SETPR(0x0605079C);
+    r0 = GCALL2(0x06029CA4, -1, 30);
+    ST16(sp - 44, 0);
+    SETSP((sp - 44));
+    r0 = GCALL3(0x06099CDC, 0x25E5FFFE, 1, (sp - 44));
+    SETSP((sp - 44));
+    r0 = GCALL1(0x06038268, r14);
+    SETSP((sp - 20));
+    SETPR(LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060507BE(int r4, int r5, int r6, int r7)
+{
+    int r0, r3, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    r5 = 255;
+    r14 = 0x060C17B6;
+    r4 = 0x060C16F4;
+    r3 = LD32(0x060C16F8);
+    if (!(r3 == 255)) {
+        SETR(14, r14);
+        SETSP((sp - 8));
+        SETPR(0x060507EC);
+        r0 = GCALL0(0x06050840);
+        ST8(r14, r0);
+        SETPR(LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        return r0;
+    } else {
+        ST8(r14, 0);
+        r0 = LD32(r4);
+        if (!(r0 == 4)) {
+            r0 = LD32(r4);
+            if (r0 == 2) {
+                ST8(r14, r5);
+            }
+            SETPR(LD32((sp - 8)));
+            SETSP((sp - 4));
+            SETR(14, LD32((sp - 4)));
+            SETSP(sp);
+            return r0;
+        } else {
+            SETPR(LD32((sp - 8)));
+            SETSP((sp - 4));
+            SETR(14, LD32((sp - 4)));
+            SETSP(sp);
+            UNFRAME(sp);
+            r0 = GJUMP0(0x06050704);
+            return r0;
+        }
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06050840(void)
+{
+    int r0, r8, r9, r10, r11, r12, r13, r14, c2008, c2009, c2010;
+    ENTRY_SP(sp);
+
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    SETSP((sp - 56));
+    r0 = GCALL1(0x06008A96, 0);
+    r13 = (sp - 56) + 4;
+    r0 = GCALL2(0x06038178, 9, r13);
+    ST16(0x060DFE14, 0x100);
+    r0 = GCALL2(0x06008ECA, 35, 0x100);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(13, r13);
+    SETPR(0x06050878);
+    r0 = GCALL2(0x060586F6, 102, 0);
+    r0 = GCALL1(0x06008A96, 0);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(13, r13);
+    SETPR(0x06050886);
+    r0 = GCALL2(0x06068BA4, 88, 101);
+    ST32((sp - 60), r13);
+    ST32((sp - 64), 0x1F3);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(13, r13);
+    SETR(14, 0x0605895E);
+    SETSP((sp - 64));
+    SETPR(0x06050898);
+    r0 = GCALL4(0x0605895E, 88, 0, 64, 8);
+    ST32((sp - 68), (r13 + 2));
+    ST32((sp - 72), 0x1EA);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(13, r13);
+    SETR(14, 0x0605895E);
+    SETSP((sp - 72));
+    SETPR(0x060508AC);
+    r0 = GCALL4(0x0605895E, 96, 0, 60, 60);
+    ST32((sp - 76), (r13 + 4));
+    ST32((sp - 80), 0x1EA);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(13, r13);
+    SETSP((sp - 80));
+    SETPR(0x060508C2);
+    r0 = GCALL4(0x0605895E, 97, 0, 172, 60);
+    SETSP((sp - 56));
+    r14 = 0;
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(13, r13);
+    SETR(14, 0);
+    SETPR(0x060508CC);
+    r0 = GCALL2(0x060509E2, 0, r13);
+    SETR(13, r13);
+    SETR(14, 0);
+    SETPR(0x060508D4);
+    c2008 = R(8);
+    SETR(8, r8);
+    c2009 = R(9);
+    SETR(9, r9);
+    r0 = GCALL2(0x06029BD0, -1, 30);
+    SETR(8, c2008);
+    SETR(9, c2009);
+    r8 = 0x8000;
+    r9 = 0x06006D36;
+    r10 = 255;
+    r11 = 0x0600996A;
+    ST32(sp - 56, 0x260060B0);
+    while (1) {
+        r12 = LD32(sp - 56);
+        r12 = LD16(r12);
+        r12 = r12 & 0xFFFF;
+        if (!((r12 & r8) == 0)) {
+            r14 = 1;
+        }
+        if (!((0x4000 & r12) == 0)) {
+            r14 = 0;
+        }
+        if (!((0xC000 & r12) == 0)) {
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 56));
+            SETPR(0x06050902);
+            SETIN(0, r0);
+            r0 = GCALL1(r11, 4);
+        }
+        if ((r12 & 0xE00) == 0) {
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 56));
+            SETPR(0x0605092C);
+            r0 = GCALL2(0x060509E2, ((short)r14), r13);
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 56));
+            SETPR(0x06050930);
+            SETIN(0, r0);
+            r0 = GCALL1(r9, 2);
+            POLL();
+            continue;
+        } else {
+            break;
+        }
+        POLL();
+    }
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 56));
+    SETPR(0x0605090E);
+    SETIN(0, r0);
+    r0 = GCALL1(r11, 5);
+    r0 = LD32((((short)r14) << 2) + 0x060C16F4);
+    if (!(r0 == 0)) {
+        if (!(r0 == 4)) {
+            r14 = r10;
+        }
+    }
+    r0 = LD16(r13 + 6);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 56));
+    SETPR(0x0605098A);
+    r0 = GCALL2(0x06068A8E, r0, 99);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 56));
+    SETPR(0x0605098E);
+    SETIN(0, r0);
+    r0 = GCALL1(r9, 30);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 56));
+    SETPR(0x06050996);
+    c2009 = R(9);
+    SETR(9, r9);
+    r0 = GCALL2(0x06029CA4, -1, 30);
+    SETR(9, c2009);
+    SETSP((sp - 56));
+    r0 = GCALL1(0x06038268, r13);
+    SETSP((sp - 56));
+    r0 = GCALL1(0x06008A96, 0);
+    r12 = 101;
+    r11 = 0x06068CC4;
+    r13 = 88;
+    do {
+        SETSP((sp - 56));
+        SETIN(0, r0);
+        r0 = GCALL1(r11, r13);
+        r13 = r13 + 1;
+    } while (AGAIN(!((unsigned)r13 > (unsigned)r12)));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(14, r14);
+    SETSP((sp - 56));
+    SETPR(0x060509B6);
+    SETIN(0, r0);
+    r0 = GCALL1(r9, 2);
+    if (!(((short)r14) == r10)) {
+        r0 = LD32((((short)r14) << 2) + 0x060C16F4);
+        if (r0 == 4) {
+            SETR(14, r14);
+            SETSP((sp - 56));
+            SETPR(0x060509CC);
+            c2008 = R(8);
+            SETR(8, r8);
+            c2009 = R(9);
+            SETR(9, r9);
+            c2010 = R(10);
+            SETR(10, r10);
+            r0 = GCALL0(0x06050704);
+            SETR(8, c2008);
+            SETR(9, c2009);
+            SETR(10, c2010);
+        }
+    }
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return (short)r14;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060509E2(int r4, int r5, int r6, int r7)
+{
+    int r0, r1, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    r13 = r5;
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), PR());
+    SETSP((sp - 20));
+    SETSP((sp - 24));
+    r11 = 0x0605895E;
+    ST32(sp - 24, r4);
+    r12 = 0x1F3;
+    r1 = LD32(sp - 24);
+    r4 = r5 + 6;
+    if (!((r1 & r1) == 0)) {
+        r7 = 52;
+        ST32((sp - 28), r4);
+        ST32((sp - 32), r12);
+        r6 = 172;
+    } else {
+        ST32((sp - 28), r4);
+        r7 = 52;
+        ST32((sp - 32), r12);
+        r6 = 60;
+    }
+    SETR(11, r11);
+    SETR(13, r13);
+    SETSP((sp - 32));
+    SETPR(0x06050A1A);
+    r0 = GCALL4(r11, 98, 0, r6, r7);
+    SETSP((sp - 24));
+    r4 = LD32(sp - 24);
+    r4 = (r4 << 2) + 0x060C16F4;
+    r0 = LD32(r4);
+    r14 = r13 + 8;
+    if (!(r0 == 4)) {
+        r0 = LD32(r4);
+        SETSP((sp - 20));
+        SETPR(LD32((sp - 20)));
+        SETSP((sp - 16));
+        SETR(11, LD32((sp - 16)));
+        SETSP((sp - 12));
+        SETR(12, LD32((sp - 12)));
+        SETSP((sp - 8));
+        SETR(13, LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        UNFRAME(sp);
+        r0 = GJUMP1(0x06038370, r14);
+        return r0;
+    } else {
+        ST32((sp - 28), r14);
+        ST32((sp - 32), 0x1EA);
+        SETR(13, r13);
+        SETSP((sp - 32));
+        SETPR(0x06050A3E);
+        r0 = GCALL4(r11, 89, 0, 8, 104);
+        ST32((sp - 36), (r13 + 10));
+        ST32((sp - 40), r12);
+        SETSP((sp - 40));
+        r0 = GCALL0(0x060506D0);
+        ST32((sp - 44), r0);
+        ST32((sp - 48), 12);
+        SETSP((sp - 48));
+        SETPR(0x06050A58);
+        r0 = GCALL4(0x060588A0, 102, 0, 35, 176);
+        SETSP((sp - 24));
+        SETSP((sp - 20));
+        SETPR(LD32((sp - 20)));
+        SETSP((sp - 16));
+        SETR(11, LD32((sp - 16)));
+        SETSP((sp - 12));
+        SETR(12, LD32((sp - 12)));
+        SETSP((sp - 8));
+        SETR(13, LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        return r0;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06050AAC(int r4, int r5, int r6, int r7)
+{
+    int r0, r3, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), PR());
+    SETSP((sp - 20));
+    SETSP((sp - 28));
+    ST32(sp - 28, r4);
+    r0 = GCALL1(0x06008A96, 0);
+    r13 = (sp - 28) + 4;
+    r0 = GCALL4(0x060381EA, 1, r13, r6, r7);
+    ST16(0x060DFE14, 0x100);
+    r0 = GCALL2(0x06008ECA, 35, 0x100);
+    ST32((sp - 32), r13);
+    r7 = 80;
+    r6 = 8;
+    ST32((sp - 36), 0x1EA);
+    r0 = LD32(sp - 28);
+    r5 = 0;
+    if (!((r0 & r0) == 0)) {
+        r4 = 1;
+    } else {
+        r4 = 0;
+    }
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(13, r13);
+    SETSP((sp - 36));
+    SETPR(0x06050AF6);
+    r0 = GCALL4(0x060589EC, (r4 + 94), r5, r6, r7);
+    SETSP((sp - 28));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(13, r13);
+    SETPR(0x06050B00);
+    r0 = GCALL2(0x06029BD0, -1, 30);
+    r12 = 0x06006D36;
+    r14 = 0x800;
+    r11 = 0x260060B0;
+    while (1) {
+        r3 = LD16(r11);
+        if (!(((r3 & 0xFFFF) & r14) == 0)) {
+            break;
+        } else {
+            SETR(9, r9);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 28));
+            SETPR(0x06050B12);
+            r0 = GCALL1(r12, 2);
+        }
+        POLL();
+    }
+    SETR(13, r13);
+    SETSP((sp - 28));
+    SETPR(0x06050B1E);
+    r0 = GCALL2(0x06029CA4, -1, 30);
+    SETSP((sp - 28));
+    r0 = GCALL1(0x06038268, r13);
+    SETSP((sp - 20));
+    SETPR(LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06050B32(int r4, int r5, int r6, int r7)
+{
+    int r0, r2, r8, r9, r10, r11, r12, r13, r14, c2008, c2009, c2010, c2011, c2012;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    SETSP((sp - 60));
+    ST16(sp - 60, r4);
+    r11 = (sp - 60) + 8;
+    r0 = GCALL4(0x060381EA, 9, r11, r6, r7);
+    r0 = GCALL1(0x06008A96, 0);
+    r5 = LD16(sp - 60);
+    ST16(0x060DFE14, r5);
+    r0 = GCALL2(0x06008ECA, 35, (r5 & 0x3F0));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETPR(0x06050B6E);
+    r0 = GCALL1(0x06068BDC, 90);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETPR(0x06050B76);
+    r0 = GCALL2(0x06068BA4, 100, 101);
+    ST32((sp - 64), r11);
+    ST32((sp - 68), 0x1F2);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETSP((sp - 68));
+    SETPR(0x06050B88);
+    r0 = GCALL4(0x0605895E, 90, 0, 8, 100);
+    r14 = 0x06006D36;
+    SETSP((sp - 60));
+    r12 = 0;
+    SETR(11, r11);
+    SETR(12, 0);
+    SETR(14, 0x06006D36);
+    SETPR(0x06050B92);
+    c2008 = R(8);
+    SETR(8, r8);
+    c2009 = R(9);
+    SETR(9, r9);
+    c2010 = R(10);
+    SETR(10, r10);
+    c2011 = R(11);
+    SETR(11, r11);
+    c2012 = R(12);
+    SETR(12, 0);
+    r0 = GCALL1(0x06006D36, 2);
+    SETR(8, c2008);
+    SETR(9, c2009);
+    SETR(10, c2010);
+    SETR(11, c2011);
+    SETR(12, c2012);
+    r8 = 0xE00;
+    r9 = 0x0600996A;
+    r10 = 150;
+    ST32(sp - 56, 0x260060B0);
+    ST32(sp - 60, (r11 + 2));
+    while (1) {
+        r13 = LD32(sp - 56);
+        r13 = LD16(r13);
+        r13 = r13 & 0xFFFF;
+        if (((r12 & 0xFFFF) & (r12 & 0xFFFF)) == 0) {
+            r6 = 152;
+        } else {
+            r6 = 240;
+        }
+        r2 = LD32(sp - 60);
+        ST32((sp - 64), r2);
+        ST32((sp - 68), 0x1F3);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 68));
+        SETPR(0x06050C10);
+        r0 = GCALL4(0x0605895E, 100, 0, r6, r10);
+        SETSP((sp - 60));
+        if (!((r13 & r8) == 0)) {
+            break;
+        } else {
+            if (!((r13 & 0xC000) == 0)) {
+                r12 = r12 ^ 1;
+                SETSP((sp - 60));
+                SETIN(0, r0);
+                r0 = GCALL1(r9, 4);
+            }
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(14, r14);
+            SETSP((sp - 60));
+            SETPR(0x06050C2A);
+            SETIN(0, r0);
+            r0 = GCALL1(r14, 2);
+        }
+        POLL();
+    }
+    SETSP((sp - 60));
+    SETIN(0, r0);
+    r0 = GCALL1(r9, 5);
+    r4 = LD32(sp - 60);
+    r4 = LD16(r4);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(14, r14);
+    SETSP((sp - 60));
+    SETPR(0x06050C3E);
+    r0 = GCALL2(0x06068A8E, r4, 101);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(14, r14);
+    SETSP((sp - 60));
+    SETPR(0x06050C42);
+    SETIN(0, r0);
+    r0 = GCALL1(r14, 21);
+    SETSP((sp - 60));
+    r0 = GCALL1(0x06038268, r11);
+    SETR(12, r12);
+    SETR(14, r14);
+    SETSP((sp - 60));
+    SETPR(0x06050C4C);
+    SETIN(0, r0);
+    r0 = GCALL1(r14, 2);
+    SETSP((sp - 60));
+    r0 = GCALL1(0x06008A96, 0);
+    r11 = 0x06068CC4;
+    SETSP((sp - 60));
+    r0 = GCALL1(0x06068CC4, 90);
+    r13 = 100;
+    r10 = 101;
+    do {
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 60));
+        SETPR(0x06050C60);
+        SETIN(0, r0);
+        r0 = GCALL1(r11, (r13 & 0xFFFF));
+        r13 = r13 + 1;
+    } while (AGAIN(!((r13 & 0xFFFF) > r10)));
+    SETR(12, r12);
+    SETSP((sp - 60));
+    SETPR(0x06050C6C);
+    SETIN(0, r0);
+    r0 = GCALL1(r14, 2);
+    if (((r12 & 0xFFFF) & (r12 & 0xFFFF)) == 0) {
+        r0 = 1;
+    } else {
+        r0 = 0;
+    }
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06050DC0(int r4)
+{
+    int r0, r3, r5, r6, r11, r12, r13, r14, c2011, c2012;
+    ENTRY_SP(sp);
+
+    r11 = R(11);
+    r12 = R(12);
+    SETSP((sp - 4));
+    r6 = 48;
+    ST16(sp - 4, r4);
+    r4 = 112;
+    r5 = LD16(sp - 4);
+    SETSP(sp);
+    POLL();
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), PR());
+    SETSP((sp - 20));
+    r14 = 0x06006D36;
+    SETSP((sp - 40));
+    ST16(sp - 32, r4);
+    ST16(sp - 36, r5);
+    ST16(sp - 28, r6);
+    SETR(14, 0x06006D36);
+    SETPR(0x06050D26);
+    c2011 = R(11);
+    SETR(11, r11);
+    c2012 = R(12);
+    SETR(12, r12);
+    r0 = GCALL1(0x06006D36, 2);
+    SETR(11, c2011);
+    SETR(12, c2012);
+    r0 = GCALL1(0x06008A96, 0);
+    r12 = 0x060DFE14;
+    r0 = LD16(0x060DFE14);
+    ST16(sp - 24, r0);
+    r0 = LD16(sp - 36);
+    ST16(0x060DFE14, r0);
+    r0 = GCALL2(0x06008ECA, 35, (0x3F0 & r0));
+    r0 = GCALL1(0x060691DA, 1);
+    ST16(sp - 40, r0);
+    r0 = LD16(sp - 32);
+    r0 = r0 & 0xFFFF;
+    ST32(sp - 36, r0);
+    SETR(12, 0x060DFE14);
+    SETR(14, 0x06006D36);
+    SETPR(0x06050D54);
+    r0 = GCALL1(0x06068BDC, r0);
+    ST32((sp - 44), (sp - 40));
+    ST32((sp - 48), 0x1F3);
+    r0 = LD16(sp - 28);
+    r6 = r0;
+    r0 = LD16(sp - 32);
+    SETR(12, 0x060DFE14);
+    SETR(14, 0x06006D36);
+    SETSP((sp - 48));
+    SETPR(0x06050D6E);
+    r0 = GCALL4(0x0605895E, r0, 0, (r6 + 8), 100);
+    SETSP((sp - 40));
+    SETR(12, 0x060DFE14);
+    SETR(14, 0x06006D36);
+    SETPR(0x06050D74);
+    c2011 = R(11);
+    SETR(11, r11);
+    c2012 = R(12);
+    SETR(12, 0x060DFE14);
+    r0 = GCALL1(0x06006D36, 2);
+    SETR(11, c2011);
+    SETR(12, c2012);
+    r0 = GCALL1(0x0600996A, 6);
+    r13 = 0xE00;
+    r11 = 0x260060B0;
+    while (1) {
+        r3 = LD16(r11);
+        if (!(((r3 & 0xFFFF) & r13) == 0)) {
+            break;
+        } else {
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 40));
+            SETPR(0x06050D8C);
+            SETIN(0, r0);
+            r0 = GCALL1(r14, 2);
+        }
+        POLL();
+    }
+    r4 = LD16(sp - 40);
+    SETSP((sp - 40));
+    r0 = GCALL1(0x060692DC, r4);
+    SETR(12, r12);
+    SETR(14, r14);
+    SETSP((sp - 40));
+    SETPR(0x06050D9C);
+    SETIN(0, r0);
+    r0 = GCALL1(r14, 2);
+    SETSP((sp - 40));
+    r0 = GCALL1(0x06008A96, 0);
+    r4 = LD32(sp - 36);
+    SETSP((sp - 40));
+    r0 = GCALL1(0x06068CC4, r4);
+    SETR(12, r12);
+    SETSP((sp - 40));
+    SETPR(0x06050DAE);
+    SETIN(0, r0);
+    r0 = GCALL1(r14, 2);
+    r0 = LD16(sp - 24);
+    ST16(r12, r0);
+    SETSP((sp - 20));
+    SETPR(LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06050DCE(int r4)
+{
+    int r0, r3, r5, r6, r11, r12, r13, r14, c2011, c2012;
+    ENTRY_SP(sp);
+
+    r11 = R(11);
+    r12 = R(12);
+    SETSP((sp - 4));
+    ST16(sp - 4, r4);
+    r6 = 48;
+    r5 = LD16(sp - 4);
+    r4 = 113;
+    SETSP(sp);
+    POLL();
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), PR());
+    SETSP((sp - 20));
+    r14 = 0x06006D36;
+    SETSP((sp - 40));
+    ST16(sp - 32, r4);
+    ST16(sp - 36, r5);
+    ST16(sp - 28, r6);
+    SETR(14, 0x06006D36);
+    SETPR(0x06050D26);
+    c2011 = R(11);
+    SETR(11, r11);
+    c2012 = R(12);
+    SETR(12, r12);
+    r0 = GCALL1(0x06006D36, 2);
+    SETR(11, c2011);
+    SETR(12, c2012);
+    r0 = GCALL1(0x06008A96, 0);
+    r12 = 0x060DFE14;
+    r0 = LD16(0x060DFE14);
+    ST16(sp - 24, r0);
+    r0 = LD16(sp - 36);
+    ST16(0x060DFE14, r0);
+    r0 = GCALL2(0x06008ECA, 35, (0x3F0 & r0));
+    r0 = GCALL1(0x060691DA, 1);
+    ST16(sp - 40, r0);
+    r0 = LD16(sp - 32);
+    r0 = r0 & 0xFFFF;
+    ST32(sp - 36, r0);
+    SETR(12, 0x060DFE14);
+    SETR(14, 0x06006D36);
+    SETPR(0x06050D54);
+    r0 = GCALL1(0x06068BDC, r0);
+    ST32((sp - 44), (sp - 40));
+    ST32((sp - 48), 0x1F3);
+    r0 = LD16(sp - 28);
+    r6 = r0;
+    r0 = LD16(sp - 32);
+    SETR(12, 0x060DFE14);
+    SETR(14, 0x06006D36);
+    SETSP((sp - 48));
+    SETPR(0x06050D6E);
+    r0 = GCALL4(0x0605895E, r0, 0, (r6 + 8), 100);
+    SETSP((sp - 40));
+    SETR(12, 0x060DFE14);
+    SETR(14, 0x06006D36);
+    SETPR(0x06050D74);
+    c2011 = R(11);
+    SETR(11, r11);
+    c2012 = R(12);
+    SETR(12, 0x060DFE14);
+    r0 = GCALL1(0x06006D36, 2);
+    SETR(11, c2011);
+    SETR(12, c2012);
+    r0 = GCALL1(0x0600996A, 6);
+    r13 = 0xE00;
+    r11 = 0x260060B0;
+    while (1) {
+        r3 = LD16(r11);
+        if (!(((r3 & 0xFFFF) & r13) == 0)) {
+            break;
+        } else {
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 40));
+            SETPR(0x06050D8C);
+            SETIN(0, r0);
+            r0 = GCALL1(r14, 2);
+        }
+        POLL();
+    }
+    r4 = LD16(sp - 40);
+    SETSP((sp - 40));
+    r0 = GCALL1(0x060692DC, r4);
+    SETR(12, r12);
+    SETR(14, r14);
+    SETSP((sp - 40));
+    SETPR(0x06050D9C);
+    SETIN(0, r0);
+    r0 = GCALL1(r14, 2);
+    SETSP((sp - 40));
+    r0 = GCALL1(0x06008A96, 0);
+    r4 = LD32(sp - 36);
+    SETSP((sp - 40));
+    r0 = GCALL1(0x06068CC4, r4);
+    SETR(12, r12);
+    SETSP((sp - 40));
+    SETPR(0x06050DAE);
+    SETIN(0, r0);
+    r0 = GCALL1(r14, 2);
+    r0 = LD16(sp - 24);
+    ST16(r12, r0);
+    SETSP((sp - 20));
+    SETPR(LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06050DDC(int r4, int r5, int r6, int r7)
+{
+    int r0, r8, r9, r10, r11, r12;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    SETSP((sp - 12));
+    ST16(sp - 12, r4);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06050DEA);
+    r0 = GCALL1(0x06006D36, 2);
+    r0 = GCALL2(0x0600A8F4, 4, 0x1000);
+    r0 = GCALL2(0x0600A8F4, 8, 0x1000);
+    r0 = GCALL2(0x0600A8F4, 16, 0x2000);
+    r0 = GCALL2(0x0600A8F4, 32, 0x2000);
+    r0 = GCALL1(0x0600AC1E, -1);
+    r5 = LD16(sp - 12);
+    SETPR(0x06050E12);
+    r0 = GCALL3(0x06050D08, 114, r5, 48);
+    SETSP((sp - 8));
+    SETPR(LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP1(0x0600AC90, -1);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06050E64(int r4, int r5, int r6, int r7)
+{
+    int r0;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    SETSP((sp - 12));
+    ST16(sp - 12, r4);
+    r0 = GCALL2(0x0600A8F4, 4, 0x1000);
+    r0 = GCALL2(0x0600A8F4, 8, 0x1000);
+    r0 = GCALL2(0x0600A8F4, 16, 0x2000);
+    r0 = GCALL2(0x0600A8F4, 32, 0x2000);
+    r0 = GCALL1(0x0600AC1E, -1);
+    r5 = LD16(sp - 12);
+    SETPR(0x06050E94);
+    r0 = GCALL3(0x06050D08, 113, r5, 48);
+    SETSP((sp - 8));
+    SETPR(LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP1(0x0600AC90, -1);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06050EA0(int r4)
+{
+    int r0, r5, r6, r7, r8, r9, r10, r11, r12, r14;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    SETSP((sp - 12));
+    ST32(sp - 4, r4);
+    ST16(sp - 12, 0x2F8B);
+    r0 = GCALL3(0x06099CDC, 0x25E5FFFE, 1, (sp - 12));
+    r0 = GCALL1(0x06008A96, 0);
+    r0 = GCALL1(0x060691DA, 1);
+    ST16(sp - 8, r0);
+    ST16(0x060DFE14, 0x100);
+    r0 = GCALL2(0x06008ECA, 35, 0x100);
+    r7 = 24;
+    ST32((sp - 16), (sp - 8));
+    r6 = 32;
+    ST32((sp - 20), 0x1EA);
+    r0 = LD32(sp - 4);
+    r5 = 0;
+    if (!((r0 & r0) == 0)) {
+        r4 = 1;
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 20));
+        SETPR(0x06050EEE);
+        r0 = GCALL4(0x060589EC, (r4 + 115), r5, r6, r7);
+        SETSP((sp - 12));
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETPR(0x06050EF8);
+        r0 = GCALL2(0x06029BD0, -1, 30);
+        r14 = 0x06006D36;
+        while (1) {
+            SETR(14, r14);
+            SETSP((sp - 12));
+            SETPR(0x06050EFE);
+            r0 = GCALL1(r14, 2);
+            POLL();
+        }
+    } else {
+        r4 = 0;
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 20));
+        SETPR(0x06050EEE);
+        r0 = GCALL4(0x060589EC, (r4 + 115), r5, r6, r7);
+        SETSP((sp - 12));
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETPR(0x06050EF8);
+        r0 = GCALL2(0x06029BD0, -1, 30);
+        r14 = 0x06006D36;
+        while (1) {
+            SETR(14, r14);
+            SETSP((sp - 12));
+            SETPR(0x06050EFE);
+            r0 = GCALL1(r14, 2);
+            POLL();
+        }
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06050FB0(void)
+{
+    int r0, r1, r2, r3, r4, r5, r6, r7, r8, r9, r10, r11, r12, r13, r14, c17, c1023;
+    ENTRY_SP(sp);
+
+    r13 = R(13);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    ST32((sp - 36), MACL());
+    SETSP((sp - 36));
+    SETSP((sp - 40));
+    SETPR(0x06050FCA);
+    r0 = GCALL0(0x06068712);
+    r0 = GCALL2(0x06008ECA, 1, 0x320);
+    r8 = 84;
+    r9 = 0x060C1008;
+    r11 = 0;
+    r10 = 0x060C381C;
+    ST32(sp - 40, 0x060DFE3E);
+    r12 = 0x060DFE8E;
+    do {
+        SETSP((sp - 40));
+        r0 = GCALL1(0x060691DA, 40);
+        r14 = (short)r0;
+        ST16(r12, r0);
+        ST16(44 + ((((r14 & 0xFFFF) * 84) & 0xFFFF) + r10), r11);
+        r1 = LD8(r9);
+        if (!((r1 & r1) == 0)) {
+            r13 = (((r14 & 0xFFFF) * 84) & 0xFFFF) + r10;
+            ST16(r13 + 4, r8);
+            SETSP((sp - 40));
+            r0 = GCALL2(0x0606AB08, r14, 3);
+            r1 = LD8(r9);
+            SETSP((sp - 40));
+            r0 = SHL(0x100, (r1 & 255));
+            ST16((70 + r13), r0);
+            ST16((68 + r13), r0);
+            ST16(74 + r13, r11);
+            ST16(72 + r13, r11);
+        }
+        SETSP((sp - 40));
+        r0 = GCALL1(0x0606AB32, r14);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 40));
+        SETPR(0x06051044);
+        r0 = GCALL2(0x06068A8E, r14, 0);
+        r3 = LD32(sp - 40);
+        r12 = r12 - 2;
+    } while (AGAIN((unsigned)r12 > (unsigned)r3));
+    SETSP((sp - 40));
+    SETPR(0x06051050);
+    r0 = GCALL0(0x0605106A);
+    SETSP((sp - 36));
+    SETMACL(LD32((sp - 36)));
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    r2 = LD32(0x060C1048);
+    if ((r2 & 0xC00) == 0x400) {
+        ST32((sp - 4), r14);
+        ST32((sp - 8), r13);
+        ST32((sp - 12), r12);
+        ST32((sp - 16), r11);
+        ST32((sp - 20), r10);
+        ST32((sp - 24), r9);
+        ST32((sp - 28), r8);
+        ST32((sp - 32), PR());
+        SETSP((sp - 32));
+        SETSP((sp - 36));
+        r0 = LD32(0x060C1048);
+        r0 = r0 & 48;
+        if (r0 == 16) {
+            r6 = 4;
+            r14 = LD8(0x060C063C);
+            r14 = r14 & 255;
+            r5 = 32;
+            if (!(r14 > 4)) {
+                SETSP((sp - 36));
+                r0 = DIVS(r5, (r14 + 1));
+                r12 = r0;
+                r4 = r0 + 6;
+            } else {
+                SETSP((sp - 36));
+                r0 = DIVS(r5, r14);
+                r12 = r0;
+                SETSP((sp - 36));
+                r0 = MODS(r5, r14);
+                r4 = ((((r0 - 1) + 0) + (0 > (r0 - 1))) >> 1) + 8;
+            }
+            r11 = 0x060C0FC4;
+            r13 = r4 + 2;
+            r0 = LD8(0x060C1008);
+            r4 = 0;
+            if (!((r0 & r0) == 0)) {
+                ST16(sp - 36, r4);
+                r9 = -4;
+                r10 = -12;
+                r8 = r6;
+            } else {
+                r10 = r4;
+                ST16(sp - 36, 0x320);
+                r9 = r4;
+                r8 = 1;
+            }
+            r14 = r4;
+            while (!((unsigned)r14 >= (unsigned)10)) {
+                POLL();
+                r2 = LD8(r11);
+                if (!((r2 & r2) == 0)) {
+                    r1 = LD16(sp - 36);
+                    ST32((sp - 40), r1);
+                    ST32((sp - 44), r10);
+                    ST32((sp - 48), r9);
+                    r5 = LD16(0x060C065E + (r14 << 1));
+                    r4 = LD16(0x060DFE40 + ((r14 + 21) << 1));
+                    SETR(8, r8);
+                    SETR(11, r11);
+                    SETR(12, r12);
+                    SETR(13, r13);
+                    SETR(14, r14);
+                    SETSP((sp - 48));
+                    SETPR(0x06051516);
+                    r0 = GCALL4(0x060517E0, r4, r5, r13, r8);
+                    SETSP((sp - 36));
+                    r13 = r13 + r12;
+                }
+                r14 = r14 + 1;
+                r11 = r11 + 1;
+            }
+        }
+        SETSP((sp - 32));
+        SETPR(LD32((sp - 32)));
+        SETSP((sp - 28));
+        SETR(8, LD32((sp - 28)));
+        SETSP((sp - 24));
+        SETR(9, LD32((sp - 24)));
+        SETSP((sp - 20));
+        SETR(10, LD32((sp - 20)));
+        SETSP((sp - 16));
+        SETR(11, LD32((sp - 16)));
+        SETSP((sp - 12));
+        SETR(12, LD32((sp - 12)));
+        SETSP((sp - 8));
+        SETR(13, LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        return r0;
+    } else {
+        ST32((sp - 4), r14);
+        r6 = 10;
+        r7 = 0x060C0FC4;
+        ST32((sp - 8), r13);
+        ST32((sp - 12), r12);
+        r12 = 0;
+        r5 = 0x060C0640;
+        ST32((sp - 16), r11);
+        ST32((sp - 20), r10);
+        ST32((sp - 24), r9);
+        ST32((sp - 28), r8);
+        ST32((sp - 32), PR());
+        SETSP((sp - 32));
+        SETSP((sp - 68));
+        r13 = (sp - 68) + 28;
+        ST8(r13 + 4, 0);
+        ST8(r13 + 3, 0);
+        ST8(r13 + 2, 0);
+        ST8(r13 + 1, 0);
+        ST8(r13, 0);
+        r4 = 0;
+        while (!((unsigned)r4 >= (unsigned)r6)) {
+            POLL();
+            r3 = LD8(r7);
+            r7 = r7 + 1;
+            c17 = (r3 & r3) == 0;
+            r4 = r4 + 1;
+            c1023 = c17;
+            if (!(c17)) {
+                r0 = LD8(r5);
+                r0 = (int)((unsigned)(r0 & 255) >> 2);
+                r3 = LD8(r0 + r13);
+                ST8(r0 + r13, (r3 + 1));
+                c1023 = 0;
+            }
+            r5 = r5 + 1;
+        }
+        r4 = 4;
+        ST16(sp - 68, 4);
+        r1 = LD8(0x060C1008);
+        r11 = 8;
+        if (!((r1 & r1) == 0)) {
+            ST16(sp - 56, -12);
+            ST16(sp - 64, r4);
+            r0 = r12;
+            ST16(sp - 52, r0);
+            ST32(sp - 44, 3);
+        } else {
+            ST16(sp - 56, r12);
+            ST16(sp - 64, 1);
+            r0 = 0x320;
+            ST16(sp - 52, 0x320);
+            ST32(sp - 44, 2);
+        }
+        r10 = 0x060DFE40;
+        r14 = r12;
+        while (!((unsigned)r14 >= (unsigned)5)) {
+            POLL();
+            r4 = r14 + r13;
+            r0 = LD8(r4);
+            if (!((r0 & r0) == 0)) {
+                ST32(sp - 48, r11);
+                r3 = LD8(r4);
+                r2 = LD32(sp - 44);
+                ST32((sp - 72), r2);
+                r11 = r11 + (((r3 & 255) << 1) + 2);
+                r8 = r11 - 1;
+                ST32((sp - 76), r8);
+                ST32((sp - 80), r12);
+                r7 = LD32(sp - 48);
+                r6 = LD16(((r14 + 6) << 1) + r10);
+                r5 = LD16(((r14 + 1) << 1) + r10);
+                SETSP((sp - 80));
+                r0 = GCALL4(0x060516B0, r14, r5, r6, r7);
+                r0 = LD32(0x060C1048);
+                r0 = r0 & 48;
+                SETSP((sp - 68));
+                if (r0 == 16) {
+                    ST32(sp - 60, (((r14 + 21) << 1) + r10));
+                    r1 = LD8(0x060C1008);
+                    r9 = (r14 << 1) + 0x060C0672;
+                    if (!((r1 & r1) == 0)) {
+                        r0 = LD16(sp - 52);
+                        ST32((sp - 72), r0);
+                        r0 = LD16(sp - 56);
+                        ST32((sp - 76), r0);
+                        r0 = LD16(sp - 68);
+                        ST32((sp - 80), r0);
+                        r0 = LD16(sp - 64);
+                        r6 = LD32(sp - 48);
+                        r7 = r0;
+                        r6 = (int)((unsigned)((r6 + r8) - 1) >> 1);
+                    } else {
+                        r0 = LD16(sp - 52);
+                        ST32((sp - 72), r0);
+                        r0 = LD16(sp - 56);
+                        ST32((sp - 76), r0);
+                        r0 = LD16(sp - 68);
+                        ST32((sp - 80), r0);
+                        r0 = LD16(sp - 64);
+                        r7 = r0;
+                        r6 = r11 - 2;
+                    }
+                    r5 = LD16(r9);
+                    r4 = LD32(sp - 60);
+                    r4 = LD16(r4);
+                    SETR(10, r10);
+                    SETR(11, r11);
+                    SETR(13, r13);
+                    SETR(14, r14);
+                    SETSP((sp - 80));
+                    SETPR(0x0605167E);
+                    r0 = GCALL4(0x060517E0, r4, r5, r6, r7);
+                    SETSP((sp - 68));
+                }
+            }
+            r14 = r14 + 1;
+        }
+        SETSP((sp - 32));
+        SETPR(LD32((sp - 32)));
+        SETSP((sp - 28));
+        SETR(8, LD32((sp - 28)));
+        SETSP((sp - 24));
+        SETR(9, LD32((sp - 24)));
+        SETSP((sp - 20));
+        SETR(10, LD32((sp - 20)));
+        SETSP((sp - 16));
+        SETR(11, LD32((sp - 16)));
+        SETSP((sp - 12));
+        SETR(12, LD32((sp - 12)));
+        SETSP((sp - 8));
+        SETR(13, LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        return r0;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06051FBC(void)
+{
+    int r0, r4, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    r14 = 0;
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    r13 = 0;
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    r11 = 1;
+    r12 = 255;
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    SETSP((sp - 44));
+    r8 = 0x06006D36;
+    r9 = 0x06095434;
+    r10 = 0x708;
+    while (1) {
+        SETSP((sp - 44));
+        r0 = GCALL1(r9, (sp - 44));
+        r4 = LD8((sp - 44));
+        r4 = r4 & 255;
+        if ((r4 & 0xFFFF) == r12) {
+            break;
+        } else {
+            r4 = r4 & 15;
+            if ((r4 & 0xFFFF) == 10) {
+                break;
+            } else {
+                r0 = r4 & 0xFFFF;
+                if (!(r0 == 3)) {
+                    SETR(8, r8);
+                    SETR(9, r9);
+                    SETR(10, r10);
+                    SETR(11, r11);
+                    SETR(12, r12);
+                    SETR(13, r13);
+                    SETR(14, r14);
+                    SETSP((sp - 44));
+                    SETPR(0x06052008);
+                    SETIN(0, r0);
+                    r0 = GCALL1(r8, 2);
+                    r14 = r14 + 1;
+                    if (!((unsigned)r14 >= (unsigned)r10)) {
+                        POLL();
+                        continue;
+                    } else {
+                        break;
+                    }
+                } else {
+                    r13 = r11;
+                    break;
+                }
+            }
+        }
+        POLL();
+    }
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r13;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06052048(int r4, int r5, int r6, int r7)
+{
+    int r0, r8, r9, r10, r11, r12, r14;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06052052);
+    r0 = GCALL4(0x06009B62, r4, 0, r6, r7);
+    r14 = 0x06006D36;
+    SETR(14, 0x06006D36);
+    SETPR(0x06052058);
+    r0 = GCALL1(0x06006D36, 2);
+    SETR(14, 0x06006D36);
+    SETPR(0x0605205C);
+    r0 = GCALL0(0x06051FBC);
+    r0 = r0 & 255;
+    if (!((r0 & r0) == 0)) {
+        SETR(14, r14);
+        SETSP((sp - 8));
+        SETPR(0x06052066);
+        SETIN(0, r0);
+        r0 = GCALL1(r14, 120);
+    }
+    SETSP((sp - 8));
+    SETPR(0x0605206A);
+    SETIN(0, r0);
+    r0 = GCALL1(r14, 30);
+    SETPR(LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06052070(int r4, int r5, int r6, int r7)
+{
+    int r0, r8, r9, r10, r11, r12;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    r0 = LD32(0x060C0AA8);
+    if ((r0 & r0) == 0) {
+        ST8(0x060C17DC, 0);
+        ST8(0x060C17DA, 0);
+        SETSP((sp - 4));
+        r0 = GCALL0(0x06052338);
+        r0 = LD32(0x060C0AA8);
+        if (!((r0 & r0) == 0)) {
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETSP((sp - 4));
+            SETPR(0x060520D6);
+            r0 = GCALL0(0x06050574);
+        } else {
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETSP((sp - 4));
+            SETPR(0x060520A0);
+            r0 = GCALL0(0x0605051E);
+        }
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 4));
+        SETPR(0x060520DC);
+        r0 = GCALL0(0x0600ADCE);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 4));
+        SETPR(0x060520E2);
+        r0 = GCALL0(0x06030E20);
+        SETSP((sp - 4));
+        r0 = GCALL0(0x0600FE44);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 4));
+        SETPR(0x060520EE);
+        r0 = GCALL0(0x0604FD64);
+        if (!((r0 & r0) == 0)) {
+            SETSP((sp - 4));
+            r0 = GCALL0(0x0600FE44);
+        }
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 4));
+        SETPR(0x060520FE);
+        r0 = GCALL0(0x0600ADAE);
+        SETPR(LD32((sp - 4)));
+        SETSP(sp);
+        ST32((sp - 4), PR());
+        SETSP((sp - 4));
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETPR(0x0605210A);
+        r0 = GCALL0(0x0600ADCE);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETPR(0x06052110);
+        r0 = GCALL0(0x06030E20);
+        SETPR(0x06052116);
+        r0 = GCALL0(0x0600ADAE);
+        GCALL2(0x0600AD62, 0x0605212A, 5);
+        r0 = GCALL0(0x0604D7BE);
+        SETPR(LD32((sp - 4)));
+        SETSP(sp);
+        UNFRAME(sp);
+        r0 = GJUMP0(0x0604D568);
+        return r0;
+    } else {
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 4));
+        SETPR(0x06052080);
+        r0 = GCALL0(0x06039016);
+        SETPR(LD32((sp - 4)));
+        SETSP(sp);
+        UNFRAME(sp);
+        r0 = GJUMP0(0x06054CD2);
+        return r0;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605212A(int r4, int r5, int r6, int r7)
+{
+    int r0, r8, r9, r10, r11, r12;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06052132);
+    r0 = GCALL0(0x0600B0B8);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06052138);
+    r0 = GCALL0(0x0600B86C);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06052142);
+    r0 = GCALL2(0x0600B494, 0x060B23E0, 0xE00);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06052148);
+    r0 = GCALL0(0x0600B8A8);
+    r0 = GCALL2(0x06009762, 1, 10);
+    SETPR(0x06052156);
+    r0 = GCALL0(0x0600ADAE);
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP2(0x0600AD62, 0x06052160, 5);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06052160(int r4, int r5, int r6, int r7)
+{
+    int r0, r3, r8, r9, r10, r11, r12, r14;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    r0 = LD32(0x060C0AA8);
+    if (!(r0 == 2)) {
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 8));
+        SETPR(0x060521D6);
+        r0 = GCALL0(0x06054F10);
+        r14 = 0x060C17DC;
+        r3 = LD8(0x060C17DC);
+        ST32(0x060C1048, (r3 & 255));
+        SETSP((sp - 8));
+        GCALL0(0x0605232C);
+        SETSP((sp - 8));
+        GCALL0(0x0604D584);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, 0x060C17DC);
+        SETSP((sp - 8));
+        SETPR(0x060521EE);
+        r0 = GCALL0(0x0600ADCE);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, 0x060C17DC);
+        SETSP((sp - 8));
+        SETPR(0x060521F2);
+        r0 = GCALL0(0x060528A4);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, 0x060C17DC);
+        SETSP((sp - 8));
+        SETPR(0x060521F8);
+        r0 = GCALL0(0x06030E20);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, 0x060C17DC);
+        SETSP((sp - 8));
+        SETPR(0x060521FE);
+        r0 = GCALL0(0x06039016);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, 0x060C17DC);
+        SETSP((sp - 8));
+        SETPR(0x06052206);
+        r0 = GCALL2(0x06009B62, 2, 0);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, 0x060C17DC);
+        SETSP((sp - 8));
+        SETPR(0x0605220C);
+        r0 = GCALL0(0x06053C60);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, 0x060C17DC);
+        SETSP((sp - 8));
+        SETPR(0x06052212);
+        r0 = GCALL1(0x06006D36, 2);
+        ST16(0x060BF5EA, 0);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, 0x060C17DC);
+        SETSP((sp - 8));
+        SETPR(0x0605221A);
+        r0 = GCALL0(0x06052A7A);
+        r4 = LD32(0x060C1048);
+        r0 = 15 & r4;
+        if (r0 == 1) {
+            ST8(r14, r4);
+            SETSP((sp - 8));
+            r0 = GCALL1(0x06052A00, 1);
+        } else {
+            if (r0 == 2) {
+                ST8(r14, r4);
+                SETSP((sp - 8));
+                r0 = GCALL0(0x06033198);
+                r4 = 3;
+                SETSP((sp - 8));
+                r0 = GCALL1(0x06052A00, r4);
+            } else {
+                if (r0 == 3) {
+                    ST8(r14, r4);
+                    r4 = 2;
+                    SETSP((sp - 8));
+                    r0 = GCALL1(0x06052A00, r4);
+                } else {
+                    r0 = LD8(0x060C17D9);
+                    if ((r0 & r0) == 0) {
+                        SETSP((sp - 8));
+                        r0 = GCALL1(0x06052A00, 0);
+                        ST8(0x060C17DD, 1);
+                    }
+                }
+            }
+        }
+        SETSP((sp - 8));
+        GCALL3(0x0600A49C, 0x05E20000, 0, 32);
+        SETSP((sp - 8));
+        r0 = GCALL2(0x0600A8F4, 4, 0x1000);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, 0x0600A8F4);
+        SETSP((sp - 8));
+        SETPR(0x0605227C);
+        r0 = GCALL2(0x0600A8F4, 8, 0x1000);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, 0x0600A8F4);
+        SETSP((sp - 8));
+        SETPR(0x06052282);
+        r0 = GCALL2(0x0600A8F4, 16, 0x2FFE);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 8));
+        SETPR(0x06052288);
+        r0 = GCALL2(0x0600A8F4, 32, 0x2FFE);
+        SETSP((sp - 8));
+        r0 = GCALL2(0x0609BBC0, 29, 0);
+        SETSP((sp - 8));
+        r0 = GCALL1(0x06009A3A, 5);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, 0x06009A3A);
+        SETSP((sp - 8));
+        SETPR(0x0605229E);
+        r0 = GCALL1(0x06009A3A, 4);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, 0x06009A3A);
+        SETSP((sp - 8));
+        SETPR(0x060522A4);
+        r0 = GCALL1(0x06009A3A, 6);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, 0x06009A3A);
+        SETSP((sp - 8));
+        SETPR(0x060522AA);
+        r0 = GCALL1(0x06009A3A, 0x13D);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 8));
+        SETPR(0x060522B0);
+        r0 = GCALL1(0x06009A3A, 0x13C);
+    } else {
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 8));
+        SETPR(0x06052172);
+        r0 = GCALL0(0x06054D5C);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 8));
+        SETPR(0x06052178);
+        r0 = GCALL0(0x06054D08);
+    }
+    SETSP((sp - 8));
+    r0 = GCALL0(0x06009C2C);
+    SETPR(LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP0(0x0600ADAE);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06052368(int r4, int r5, int r6, int r7)
+{
+    int r0, r2, r3, r8, r9, r10, r11, r12, r13, r14, c1007, c2008, c2009, c2010, c2011, c2012;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    ST32((sp - 36), MACL());
+    SETSP((sp - 36));
+    SETSP((sp - 40));
+    r8 = 0x060C17DE;
+    r0 = GCALL2(0x06038178, 8, 0x060C17DE);
+    r0 = GCALL1(0x06008A96, 0);
+    r0 = GCALL2(0x06008ECA, 36, 0x200);
+    SETR(8, 0x060C17DE);
+    SETR(14, 0x06008A96);
+    SETPR(0x06052398);
+    r0 = GCALL1(0x06008A96, 1);
+    SETR(8, 0x060C17DE);
+    SETR(14, 0x06008A96);
+    SETPR(0x060523A0);
+    r0 = GCALL2(0x06068BA4, 4, 46);
+    SETR(8, 0x060C17DE);
+    SETPR(0x060523A4);
+    r0 = GCALL1(0x06008A96, 0);
+    r0 = GCALL2(0x06008ECA, 29, 0x300);
+    SETR(8, 0x060C17DE);
+    SETPR(0x060523B6);
+    r0 = GCALL2(0x06068BA4, 0x16D, 0x177);
+    r13 = 0;
+    r11 = 0;
+    r10 = 0x060B6B80;
+    ST8(0x060C1044, 0);
+    r9 = 0x06068A8E;
+    r12 = 128;
+    do {
+        r5 = LD16((((short)r11) << 1) + r8);
+        r14 = (((r5 & 0xFFFF) * 84) & 0xFFFF) + 0x060C381C;
+        ST16(44 + r14, 1);
+        ST16(46 + r14, 0x200);
+        r0 = r12;
+        ST16(r14 + 16, r0);
+        ST16(r14 + 18, r0);
+        r4 = (short)r5;
+        if (((short)r11) >= 4) {
+            if (!(((short)r11) == 4)) {
+                r2 = LD8(0x060C1044);
+                r3 = LD16(0x060BF5EC + ((r2 << 2) << 2));
+                ST16(sp - 40, r3);
+                r0 = 48;
+                r5 = LD16(r10);
+                ST16(48 + r14, r5);
+                r3 = LD16(sp - 40);
+                r5 = (r5 & 0xFFFF) + r3;
+            } else {
+                r2 = LD8(0x060BF4D4);
+                if (!((r2 & 255) == r12)) {
+                    r0 = 1;
+                    c1007 = 0;
+                } else {
+                    r0 = 0;
+                    c1007 = 1;
+                }
+                ST16(sp - 40, r0);
+                r5 = LD16(r10);
+                r0 = 48;
+                ST16(48 + r14, r5);
+                r3 = LD16(sp - 40);
+                r5 = (r5 & 0xFFFF) + r3;
+            }
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETSP((sp - 40));
+            SETPR(0x060524A6);
+            SETIN(0, r0);
+            r0 = GCALL2(r9, r4, r5);
+        } else {
+            r5 = LD16(r10);
+            ST16(48 + r14, r5);
+            r0 = LD16(r10 + 2);
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETSP((sp - 40));
+            SETPR(0x06052400);
+            SETIN(0, r0);
+            r0 = GCALL2(r9, r4, ((r5 & 0xFFFF) + r0));
+        }
+        r11 = r11 + 1;
+        r10 = r10 + 4;
+    } while (AGAIN(!(((short)r11) >= 6)));
+    r6 = 6;
+    r12 = 8;
+    r14 = 80;
+    r7 = 148;
+    r5 = 12 + r8;
+    do {
+        r2 = LD16(r5);
+        r6 = r6 + 1;
+        r4 = (((r2 & 0xFFFF) * 84) & 0xFFFF) + 0x060C381C;
+        ST16(44 + r4, r13);
+        ST16(46 + r4, 0x300);
+        ST16(r4 + 16, r7);
+        ST16(r4 + 18, r14);
+        ST16(38 + r4, r13);
+        ST16(36 + r4, r13);
+        r5 = r5 + 2;
+    } while (AGAIN(!(((short)r6) >= r12)));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETSP((sp - 40));
+    SETPR(0x060524F6);
+    r0 = GCALL4(0x06052628, 0, 0, r6, r7);
+    SETSP((sp - 40));
+    r0 = GCALL0(0x060317E4);
+    r14 = 0x060319AC;
+    ST32((sp - 44), r13);
+    SETSP((sp - 44));
+    r0 = GCALL4(0x060319AC, 1, 11, 6, 0);
+    r4 = r0;
+    SETSP((sp - 40));
+    if (!((r4 & 0xFFFF) == 0xFFFF)) {
+        r0 = 0x060C105A;
+        r3 = ((r4 & 0xFFFF) << 2) << 2;
+        r2 = LD16(0x060C105A + r3);
+        ST16(0x060C105A + r3, (r2 & 0xEFFF));
+    }
+    ST32((sp - 44), r13);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(14, r14);
+    SETSP((sp - 44));
+    SETPR(0x06052532);
+    SETIN(0, r0);
+    r0 = GCALL4(r14, 2, 9, 9, 0);
+    r4 = r0;
+    SETSP((sp - 40));
+    if (!((r4 & 0xFFFF) == 0xFFFF)) {
+        r0 = 0x060C105A;
+        r3 = ((r4 & 0xFFFF) << 2) << 2;
+        r2 = LD16(0x060C105A + r3);
+        ST16(0x060C105A + r3, (r2 & 0xEFFF));
+    }
+    ST32((sp - 44), r13);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETSP((sp - 44));
+    SETPR(0x0605255A);
+    SETIN(0, r0);
+    r0 = GCALL4(r14, 3, 10, 23, 0);
+    SETSP((sp - 40));
+    GCALL2(0x06031854, -16, 8);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605256A);
+    r0 = GCALL0(0x06053A06);
+    r14 = 1;
+    GCALL1(0x0603184E, 0x060526BC);
+    GCALL0(0x0600733C);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(14, 1);
+    SETPR(0x06052580);
+    c2008 = R(8);
+    SETR(8, r8);
+    c2009 = R(9);
+    SETR(9, r9);
+    r0 = GCALL2(0x06029BD0, -1, 4);
+    SETR(8, c2008);
+    SETR(9, c2009);
+    r13 = 0x06031D9E;
+    do {
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETSP((sp - 40));
+        SETPR(0x0605258A);
+        SETIN(0, r0);
+        r0 = GCALL3(r13, 0, 16, ((short)r14));
+        r14 = r0;
+        r0 = (short)r14;
+    } while (AGAIN(!(r0 == 3)));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETSP((sp - 40));
+    SETPR(0x06052598);
+    c2008 = R(8);
+    SETR(8, r8);
+    c2009 = R(9);
+    SETR(9, r9);
+    c2010 = R(10);
+    SETR(10, r10);
+    c2011 = R(11);
+    SETR(11, r11);
+    c2012 = R(12);
+    SETR(12, r12);
+    r0 = GCALL1(0x06006D36, 31);
+    SETR(8, c2008);
+    SETR(9, c2009);
+    SETR(10, c2010);
+    SETR(11, c2011);
+    SETR(12, c2012);
+    SETR(8, r8);
+    SETSP((sp - 40));
+    SETPR(0x060525A0);
+    c2009 = R(9);
+    SETR(9, r9);
+    r0 = GCALL2(0x06029CA4, -1, 4);
+    SETR(9, c2009);
+    SETSP((sp - 40));
+    r0 = GCALL0(0x0603198C);
+    SETSP((sp - 40));
+    r0 = GCALL1(0x06038268, r8);
+    SETSP((sp - 40));
+    GCALL0(0x060317D0);
+    SETSP((sp - 36));
+    SETMACL(LD32((sp - 36)));
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP2(0x0600A8F4, 32, 0x2000);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060528A4(void)
+{
+    int r0, r3, r4, r5, r8, r9, r10, r11, r12, r13, r14, c2012;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), PR());
+    SETSP((sp - 16));
+    SETSP((sp - 92));
+    r0 = GCALL1(0x0609A464, (sp - 92));
+    r14 = 0;
+    ST8(sp - 92, 0);
+    ST8(sp - 90, 0);
+    r13 = 16;
+    r4 = 0;
+    ST8(sp - 89, 3);
+    ST8(sp - 87, 1);
+    ST8(sp - 91, 0);
+    ST8(sp - 86, 0);
+    ST16(sp - 82, 0);
+    do {
+        r3 = (sp - 80) + r4;
+        r4 = r4 + 4;
+        ST32(r3, r14);
+    } while (AGAIN(!((unsigned)r4 >= (unsigned)r13)));
+    r12 = 0x0609A4AC;
+    SETSP((sp - 92));
+    r0 = GCALL2(0x0609A4AC, 4, (sp - 92));
+    r5 = 0x00010000;
+    r4 = r14;
+    r0 = r14;
+    ST8(sp - 87, r0);
+    do {
+        r3 = (sp - 80) + r4;
+        r4 = r4 + 4;
+        ST32(r3, r5);
+    } while (AGAIN(!((unsigned)r4 >= (unsigned)r13)));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 92));
+    SETPR(0x06052908);
+    SETIN(0, r0);
+    r0 = GCALL2(r12, 8, (sp - 92));
+    r5 = 0x00060000;
+    r4 = r14;
+    do {
+        r3 = (sp - 80) + r4;
+        r4 = r4 + 4;
+        ST32(r3, r5);
+    } while (AGAIN(!((unsigned)r4 >= (unsigned)r13)));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 92));
+    SETPR(0x06052920);
+    SETIN(0, r0);
+    r0 = GCALL2(r12, 16, (sp - 92));
+    r5 = 0x00070000;
+    r4 = r14;
+    do {
+        r3 = (sp - 80) + r4;
+        r4 = r4 + 4;
+        ST32(r3, r5);
+    } while (AGAIN(!((unsigned)r4 >= (unsigned)r13)));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(14, r14);
+    SETSP((sp - 92));
+    SETPR(0x06052938);
+    SETIN(0, r0);
+    r0 = GCALL2(r12, 32, (sp - 92));
+    SETSP((sp - 92));
+    r0 = GCALL1(0x0609AFCC, 0x060B2EA0);
+    SETSP((sp - 92));
+    r0 = GCALL2(0x0600A8F4, 4, 0x1000);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(13, 0x0600A8F4);
+    SETR(14, r14);
+    SETSP((sp - 92));
+    SETPR(0x0605294E);
+    r0 = GCALL2(0x0600A8F4, 8, 0x1000);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(13, 0x0600A8F4);
+    SETR(14, r14);
+    SETSP((sp - 92));
+    SETPR(0x06052954);
+    r0 = GCALL2(0x0600A8F4, 16, 0x2FFE);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(14, r14);
+    SETSP((sp - 92));
+    SETPR(0x0605295A);
+    r0 = GCALL2(0x0600A8F4, 32, 0x2FFE);
+    SETSP((sp - 92));
+    r0 = GCALL2(0x0609BBC0, 29, 2);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, 0x0609BBC0);
+    SETR(14, r14);
+    SETSP((sp - 92));
+    SETPR(0x06052968);
+    r0 = GCALL2(0x0609BBC0, 32, 4);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, 0x0609BBC0);
+    SETR(13, 0xFF00);
+    SETR(14, r14);
+    SETSP((sp - 92));
+    SETPR(0x06052970);
+    r0 = GCALL2(0x0609BBC0, 0xFF00, 2);
+    ST32(0x26006160, r14);
+    ST32(0x060FAA14, r14);
+    ST32(0x060FAA10, r14);
+    ST32(0x060FAA24, r14);
+    ST32(0x060FAA20, r14);
+    ST16(0x060FAA32, r14);
+    ST16(0x060FAA30, r14);
+    ST16(0x060FAA36, r14);
+    ST16(0x060FAA34, r14);
+    r0 = LD16(0x060FB8A6);
+    ST16(0x060FB8A6, (r0 & 0xFF00));
+    r0 = LD16(0x060FB8AA);
+    ST16(0x060FB8AA, (r0 & 0xFF00));
+    r0 = LD8(0x060FB8DC);
+    ST8(0x060FB8DC, (r0 | 128));
+    SETSP((sp - 92));
+    r0 = GCALL1(0x0600AC90, -1);
+    SETSP((sp - 92));
+    SETPR(0x060529B0);
+    c2012 = R(12);
+    SETR(12, 0x0609BBC0);
+    r0 = GCALL1(0x06006D36, 2);
+    SETR(12, c2012);
+    SETSP((sp - 16));
+    SETPR(LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06052A7A(void)
+{
+    int r0, r2, r8, r9, r10, r11, r12, r13, r14, c2012;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), PR());
+    SETSP((sp - 16));
+    SETSP((sp - 36));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETPR(0x06052A8A);
+    c2012 = R(12);
+    SETR(12, r12);
+    r0 = GCALL1(0x06006D36, 2);
+    SETR(12, c2012);
+    r2 = LD32(0x060C1040);
+    ST32(0x060C1040, (r2 & 0xFF0F));
+    GCALL0(0x060317D0);
+    r0 = GCALL2(0x0600A8F4, 32, 0x2000);
+    r0 = GCALL0(0x060317E4);
+    GCALL3(0x0603185E, 52, 50, 51);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETPR(0x06052AB6);
+    r0 = GCALL3(0x06053BF0, 0, 0, 51);
+    r13 = sp - 36;
+    r0 = GCALL2(0x060381EA, 9, r13);
+    r12 = 0x060C0FE8;
+    ST32(0x060C0FE8, 0x06052E54);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, 0x060C0FE8);
+    SETR(13, r13);
+    SETPR(0x06052ACE);
+    r0 = GCALL2(0x06053D8E, -1, 32);
+    SETR(12, 0x060C0FE8);
+    SETR(13, r13);
+    SETPR(0x06052AD4);
+    c2012 = R(12);
+    SETR(12, 0x060C0FE8);
+    r0 = GCALL1(0x06006D36, 120);
+    SETR(12, c2012);
+    while (1) {
+        r14 = LD32(r12);
+        if ((r14 & r14) == 0) {
+            break;
+        } else {
+            SETR(12, r12);
+            SETR(13, r13);
+            SETSP((sp - 36));
+            SETPR(0x06052ADE);
+            r0 = GCALL1(r14, r13);
+        }
+        POLL();
+    }
+    SETSP((sp - 36));
+    r0 = GCALL1(0x06038268, r13);
+    SETSP((sp - 16));
+    SETPR(LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06052B50(int r4)
+{
+    int r0, r1, r2, r3, r5, r6, r11, r12, r13, r14, c0, c1002;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), PR());
+    SETSP((sp - 20));
+    r5 = 0x060C17F0;
+    r3 = LD8(0x060C17F0);
+    ST8(0x060C17F0, (r3 + 1));
+    r1 = LD8(0x060C17F0);
+    r0 = MODS((r1 & 255), 41);
+    ST8(0x060C17F0, r0);
+    r2 = LD16(0x260060B0);
+    c0 = ((r2 & 0xFFFF) & 0x3000) == 0;
+    r6 = 0;
+    c1002 = c0;
+    if (!(c0)) {
+        ST8(r5, r6);
+        c1002 = 0;
+    }
+    r13 = r6;
+    r12 = 15;
+    r14 = 0x060EC748;
+    r11 = (((r4 & 255) << 2) << 2) + 0x060C104C;
+    do {
+        r0 = LD16(r14 + 4);
+        r3 = LD32(r11 + 4);
+        r4 = r14;
+        if (!(r0 == r3)) {
+            r5 = 0;
+        } else {
+            r5 = 1;
+        }
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 20));
+        SETPR(0x06052BA2);
+        r0 = GCALL2(0x06052D36, r4, r5);
+        r13 = r13 + 1;
+        r14 = r14 + 24;
+    } while (AGAIN(!((unsigned)r13 >= (unsigned)r12)));
+    SETPR(LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+void f06052C1C(int r4)
+{
+    int r0, r1, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    r14 = r4;
+    while (1) {
+        r1 = LD16(r14);
+        if (!((r1 & r1) == 0)) {
+            POLL();
+            SETSP((sp - 8));
+            SETPR(0x06052C28);
+            r0 = GCALL1(0x06052C4C, r14);
+            r14 = r0;
+            continue;
+        } else {
+            break;
+        }
+    }
+    SETPR(LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06052E54(int r4, int r5, int r6, int r7)
+{
+    int r0, r2, r8, r9, r10, r11, r12, r13, r14, c2008, c2009, c2010, c2011, c2012;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r12 = R(12);
+    r8 = R(8);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    r11 = r4;
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    SETSP((sp - 36));
+    ST16(0x060DFE14, 0x200);
+    SETR(8, r8);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06052E76);
+    r0 = GCALL2(0x06058A6C, r11, 0x060B6BF0);
+    SETR(8, r8);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06052E7E);
+    r0 = GCALL1(0x06038370, (r11 + 2));
+    r9 = 0x06006D36;
+    SETR(9, 0x06006D36);
+    SETR(11, r11);
+    SETPR(0x06052E84);
+    c2008 = R(8);
+    SETR(8, r8);
+    c2009 = R(9);
+    SETR(9, 0x06006D36);
+    c2010 = R(10);
+    SETR(10, r10);
+    c2011 = R(11);
+    SETR(11, r11);
+    c2012 = R(12);
+    SETR(12, r12);
+    r0 = GCALL1(0x06006D36, 2);
+    SETR(8, c2008);
+    SETR(9, c2009);
+    SETR(10, c2010);
+    SETR(11, c2011);
+    SETR(12, c2012);
+    r13 = 0x060C1040;
+    r2 = LD32(0x060C1040);
+    ST32(0x060C1040, (r2 & 0xFF0F));
+    r12 = 0x384;
+    r14 = 0x384;
+    r8 = 0x0600A0B8;
+    ST32(sp - 36, 0x260060B0);
+    r10 = 0x800;
+    while (1) {
+        r4 = LD32(sp - 36);
+        r4 = LD16(r4);
+        r4 = r4 & 0xFFFF;
+        if (!((r4 & r4) == 0)) {
+            r14 = r12;
+        }
+        if (!((r4 & r10) == 0)) {
+            break;
+        } else {
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 36));
+            SETPR(0x06052EAE);
+            SETIN(0, r0);
+            r0 = GCALL1(r8, r4);
+            SETSP((sp - 36));
+            r0 = GCALL0(0x06052F3C);
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 36));
+            SETPR(0x06052EB6);
+            SETIN(0, r0);
+            r0 = GCALL1(r9, 2);
+            r14 = r14 - 1;
+            if ((r14 & 0xFFFF) > 0) {
+                POLL();
+                continue;
+            } else {
+                break;
+            }
+        }
+        POLL();
+    }
+    r10 = 0x060C0FE8;
+    r12 = 0;
+    if (((r14 & 0xFFFF) & (r14 & 0xFFFF)) == 0) {
+        r0 = LD32(r13);
+        if ((((int)((unsigned)((int)((unsigned)r0 >> 2)) >> 2)) & 7) == 6) {
+            r2 = LD32(r13);
+            ST32(r13, (r2 & 0xFF0F));
+        }
+        ST32(0x060C1048, r12);
+        ST32(r10, r12);
+        SETR(11, r11);
+        SETSP((sp - 36));
+        SETPR(0x06052F24);
+        c2009 = R(9);
+        SETR(9, r9);
+        r0 = GCALL2(0x06029CA4, -1, 30);
+        SETR(9, c2009);
+    } else {
+        SETSP((sp - 36));
+        r0 = GCALL1(0x0600996A, 5);
+        r0 = LD32(r13);
+        if (!((((int)((unsigned)((int)((unsigned)r0 >> 2)) >> 2)) & 7) == 6)) {
+            ST32(r10, 0x06052FFA);
+        } else {
+            SETSP((sp - 36));
+            GCALL2(0x0600AD62, 0x0606488E, 6);
+            ST8(0x060C17D9, 1);
+            ST32(0x060C1048, r12);
+            ST32(r10, r12);
+            SETR(11, r11);
+            SETSP((sp - 36));
+            SETPR(0x06052EF8);
+            c2009 = R(9);
+            SETR(9, r9);
+            r0 = GCALL2(0x06029CA4, -1, 30);
+            SETR(9, c2009);
+        }
+    }
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP1(0x06038370, r11);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06052FFA(int r4, int r5, int r6, int r7)
+{
+    int r0, r8, r9, r10, r11, r12, r14;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    SETSP((sp - 12));
+    ST32(sp - 12, r4);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06053008);
+    r0 = GCALL4(0x06038370, (r4 + 4), 0, r6, r7);
+    r0 = GCALL0(0x06037C24);
+    r0 = GCALL0(0x060317E4);
+    r14 = 0x060319AC;
+    ST32((sp - 16), 0);
+    SETSP((sp - 16));
+    r0 = GCALL4(0x060319AC, 1, 13, 15, 0);
+    ST32((sp - 20), 0);
+    SETSP((sp - 20));
+    r0 = GCALL4(0x060319AC, 2, 13, 17, 0);
+    r0 = LD16(0x060BD4AC);
+    SETSP((sp - 12));
+    if (!((r0 & r0) == 0)) {
+        ST32((sp - 16), 1);
+        SETSP((sp - 16));
+        r0 = GCALL4(r14, 3, 13, 19, 0x060B23EC);
+        SETSP((sp - 12));
+    }
+    SETSP((sp - 12));
+    GCALL2(0x06031854, -16, 0);
+    ST16(0x060DFE14, 0x200);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETSP((sp - 12));
+    SETPR(0x06053060);
+    r0 = GCALL1(0x06052C1C, 0x060B6C1C);
+    SETSP((sp - 12));
+    GCALL1(0x0603184E, 0x06052B50);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETSP((sp - 12));
+    SETPR(0x0605306C);
+    r0 = GCALL0(0x06053A06);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETSP((sp - 12));
+    SETPR(0x06053072);
+    r0 = GCALL1(0x06006D36, 2);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETSP((sp - 12));
+    SETPR(0x0605307C);
+    r0 = GCALL3(0x06031D9E, 0, 17, 0);
+    r4 = 0x060C0FE8;
+    if (r0 == 0) {
+        ST32(r4, 0x06052E54);
+    } else {
+        if (r0 == 1) {
+            ST32(r4, 0x060531D0);
+        } else {
+            if (r0 == 2) {
+                ST32(r4, 0x0605312E);
+            } else {
+                if (r0 == 3) {
+                    r0 = LD16(0x060BD4AC);
+                    if (!((r0 & r0) == 0)) {
+                        ST32(r4, 0x06054360);
+                    }
+                }
+            }
+        }
+    }
+    SETSP((sp - 12));
+    SETPR(0x06053108);
+    r0 = GCALL1(0x06006D36, 2);
+    SETSP((sp - 12));
+    r0 = GCALL0(0x0603198C);
+    r4 = LD32(sp - 12);
+    SETSP((sp - 12));
+    SETPR(0x06053116);
+    r0 = GCALL1(0x06038370, r4);
+    SETSP((sp - 12));
+    GCALL0(0x060317D0);
+    SETSP((sp - 12));
+    r0 = GCALL2(0x0600A8F4, 32, 0x2000);
+    SETSP((sp - 8));
+    SETPR(LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP0(0x06037C80);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605312E(void)
+{
+    int r0, r4, r8, r9, r10, r11, r12;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    SETSP((sp - 8));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605313A);
+    r0 = GCALL2(0x06029CA4, -1, 4);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605313E);
+    r0 = GCALL1(0x06053A48, 8);
+    r0 = GCALL0(0x06009C2C);
+    ST32(sp - 8, 0);
+    r0 = GCALL1(0x0600996A, 0);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06053152);
+    r0 = GCALL0(0x06052368);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETPR(0x06053156);
+    r0 = GCALL1(0x06053A48, 4);
+    r4 = LD32(sp - 8);
+    r0 = GCALL1(0x06009A3A, r4);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETPR(0x06053166);
+    r0 = GCALL2(0x06009B62, 2, 0);
+    SETPR(0x0605316E);
+    r0 = GCALL2(0x06029BD0, -1, 4);
+    ST32(0x060C0FE8, 0x06052FFA);
+    SETSP((sp - 4));
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060531D0(int r4, int r5, int r6, int r7)
+{
+    int r0, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), PR());
+    SETSP((sp - 12));
+    SETSP((sp - 16));
+    ST32(sp - 16, r4);
+    ST16(0x060DFE14, 0x200);
+    r4 = LD32(sp - 16);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x060531E8);
+    r0 = GCALL4(0x06038370, (r4 + 6), 0, r6, r7);
+    r0 = GCALL0(0x06037C24);
+    r0 = GCALL0(0x060317E4);
+    r14 = 0;
+    ST32((sp - 20), 0);
+    SETSP((sp - 20));
+    r0 = GCALL4(0x060319AC, 1, 13, 15, 0);
+    ST32((sp - 24), 0);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, 0x060319AC);
+    SETR(14, 0);
+    SETSP((sp - 24));
+    SETPR(0x06053210);
+    r0 = GCALL4(0x060319AC, 2, 13, 17, 0);
+    ST32((sp - 28), 0);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(14, 0);
+    SETSP((sp - 28));
+    SETPR(0x0605321C);
+    r0 = GCALL4(0x060319AC, 3, 13, 19, 0);
+    SETSP((sp - 16));
+    GCALL2(0x06031854, -16, 0);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(14, 0);
+    SETPR(0x0605322C);
+    r0 = GCALL1(0x06052C1C, 0x060B6C36);
+    GCALL1(0x0603184E, 0x06052B50);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(14, 0);
+    SETPR(0x06053238);
+    r0 = GCALL0(0x06053A06);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(14, 0);
+    SETPR(0x0605323E);
+    r0 = GCALL1(0x06006D36, 2);
+    r0 = LD32(0x060C1048);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(14, 0);
+    SETPR(0x0605324E);
+    r0 = GCALL3(0x06031D9E, 0, 17, (r0 & 15));
+    ST32(0x060C1048, r0);
+    r13 = 0x060C0FE8;
+    r0 = r0;
+    if (r0 == 0) {
+        ST32(r13, 0x06052FFA);
+    } else {
+        if (r0 == 1) {
+            ST32(r13, 0x060532F4);
+        } else {
+            if (r0 == 2) {
+                ST32(r13, r14);
+            } else {
+                if (r0 == 3) {
+                    ST32(r13, r14);
+                }
+            }
+        }
+    }
+    SETR(9, r9);
+    SETR(13, r13);
+    SETSP((sp - 16));
+    SETPR(0x06053280);
+    r0 = GCALL1(0x06006D36, 2);
+    r0 = LD32(r13);
+    if ((r0 & r0) == 0) {
+        SETSP((sp - 16));
+        SETPR(0x0605328E);
+        r0 = GCALL2(0x06029CA4, -1, 30);
+    }
+    SETSP((sp - 16));
+    r0 = GCALL0(0x0603198C);
+    r4 = LD32(sp - 16);
+    SETSP((sp - 16));
+    SETPR(0x0605329C);
+    r0 = GCALL1(0x06038370, r4);
+    SETSP((sp - 12));
+    SETPR(LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP0(0x06037C80);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060532F4(int r4, int r5, int r6, int r7)
+{
+    int r0, r1, r8, r9, r10, r11, r12, r13, r14, c2010, c2011, c2012;
+    ENTRY_SP(sp);
+
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), PR());
+    SETSP((sp - 24));
+    SETSP((sp - 28));
+    ST32(sp - 28, r4);
+    r0 = GCALL0(0x06037C24);
+    r0 = GCALL0(0x060317E4);
+    r13 = 2;
+    r14 = 17;
+    r10 = 0x060319AC;
+    ST16(0x060DFE14, 0x200);
+    r11 = 0;
+    r0 = GCALL0(0x0604D898);
+    r0 = r0 & 0xFFFF;
+    if (!((r0 & r0) == 0)) {
+        ST32((sp - 32), r11);
+        SETSP((sp - 32));
+        SETIN(0, r0);
+        r0 = GCALL4(r10, 2, 13, 17, 0);
+        SETSP((sp - 28));
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(13, r13);
+        SETPR(0x0605333E);
+        r0 = GCALL1(0x06052C4C, 0x060B6C6A);
+        r14 = 19;
+    } else {
+        r13 = r13 - 1;
+    }
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 28));
+    SETPR(0x06053346);
+    c2011 = R(11);
+    SETR(11, r11);
+    r0 = GCALL0(0x0604FD1C);
+    SETR(11, c2011);
+    r0 = r0 & 0xFFFF;
+    if (!((r0 & r0) == 0)) {
+        ST32((sp - 32), r11);
+        SETSP((sp - 32));
+        SETIN(0, r0);
+        r0 = GCALL4(r10, 3, 13, r14, 0);
+        SETSP((sp - 28));
+        if (!(((short)r14) == 17)) {
+            r4 = 0x060B6C86;
+        } else {
+            r4 = 0x060B6C78;
+        }
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(13, r13);
+        SETSP((sp - 28));
+        SETPR(0x06053370);
+        r0 = GCALL1(0x06052C4C, r4);
+    } else {
+        r13 = r13 - 1;
+    }
+    r12 = 0x0604D7BE;
+    r14 = 0x060C0FE8;
+    if ((((short)r13) & ((short)r13)) == 0) {
+        ST32(r14, 0x06053474);
+        SETSP((sp - 28));
+        SETIN(0, r0);
+        r0 = GCALL0(r12);
+    } else {
+        ST32((sp - 32), r11);
+        SETSP((sp - 32));
+        SETIN(0, r0);
+        r0 = GCALL4(r10, 1, 13, 15, 0);
+        SETSP((sp - 28));
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, r14);
+        SETPR(0x0605338C);
+        r0 = GCALL1(0x06052C4C, 0x060B6C5C);
+        r4 = LD32(sp - 28);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, r14);
+        SETPR(0x06053394);
+        r0 = GCALL1(0x06038370, r4);
+        GCALL2(0x06031854, -16, 0);
+        GCALL1(0x0603184E, 0x06052B50);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, r14);
+        SETPR(0x060533A8);
+        r0 = GCALL0(0x06053A06);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, r14);
+        SETPR(0x060533B2);
+        r0 = GCALL3(0x06031D9E, 0, 17, 0);
+        r4 = r0;
+        r0 = (short)r4;
+        if (r0 == 0) {
+            SETSP((sp - 28));
+            SETIN(0, r0);
+            r0 = GCALL1(r12, r4);
+            ST32(r14, 0x060531D0);
+        } else {
+            if (r0 == 1) {
+                SETSP((sp - 28));
+                SETIN(0, r0);
+                r0 = GCALL1(r12, r4);
+                r1 = 0x06053474;
+                ST32(r14, r1);
+            } else {
+                if (r0 == 2) {
+                    SETSP((sp - 28));
+                    r0 = GCALL0(0x0604D8B2);
+                    ST32(r14, 0x06053474);
+                } else {
+                    if (r0 == 3) {
+                        r1 = 0x0605360C;
+                        ST32(r14, r1);
+                    }
+                }
+            }
+        }
+        SETSP((sp - 28));
+        SETPR(0x06053442);
+        c2010 = R(10);
+        SETR(10, r10);
+        c2011 = R(11);
+        SETR(11, r11);
+        c2012 = R(12);
+        SETR(12, r12);
+        r0 = GCALL1(0x06006D36, 2);
+        SETR(10, c2010);
+        SETR(11, c2011);
+        SETR(12, c2012);
+        SETSP((sp - 28));
+        r0 = GCALL0(0x0603198C);
+        r4 = LD32(sp - 28);
+        SETSP((sp - 28));
+        SETPR(0x06053450);
+        r0 = GCALL1(0x06038370, r4);
+    }
+    SETSP((sp - 28));
+    r0 = GCALL2(0x0600A8F4, 32, 0x2000);
+    SETSP((sp - 24));
+    SETPR(LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP0(0x06037C80);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06053474(int r4, int r5, int r6, int r7)
+{
+    int r0, r2, r8, r9, r10, r11, r12, r13, r14, c2012;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), PR());
+    SETSP((sp - 16));
+    r14 = 0x060C0FE8;
+    SETSP((sp - 20));
+    ST32(sp - 20, r4);
+    r2 = LD8(0x26006135);
+    r12 = 0;
+    if (!((r2 & r2) == 0)) {
+        ST32(r14, r12);
+        r13 = 1;
+    } else {
+        SETSP((sp - 20));
+        r0 = GCALL0(0x06037C24);
+        ST16(0x060DFE14, 0x200);
+        r4 = LD32(sp - 20);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, r14);
+        SETSP((sp - 20));
+        SETPR(0x060534A0);
+        r0 = GCALL1(0x06038370, (r4 + 4));
+        SETSP((sp - 20));
+        r0 = GCALL0(0x060317E4);
+        ST32((sp - 24), r12);
+        SETSP((sp - 24));
+        r0 = GCALL4(0x060319AC, 1, 13, 15, 0);
+        ST32((sp - 28), r12);
+        SETSP((sp - 28));
+        r0 = GCALL4(0x060319AC, 2, 13, 17, 0);
+        SETSP((sp - 20));
+        GCALL2(0x06031854, -16, 0);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, r14);
+        SETPR(0x060534D2);
+        r0 = GCALL1(0x06052C1C, 0x060B6C94);
+        GCALL1(0x0603184E, 0x06052B50);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, r14);
+        SETPR(0x060534DE);
+        r0 = GCALL0(0x06053A06);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, r14);
+        SETPR(0x060534E4);
+        c2012 = R(12);
+        SETR(12, r12);
+        r0 = GCALL1(0x06006D36, 2);
+        SETR(12, c2012);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, r14);
+        SETPR(0x060534EE);
+        r0 = GCALL3(0x06031D9E, 0, 17, 0);
+        r13 = r0;
+        r0 = (short)r13;
+        if (r0 == 0) {
+            ST32(r14, 0x060531D0);
+        } else {
+            if (r0 == 1) {
+                ST32(r14, r12);
+            } else {
+                if (r0 == 2) {
+                    ST32(r14, r12);
+                }
+            }
+        }
+        SETR(9, r9);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 20));
+        SETPR(0x06053510);
+        c2012 = R(12);
+        SETR(12, r12);
+        r0 = GCALL1(0x06006D36, 2);
+        SETR(12, c2012);
+        SETSP((sp - 20));
+        r0 = GCALL0(0x0603198C);
+    }
+    r0 = LD32(r14);
+    if ((r0 & r0) == 0) {
+        SETR(13, r13);
+        SETSP((sp - 20));
+        SETPR(0x06053582);
+        r0 = GCALL2(0x06029CA4, -1, 30);
+    }
+    r4 = LD32(sp - 20);
+    SETR(13, r13);
+    SETSP((sp - 20));
+    SETPR(0x0605358A);
+    r0 = GCALL1(0x06038370, r4);
+    SETSP((sp - 16));
+    if (!((((short)r13) & ((short)r13)) == 0)) {
+        ST8(0x060C17DB, r13);
+    }
+    SETPR(LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP0(0x06037C80);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605360C(void)
+{
+    int r0, r2, r4, r5, r8, r9, r10, r11, r12, r13, r14, c2008, c2009, c2010, c2011, c2012;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    SETSP((sp - 60));
+    r11 = (sp - 60) + 4;
+    r0 = COPYB((sp - 56), 0x060B23F8, 6);
+    r0 = GCALL0(0x060317E4);
+    r0 = GCALL0(0x06037C24);
+    SETR(11, r11);
+    SETPR(0x06053644);
+    c2011 = R(11);
+    SETR(11, r11);
+    r0 = GCALL1(0x0604FAB4, (sp - 48));
+    SETR(11, c2011);
+    r0 = GCALL1(0x0604FD0C, (sp - 36));
+    ST16(0x060DFE14, 0x200);
+    SETR(11, r11);
+    SETPR(0x0605365A);
+    r0 = GCALL1(0x06052C1C, 0x060B6CAE);
+    r8 = 136;
+    r9 = 0;
+    r13 = (sp - 60) + 12;
+    r12 = 1;
+    r14 = 0;
+    do {
+        r2 = LD16(r13);
+        r10 = (short)r14;
+        if (r2 == 255) {
+            ST8(r11 + r10, r9);
+        }
+        ST32((sp - 64), r12);
+        r0 = LD16(r13 + 2);
+        ST32((sp - 68), r0);
+        r2 = LD16(r13);
+        r5 = r14 + r12;
+        ST32((sp - 72), r2);
+        ST32((sp - 76), 0x15E);
+        ST16(sp - 60, r5);
+        r0 = LD16(sp - 60);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 76));
+        SETPR(0x06053696);
+        r0 = GCALL4(0x060537C8, r0, r5, 104, r8);
+        SETSP((sp - 60));
+        r10 = r10 + r11;
+        r0 = LD8(r10);
+        r8 = r8 + 16;
+        if ((r0 & r0) == 0) {
+            SETSP((sp - 60));
+            r0 = GCALL2(0x06031BAA, (((short)r14) + 1), 32);
+        }
+        r14 = r14 + 1;
+        r13 = r13 + 4;
+    } while (AGAIN(!(((short)r14) >= 3)));
+    ST32((sp - 64), r9);
+    SETSP((sp - 64));
+    r0 = GCALL4(0x060319AC, 10, 13, 15, 0);
+    SETSP((sp - 60));
+    GCALL2(0x06031854, -16, 0);
+    GCALL1(0x0603184E, 0x06052BB6);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x060536DC);
+    r0 = GCALL0(0x06053A06);
+    SETR(9, r9);
+    SETPR(0x060536E2);
+    c2008 = R(8);
+    SETR(8, r8);
+    c2009 = R(9);
+    SETR(9, r9);
+    c2010 = R(10);
+    SETR(10, r10);
+    c2011 = R(11);
+    SETR(11, r11);
+    c2012 = R(12);
+    SETR(12, r12);
+    r0 = GCALL1(0x06006D36, 2);
+    SETR(8, c2008);
+    SETR(9, c2009);
+    SETR(10, c2010);
+    SETR(11, c2011);
+    SETR(12, c2012);
+    SETR(9, r9);
+    SETPR(0x060536EC);
+    r0 = GCALL3(0x06031D9E, 0, 17, 10);
+    r13 = 0x060C0FE8;
+    r4 = r0;
+    if (!((((short)r4) & ((short)r4)) == 0)) {
+        r5 = (short)r4;
+        if (r5 >= 10) {
+            SETSP((sp - 60));
+            r0 = GCALL0(0x0604D7BE);
+        } else {
+            r14 = (((r5 - 1) << 1) << 1) + (sp - 48);
+            r0 = LD16(r14 + 2);
+            r4 = LD16(r14);
+            SETSP((sp - 60));
+            r0 = GCALL2(0x0604D7A6, r4, r0);
+        }
+        ST32(r13, 0x06053474);
+    } else {
+        ST32(r13, 0x060532F4);
+        SETSP((sp - 60));
+        r0 = GCALL0(0x0604D7BE);
+    }
+    r0 = LD32(r13);
+    if ((r0 & r0) == 0) {
+        SETSP((sp - 60));
+        SETPR(0x06053794);
+        c2009 = R(9);
+        SETR(9, r9);
+        r0 = GCALL2(0x06029CA4, -1, 30);
+        SETR(9, c2009);
+    }
+    SETSP((sp - 60));
+    r0 = GCALL0(0x0603198C);
+    SETSP((sp - 60));
+    r0 = GCALL0(0x06037C80);
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06053A48(int r4, int r5, int r6, int r7)
+{
+    int r0, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    SETSP((sp - 12));
+    ST32(sp - 12, r4);
+    r0 = GCALL4(0x06053C58, 0, 0, r6, r7);
+    r0 = GCALL1(0x06008A96, 1);
+    r14 = 0x0609BBC0;
+    r0 = LD32(sp - 12);
+    if (!(r0 == 4)) {
+        SETSP((sp - 12));
+        r0 = GCALL0(0x06029FB8);
+        SETR(14, r14);
+        SETSP((sp - 12));
+        SETPR(0x06053A88);
+        r0 = GCALL1(0x06006D36, 2);
+        ST32((sp - 16), 0);
+        ST32((sp - 20), 0x6000);
+        SETSP((sp - 20));
+        r0 = GCALL4(0x06029FD2, 8, 16, 0, 3);
+        SETSP((sp - 20));
+        r0 = GCALL2(r14, 8, 2);
+        SETSP((sp - 20));
+        r0 = GCALL2(r14, 4, 0);
+        SETSP((sp - 8));
+        SETPR(LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        return r0;
+    } else {
+        SETSP((sp - 12));
+        r0 = GCALL2(r14, 4, 2);
+        SETSP((sp - 12));
+        r0 = GCALL2(r14, 8, 0);
+        SETSP((sp - 12));
+        r0 = GCALL0(0x06029FB8);
+        SETSP((sp - 8));
+        SETPR(LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        UNFRAME(sp);
+        r0 = GJUMP0(0x06053BF0);
+        return r0;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06053AB0(int r4, int r5, int r6, int r7)
+{
+    int r0;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), PR());
+    SETSP((sp - 16));
+    r0 = GCALL2(0x0600A8F4, 4, 0x1000);
+    SETR(14, 0x0600A8F4);
+    SETPR(0x06053AC6);
+    r0 = GCALL2(0x0600A8F4, 8, 0x1000);
+    SETR(14, 0x0600A8F4);
+    SETPR(0x06053ACC);
+    r0 = GCALL2(0x0600A8F4, 16, 0x2FFE);
+    SETPR(0x06053AD2);
+    r0 = GCALL2(0x0600A8F4, 32, 0x2FFE);
+    ST32(0x060FAA20, 0);
+    ST32(0x060FAA24, 0x00400000);
+    ST16(0x060BB8FC, 1);
+    r0 = GCALL1(0x06008A96, 1);
+    SETR(12, 0x06008A96);
+    SETPR(0x06053AEE);
+    r0 = GCALL1(0x060094DE, 2);
+    SETR(12, 0x06008A96);
+    SETPR(0x06053AF6);
+    r0 = GCALL2(0x060095D6, 2, 4);
+    SETR(12, 0x06008A96);
+    SETPR(0x06053AFC);
+    r0 = GCALL1(0x060094DE, 1);
+    SETR(12, 0x06008A96);
+    SETPR(0x06053B04);
+    r0 = GCALL2(0x060095D6, 1, 8);
+    r0 = GCALL1(0x06008ECE, 3);
+    r0 = GCALL2(0x06008ECA, 2, 112);
+    ST32((sp - 20), 112);
+    ST32((sp - 24), 63);
+    SETSP((sp - 24));
+    r0 = GCALL4(0x06035ACA, 8, 0, 0, 63);
+    SETSP((sp - 16));
+    r0 = GCALL1(0x06008A96, 0);
+    SETR(12, 0x06008A96);
+    SETR(13, 0x06008ECA);
+    SETR(14, 0x06068BA4);
+    SETPR(0x06053B34);
+    r0 = GCALL2(0x06068BA4, 74, 86);
+    SETR(12, 0x06008A96);
+    SETR(13, 0x06008ECA);
+    SETR(14, 0x06068BA4);
+    SETPR(0x06053B3C);
+    r0 = GCALL2(0x06068BA4, 0x1F4, 0x208);
+    SETR(12, 0x06008A96);
+    SETR(13, 0x06008ECA);
+    SETR(14, 0x06068BA4);
+    SETPR(0x06053B44);
+    r0 = GCALL1(0x06068BDC, 0x20D);
+    r0 = GCALL2(0x06008ECA, 36, 0x200);
+    r0 = GCALL1(0x06008A96, 1);
+    SETR(13, 0x06008ECA);
+    SETR(14, 0x06068BA4);
+    SETPR(0x06053B54);
+    r0 = GCALL2(0x06068BA4, 4, 17);
+    SETR(13, 0x06008ECA);
+    SETR(14, 0x06068BA4);
+    SETPR(0x06053B5A);
+    r0 = GCALL2(0x06068BA4, 1, 3);
+    SETR(13, 0x06008ECA);
+    SETR(14, 0x06068BA4);
+    SETPR(0x06053B60);
+    r0 = GCALL2(0x06068BA4, 47, 51);
+    SETR(13, 0x06008ECA);
+    SETPR(0x06053B66);
+    r0 = GCALL2(0x06068BA4, 52, 57);
+    r0 = GCALL2(0x06008ECA, 1, 0x180);
+    r0 = GCALL2(0x06008ECA, 7, 128);
+    r0 = GCALL2(0x06008ECA, 4, 0x100);
+    r0 = GCALL2(0x06008ECA, 6, 0x130);
+    r0 = GCALL2(0x0609BBC0, 4, 2);
+    r0 = GCALL2(0x0609BBC0, 8, 0);
+    SETPR(LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP0(0x06029FB8);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06053C60(int r4, int r5, int r6, int r7)
+{
+    int r0, r2, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), PR());
+    SETSP((sp - 24));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETPR(0x06053C70);
+    r0 = GCALL0(0x06053AB0);
+    r0 = GCALL0(0x06022DFA);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETPR(0x06053C7A);
+    r0 = GCALL0(0x06053DEC);
+    r0 = GCALL0(0x0605404C);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETPR(0x06053C82);
+    r0 = GCALL0(0x060541E0);
+    SETPR(0x06053C8A);
+    r0 = GCALL2(0x06029BD0, -1, 8);
+    r11 = 0x800;
+    r14 = 0;
+    r12 = 0x06022E34;
+    r13 = 0x06006D36;
+    r10 = 0x260060B0;
+    while (1) {
+        r0 = r14;
+        if (r0 == 120) {
+            SETSP((sp - 24));
+            r0 = GCALL0(0x06053EC6);
+        }
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 24));
+        SETPR(0x06053CA6);
+        SETIN(0, r0);
+        r0 = GCALL0(r12);
+        SETSP((sp - 24));
+        r0 = GCALL0(0x06054046);
+        r0 = r0 & 0xFFFF;
+        if (!((r0 & r0) == 0)) {
+            break;
+        } else {
+            r2 = LD16(r10);
+            if (!(((r2 & 0xFFFF) & r11) == 0)) {
+                break;
+            } else {
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 24));
+                SETPR(0x06053CBC);
+                SETIN(0, r0);
+                r0 = GCALL1(r13, 2);
+                r14 = r14 + 1;
+            }
+        }
+        POLL();
+    }
+    SETR(13, r13);
+    SETSP((sp - 24));
+    SETPR(0x06053CC4);
+    SETIN(0, r0);
+    r0 = GCALL0(r12);
+    SETR(13, r13);
+    SETSP((sp - 24));
+    SETPR(0x06053CC8);
+    SETIN(0, r0);
+    r0 = GCALL1(r13, 2);
+    SETR(13, r13);
+    SETSP((sp - 24));
+    SETPR(0x06053CCE);
+    r0 = GCALL2(0x06053D40, -1, 32);
+    SETSP((sp - 24));
+    r0 = GCALL0(0x06053EB2);
+    SETSP((sp - 24));
+    r0 = GCALL0(0x06054306);
+    SETSP((sp - 24));
+    SETPR(0x06053CDA);
+    SETIN(0, r0);
+    r0 = GCALL1(r13, 2);
+    SETSP((sp - 24));
+    r0 = GCALL0(0x0600942E);
+    SETSP((sp - 24));
+    r0 = GCALL1(0x06008A96, 1);
+    SETSP((sp - 24));
+    r0 = GCALL2(0x06008ECA, 7, 128);
+    SETPR(LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP0(0x06054350);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06053D8E(int r4, int r5)
+{
+    int r0, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), PR());
+    SETSP((sp - 24));
+    r12 = 0x06029E0C;
+    SETSP((sp - 28));
+    r13 = 0x100;
+    ST32(sp - 28, r4);
+    if (!((r5 & r5) == 0)) {
+        SETSP((sp - 28));
+        r0 = DIVU(r13, r5);
+        r11 = r0;
+        r14 = 0x200;
+        r10 = 0x06006D36;
+        do {
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 28));
+            SETPR(0x06053DBA);
+            SETIN(0, r0);
+            r0 = GCALL2(r12, -1, r14);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 28));
+            SETPR(0x06053DBE);
+            SETIN(0, r0);
+            r0 = GCALL1(r10, 2);
+            r14 = r14 - r11;
+        } while (AGAIN((unsigned)r14 > (unsigned)r13));
+    }
+    r4 = LD32(sp - 28);
+    SETSP((sp - 28));
+    SETPR(0x06053DCA);
+    r0 = GCALL2(r12, r4, r13);
+    SETSP((sp - 24));
+    SETPR(LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06054360(int r4, int r5, int r6, int r7)
+{
+    int r0, r8, r9, r10, r11, r12, r13, r14, c2009, c2010, c2011, c2012;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), PR());
+    SETSP((sp - 28));
+    SETR(8, r8);
+    SETPR(0x06054374);
+    c2009 = R(9);
+    SETR(9, r9);
+    c2010 = R(10);
+    SETR(10, r10);
+    c2011 = R(11);
+    SETR(11, r11);
+    c2012 = R(12);
+    SETR(12, r12);
+    r0 = GCALL1(0x06006D36, 2);
+    SETR(9, c2009);
+    SETR(10, c2010);
+    SETR(11, c2011);
+    SETR(12, c2012);
+    r9 = 0x060C17D9;
+    r12 = 1;
+    r13 = 0x060C0FE8;
+    r10 = 0x0600AD62;
+    r11 = 0x060C1048;
+    r14 = 0;
+    SETR(9, 0x060C17D9);
+    SETR(10, 0x0600AD62);
+    SETR(11, 0x060C1048);
+    SETR(12, 1);
+    SETR(13, 0x060C0FE8);
+    SETR(14, 0);
+    SETPR(0x06054382);
+    c2009 = R(9);
+    SETR(9, 0x060C17D9);
+    c2010 = R(10);
+    SETR(10, 0x0600AD62);
+    c2011 = R(11);
+    SETR(11, 0x060C1048);
+    c2012 = R(12);
+    SETR(12, 1);
+    r0 = GCALL0(0x06054414);
+    SETR(9, c2009);
+    SETR(10, c2010);
+    SETR(11, c2011);
+    SETR(12, c2012);
+    r0 = r0 & 255;
+    if (r0 == 1) {
+        r4 = 0x060546A4;
+        r5 = 5;
+        SETSP((sp - 28));
+        SETIN(0, r0);
+        r0 = GCALL2(r10, r4, r5);
+        ST32(r11, r14);
+        ST32(r13, r14);
+        ST8(r9, r12);
+    } else {
+        if (r0 == 2) {
+            r4 = 0x060546DA;
+            r5 = 5;
+            SETSP((sp - 28));
+            SETIN(0, r0);
+            r0 = GCALL2(r10, r4, r5);
+            ST32(r11, r14);
+            ST32(r13, r14);
+            ST8(r9, r12);
+        } else {
+            if (r0 == 5) {
+                r4 = 0x0606488E;
+                r5 = 6;
+                SETSP((sp - 28));
+                SETIN(0, r0);
+                r0 = GCALL2(r10, r4, r5);
+                ST32(r11, r14);
+                ST32(r13, r14);
+                ST8(r9, r12);
+            } else {
+                ST32(r13, 0x06052FFA);
+            }
+        }
+    }
+    r0 = LD32(r13);
+    if (!((r0 & r0) == 0)) {
+        SETPR(LD32((sp - 28)));
+        SETSP((sp - 24));
+        SETR(9, LD32((sp - 24)));
+        SETSP((sp - 20));
+        SETR(10, LD32((sp - 20)));
+        SETSP((sp - 16));
+        SETR(11, LD32((sp - 16)));
+        SETSP((sp - 12));
+        SETR(12, LD32((sp - 12)));
+        SETSP((sp - 8));
+        SETR(13, LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        return r0;
+    } else {
+        SETPR(LD32((sp - 28)));
+        SETSP((sp - 24));
+        SETR(9, LD32((sp - 24)));
+        SETSP((sp - 20));
+        SETR(10, LD32((sp - 20)));
+        SETSP((sp - 16));
+        SETR(11, LD32((sp - 16)));
+        SETSP((sp - 12));
+        SETR(12, LD32((sp - 12)));
+        SETSP((sp - 8));
+        SETR(13, LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        SETR(9, r9);
+        UNFRAME(sp);
+        r0 = GJUMP2(0x06029CA4, -1, 30);
+        return r0;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06054414(void)
+{
+    int r0, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), PR());
+    SETSP((sp - 12));
+    GCALL0(0x060317D0);
+    r0 = GCALL2(0x0600A8F4, 32, 0x2000);
+    r0 = GCALL0(0x060317E4);
+    GCALL3(0x0603185E, 52, 50, 51);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605443E);
+    r0 = GCALL1(0x06006D36, 2);
+    ST32((sp - 16), 0);
+    SETSP((sp - 16));
+    r0 = GCALL4(0x060319AC, 1, 15, 14, 0x060B2400);
+    ST32((sp - 20), 0);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, 0x060319AC);
+    SETR(14, 16);
+    SETSP((sp - 20));
+    SETPR(0x06054462);
+    r0 = GCALL4(0x060319AC, 3, 15, 15, 0x060B240C);
+    ST32((sp - 24), 0);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, 0x060319AC);
+    SETR(14, 17);
+    SETSP((sp - 24));
+    SETPR(0x06054472);
+    r0 = GCALL4(0x060319AC, 4, 15, 16, 0x060B2418);
+    ST32((sp - 28), 0);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, 0x060319AC);
+    SETSP((sp - 28));
+    SETPR(0x06054480);
+    r0 = GCALL4(0x060319AC, 5, 15, 17, 0x060B2420);
+    ST32((sp - 32), 0);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETSP((sp - 32));
+    SETPR(0x0605448E);
+    r0 = GCALL4(0x060319AC, 20, 15, 24, 0x060B2428);
+    SETSP((sp - 12));
+    GCALL2(0x06031854, -16, -4);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605449C);
+    r0 = GCALL0(0x06053A06);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x060544A6);
+    r0 = GCALL3(0x06031D9E, 0, 17, 0);
+    r14 = r0;
+    r0 = GCALL0(0x0603198C);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(12, r12);
+    SETR(14, r14);
+    SETPR(0x060544B2);
+    r0 = GCALL1(0x06006D36, 2);
+    r0 = r14 & 255;
+    r13 = 0;
+    if (r0 == 0) {
+        r14 = r13;
+    } else {
+        if (r0 == 1) {
+            SETR(13, r13);
+            SETSP((sp - 12));
+            SETPR(0x060544DC);
+            r0 = GCALL1(0x0605456C, 0x060B2430);
+            if (((r0 & 0xFFFF) & (r0 & 0xFFFF)) == 0) {
+                r14 = r13;
+            } else {
+                r14 = 1;
+            }
+        } else {
+            if (r0 == 2) {
+                SETR(13, r13);
+                SETSP((sp - 12));
+                SETPR(0x060544F0);
+                r0 = GCALL1(0x0605456C, 0x060B2438);
+                if (!(((r0 & 0xFFFF) & (r0 & 0xFFFF)) == 0)) {
+                    r14 = 2;
+                } else {
+                    r14 = r13;
+                }
+            } else {
+                if (r0 == 3) {
+                    SETR(13, r13);
+                    SETSP((sp - 12));
+                    SETPR(0x06054542);
+                    r0 = GCALL1(0x0605456C, 0x060B2440);
+                    if (((r0 & 0xFFFF) & (r0 & 0xFFFF)) == 0) {
+                        r14 = r13;
+                    } else {
+                        r14 = 2;
+                    }
+                } else {
+                    if (r0 == 4) {
+                        SETR(14, r14);
+                        SETSP((sp - 12));
+                        SETPR(0x06054554);
+                        r0 = GCALL0(0x060547E4);
+                    } else {
+                        if (r0 == 20) {
+                            r14 = r13;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    SETSP((sp - 12));
+    r0 = GCALL0(0x0603198C);
+    SETSP((sp - 12));
+    r0 = GCALL2(0x0600A8F4, 32, 0x2000);
+    SETPR(LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r14;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605456C(int r4)
+{
+    int r0, r5, r10, r11, r12, r13, r14, c2010, c2011, c2012;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r12 = R(12);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), PR());
+    SETSP((sp - 24));
+    SETSP((sp - 28));
+    ST32(sp - 28, r4);
+    r5 = LD32(sp - 28);
+    r13 = 0x060EC8C0;
+    r0 = GCALL2(0x06008C7A, 0x060EC8C0, r5);
+    r11 = r0;
+    GCALL0(0x060317D0);
+    r0 = GCALL2(0x0600A8F4, 32, 0x2000);
+    r0 = GCALL0(0x060317E4);
+    GCALL3(0x0603185E, 52, 50, 51);
+    SETR(11, r11);
+    SETR(13, 0x060EC8C0);
+    SETPR(0x060545B0);
+    c2010 = R(10);
+    SETR(10, r10);
+    c2011 = R(11);
+    SETR(11, r11);
+    c2012 = R(12);
+    SETR(12, r12);
+    r0 = GCALL1(0x06006D36, 2);
+    SETR(10, c2010);
+    SETR(11, c2011);
+    SETR(12, c2012);
+    r10 = 0x060319AC;
+    r12 = 0;
+    r14 = 0;
+    if (!((unsigned)0 >= (unsigned)r11)) {
+        do {
+            ST32((sp - 32), 0);
+            SETSP((sp - 32));
+            SETIN(0, r0);
+            r0 = GCALL4(r10, (r14 + 1), (((((1 & r14) << 2) << 2) - (1 & r14)) + 10), ((int)((unsigned)r14 >> 1)), (((((r14 << 2) + r14) << 2) + r13) + 4));
+            r14 = r14 + 1;
+            SETSP((sp - 28));
+        } while (AGAIN(!((unsigned)r14 >= (unsigned)r11)));
+    }
+    ST32((sp - 32), 0);
+    SETSP((sp - 32));
+    SETIN(0, r0);
+    r0 = GCALL4(r10, 100, 15, (((int)((unsigned)r14 >> 1)) + 2), 0x060B2448);
+    SETSP((sp - 28));
+    GCALL2(0x06031854, -16, -4);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETPR(0x0605460C);
+    r0 = GCALL0(0x06053A06);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETPR(0x06054616);
+    r0 = GCALL3(0x06031D9E, 0, 0x121, 0);
+    r14 = r0;
+    r4 = 0x060C17C5;
+    r5 = 0x060C17C5;
+    if (!((unsigned)r14 > (unsigned)0)) {
+        ST8(r5, r12);
+        r14 = r12;
+    } else {
+        if ((unsigned)r14 >= (unsigned)100) {
+            ST8(r5, r12);
+            r14 = r12;
+        } else {
+            SETSP((sp - 28));
+            r0 = GCALL2(0x06094A58, r4, ((((((r14 - 1) << 2) + (r14 - 1)) << 2) + r13) + 4));
+            r14 = 1;
+        }
+    }
+    SETSP((sp - 28));
+    r0 = GCALL0(0x0603198C);
+    SETSP((sp - 24));
+    SETPR(LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r14;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060546A4(int r4, int r5, int r6, int r7)
+{
+    int r0;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    SETPR(0x060546AC);
+    r0 = GCALL0(0x0600ADAE);
+    SETPR(0x060546B2);
+    r0 = GCALL0(0x0600B0B8);
+    SETPR(0x060546B8);
+    r0 = GCALL0(0x0600B86C);
+    SETPR(0x060546C2);
+    r0 = GCALL2(0x0600B494, 0x060C17C5, 0xE00);
+    SETPR(0x060546C8);
+    r0 = GCALL0(0x0600B8A8);
+    r0 = GCALL2(0x06009762, 1, 10);
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    POLL();
+    UNFRAME(sp);
+    r0 = GJUMP2(0x0600AD62, 0x06052160, 5);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060547E4(void)
+{
+    int r0, r2, r3, r4, r5, r6, r8, r9, r10, r11, r12, r13, r14, c17, c1038, c2008, c2009, c2010, c2011, c2012;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    SETSP((sp - 84));
+    r0 = GCALL2(0x0600A8F4, 32, 0x2000);
+    r0 = GCALL0(0x06009C60);
+    r12 = 0x060311BA;
+    r11 = 0;
+    ST16(sp - 76, 0);
+    r8 = 1;
+    ST16(sp - 80, 1);
+    ST16(32 + (sp - 84), 0);
+    ST8(28 + (sp - 84), 0);
+    ST8(sp - 72, 0);
+    ST8(16 + (sp - 84), 0);
+    ST8(20 + (sp - 84), 0);
+    GCALL3(0x060311BA, 32, 10, 6);
+    ST32((sp - 88), 0);
+    r14 = 0x06031594;
+    ST32((sp - 92), 0x060B2474);
+    SETR(8, 1);
+    SETR(11, 0);
+    SETR(12, 0x060311BA);
+    SETR(14, 0x06031594);
+    SETSP((sp - 92));
+    SETPR(0x0605483A);
+    r0 = GCALL0(0x06031594);
+    SETSP((sp - 84));
+    ST16(sp - 60, -1);
+    ST32(sp - 40, 0x260060B0);
+    r0 = 40;
+    r9 = 3;
+    ST16(40 + (sp - 84), 0x141);
+    r13 = 0x0600AE58;
+    ST32(sp - 48, 0x26006096);
+    while (1) {
+        r2 = LD32(sp - 40);
+        r3 = LD16(r2);
+        ST16(sp - 84, r3);
+        SETSP((sp - 84));
+        SETIN(0, r0);
+        r0 = GCALL3(r12, 32, 10, 8);
+        r0 = LD16(sp - 80);
+        ST32((sp - 88), r0);
+        r0 = LD16(sp - 76);
+        ST32((sp - 92), r0);
+        ST32((sp - 96), 0x060B2488);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 96));
+        SETPR(0x0605486E);
+        SETIN(0, r0);
+        r0 = GCALL0(r14);
+        SETSP((sp - 84));
+        r10 = LD16(sp - 84);
+        r10 = r10 & 0xFFFF;
+        if (!((0x400 & r10) == 0)) {
+            SETSP((sp - 84));
+            SETIN(0, r0);
+            r0 = GCALL3(r12, 32, 24, 8);
+            r0 = LD16(sp - 60);
+            if (r0 >= 0) {
+                r0 = LD16(sp - 60);
+                SETSP((sp - 84));
+                r0 = GCALL1(0x06009A3A, r0);
+            }
+            r0 = LD16(sp - 76);
+            ST16(sp - 60, r0);
+            SETSP((sp - 84));
+            r0 = GCALL1(0x0600996A, ((short)r0));
+            ST32((sp - 88), r0);
+            ST32((sp - 92), 0x060B24A4);
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 92));
+            SETPR(0x060548A4);
+            SETIN(0, r0);
+            r0 = GCALL0(r14);
+            SETSP((sp - 84));
+        }
+        if (!((0x200 & r10) == 0)) {
+            r0 = LD16(32 + (sp - 84));
+            r0 = (r0 + 1) & 1;
+            ST16((sp - 52), r0);
+            SETSP((sp - 84));
+            SETIN(0, r0);
+            r0 = GCALL3(r12, 32, 15, 22);
+            r0 = LD16(32 + (sp - 84));
+            if ((r0 & r0) == 0) {
+                SETSP((sp - 84));
+                r0 = GCALL0(0x0600994E);
+                ST32((sp - 88), 0x060B24BC);
+            } else {
+                SETSP((sp - 84));
+                r0 = GCALL0(0x06009940);
+                ST32((sp - 88), 0x060B24B0);
+            }
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 88));
+            SETPR(0x0605492A);
+            SETIN(0, r0);
+            r0 = GCALL0(r14);
+            SETSP((sp - 84));
+        }
+        if ((0x100 & r10) == 0) {
+            if (!((0x1000 & r10) == 0)) {
+                r0 = LD16(sp - 76);
+                ST16(sp - 76, (r0 - 1));
+            }
+            if (!((0x2000 & r10) == 0)) {
+                r0 = LD16(sp - 76);
+                ST16(sp - 76, (r0 + 1));
+            }
+            r0 = LD16(sp - 76);
+            if (!(r0 >= 0)) {
+                r0 = LD16(40 + (sp - 84));
+                ST16(sp - 76, r0);
+            }
+            r0 = LD16(sp - 76);
+            if ((unsigned)r0 > (unsigned)0x141) {
+                ST16(sp - 76, r11);
+            }
+            if (!((0xC000 & r10) == 0)) {
+                if (!((0x4000 & r10) == 0)) {
+                    r0 = LD16(sp - 80);
+                    ST16(sp - 80, (r0 - 1));
+                }
+                if (!((0x8000 & r10) == 0)) {
+                    r0 = LD16(sp - 80);
+                    ST16(sp - 80, (r0 + 1));
+                }
+                r0 = LD16(sp - 80);
+                if (!(r0 >= r8)) {
+                    ST16(sp - 80, 32);
+                }
+                r0 = LD16(sp - 80);
+                r5 = 100;
+                if (r0 > 32) {
+                    ST16(sp - 80, r8);
+                }
+                r0 = LD16(sp - 80);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 84));
+                SETPR(0x060549A6);
+                r0 = GCALL2(0x06009B62, r0, r5);
+            }
+            if (!((64 & r10) == 0)) {
+                r3 = LD8(20 + (sp - 84));
+                r3 = r3 + 1;
+                ST8(20 + (sp - 84), r3);
+                if ((r3 & 255) > 15) {
+                    ST8(20 + (sp - 84), r11);
+                }
+                r4 = LD8(20 + (sp - 84));
+                SETSP((sp - 84));
+                r0 = GCALL1(0x0609E4E4, r4);
+                SETSP((sp - 84));
+                SETIN(0, r0);
+                r0 = GCALL3(r12, 32, 10, 12);
+                r2 = LD8(20 + (sp - 84));
+                ST32((sp - 88), (r2 & 255));
+                ST32((sp - 92), 0x060B24C8);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 92));
+                SETPR(0x060549E2);
+                SETIN(0, 20);
+                r0 = GCALL0(r14);
+                SETSP((sp - 84));
+            }
+            r0 = LD32(sp - 48);
+            r0 = LD16(r0);
+            r0 = r0 & 0xFFFF;
+            if (!((r0 & 32) == 0)) {
+                r3 = LD8(16 + (sp - 84));
+                r3 = r3 + 1;
+                ST8(16 + (sp - 84), r3);
+                c17 = (r3 & 255) > 127;
+                c1038 = c17;
+                if (c17) {
+                    ST8(16 + (sp - 84), r11);
+                    c1038 = 1;
+                }
+                ST8(sp - 84, r11);
+                do {
+                    r4 = LD8(sp - 84);
+                    r5 = LD8(16 + (sp - 84));
+                    SETSP((sp - 84));
+                    r0 = GCALL3(0x0609E902, r4, r5, 0);
+                    r2 = LD8(sp - 84);
+                    r2 = r2 + 1;
+                    ST8(sp - 84, r2);
+                } while (AGAIN(!((r2 & 255) >= 8)));
+                SETSP((sp - 84));
+                SETIN(0, r0);
+                r0 = GCALL3(r12, 32, 10, 14);
+                r3 = LD8(16 + (sp - 84));
+                ST32((sp - 88), (r3 & 255));
+                ST32((sp - 92), 0x060B24D8);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 92));
+                SETPR(0x06054A64);
+                SETIN(0, 16);
+                r0 = GCALL0(r14);
+                SETSP((sp - 84));
+            }
+            if (!((16 & r10) == 0)) {
+                r0 = LD8(sp - 72);
+                r0 = r0 + 1;
+                ST8(sp - 72, r0);
+                r0 = r0 & 255;
+                r6 = 10;
+                if (r0 > 7) {
+                    r0 = r11;
+                    ST8(sp - 72, r0);
+                }
+                SETSP((sp - 84));
+                SETIN(0, r0);
+                r0 = GCALL3(r12, 32, r6, r6);
+                r0 = LD8(sp - 72);
+                r0 = r0 & 255;
+                ST32((sp - 88), r0);
+                ST32((sp - 92), 0x060B24E8);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 92));
+                SETPR(0x06054A92);
+                SETIN(0, r0);
+                r0 = GCALL0(r14);
+                SETSP((sp - 84));
+                r0 = LD8(sp - 72);
+                r5 = r0;
+                r0 = LD8(sp - 72);
+                r0 = GCALL2(0x0609EDB4, r0, r5);
+            }
+            r4 = r11;
+            if (!((8 & r10) == 0)) {
+                r0 = LD8(28 + (sp - 84));
+                r0 = (r0 + 1) & 7;
+                r4 = r8;
+                ST8((sp - 56), r0);
+            }
+            if (!((r10 & 128) == 0)) {
+                r0 = LD8(28 + (sp - 84));
+                r0 = (r0 + 255) & 7;
+                r4 = r8;
+                ST8((sp - 56), r0);
+            }
+            if (!((((short)r4) & ((short)r4)) == 0)) {
+                SETSP((sp - 84));
+                SETIN(0, r0);
+                r0 = GCALL3(r12, 32, 10, 16);
+                SETSP((sp - 84));
+                r0 = GCALL0(0x0609E708);
+                SETSP((sp - 84));
+                r0 = GCALL0(0x0609E750);
+                r0 = LD8(28 + (sp - 84));
+                r0 = r0 & 255;
+                if (r0 == 0) {
+                    ST32((sp - 88), 0x060B24F8);
+                    SETR(8, r8);
+                    SETR(9, r9);
+                    SETR(11, r11);
+                    SETR(12, r12);
+                    SETR(13, r13);
+                    SETR(14, r14);
+                    SETSP((sp - 88));
+                    SETPR(0x06054B3E);
+                    SETIN(0, r0);
+                    r0 = GCALL0(r14);
+                    SETSP((sp - 84));
+                    r6 = 0;
+                    SETR(8, r8);
+                    SETR(9, r9);
+                    SETR(11, r11);
+                    SETR(12, r12);
+                    SETR(13, r13);
+                    SETR(14, r14);
+                    SETSP((sp - 84));
+                    SETPR(0x06054BD4);
+                    SETIN(0, r0);
+                    r0 = GCALL3(r13, r9, 1, r6);
+                } else {
+                    if (r0 == 1) {
+                        ST32((sp - 88), 0x060B2508);
+                        SETR(8, r8);
+                        SETR(9, r9);
+                        SETR(11, r11);
+                        SETR(12, r12);
+                        SETR(13, r13);
+                        SETR(14, r14);
+                        SETSP((sp - 88));
+                        SETPR(0x06054B4A);
+                        SETIN(0, r0);
+                        r0 = GCALL0(r14);
+                        SETSP((sp - 84));
+                        SETR(8, r8);
+                        SETR(9, r9);
+                        SETR(11, r11);
+                        SETR(12, r12);
+                        SETR(13, r13);
+                        SETR(14, r14);
+                        SETPR(0x06054B54);
+                        SETIN(0, r0);
+                        r0 = GCALL3(r13, 14, 1, 0);
+                        r6 = 1;
+                        SETR(8, r8);
+                        SETR(9, r9);
+                        SETR(11, r11);
+                        SETR(12, r12);
+                        SETR(13, r13);
+                        SETR(14, r14);
+                        SETSP((sp - 84));
+                        SETPR(0x06054BD4);
+                        SETIN(0, r0);
+                        r0 = GCALL3(r13, r9, 1, r6);
+                    } else {
+                        if (r0 == 2) {
+                            ST32((sp - 88), 0x060B2518);
+                            SETR(8, r8);
+                            SETR(9, r9);
+                            SETR(11, r11);
+                            SETR(12, r12);
+                            SETR(13, r13);
+                            SETR(14, r14);
+                            SETSP((sp - 88));
+                            SETPR(0x06054B5E);
+                            SETIN(0, r0);
+                            r0 = GCALL0(r14);
+                            SETSP((sp - 84));
+                            SETR(8, r8);
+                            SETR(9, r9);
+                            SETR(11, r11);
+                            SETR(12, r12);
+                            SETR(13, r13);
+                            SETR(14, r14);
+                            SETPR(0x06054B68);
+                            SETIN(0, r0);
+                            r0 = GCALL3(r13, 15, 1, 0);
+                            r6 = 1;
+                            SETR(8, r8);
+                            SETR(9, r9);
+                            SETR(11, r11);
+                            SETR(12, r12);
+                            SETR(13, r13);
+                            SETR(14, r14);
+                            SETSP((sp - 84));
+                            SETPR(0x06054BD4);
+                            SETIN(0, r0);
+                            r0 = GCALL3(r13, r9, 1, r6);
+                        } else {
+                            if (r0 == 3) {
+                                ST32((sp - 88), 0x060B2528);
+                                SETR(8, r8);
+                                SETR(9, r9);
+                                SETR(11, r11);
+                                SETR(12, r12);
+                                SETR(13, r13);
+                                SETR(14, r14);
+                                SETSP((sp - 88));
+                                SETPR(0x06054B72);
+                                SETIN(0, r0);
+                                r0 = GCALL0(r14);
+                                SETSP((sp - 84));
+                                SETR(8, r8);
+                                SETR(9, r9);
+                                SETR(11, r11);
+                                SETR(12, r12);
+                                SETR(13, r13);
+                                SETR(14, r14);
+                                SETPR(0x06054B7C);
+                                SETIN(0, r0);
+                                r0 = GCALL3(r13, 16, 1, 0);
+                                r6 = 1;
+                                SETR(8, r8);
+                                SETR(9, r9);
+                                SETR(11, r11);
+                                SETR(12, r12);
+                                SETR(13, r13);
+                                SETR(14, r14);
+                                SETSP((sp - 84));
+                                SETPR(0x06054BD4);
+                                SETIN(0, r0);
+                                r0 = GCALL3(r13, r9, 1, r6);
+                            } else {
+                                if (r0 == 4) {
+                                    ST32((sp - 88), 0x060B2538);
+                                    SETR(8, r8);
+                                    SETR(9, r9);
+                                    SETR(11, r11);
+                                    SETR(12, r12);
+                                    SETR(13, r13);
+                                    SETR(14, r14);
+                                    SETSP((sp - 88));
+                                    SETPR(0x06054B86);
+                                    SETIN(0, r0);
+                                    r0 = GCALL0(r14);
+                                    SETSP((sp - 84));
+                                    SETR(8, r8);
+                                    SETR(9, r9);
+                                    SETR(11, r11);
+                                    SETR(12, r12);
+                                    SETR(13, r13);
+                                    SETR(14, r14);
+                                    SETPR(0x06054B90);
+                                    SETIN(0, r0);
+                                    r0 = GCALL3(r13, 17, 1, 0);
+                                    r6 = 1;
+                                    SETR(8, r8);
+                                    SETR(9, r9);
+                                    SETR(11, r11);
+                                    SETR(12, r12);
+                                    SETR(13, r13);
+                                    SETR(14, r14);
+                                    SETSP((sp - 84));
+                                    SETPR(0x06054BD4);
+                                    SETIN(0, r0);
+                                    r0 = GCALL3(r13, r9, 1, r6);
+                                } else {
+                                    if (r0 == 5) {
+                                        ST32((sp - 88), 0x060B2548);
+                                        SETR(8, r8);
+                                        SETR(9, r9);
+                                        SETR(11, r11);
+                                        SETR(12, r12);
+                                        SETR(13, r13);
+                                        SETR(14, r14);
+                                        SETSP((sp - 88));
+                                        SETPR(0x06054B9A);
+                                        SETIN(0, r0);
+                                        r0 = GCALL0(r14);
+                                        SETSP((sp - 84));
+                                        SETR(8, r8);
+                                        SETR(9, r9);
+                                        SETR(11, r11);
+                                        SETR(12, r12);
+                                        SETR(13, r13);
+                                        SETR(14, r14);
+                                        SETPR(0x06054BA4);
+                                        SETIN(0, r0);
+                                        r0 = GCALL3(r13, 18, 1, 0);
+                                        r6 = 1;
+                                        SETR(8, r8);
+                                        SETR(9, r9);
+                                        SETR(11, r11);
+                                        SETR(12, r12);
+                                        SETR(13, r13);
+                                        SETR(14, r14);
+                                        SETSP((sp - 84));
+                                        SETPR(0x06054BD4);
+                                        SETIN(0, r0);
+                                        r0 = GCALL3(r13, r9, 1, r6);
+                                    } else {
+                                        if (r0 == 6) {
+                                            ST32((sp - 88), 0x060B2558);
+                                            SETR(8, r8);
+                                            SETR(9, r9);
+                                            SETR(11, r11);
+                                            SETR(12, r12);
+                                            SETR(13, r13);
+                                            SETR(14, r14);
+                                            SETSP((sp - 88));
+                                            SETPR(0x06054BAE);
+                                            SETIN(0, r0);
+                                            r0 = GCALL0(r14);
+                                            SETSP((sp - 84));
+                                            SETR(8, r8);
+                                            SETR(9, r9);
+                                            SETR(11, r11);
+                                            SETR(12, r12);
+                                            SETR(13, r13);
+                                            SETR(14, r14);
+                                            SETPR(0x06054BB8);
+                                            SETIN(0, r0);
+                                            r0 = GCALL3(r13, 21, 1, 0);
+                                            r6 = 1;
+                                            SETR(8, r8);
+                                            SETR(9, r9);
+                                            SETR(11, r11);
+                                            SETR(12, r12);
+                                            SETR(13, r13);
+                                            SETR(14, r14);
+                                            SETSP((sp - 84));
+                                            SETPR(0x06054BD4);
+                                            SETIN(0, r0);
+                                            r0 = GCALL3(r13, r9, 1, r6);
+                                        } else {
+                                            if (r0 == 7) {
+                                                ST32((sp - 88), 0x060B2568);
+                                                SETR(8, r8);
+                                                SETR(9, r9);
+                                                SETR(11, r11);
+                                                SETR(12, r12);
+                                                SETR(13, r13);
+                                                SETR(14, r14);
+                                                SETSP((sp - 88));
+                                                SETPR(0x06054BC2);
+                                                SETIN(0, r0);
+                                                r0 = GCALL0(r14);
+                                                SETSP((sp - 84));
+                                                SETR(8, r8);
+                                                SETR(9, r9);
+                                                SETR(11, r11);
+                                                SETR(12, r12);
+                                                SETR(13, r13);
+                                                SETR(14, r14);
+                                                SETPR(0x06054BCC);
+                                                SETIN(0, r0);
+                                                r0 = GCALL3(r13, 22, 1, 0);
+                                                r6 = 1;
+                                                SETR(8, r8);
+                                                SETR(9, r9);
+                                                SETR(11, r11);
+                                                SETR(12, r12);
+                                                SETR(13, r13);
+                                                SETR(14, r14);
+                                                SETSP((sp - 84));
+                                                SETPR(0x06054BD4);
+                                                SETIN(0, r0);
+                                                r0 = GCALL3(r13, r9, 1, r6);
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            SETSP((sp - 84));
+            SETIN(0, r0);
+            r0 = GCALL3(r12, 32, 3, 18);
+            ST32((sp - 88), 0x060B2578);
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 88));
+            SETPR(0x06054BE2);
+            SETIN(0, r0);
+            r0 = GCALL0(r14);
+            SETSP((sp - 88));
+            SETIN(0, r0);
+            r0 = GCALL3(r12, 32, 3, 19);
+            ST32((sp - 92), 0x060B2580);
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 92));
+            SETPR(0x06054BF0);
+            SETIN(0, r0);
+            r0 = GCALL0(r14);
+            SETSP((sp - 84));
+            r10 = r11;
+            do {
+                SETSP((sp - 84));
+                r0 = GCALL2(0x0609EEA8, (sp - 36), r10);
+                r5 = (((r10 & 255) << 1) + (r10 & 255)) + 10;
+                ST16(sp - 84, r5);
+                SETSP((sp - 84));
+                SETIN(0, r0);
+                r0 = GCALL3(r12, 32, r5, 18);
+                r3 = LD8(50 + (sp - 84));
+                ST32((sp - 88), (r3 & 255));
+                ST32((sp - 92), 0x060B2588);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 92));
+                SETPR(0x06054C1E);
+                SETIN(0, 50);
+                r0 = GCALL0(r14);
+                r0 = LD16(sp - 84);
+                SETSP((sp - 92));
+                SETIN(0, r0);
+                r0 = GCALL3(r12, 32, r0, 19);
+                r3 = LD16(56 + (sp - 92));
+                ST32((sp - 96), (r3 & 0xFFFF));
+                ST32((sp - 100), 0x060B2588);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 100));
+                SETPR(0x06054C36);
+                SETIN(0, 56);
+                r0 = GCALL0(r14);
+                r10 = r10 + 1;
+                SETSP((sp - 84));
+            } while (AGAIN(!((r10 & 255) >= 8)));
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 84));
+            SETPR(0x06054C48);
+            c2008 = R(8);
+            SETR(8, r8);
+            c2009 = R(9);
+            SETR(9, r9);
+            c2010 = R(10);
+            SETR(10, r10);
+            c2011 = R(11);
+            SETR(11, r11);
+            c2012 = R(12);
+            SETR(12, r12);
+            r0 = GCALL1(0x06006D36, 2);
+            SETR(8, c2008);
+            SETR(9, c2009);
+            SETR(10, c2010);
+            SETR(11, c2011);
+            SETR(12, c2012);
+            POLL();
+            continue;
+        } else {
+            break;
+        }
+        POLL();
+    }
+    SETSP((sp - 84));
+    r0 = GCALL2(0x0600A8F4, 32, 0x2000);
+    r0 = LD16(sp - 60);
+    if (r0 >= 0) {
+        r0 = LD16(sp - 60);
+        SETSP((sp - 84));
+        r0 = GCALL1(0x06009A3A, r0);
+    }
+    SETSP((sp - 84));
+    r0 = GCALL0(0x06009CC8);
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06054D08(int r4, int r5, int r6, int r7)
+{
+    int r0;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    r0 = GCALL0(0x06033198);
+    r0 = GCALL1(0x06052A00, 3);
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP1(0x06029582, 0x77F);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06054D5C(int r4, int r5, int r6, int r7)
+{
+    int r0, r8, r9, r10, r11, r12;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06054D66);
+    r0 = GCALL0(0x0600ADAE);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06054D6C);
+    r0 = GCALL0(0x0600ADCE);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06054D72);
+    r0 = GCALL0(0x06030E20);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06054D78);
+    r0 = GCALL0(0x060528A4);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06054D80);
+    r0 = GCALL2(0x06009B62, 2, 0);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06054D88);
+    r0 = GCALL1(0x06029582, 0xB66);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06054D8E);
+    r0 = GCALL0(0x06053AB0);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06054D96);
+    r0 = GCALL2(0x06053D40, -1, 16);
+    r0 = GCALL1(0x0600AC1E, 4);
+    r0 = GCALL1(0x06008A96, 1);
+    r0 = GCALL2(0x06008ECA, 7, 128);
+    r0 = GCALL0(0x06054350);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06054DB4);
+    r0 = GCALL0(0x06053BF0);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06054DBC);
+    r0 = GCALL2(0x06053D8E, -1, 64);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06054DC4);
+    r0 = GCALL1(0x06006D36, 240);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06054DCC);
+    r0 = GCALL2(0x06029CA4, -1, 30);
+    GCALL3(0x0600A49C, 0x05E20000, 0, 32);
+    r0 = GCALL2(0x0600A8F4, 4, 0x1000);
+    r0 = GCALL2(0x0600A8F4, 8, 0x1000);
+    r0 = GCALL2(0x0600A8F4, 16, 0x2FFE);
+    r0 = GCALL2(0x0600A8F4, 32, 0x2FFE);
+    r0 = GCALL2(0x0609BBC0, 29, 0);
+    r0 = GCALL0(0x06009C2C);
+    SETPR(LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP0(0x0600ADAE);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+void f06054F10(void)
+{
+    int r0, r1, r8, r9, r10, r11, r12;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    r1 = LD8(0x060C17DD);
+    if (!((r1 & r1) == 0)) {
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 4));
+        SETPR(0x06054F20);
+        r0 = GCALL0(0x0600ADAE);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 4));
+        SETPR(0x06054F26);
+        r0 = GCALL0(0x0600ADCE);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 4));
+        SETPR(0x06054F2C);
+        r0 = GCALL0(0x06030E20);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 4));
+        SETPR(0x06054F30);
+        r0 = GCALL0(0x06054F4E);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 4));
+        SETPR(0x06054F34);
+        r0 = GCALL0(0x06054F84);
+        SETSP((sp - 4));
+        r0 = GCALL2(0x0600A8F4, 4, 0x1000);
+        SETSP((sp - 4));
+        SETPR(0x06054F42);
+        r0 = GCALL0(0x0600ADAE);
+        ST8(0x060C17DD, 0);
+    }
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06054F4E(int r4, int r5, int r6, int r7)
+{
+    int r0, r8, r9, r10, r11, r12, c2010, c2011, c2012;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    r0 = GCALL1(0x06008A96, 1);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06054F5C);
+    r0 = GCALL1(0x060094DE, 4);
+    r0 = GCALL1(0x06008ECE, 8);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06054F6A);
+    r0 = GCALL2(0x060095D6, 4, 4);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06054F72);
+    r0 = GCALL2(0x06029BD0, -1, 16);
+    SETPR(0x06054F7A);
+    c2010 = R(10);
+    SETR(10, r10);
+    c2011 = R(11);
+    SETR(11, r11);
+    c2012 = R(12);
+    SETR(12, r12);
+    r0 = GCALL1(0x06006D36, 180);
+    SETR(10, c2010);
+    SETR(11, c2011);
+    SETR(12, c2012);
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    POLL();
+    UNFRAME(sp);
+    r0 = GJUMP2(0x06053D40, -1, 64);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06054F84(int r4, int r5, int r6, int r7)
+{
+    int r0, r8, r9, r10, r11, r12;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    r0 = GCALL1(0x06008A96, 1);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06054F92);
+    r0 = GCALL1(0x060094DE, 3);
+    r0 = GCALL1(0x06008ECE, 5);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06054FA0);
+    r0 = GCALL2(0x060095D6, 3, 4);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06054FA8);
+    r0 = GCALL2(0x06053D8E, -1, 64);
+    SETR(9, r9);
+    SETPR(0x06054FAE);
+    r0 = GCALL1(0x06052048, 30);
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP2(0x06029CA4, -1, 16);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060550E8(int r4, int r5, int r6, int r7)
+{
+    int r0, r8, r9, r10, r11, r12, r13, r14, c2008, c2009, c2010, c2011, c2012, c2013;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    r14 = r4;
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    r4 = r5 & 0xFFFF;
+    ST32((sp - 12), PR());
+    SETSP((sp - 12));
+    r13 = 0xFFFF + r14;
+    if (!(r4 == 1)) {
+        r0 = r4;
+        if (!(r0 == 2)) {
+            SETPR(LD32((sp - 12)));
+            SETSP((sp - 8));
+            SETR(13, LD32((sp - 8)));
+            SETSP((sp - 4));
+            SETR(14, LD32((sp - 4)));
+            SETSP(sp);
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            return r0;
+        } else {
+            r0 = r14 & 0xFFFF;
+            if ((r0 & r0) == 0) {
+                SETPR(LD32((sp - 12)));
+                SETSP((sp - 8));
+                SETR(13, LD32((sp - 8)));
+                SETSP((sp - 4));
+                SETR(14, LD32((sp - 4)));
+                SETSP(sp);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                return r0;
+            } else {
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETSP((sp - 12));
+                SETPR(0x06055134);
+                r0 = GCALL4(0x0604FA76, (r14 + 1), 0, 0, r7);
+                r0 = r0 & 0xFFFF;
+                if ((r0 & r0) == 0) {
+                    SETPR(LD32((sp - 12)));
+                    SETSP((sp - 8));
+                    SETR(13, LD32((sp - 8)));
+                    SETSP((sp - 4));
+                    SETR(14, LD32((sp - 4)));
+                    SETSP(sp);
+                    SETR(8, r8);
+                    SETR(9, r9);
+                    SETR(10, r10);
+                    SETR(11, r11);
+                    SETR(12, r12);
+                    return r0;
+                } else {
+                    SETR(13, r13);
+                    SETSP((sp - 12));
+                    SETPR(0x06055140);
+                    c2008 = R(8);
+                    SETR(8, r8);
+                    c2009 = R(9);
+                    SETR(9, r9);
+                    c2010 = R(10);
+                    SETR(10, r10);
+                    c2011 = R(11);
+                    SETR(11, r11);
+                    c2012 = R(12);
+                    SETR(12, r12);
+                    c2013 = R(13);
+                    SETR(13, r13);
+                    r0 = GCALL1(0x060502E0, r13);
+                    SETR(8, c2008);
+                    SETR(9, c2009);
+                    SETR(10, c2010);
+                    SETR(11, c2011);
+                    SETR(12, c2012);
+                    SETR(13, c2013);
+                    if (!((r0 & r0) == 0)) {
+                        SETPR(LD32((sp - 12)));
+                        SETSP((sp - 8));
+                        SETR(13, LD32((sp - 8)));
+                        SETSP((sp - 4));
+                        SETR(14, LD32((sp - 4)));
+                        SETSP(sp);
+                        SETR(8, r8);
+                        SETR(9, r9);
+                        SETR(10, r10);
+                        SETR(11, r11);
+                        SETR(12, r12);
+                        return r0;
+                    } else {
+                        SETSP((sp - 12));
+                        r0 = GCALL1(0x060501F4, r13);
+                        SETPR(LD32((sp - 12)));
+                        SETSP((sp - 8));
+                        SETR(13, LD32((sp - 8)));
+                        SETSP((sp - 4));
+                        SETR(14, LD32((sp - 4)));
+                        SETSP(sp);
+                        POLL();
+                        UNFRAME(sp);
+                        r0 = GJUMP0(0x06050036);
+                        return r0;
+                    }
+                }
+            }
+        }
+    } else {
+        r0 = r14 & 0xFFFF;
+        if (!((r0 & r0) == 0)) {
+            SETSP((sp - 12));
+            r0 = GCALL0(0x0604FE7C);
+            SETSP((sp - 12));
+            r0 = GCALL1(0x060501F4, r13);
+            SETR(14, r14);
+            SETSP((sp - 12));
+            SETPR(0x06055114);
+            c2008 = R(8);
+            SETR(8, r8);
+            c2009 = R(9);
+            SETR(9, r9);
+            c2010 = R(10);
+            SETR(10, r10);
+            c2011 = R(11);
+            SETR(11, r11);
+            c2012 = R(12);
+            SETR(12, r12);
+            c2013 = R(13);
+            SETR(13, r13);
+            r0 = GCALL1(0x06050262, r13);
+            SETR(8, c2008);
+            SETR(9, c2009);
+            SETR(10, c2010);
+            SETR(11, c2011);
+            SETR(12, c2012);
+            SETR(13, c2013);
+            r0 = 0x060C1844;
+            ST8(0x060C1844 + ((r14 & 0xFFFF) - 1), 6);
+        }
+        SETPR(LD32((sp - 12)));
+        SETSP((sp - 8));
+        SETR(13, LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        return r0;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605517C(void)
+{
+    int r0, r1, r2, r3, r8, r9, r10, r11, r12, r13, r14, c2009, c2010;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r8 = R(8);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), PR());
+    SETSP((sp - 28));
+    SETR(8, r8);
+    SETR(10, r10);
+    SETPR(0x06055190);
+    r0 = GCALL0(0x06036E82);
+    SETR(8, r8);
+    SETR(10, r10);
+    SETPR(0x06055196);
+    r0 = GCALL0(0x06036938);
+    SETR(8, r8);
+    SETPR(0x0605519C);
+    c2010 = R(10);
+    SETR(10, r10);
+    r0 = GCALL0(0x06050320);
+    SETR(10, c2010);
+    r0 = GCALL0(0x06036BCA);
+    r11 = 229;
+    ST32((sp - 32), 0);
+    ST32((sp - 36), 0);
+    SETSP((sp - 36));
+    r0 = GCALL4(0x06035D36, 229, 0, 220, 0);
+    r3 = (short)(((((r0 & 0xFFFF) << 1) + (r0 & 0xFFFF)) << 2) << 1);
+    r1 = LD32(0x060EC484 + r3);
+    ST32(0x060EC484 + r3, (r1 | 0x8030));
+    ST32((sp - 40), 0x06055616);
+    ST32((sp - 44), 4);
+    SETR(8, r8);
+    SETR(11, 229);
+    SETR(12, 255);
+    SETR(13, 220);
+    SETR(14, 0x06035D36);
+    SETSP((sp - 44));
+    SETPR(0x060551E6);
+    r0 = GCALL4(0x06035D36, 220, 1, 255, 2);
+    ST32((sp - 48), 0x06055616);
+    ST32((sp - 52), 7);
+    SETR(8, r8);
+    SETR(11, 229);
+    SETR(12, 255);
+    SETR(13, 220);
+    SETR(14, 0x06035D36);
+    SETSP((sp - 52));
+    SETPR(0x060551F8);
+    r0 = GCALL4(0x06035D36, 220, 2, 255, 2);
+    ST32((sp - 56), 0x06055616);
+    ST32((sp - 60), 20);
+    SETR(8, r8);
+    SETR(11, 229);
+    SETR(12, 255);
+    SETR(13, 220);
+    SETR(14, 0x06035D36);
+    SETSP((sp - 60));
+    SETPR(0x0605520A);
+    r0 = GCALL4(0x06035D36, 220, 3, 255, 2);
+    ST32((sp - 64), 0x06055616);
+    ST32((sp - 68), 23);
+    SETR(8, r8);
+    SETR(11, 229);
+    SETSP((sp - 68));
+    SETPR(0x0605521C);
+    r0 = GCALL4(0x06035D36, 220, 4, 255, 2);
+    SETSP((sp - 28));
+    r0 = GCALL1(0x0605548C, 1);
+    SETR(8, r8);
+    SETR(11, 229);
+    SETPR(0x06055228);
+    r0 = GCALL1(0x06036722, 229);
+    SETR(8, r8);
+    SETR(11, 229);
+    SETPR(0x0605522E);
+    r0 = GCALL0(0x06036EB6);
+    r9 = (int)0x80000000;
+    r10 = 0x100;
+    r12 = 0x060D7E68;
+    r14 = 0x060C1048;
+    while (1) {
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, r14);
+        SETSP((sp - 28));
+        SETPR(0x0605523A);
+        c2009 = R(9);
+        SETR(9, r9);
+        c2010 = R(10);
+        SETR(10, r10);
+        r0 = GCALL1(0x06055556, 1);
+        SETR(9, c2009);
+        SETR(10, c2010);
+        r13 = (short)r0;
+        if ((r13 & r13) == 0) {
+            if ((r13 & r13) == 0) {
+                break;
+            } else {
+                r3 = LD16(0x060D7E68);
+                if (((r3 & 0xFFFF) & 0x400) == 0) {
+                    POLL();
+                    continue;
+                } else {
+                    break;
+                }
+            }
+        } else {
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 28));
+            SETPR(0x06055244);
+            r0 = GCALL1(0x06055718, r13);
+            if ((r0 & r0) == 0) {
+                if ((r13 & r13) == 0) {
+                    break;
+                } else {
+                    r3 = LD16(0x060D7E68);
+                    if (((r3 & 0xFFFF) & 0x400) == 0) {
+                        POLL();
+                        continue;
+                    } else {
+                        break;
+                    }
+                }
+            } else {
+                r3 = LD16(r12);
+                ST16(r12, (r3 | r10));
+                r2 = LD32(r14);
+                ST32(r14, (r2 | r9));
+                break;
+            }
+        }
+        POLL();
+    }
+    r1 = LD16(r12);
+    if (((r1 & 0xFFFF) & 0x500) == 0) {
+        SETR(11, r11);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 28));
+        SETPR(0x060552B4);
+        r0 = GCALL0(0x06036EF4);
+        SETSP((sp - 28));
+        r0 = GCALL1(0x06036778, r11);
+        SETSP((sp - 28));
+        r0 = GCALL0(0x06036BCA);
+        SETSP((sp - 28));
+        r0 = GCALL0(0x06033A30);
+        SETSP((sp - 28));
+        r0 = GCALL0(0x06033A38);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 28));
+        SETPR(0x060552D2);
+        r0 = GCALL1(0x06036722, 109);
+        SETSP((sp - 28));
+        r0 = GCALL0(0x06033C9C);
+        SETSP((sp - 28));
+        GCALL0(0x06035926);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 28));
+        SETPR(0x060552E4);
+        r0 = GCALL0(0x06036E54);
+        r2 = LD32(r14);
+        ST32(r14, ((r2 & -193) | 64));
+    }
+    SETPR(LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r13;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06055330(void)
+{
+    int r0, r1, r3, r8, r9, r10, r14, c2008, c2009, c2010;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    SETR(10, r10);
+    SETPR(0x06055346);
+    r0 = GCALL0(0x06036EF4);
+    r8 = 0x06036778;
+    r0 = GCALL1(0x06036778, 209);
+    SETR(8, 0x06036778);
+    SETPR(0x06055354);
+    c2010 = R(10);
+    SETR(10, r10);
+    r0 = GCALL0(0x06050320);
+    SETR(10, c2010);
+    r9 = 0x06036BCA;
+    r0 = GCALL0(0x06036BCA);
+    r10 = 229;
+    ST32((sp - 36), 0);
+    ST32((sp - 40), 0);
+    SETSP((sp - 40));
+    r0 = GCALL4(0x06035D36, 229, 0, 220, 0);
+    r3 = (short)(((((r0 & 0xFFFF) << 1) + (r0 & 0xFFFF)) << 2) << 1);
+    r1 = LD32(0x060EC484 + r3);
+    ST32(0x060EC484 + r3, (r1 | 0x8030));
+    ST32((sp - 44), 0x06055616);
+    ST32((sp - 48), 4);
+    SETSP((sp - 48));
+    r0 = GCALL4(0x06035D36, 220, 1, 255, 2);
+    ST32((sp - 52), 0x06055616);
+    ST32((sp - 56), 7);
+    SETSP((sp - 56));
+    r0 = GCALL4(0x06035D36, 220, 2, 255, 2);
+    ST32((sp - 60), 0x06055616);
+    ST32((sp - 64), 20);
+    SETSP((sp - 64));
+    r0 = GCALL4(0x06035D36, 220, 3, 255, 2);
+    ST32((sp - 68), 0x06055616);
+    ST32((sp - 72), 23);
+    SETSP((sp - 72));
+    r0 = GCALL4(0x06035D36, 220, 4, 255, 2);
+    SETSP((sp - 32));
+    r0 = GCALL1(0x0605548C, 0);
+    SETR(8, 0x06036778);
+    SETR(9, 0x06036BCA);
+    SETR(10, 229);
+    SETPR(0x060553E0);
+    r0 = GCALL1(0x06036722, 229);
+    SETR(8, 0x06036778);
+    SETR(9, 0x06036BCA);
+    SETR(10, 229);
+    SETPR(0x060553E6);
+    r0 = GCALL0(0x06036EB6);
+    do {
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETSP((sp - 32));
+        SETPR(0x060553EA);
+        c2008 = R(8);
+        SETR(8, r8);
+        c2009 = R(9);
+        SETR(9, r9);
+        c2010 = R(10);
+        SETR(10, r10);
+        r0 = GCALL1(0x06055556, 0);
+        SETR(8, c2008);
+        SETR(9, c2009);
+        SETR(10, c2010);
+        r14 = (short)r0;
+        if (!((r14 & r14) == 0)) {
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(14, r14);
+            SETSP((sp - 32));
+            SETPR(0x060553F4);
+            r0 = GCALL1(0x06055718, r14);
+        }
+    } while (AGAIN(!((r14 & r14) == 0)));
+    r3 = LD16(0x060D7E68);
+    if (!(((r3 & 0xFFFF) & 0x400) == 0)) {
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(14, r14);
+        SETSP((sp - 32));
+        SETPR(0x06055432);
+        c2009 = R(9);
+        SETR(9, r9);
+        r0 = GCALL2(0x06029CA4, -1, 15);
+        SETR(9, c2009);
+        SETSP((sp - 32));
+        SETIN(0, r0);
+        r0 = GCALL1(r8, r10);
+        SETSP((sp - 32));
+        SETIN(0, r0);
+        r0 = GCALL0(r9);
+    } else {
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(14, r14);
+        SETSP((sp - 32));
+        SETPR(0x0605540A);
+        r0 = GCALL0(0x06036EF4);
+        SETSP((sp - 32));
+        SETIN(0, r0);
+        r0 = GCALL1(r8, r10);
+        SETSP((sp - 32));
+        SETIN(0, r0);
+        r0 = GCALL0(r9);
+        SETSP((sp - 32));
+        r0 = GCALL0(0x060563EC);
+        SETR(14, r14);
+        SETSP((sp - 32));
+        SETPR(0x06055420);
+        r0 = GCALL1(0x06036722, 209);
+        SETR(14, r14);
+        SETSP((sp - 32));
+        SETPR(0x06055426);
+        r0 = GCALL0(0x06036EB6);
+    }
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r14;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06055556(int r4)
+{
+    int r0, r1, r5, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), PR());
+    SETSP((sp - 12));
+    r0 = GCALL1(0x0605548C, r4);
+    r0 = GCALL2(0x060359B0, 220, 0);
+    r0 = GCALL3(0x0603666E, 229, 0, 220);
+    SETR(13, 220);
+    SETPR(0x0605557A);
+    r0 = GCALL1(0x06035E94, r0);
+    r14 = r0;
+    SETR(14, r14);
+    SETPR(0x06055582);
+    r0 = GCALL1(0x06056594, 220);
+    r0 = LD16(0x060C185C);
+    r0 = LD16(((short)((((r0 << 1) + r0) << 2) << 1)) + 0x060EC47A);
+    r0 = r0 & 0xFFFF;
+    r5 = 0;
+    if (r0 == 1) {
+        r14 = 1;
+    } else {
+        if (r0 == 2) {
+            r14 = 2;
+        } else {
+            if (r0 == 3) {
+                r14 = r5;
+            } else {
+                if (r0 == 4) {
+                    r14 = r5;
+                    r0 = LD16(0x060D7E68);
+                    ST16(0x060D7E68, (r0 | 0x400));
+                    ST16(0x060BF5EA, 3);
+                    r1 = LD32(0x060C1048);
+                    ST32(0x060C1048, (r1 | ((int)0x80000000)));
+                }
+            }
+        }
+    }
+    SETPR(LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r14;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06055718(int r4)
+{
+    int r0, r2, r3, r6, r8, r9, r10, r11, r12, r13, r14, c2008, c2009, c2010, c2011, c2012;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    r11 = r4;
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    SETSP((sp - 176));
+    r12 = (sp - 176) + 12;
+    r0 = GCALL2(0x06038178, 60, r12);
+    r13 = (sp - 176) + 8;
+    r0 = GCALL2(0x06038178, 1, r13);
+    r8 = 0x060382B6;
+    r0 = GCALL1(0x060382B6, r12);
+    SETR(8, 0x060382B6);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETPR(0x06055750);
+    r0 = GCALL0(0x060558A0);
+    r14 = 0;
+    r4 = 3;
+    while (1) {
+        if (!((r11 & 0xFFFF) == 1)) {
+            r0 = LD8(0x060C1844 + r14);
+            if ((r0 & 255) == 6) {
+                break;
+            } else {
+                r14 = r14 + 1;
+                if (!(r14 >= r4)) {
+                    POLL();
+                    continue;
+                } else {
+                    break;
+                }
+            }
+        } else {
+            r0 = LD8(0x060C1844 + r14);
+            if ((r0 & 255) == 5) {
+                break;
+            } else {
+                r0 = LD8(0x060C1844 + r14);
+                if ((r0 & 255) == 6) {
+                    break;
+                } else {
+                    r14 = r14 + 1;
+                    if (!(r14 >= r4)) {
+                        POLL();
+                        continue;
+                    } else {
+                        break;
+                    }
+                }
+            }
+        }
+        POLL();
+    }
+    r6 = r11;
+    if (r14 >= r4) {
+        r14 = 0;
+    }
+    SETR(8, r8);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 176));
+    SETPR(0x06055782);
+    r0 = GCALL3(0x060558D4, r14, r12, r6);
+    r10 = 0x06006D36;
+    r9 = -256;
+    do {
+        SETSP((sp - 176));
+        GCALL1(0x06036E1A, r9);
+        SETSP((sp - 176));
+        SETIN(0, r0);
+        r0 = GCALL1(r8, r12);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 176));
+        SETPR(0x06055794);
+        SETIN(0, r0);
+        r0 = GCALL1(r10, 2);
+        r9 = r9 + 16;
+    } while (AGAIN(!(r9 > 0)));
+    SETR(8, r8);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 176));
+    SETPR(0x060557A0);
+    r0 = GCALL2(0x06055CF4, r13, r14);
+    ST32(sp - 176, 0x260060B0);
+    r9 = 0x0600996A;
+    while (1) {
+        r4 = LD32(sp - 176);
+        r4 = LD16(r4);
+        ST32(sp - 172, r14);
+        SETSP((sp - 176));
+        r0 = GCALL3(0x06055644, (r4 & 0xFFFF), r14, r11);
+        r2 = LD32(sp - 172);
+        r14 = r0 & 0xFFFF;
+        if (!(r14 == r2)) {
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 176));
+            SETPR(0x060557C2);
+            r0 = GCALL2(0x06055CF4, r13, r14);
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 176));
+            SETPR(0x060557CA);
+            r0 = GCALL3(0x060558D4, r14, r12, r11);
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 176));
+            SETPR(0x060557D0);
+            SETIN(0, r0);
+            r0 = GCALL1(r9, 4);
+        }
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 176));
+        SETPR(0x060557D4);
+        SETIN(0, r0);
+        r0 = GCALL1(r10, 2);
+        r2 = LD32(sp - 176);
+        r3 = LD16(r2);
+        if (((r3 & 0xFFFF) & 0xE00) == 0) {
+            r3 = LD32(sp - 176);
+            r2 = LD16(r3);
+            if (((r2 & 0xFFFF) & 0x100) == 0) {
+                POLL();
+                continue;
+            } else {
+                ST32(sp - 176, 0);
+                SETR(8, r8);
+                SETR(10, r10);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETSP((sp - 176));
+                SETPR(0x06055856);
+                SETIN(0, r0);
+                r0 = GCALL1(r9, 6);
+                r4 = LD16(r13);
+                SETR(8, r8);
+                SETR(10, r10);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETSP((sp - 176));
+                SETPR(0x0605585E);
+                r0 = GCALL2(0x06068A8E, r4, 0);
+                break;
+            }
+        } else {
+            r4 = LD8(0x060C1844 + r14);
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 176));
+            SETPR(0x060557EA);
+            c2008 = R(8);
+            SETR(8, r8);
+            c2009 = R(9);
+            SETR(9, r9);
+            c2010 = R(10);
+            SETR(10, r10);
+            r0 = GCALL2(0x06055EC4, (r4 & 255), r11);
+            SETR(8, c2008);
+            SETR(9, c2009);
+            SETR(10, c2010);
+            if (((r0 & 0xFFFF) & (r0 & 0xFFFF)) == 0) {
+                r3 = LD32(sp - 176);
+                r2 = LD16(r3);
+                if (((r2 & 0xFFFF) & 0x100) == 0) {
+                    POLL();
+                    continue;
+                } else {
+                    ST32(sp - 176, 0);
+                    SETR(8, r8);
+                    SETR(10, r10);
+                    SETR(12, r12);
+                    SETR(13, r13);
+                    SETSP((sp - 176));
+                    SETPR(0x06055856);
+                    SETIN(0, r0);
+                    r0 = GCALL1(r9, 6);
+                    r4 = LD16(r13);
+                    SETR(8, r8);
+                    SETR(10, r10);
+                    SETR(12, r12);
+                    SETR(13, r13);
+                    SETSP((sp - 176));
+                    SETPR(0x0605585E);
+                    r0 = GCALL2(0x06068A8E, r4, 0);
+                    break;
+                }
+            } else {
+                r4 = LD16(r13);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 176));
+                SETPR(0x060557F8);
+                r0 = GCALL2(0x06068A8E, r4, 0x145);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 176));
+                SETPR(0x060557FE);
+                SETIN(0, r0);
+                r0 = GCALL1(r9, 5);
+                r4 = r14 + 1;
+                ST32(sp - 176, r4);
+                SETR(8, r8);
+                SETR(10, r10);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETSP((sp - 176));
+                SETPR(0x06055808);
+                c2008 = R(8);
+                SETR(8, r8);
+                c2009 = R(9);
+                SETR(9, r9);
+                c2010 = R(10);
+                SETR(10, r10);
+                c2011 = R(11);
+                SETR(11, r11);
+                c2012 = R(12);
+                SETR(12, r12);
+                r0 = GCALL2(0x060550E8, r4, r11);
+                SETR(8, c2008);
+                SETR(9, c2009);
+                SETR(10, c2010);
+                SETR(11, c2011);
+                SETR(12, c2012);
+                SETR(8, r8);
+                SETR(10, r10);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETSP((sp - 176));
+                SETPR(0x0605580C);
+                SETIN(0, r0);
+                r0 = GCALL1(r10, 30);
+                break;
+            }
+        }
+        POLL();
+    }
+    r14 = 0;
+    r11 = 0x06038268;
+    do {
+        SETSP((sp - 176));
+        GCALL1(0x06036E1A, r14);
+        SETSP((sp - 176));
+        SETIN(0, r0);
+        r0 = GCALL1(r8, r12);
+        SETR(8, r8);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 176));
+        SETPR(0x06055874);
+        SETIN(0, r0);
+        r0 = GCALL1(r11, r13);
+        SETR(8, r8);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 176));
+        SETPR(0x06055878);
+        SETIN(0, r0);
+        r0 = GCALL1(r10, 2);
+        r14 = r14 - 16;
+    } while (AGAIN(r14 >= -256));
+    SETR(11, r11);
+    SETR(12, r12);
+    SETSP((sp - 176));
+    SETPR(0x06055884);
+    SETIN(0, r0);
+    r0 = GCALL1(r11, r13);
+    SETSP((sp - 176));
+    SETPR(0x06055888);
+    SETIN(0, r0);
+    r0 = GCALL1(r11, r12);
+    r0 = LD32(sp - 176);
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060558D4(int r4, int r5, int r6, int r7)
+{
+    int r0, r2, r3, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    r14 = r5;
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), PR());
+    SETSP((sp - 12));
+    r13 = r4;
+    SETSP((sp - 16));
+    ST16(sp - 16, r6);
+    r6 = LD16(sp - 16);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETPR(0x060558EA);
+    r0 = GCALL3(0x0605595C, r13, r14, r6);
+    r5 = (r13 & 0xFFFF) + 0x060C1844;
+    r0 = LD8(r5);
+    if (!((r0 & 255) == 6)) {
+        r0 = LD8(r5);
+        r4 = r14 + 10;
+        if (!((r0 & 255) == 4)) {
+            SETSP((sp - 12));
+            SETPR(LD32((sp - 12)));
+            SETSP((sp - 8));
+            SETR(13, LD32((sp - 8)));
+            SETSP((sp - 4));
+            SETR(14, LD32((sp - 4)));
+            SETSP(sp);
+            UNFRAME(sp);
+            r0 = GJUMP1(0x06038370, r4);
+            return r0;
+        } else {
+            SETSP((sp - 12));
+            SETPR(LD32((sp - 12)));
+            SETSP((sp - 8));
+            SETR(13, LD32((sp - 8)));
+            SETSP((sp - 4));
+            SETR(14, LD32((sp - 4)));
+            SETSP(sp);
+            UNFRAME(sp);
+            r0 = GJUMP1(0x06038370, r4);
+            return r0;
+        }
+    } else {
+        r5 = r14;
+        r4 = r13;
+        SETSP((sp - 12));
+        SETPR(LD32((sp - 12)));
+        SETSP((sp - 8));
+        SETR(13, LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        ST32((sp - 4), r14);
+        ST32((sp - 8), r13);
+        ST32((sp - 12), R(12));
+        SETSP((sp - 12));
+        ST32((sp - 16), R(11));
+        SETSP((sp - 16));
+        ST32((sp - 20), R(10));
+        SETSP((sp - 20));
+        r11 = r5;
+        ST32((sp - 24), R(9));
+        SETSP((sp - 24));
+        ST32((sp - 28), R(8));
+        SETSP((sp - 28));
+        ST32((sp - 32), PR());
+        SETSP((sp - 32));
+        ST32((sp - 36), MACL());
+        SETSP((sp - 36));
+        SETSP((sp - 92));
+        ST16(sp - 92, r4);
+        r0 = COPYB((sp - 52), 0x060B2590, 16);
+        r0 = LD16(sp - 92);
+        r12 = 120;
+        r10 = 5;
+        r0 = ((r0 << 2) << 2) + 0x180;
+        ST16(sp - 76, r0);
+        ST16(0x060DFE14, r0);
+        ST32((sp - 96), (r11 + 10));
+        ST32((sp - 100), 120);
+        r0 = LD16(sp - 92);
+        r13 = r0;
+        r3 = LD8(0x060C183E + r13);
+        ST32((sp - 104), (r3 & 255));
+        SETR(10, 5);
+        SETR(11, r11);
+        SETR(12, 120);
+        SETR(13, r13);
+        SETR(14, 5);
+        SETSP((sp - 104));
+        SETPR(0x06055A8C);
+        r0 = GCALL4(0x0605874E, 162, 1, 188, 31);
+        r14 = 5 + r0;
+        ST32((sp - 108), ((((short)r14) << 1) + r11));
+        ST32((sp - 112), 120);
+        r2 = LD8(0x060C1841 + r13);
+        ST32((sp - 116), (r2 & 255));
+        SETR(10, 5);
+        SETR(11, r11);
+        SETR(12, 120);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 116));
+        SETPR(0x06055AAE);
+        r0 = GCALL4(0x0605874E, 162, 1, 156, 48);
+        r14 = r14 + r0;
+        r8 = 0x0605895E;
+        r2 = LD8(0x060C1838 + r13);
+        SETSP((sp - 92));
+        if (!(((r2 & 255) & (r2 & 255)) == 0)) {
+            ST16(0x060DFE14, 240);
+            r4 = LD8(0x060C183B + r13);
+            r4 = r4 & 255;
+            SETSP((sp - 92));
+            r0 = DIVS(r4, r10);
+            if ((r0 & r0) == 0) {
+                r2 = -16;
+            } else {
+                r2 = 72;
+            }
+            ST32(sp - 84, (r2 + 166));
+            SETSP((sp - 92));
+            r0 = MODS(r4, r10);
+            ST32(sp - 88, ((((((r0 << 1) + r0) - 8) << 2) << 1) + 148));
+            ST32((sp - 96), ((((short)r14) << 1) + r11));
+            ST32((sp - 100), 140);
+            r7 = LD32(sp - 88);
+            r6 = LD32(sp - 84);
+            r4 = LD8(0x060C1838 + r13);
+            SETR(8, r8);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(14, r14);
+            SETSP((sp - 100));
+            SETPR(0x06055B50);
+            SETIN(0, 0x060C1838);
+            r0 = GCALL4(r8, ((r4 & 255) + 0x231), 1, (r6 + 10), (r7 - 12));
+            SETSP((sp - 92));
+            r14 = r14 + r0;
+        }
+        r9 = 0x06068A8E;
+        r13 = 20;
+        if (!(((short)r14) >= 20)) {
+            do {
+                r0 = ((short)r14) << 1;
+                r4 = LD16(r0 + r11);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 92));
+                SETPR(0x06055B68);
+                SETIN(0, r0);
+                r0 = GCALL2(r9, r4, 0);
+                r14 = r14 + 1;
+            } while (AGAIN(!(((short)r14) >= r13)));
+        }
+        r0 = LD8(sp - 91);
+        r13 = 0;
+        r4 = (signed char)(((r0 << 2) + r0) << 1);
+        ST32(sp - 88, (0x060C181A + r4));
+        ST32(sp - 72, (0x060C17FC + r4));
+        while (1) {
+            r0 = LD32(sp - 88);
+            r0 = LD8(r0 + r13);
+            r0 = r0 & 255;
+            if (!((r0 & 3) == 0)) {
+                SETSP((sp - 92));
+                r0 = DIVS(r13, r10);
+                if ((r0 & r0) == 0) {
+                    r3 = -16;
+                } else {
+                    r3 = 72;
+                }
+                ST32(sp - 92, (r3 + 128));
+                SETSP((sp - 92));
+                r0 = MODS(r13, r10);
+                ST32(sp - 84, ((((((r0 << 1) + r0) - 8) << 2) << 1) + 128));
+                r0 = LD16(sp - 76);
+                ST16(0x060DFE14, r0);
+                ST32((sp - 96), ((((short)r14) << 1) + r11));
+                ST32((sp - 100), r12);
+                r0 = LD16(sp - 82);
+                r0 = r0 + 10;
+                ST16(sp - 80, r0);
+                r6 = LD32(sp - 92);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 100));
+                SETPR(0x06055BEE);
+                SETIN(0, r0);
+                r0 = GCALL4(r8, (0x135 + r13), 1, (r6 + 8), r0);
+                SETSP((sp - 92));
+                r0 = LD32(sp - 88);
+                r0 = LD8(r0 + r13);
+                if (!(((r0 & 255) & 3) == 1)) {
+                    r4 = 0x141;
+                } else {
+                    r4 = 0x142;
+                }
+                r3 = (((short)r14) << 1) + r11;
+                ST32(sp - 64, r3);
+                ST32((sp - 96), (r3 + 2));
+                ST32((sp - 100), r12);
+                r0 = LD16(sp - 80);
+                r6 = LD32(sp - 92);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 100));
+                SETPR(0x06055C48);
+                SETIN(0, r0);
+                r0 = GCALL4(r8, r4, 1, (r6 + 52), r0);
+                r3 = LD32(sp - 72);
+                r3 = r3 + r13;
+                ST32(sp - 68, r3);
+                r2 = LD8(r3);
+                ST16(0x060DFE14, ((((r2 & 255) << 2) << 2) + 0x200));
+                r3 = LD32(sp - 64);
+                r3 = r3 + 4;
+                ST32(sp - 80, r3);
+                ST32((sp - 104), r3);
+                ST32((sp - 108), (r13 + r12));
+                r7 = LD32(sp - 84);
+                r6 = LD32(sp - 92);
+                r4 = LD32(sp - 68);
+                r4 = LD8(r4);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 108));
+                SETPR(0x06055C8C);
+                SETIN(0, 238);
+                r0 = GCALL4(r8, ((((((r4 & 255) << 2) << 2) + (r4 & 255)) << 1) + 238), 0, (r6 + 38), (r7 + 20));
+                SETSP((sp - 92));
+                r3 = LD32(sp - 80);
+                r3 = LD16(r3);
+                ST16(0x060C385A + (((r3 & 0xFFFF) * 84) & 0xFFFF), 0);
+            } else {
+                r4 = (((short)r14) << 1) + r11;
+                ST32(sp - 92, r4);
+                r4 = LD16(r4);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 92));
+                SETPR(0x06055CB2);
+                SETIN(0, r0);
+                r0 = GCALL2(r9, r4, 0);
+                r4 = LD32(sp - 92);
+                r4 = LD16((r4 + 2));
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 92));
+                SETPR(0x06055CBC);
+                SETIN(0, r0);
+                r0 = GCALL2(r9, r4, 0);
+                r4 = LD32(sp - 92);
+                r4 = LD16((r4 + 4));
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 92));
+                SETPR(0x06055CC6);
+                SETIN(0, r0);
+                r0 = GCALL2(r9, r4, 0);
+            }
+            r13 = r13 + 1;
+            r14 = r14 + 3;
+            if (r13 >= 10) {
+                break;
+            }
+            POLL();
+        }
+        SETSP((sp - 92));
+        SETPR(0x06055CDE);
+        r0 = GCALL1(0x06038370, ((((short)r14) << 1) + r11));
+        SETSP((sp - 36));
+        SETMACL(LD32((sp - 36)));
+        SETSP((sp - 32));
+        SETPR(LD32((sp - 32)));
+        SETSP((sp - 28));
+        SETR(8, LD32((sp - 28)));
+        SETSP((sp - 24));
+        SETR(9, LD32((sp - 24)));
+        SETSP((sp - 20));
+        SETR(10, LD32((sp - 20)));
+        SETSP((sp - 16));
+        SETR(11, LD32((sp - 16)));
+        SETSP((sp - 12));
+        SETR(12, LD32((sp - 12)));
+        SETSP((sp - 8));
+        SETR(13, LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        return r0;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06055D44(void)
+{
+    int r0, r1, r2, r3, r8, r9, r10, r11, r12, r13, r14, c2008, c2009, c2010, c2011, c2012;
+    ENTRY_SP(sp);
+
+    r12 = R(12);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    r10 = 0;
+    r11 = 209;
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    r9 = 0x060C125C;
+    r14 = 200;
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    r8 = 0x0600ADAE;
+    r13 = 0x060C1048;
+    while (1) {
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 32));
+        SETPR(0x06055D68);
+        r0 = GCALL0(0x0600ADCE);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 32));
+        SETPR(0x06055D70);
+        r0 = GCALL2(0x06009B62, 12, 100);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 32));
+        SETPR(0x06055D76);
+        c2008 = R(8);
+        SETR(8, r8);
+        c2009 = R(9);
+        SETR(9, r9);
+        c2010 = R(10);
+        SETR(10, r10);
+        c2011 = R(11);
+        SETR(11, r11);
+        r0 = GCALL0(0x06056156);
+        SETR(8, c2008);
+        SETR(9, c2009);
+        SETR(10, c2010);
+        SETR(11, c2011);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 32));
+        SETPR(0x06055D7C);
+        c2008 = R(8);
+        SETR(8, r8);
+        c2009 = R(9);
+        SETR(9, r9);
+        c2010 = R(10);
+        SETR(10, r10);
+        c2011 = R(11);
+        SETR(11, r11);
+        c2012 = R(12);
+        SETR(12, r12);
+        r0 = GCALL0(0x060385B0);
+        SETR(8, c2008);
+        SETR(9, c2009);
+        SETR(10, c2010);
+        SETR(11, c2011);
+        SETR(12, c2012);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 32));
+        SETPR(0x06055D84);
+        c2008 = R(8);
+        SETR(8, r8);
+        c2009 = R(9);
+        SETR(9, r9);
+        r0 = GCALL2(0x06029BD0, -1, 10);
+        SETR(8, c2008);
+        SETR(9, c2009);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 32));
+        SETPR(0x06055D8A);
+        c2008 = R(8);
+        SETR(8, r8);
+        c2009 = R(9);
+        SETR(9, r9);
+        c2010 = R(10);
+        SETR(10, r10);
+        c2011 = R(11);
+        SETR(11, r11);
+        c2012 = R(12);
+        SETR(12, r12);
+        r0 = GCALL1(0x06037A06, 2);
+        SETR(8, c2008);
+        SETR(9, c2009);
+        SETR(10, c2010);
+        SETR(11, c2011);
+        SETR(12, c2012);
+        SETSP((sp - 32));
+        r0 = GCALL0(0x060563EC);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 32));
+        SETPR(0x06055D96);
+        r0 = GCALL1(0x06036722, r11);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 32));
+        SETPR(0x06055D9C);
+        r0 = GCALL0(0x06036EB6);
+        r2 = LD32(r13);
+        ST32(r13, (r2 & 0x7FFFFFFF));
+        ST32(r9, r10);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 32));
+        SETPR(0x06055DAA);
+        r0 = GCALL0(0x0603727A);
+        ST32(0x060C1650, r10);
+        while (1) {
+            r12 = LD32(r9);
+            if (!((r12 & r12) == 0)) {
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 32));
+                SETPR(0x06055DB8);
+                SETIN(0, r0);
+                r0 = GCALL0(r12);
+            }
+            r2 = LD32(r13);
+            if (!((r2 & ((int)0x80000000)) == 0)) {
+                break;
+            } else {
+                SETSP((sp - 32));
+                GCALL0(0x06035926);
+                SETSP((sp - 32));
+                r0 = GCALL2(0x060359B0, r14, 0);
+                SETSP((sp - 32));
+                r0 = GCALL3(0x0603666E, r11, 0, r14);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 32));
+                SETPR(0x06055DDE);
+                c2008 = R(8);
+                SETR(8, r8);
+                c2009 = R(9);
+                SETR(9, r9);
+                c2010 = R(10);
+                SETR(10, r10);
+                r0 = GCALL1(0x06035E94, r0);
+                SETR(8, c2008);
+                SETR(9, c2009);
+                SETR(10, c2010);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 32));
+                SETPR(0x06055DE4);
+                r0 = GCALL1(0x06056594, r14);
+            }
+            POLL();
+        }
+        r3 = LD16(0x060D7E68);
+        if (((r3 & 0xFFFF) & 0x400) == 0) {
+            SETSP((sp - 32));
+            r0 = GCALL0(0x060373A0);
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 32));
+            SETPR(0x06055E6C);
+            c2008 = R(8);
+            SETR(8, r8);
+            c2009 = R(9);
+            SETR(9, r9);
+            c2010 = R(10);
+            SETR(10, r10);
+            c2011 = R(11);
+            SETR(11, r11);
+            c2012 = R(12);
+            SETR(12, r12);
+            r0 = GCALL0(0x0605618C);
+            SETR(8, c2008);
+            SETR(9, c2009);
+            SETR(10, c2010);
+            SETR(11, c2011);
+            SETR(12, c2012);
+        } else {
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 32));
+            SETPR(0x06055DFC);
+            c2009 = R(9);
+            SETR(9, r9);
+            r0 = GCALL2(0x06029CA4, -1, 10);
+            SETR(9, c2009);
+        }
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 32));
+        SETPR(0x06055E70);
+        SETIN(0, r0);
+        r0 = GCALL0(r8);
+        r3 = LD8(0x060C0683);
+        r0 = 0x060C1256;
+        r1 = LD16(0x060C1256);
+        if (!((r3 & 255) == (r1 & 0xFFFF))) {
+            break;
+        } else {
+            r1 = LD16(0x060D7E68);
+            if (!(((r1 & 0xFFFF) & 0x400) == 0)) {
+                break;
+            } else {
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 32));
+                SETPR(0x06055E94);
+                c2009 = R(9);
+                SETR(9, r9);
+                r0 = GCALL2(0x06029CA4, -1, 15);
+                SETR(9, c2009);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 32));
+                SETPR(0x06055E98);
+                SETIN(0, r0);
+                r0 = GCALL0(r8);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 32));
+                SETPR(0x06055E9E);
+                c2008 = R(8);
+                SETR(8, r8);
+                c2009 = R(9);
+                SETR(9, r9);
+                c2010 = R(10);
+                SETR(10, r10);
+                c2011 = R(11);
+                SETR(11, r11);
+                r0 = GCALL0(0x0604B594);
+                SETR(8, c2008);
+                SETR(9, c2009);
+                SETR(10, c2010);
+                SETR(11, c2011);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 32));
+                SETPR(0x06055EA4);
+                c2008 = R(8);
+                SETR(8, r8);
+                c2009 = R(9);
+                SETR(9, r9);
+                c2010 = R(10);
+                SETR(10, r10);
+                c2011 = R(11);
+                SETR(11, r11);
+                c2012 = R(12);
+                SETR(12, r12);
+                r0 = GCALL0(0x0604BDC8);
+                SETR(8, c2008);
+                SETR(9, c2009);
+                SETR(10, c2010);
+                SETR(11, c2011);
+                SETR(12, c2012);
+            }
+        }
+        POLL();
+    }
+    SETSP((sp - 32));
+    GCALL0(0x0603302C);
+    SETSP((sp - 32));
+    SETPR(0x06055EB2);
+    SETIN(0, r0);
+    r0 = GCALL0(r8);
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06055EC4(int r4, int r5, int r6, int r7)
+{
+    int r0, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    r0 = r4 & 0xFFFF;
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    r14 = 6;
+    r6 = r5 & 0xFFFF;
+    if (r0 == 4) {
+        SETSP((sp - 8));
+        r0 = GCALL1(0x0600996A, r14);
+        r4 = 0;
+    } else {
+        if (r0 == 5) {
+            if (r6 == 2) {
+                SETSP((sp - 8));
+                r0 = GCALL1(0x0600996A, r14);
+                r4 = 0;
+            }
+        } else {
+            if (r0 == 6) {
+                if (r6 == 1) {
+                    SETSP((sp - 8));
+                    r0 = GCALL0(0x06050F4E);
+                    SETSP((sp - 8));
+                    SETPR(0x06055EF2);
+                    r0 = GCALL4(0x06050B32, (0x1D0 + r0), 0, r6, r7);
+                    r4 = r0;
+                }
+            }
+        }
+    }
+    SETPR(LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r4;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06055F50(void)
+{
+    int r0, r2, r8, r9, r10, r11, r12, r13, r14, c2008, c2009, c2010, c2011, c2012;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06055F66);
+    r0 = GCALL0(0x0600ADCE);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06055F6A);
+    c2008 = R(8);
+    SETR(8, r8);
+    c2009 = R(9);
+    SETR(9, r9);
+    c2010 = R(10);
+    SETR(10, r10);
+    c2011 = R(11);
+    SETR(11, r11);
+    r0 = GCALL0(0x06056156);
+    SETR(8, c2008);
+    SETR(9, c2009);
+    SETR(10, c2010);
+    SETR(11, c2011);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06055F70);
+    c2008 = R(8);
+    SETR(8, r8);
+    c2009 = R(9);
+    SETR(9, r9);
+    c2010 = R(10);
+    SETR(10, r10);
+    c2011 = R(11);
+    SETR(11, r11);
+    c2012 = R(12);
+    SETR(12, r12);
+    r0 = GCALL0(0x060385B0);
+    SETR(8, c2008);
+    SETR(9, c2009);
+    SETR(10, c2010);
+    SETR(11, c2011);
+    SETR(12, c2012);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06055F78);
+    r0 = GCALL1(0x06009D12, 0x060B25A0);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06055F80);
+    c2008 = R(8);
+    SETR(8, r8);
+    c2009 = R(9);
+    SETR(9, r9);
+    r0 = GCALL2(0x06029BD0, -1, 30);
+    SETR(8, c2008);
+    SETR(9, c2009);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(11, r11);
+    SETPR(0x06055F84);
+    c2008 = R(8);
+    SETR(8, r8);
+    c2009 = R(9);
+    SETR(9, r9);
+    c2010 = R(10);
+    SETR(10, r10);
+    c2011 = R(11);
+    SETR(11, r11);
+    c2012 = R(12);
+    SETR(12, r12);
+    r0 = GCALL0(0x060565EC);
+    SETR(8, c2008);
+    SETR(9, c2009);
+    SETR(10, c2010);
+    SETR(11, c2011);
+    SETR(12, c2012);
+    r10 = 0x0600ADAE;
+    r12 = 0x060C1048;
+    r0 = LD32(0x060C1048);
+    if (!((r0 & 48) == 16)) {
+        SETR(8, r8);
+        SETR(10, r10);
+        SETR(12, r12);
+        SETSP((sp - 32));
+        SETPR(0x06055FEE);
+        c2008 = R(8);
+        SETR(8, r8);
+        c2009 = R(9);
+        SETR(9, r9);
+        c2010 = R(10);
+        SETR(10, r10);
+        c2011 = R(11);
+        SETR(11, r11);
+        c2012 = R(12);
+        SETR(12, r12);
+        r0 = GCALL0(0x06027BC0);
+        SETR(8, c2008);
+        SETR(9, c2009);
+        SETR(10, c2010);
+        SETR(11, c2011);
+        SETR(12, c2012);
+        r11 = r0 & 0xFFFF;
+        r9 = 209;
+        r14 = 0;
+        r13 = 200;
+        while (1) {
+            r0 = LD8(0x060C1254);
+            if ((r0 & r0) == 0) {
+                if ((r11 & r11) == 0) {
+                    SETR(8, r8);
+                    SETR(9, r9);
+                    SETR(10, r10);
+                    SETR(11, r11);
+                    SETR(12, r12);
+                    SETR(13, r13);
+                    SETR(14, r14);
+                    SETSP((sp - 32));
+                    SETPR(0x0605600C);
+                    c2009 = R(9);
+                    SETR(9, r9);
+                    r0 = GCALL2(0x06029CA4, -1, 15);
+                    SETR(9, c2009);
+                }
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 32));
+                SETPR(0x06056010);
+                SETIN(0, r0);
+                r0 = GCALL0(r10);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 32));
+                SETPR(0x06056016);
+                c2008 = R(8);
+                SETR(8, r8);
+                c2009 = R(9);
+                SETR(9, r9);
+                c2010 = R(10);
+                SETR(10, r10);
+                c2011 = R(11);
+                SETR(11, r11);
+                r0 = GCALL0(0x0604B594);
+                SETR(8, c2008);
+                SETR(9, c2009);
+                SETR(10, c2010);
+                SETR(11, c2011);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 32));
+                SETPR(0x0605601C);
+                c2008 = R(8);
+                SETR(8, r8);
+                c2009 = R(9);
+                SETR(9, r9);
+                c2010 = R(10);
+                SETR(10, r10);
+                c2011 = R(11);
+                SETR(11, r11);
+                c2012 = R(12);
+                SETR(12, r12);
+                r0 = GCALL0(0x0604BDC8);
+                SETR(8, c2008);
+                SETR(9, c2009);
+                SETR(10, c2010);
+                SETR(11, c2011);
+                SETR(12, c2012);
+                r11 = 1;
+            }
+            if (!((r11 & r11) == 0)) {
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 32));
+                SETPR(0x06056028);
+                r0 = GCALL0(0x0600ADCE);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 32));
+                SETPR(0x06056030);
+                r0 = GCALL2(0x06009B62, 12, 100);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 32));
+                SETPR(0x06056034);
+                c2008 = R(8);
+                SETR(8, r8);
+                c2009 = R(9);
+                SETR(9, r9);
+                c2010 = R(10);
+                SETR(10, r10);
+                c2011 = R(11);
+                SETR(11, r11);
+                r0 = GCALL0(0x06056156);
+                SETR(8, c2008);
+                SETR(9, c2009);
+                SETR(10, c2010);
+                SETR(11, c2011);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 32));
+                SETPR(0x0605603A);
+                c2008 = R(8);
+                SETR(8, r8);
+                c2009 = R(9);
+                SETR(9, r9);
+                c2010 = R(10);
+                SETR(10, r10);
+                c2011 = R(11);
+                SETR(11, r11);
+                c2012 = R(12);
+                SETR(12, r12);
+                r0 = GCALL0(0x060385B0);
+                SETR(8, c2008);
+                SETR(9, c2009);
+                SETR(10, c2010);
+                SETR(11, c2011);
+                SETR(12, c2012);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 32));
+                SETPR(0x06056042);
+                c2008 = R(8);
+                SETR(8, r8);
+                c2009 = R(9);
+                SETR(9, r9);
+                r0 = GCALL2(0x06029BD0, -1, 10);
+                SETR(8, c2008);
+                SETR(9, c2009);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 32));
+                SETPR(0x06056048);
+                c2008 = R(8);
+                SETR(8, r8);
+                c2009 = R(9);
+                SETR(9, r9);
+                c2010 = R(10);
+                SETR(10, r10);
+                c2011 = R(11);
+                SETR(11, r11);
+                c2012 = R(12);
+                SETR(12, r12);
+                r0 = GCALL1(0x06037A06, 2);
+                SETR(8, c2008);
+                SETR(9, c2009);
+                SETR(10, c2010);
+                SETR(11, c2011);
+                SETR(12, c2012);
+                r11 = r14;
+            }
+            SETSP((sp - 32));
+            r0 = GCALL0(0x060563EC);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 32));
+            SETPR(0x06056054);
+            r0 = GCALL1(0x06036722, r9);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 32));
+            SETPR(0x0605605A);
+            r0 = GCALL0(0x06036EB6);
+            r2 = LD32(r12);
+            ST32(r12, (r2 & 0x7FFFFFFF));
+            ST32(0x060C125C, r14);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 32));
+            SETPR(0x0605606A);
+            r0 = GCALL0(0x0603727A);
+            while (1) {
+                ST32(0x060C1650, r14);
+                r8 = LD32(0x060C125C);
+                if (!((r8 & r8) == 0)) {
+                    SETR(8, r8);
+                    SETR(9, r9);
+                    SETR(10, r10);
+                    SETR(11, r11);
+                    SETR(12, r12);
+                    SETR(13, r13);
+                    SETR(14, r14);
+                    SETSP((sp - 32));
+                    SETPR(0x0605607A);
+                    SETIN(0, r0);
+                    r0 = GCALL0(r8);
+                }
+                r2 = LD32(r12);
+                if (!((r2 & ((int)0x80000000)) == 0)) {
+                    break;
+                } else {
+                    SETSP((sp - 32));
+                    GCALL0(0x06035926);
+                    SETSP((sp - 32));
+                    r0 = GCALL2(0x060359B0, r13, 0);
+                    SETSP((sp - 32));
+                    r0 = GCALL3(0x0603666E, r9, 0, r13);
+                    SETR(9, r9);
+                    SETR(10, r10);
+                    SETR(11, r11);
+                    SETR(12, r12);
+                    SETR(13, r13);
+                    SETR(14, r14);
+                    SETSP((sp - 32));
+                    SETPR(0x060560A0);
+                    c2008 = R(8);
+                    SETR(8, r8);
+                    c2009 = R(9);
+                    SETR(9, r9);
+                    c2010 = R(10);
+                    SETR(10, r10);
+                    r0 = GCALL1(0x06035E94, r0);
+                    SETR(8, c2008);
+                    SETR(9, c2009);
+                    SETR(10, c2010);
+                    SETR(9, r9);
+                    SETR(10, r10);
+                    SETR(11, r11);
+                    SETR(12, r12);
+                    SETR(13, r13);
+                    SETR(14, r14);
+                    SETSP((sp - 32));
+                    SETPR(0x060560A4);
+                    r0 = GCALL1(0x06056594, r13);
+                }
+                POLL();
+            }
+            ST32(0x060C1650, r14);
+            r2 = LD16(0x060D7E68);
+            if (((r2 & 0xFFFF) & 0x400) == 0) {
+                SETSP((sp - 32));
+                r0 = GCALL0(0x060373A0);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 32));
+                SETPR(0x0605612A);
+                c2008 = R(8);
+                SETR(8, r8);
+                c2009 = R(9);
+                SETR(9, r9);
+                c2010 = R(10);
+                SETR(10, r10);
+                c2011 = R(11);
+                SETR(11, r11);
+                c2012 = R(12);
+                SETR(12, r12);
+                r0 = GCALL0(0x0605618C);
+                SETR(8, c2008);
+                SETR(9, c2009);
+                SETR(10, c2010);
+                SETR(11, c2011);
+                SETR(12, c2012);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 32));
+                SETPR(0x0605612E);
+                SETIN(0, r0);
+                r0 = GCALL0(r10);
+                r0 = LD8(0x060C1254);
+                if (!((r0 & r0) == 0)) {
+                    break;
+                } else {
+                    POLL();
+                    continue;
+                }
+            } else {
+                SETR(10, r10);
+                SETSP((sp - 32));
+                SETPR(0x060560C0);
+                c2009 = R(9);
+                SETR(9, r9);
+                r0 = GCALL2(0x06029CA4, -1, 10);
+                SETR(9, c2009);
+                break;
+            }
+            POLL();
+        }
+    } else {
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 32));
+        SETPR(0x06055F98);
+        c2009 = R(9);
+        SETR(9, r9);
+        r0 = GCALL2(0x06029CA4, -1, 10);
+        SETR(9, c2009);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 32));
+        SETPR(0x06055F9C);
+        c2008 = R(8);
+        SETR(8, r8);
+        c2009 = R(9);
+        SETR(9, r9);
+        c2010 = R(10);
+        SETR(10, r10);
+        c2011 = R(11);
+        SETR(11, r11);
+        c2012 = R(12);
+        SETR(12, r12);
+        r0 = GCALL0(0x0605618C);
+        SETR(8, c2008);
+        SETR(9, c2009);
+        SETR(10, c2010);
+        SETR(11, c2011);
+        SETR(12, c2012);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 32));
+        SETPR(0x06055FA0);
+        SETIN(0, r0);
+        r0 = GCALL0(r10);
+        r0 = LD8(0x060C1254);
+        if ((r0 & r0) == 0) {
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETSP((sp - 32));
+            SETPR(0x06055FAE);
+            c2009 = R(9);
+            SETR(9, r9);
+            c2010 = R(10);
+            SETR(10, r10);
+            c2011 = R(11);
+            SETR(11, r11);
+            r0 = GCALL0(0x06049730);
+            SETR(9, c2009);
+            SETR(10, c2010);
+            SETR(11, c2011);
+            SETR(10, r10);
+            SETSP((sp - 32));
+            SETPR(0x06055FB4);
+            c2008 = R(8);
+            SETR(8, r8);
+            c2009 = R(9);
+            SETR(9, r9);
+            c2010 = R(10);
+            SETR(10, r10);
+            c2011 = R(11);
+            SETR(11, r11);
+            c2012 = R(12);
+            SETR(12, r12);
+            r0 = GCALL0(0x06027BC0);
+            SETR(8, c2008);
+            SETR(9, c2009);
+            SETR(10, c2010);
+            SETR(11, c2011);
+            SETR(12, c2012);
+        }
+        SETR(10, r10);
+        SETSP((sp - 32));
+        SETPR(0x06055FB8);
+        SETIN(0, r0);
+        r0 = GCALL0(r10);
+    }
+    SETSP((sp - 32));
+    GCALL0(0x0603302C);
+    SETSP((sp - 32));
+    SETPR(0x06056144);
+    SETIN(0, r0);
+    r0 = GCALL0(r10);
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06056156(int r4, int r5, int r6, int r7)
+{
+    int r0, r8, r9, r10, r11;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETPR(0x0605615C);
+    r0 = GCALL0(0x060561B0);
+    SETPR(0x06056162);
+    r0 = GCALL0(0x06038A30);
+    r0 = GCALL1(0x0600AC90, -1);
+    SETPR(0x0605616E);
+    r0 = GCALL0(0x060386C8);
+    SETPR(0x06056174);
+    r0 = GCALL0(0x06038544);
+    SETPR(0x0605617A);
+    r0 = GCALL0(0x0603799A);
+    r0 = GCALL0(0x060359F0);
+    r0 = GCALL0(0x06036BCA);
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    POLL();
+    UNFRAME(sp);
+    r0 = GJUMP0(0x060371D0);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605618C(void)
+{
+    int r0, r3, r4, r8, r9, r10, r11, r12, r13, r14, c2011, c2012;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    r0 = GCALL0(0x06037264);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605619A);
+    c2011 = R(11);
+    SETR(11, r11);
+    c2012 = R(12);
+    SETR(12, r12);
+    r0 = GCALL1(0x06037A06, 0);
+    SETR(11, c2011);
+    SETR(12, c2012);
+    GCALL0(0x060379EE);
+    SETPR(0x060561A6);
+    c2011 = R(11);
+    SETR(11, r11);
+    c2012 = R(12);
+    SETR(12, r12);
+    r0 = GCALL0(0x06038650);
+    SETR(11, c2011);
+    SETR(12, c2012);
+    r0 = GCALL0(0x060389E2);
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), PR());
+    SETSP((sp - 20));
+    SETSP((sp - 80));
+    r0 = COPYB((sp - 80), 0x060B25AA, 60);
+    r0 = GCALL0(0x0605635C);
+    r0 = GCALL1(0x06008A96, 1);
+    r13 = sp - 80;
+    r11 = 0x06068CC4;
+    while (1) {
+        r3 = LD16(r13);
+        if (r3 > 0) {
+            POLL();
+            r14 = LD16(r13);
+            r13 = r13 + 2;
+            r4 = LD16(r13);
+            r13 = r13 + 2;
+            r12 = (short)r4;
+            if (((short)r14) > r12) {
+                continue;
+            } else {
+                do {
+                    SETSP((sp - 80));
+                    SETIN(0, r0);
+                    r0 = GCALL1(r11, ((short)r14));
+                    r14 = r14 + 1;
+                } while (AGAIN(!(((short)r14) > r12)));
+                continue;
+            }
+        } else {
+            break;
+        }
+    }
+    SETSP((sp - 20));
+    SETPR(LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060562C0(int r4, int r5, int r6, int r7)
+{
+    int r0, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    r0 = GCALL1(0x06008A96, 1);
+    r14 = 0x06068BDC;
+    SETR(14, 0x06068BDC);
+    SETPR(0x060562DE);
+    r0 = GCALL1(0x06068BDC, 0x266);
+    r0 = GCALL2(0x06008ECA, 81, 0x1F0);
+    r0 = GCALL1(0x06008A96, 0);
+    r8 = 242;
+    r12 = 0;
+    r10 = 0x200;
+    r11 = 238;
+    r9 = 244;
+    do {
+        r13 = (((r12 << 2) << 2) + r12) << 1;
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 32));
+        SETPR(0x0605630A);
+        r0 = GCALL1(r14, (r13 + r11));
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 32));
+        SETPR(0x06056310);
+        r0 = GCALL1(r14, (r13 + r8));
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 32));
+        SETPR(0x06056316);
+        r0 = GCALL1(r14, (r13 + r9));
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 32));
+        SETPR(0x0605631C);
+        r0 = GCALL1(r14, (232 + r13));
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 32));
+        SETPR(0x06056322);
+        r0 = GCALL1(r14, (236 + r13));
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, r14);
+        SETSP((sp - 32));
+        SETPR(0x06056328);
+        r0 = GCALL1(r14, (235 + r13));
+        SETSP((sp - 32));
+        r0 = GCALL2(0x06014F68, r12, (((r12 << 2) << 2) + r10));
+        r12 = r12 + 1;
+    } while (AGAIN(!(r12 >= 12)));
+    SETSP((sp - 32));
+    r0 = GCALL1(0x06008A96, 1);
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP2(0x06008ECA, 37, 0x2C0);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06056594(int r4, int r5, int r6, int r7)
+{
+    int r0;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    ST8(0x060C122C, 0);
+    r0 = GCALL2(0x060359B0, r4, 0);
+    r4 = LD16(0x060C185C);
+    r0 = GCALL2(0x06035DC4, r4, 0x02000000);
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    r6 = R(6);
+    UNFRAME(sp);
+    r0 = GJUMP4(0x06037114, 0, 0x02000000, r6, r7);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060565EC(void)
+{
+    int r0, r1, r2, r3, r4, r5, r7, r8, r9, r10, r11, r12, r13, r14, c2008, c2009, c2010, c2011, c2012;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    SETSP((sp - 600));
+    r0 = GCALL2(0x06038178, 4, (sp - 552));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, 0x06038178);
+    SETPR(0x06056612);
+    r0 = GCALL2(0x06038178, 5, (sp - 572));
+    r14 = (sp - 600) + 68;
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(14, r14);
+    SETPR(0x0605661C);
+    r0 = GCALL2(0x06038178, 249, r14);
+    r0 = GCALL1(0x060382B6, r14);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(14, r14);
+    SETPR(0x06056628);
+    c2008 = R(8);
+    SETR(8, r8);
+    c2009 = R(9);
+    SETR(9, r9);
+    c2010 = R(10);
+    SETR(10, r10);
+    c2011 = R(11);
+    SETR(11, r11);
+    c2012 = R(12);
+    SETR(12, r12);
+    r0 = GCALL0(0x06057808);
+    SETR(8, c2008);
+    SETR(9, c2009);
+    SETR(10, c2010);
+    SETR(11, c2011);
+    SETR(12, c2012);
+    r0 = GCALL1(0x06056944, (sp - 552));
+    r0 = GCALL1(0x06058598, (sp - 572));
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(14, r14);
+    SETPR(0x0605663E);
+    c2008 = R(8);
+    SETR(8, r8);
+    c2009 = R(9);
+    SETR(9, r9);
+    c2010 = R(10);
+    SETR(10, r10);
+    c2011 = R(11);
+    SETR(11, r11);
+    r0 = GCALL1(0x06056A86, r14);
+    SETR(8, c2008);
+    SETR(9, c2009);
+    SETR(10, c2010);
+    SETR(11, c2011);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(14, r14);
+    SETPR(0x06056644);
+    r0 = GCALL1(0x06057DC8, r14);
+    r0 = GCALL1(0x0602B930, -1);
+    r8 = 3;
+    r13 = 0;
+    r12 = 0x0602B976;
+    ST8(0x060C1044, r0);
+    ST16(sp - 576, ((signed char)r0));
+    ST16(sp - 580, 10);
+    do {
+        r0 = LD16(sp - 580);
+        SETSP((sp - 600));
+        SETIN(0, r0);
+        r0 = GCALL1(r12, r0);
+        ST16(sp - 580, r0);
+        r13 = r13 + 1;
+    } while (AGAIN(!(((short)r13) >= r8)));
+    r4 = LD8(0x060C1044);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(14, r14);
+    SETSP((sp - 600));
+    SETPR(0x0605667A);
+    r0 = GCALL3(0x060582F4, r4, 48, r14);
+    SETR(8, r8);
+    SETR(14, r14);
+    SETSP((sp - 600));
+    SETPR(0x06056680);
+    c2008 = R(8);
+    SETR(8, r8);
+    c2009 = R(9);
+    SETR(9, r9);
+    c2010 = R(10);
+    SETR(10, r10);
+    c2011 = R(11);
+    SETR(11, r11);
+    c2012 = R(12);
+    SETR(12, r12);
+    r0 = GCALL1(0x06037A06, 2);
+    SETR(8, c2008);
+    SETR(9, c2009);
+    SETR(10, c2010);
+    SETR(11, c2011);
+    SETR(12, c2012);
+    r13 = 0x06006D36;
+    r12 = -256;
+    do {
+        SETSP((sp - 600));
+        GCALL1(0x06036E1A, r12);
+        SETSP((sp - 600));
+        r0 = GCALL1(0x060382B6, r14);
+        SETR(8, r8);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 600));
+        SETPR(0x06056694);
+        SETIN(0, r0);
+        r0 = GCALL1(r13, 2);
+        r12 = r12 + 16;
+    } while (AGAIN(!(((short)r12) > 0)));
+    r0 = LD16(0x060C1848);
+    ST16(sp - 584, r0);
+    r0 = LD16(0x060C184A);
+    ST16(sp - 588, r0);
+    r9 = 0;
+    SETSP((sp - 600));
+    r0 = GCALL0(0x0605788A);
+    SETSP((sp - 600));
+    r0 = GCALL1(0x0600996A, 0x106);
+    r10 = 0x100;
+    r11 = 0x060FB8B4;
+    ST32(sp - 596, 0x100);
+    ST32(sp - 600, 0x100);
+    r0 = 0x258;
+    r12 = 1;
+    while (1) {
+        ST16(sp - 592, r0);
+        if (!((((short)r9) & ((short)r9)) == 0)) {
+            break;
+        } else {
+            r0 = LD16(sp - 592);
+            if (!((r0 & r0) == 0)) {
+                POLL();
+                r0 = LD16(sp - 588);
+                r5 = r0;
+                r0 = LD16(sp - 584);
+                SETSP((sp - 600));
+                r0 = GCALL3(0x06057930, r0, r5, 0);
+                if (!((((short)r0) & ((short)r0)) == 0)) {
+                    r9 = r12;
+                }
+                SETSP((sp - 600));
+                r0 = GCALL0(0x0602BA34);
+                if (!((r0 & 0xF00) == 0)) {
+                    r9 = r12;
+                }
+                r0 = LD8(0x060C063C);
+                if ((r0 & r0) == 0) {
+                    r2 = LD32(sp - 596);
+                    r1 = LD32(sp - 600);
+                    r1 = r1 + r2;
+                    ST32(sp - 600, r1);
+                    if ((r1 & r10) == 0) {
+                        r0 = LD8(0x060FB8DC);
+                        ST8(0x060FB8DC, (r0 | 32));
+                        r0 = LD16(r11);
+                        r0 = r0 & 255;
+                    } else {
+                        r0 = LD8(0x060FB8DC);
+                        ST8(0x060FB8DC, (r0 | 32));
+                        r0 = LD16(r11);
+                        r0 = (r0 & 255) | 0x700;
+                    }
+                    ST16(r11, r0);
+                    r0 = LD32(sp - 600);
+                    r0 = r0 & 255;
+                    ST32(sp - 600, r0);
+                    r3 = LD32(sp - 596);
+                    r3 = r3 - 3;
+                    ST32(sp - 596, r3);
+                    if (!(r3 >= 16)) {
+                        r9 = r12;
+                    }
+                }
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 600));
+                SETPR(0x06056788);
+                SETIN(0, r0);
+                r0 = GCALL1(r13, 2);
+                r0 = LD16(sp - 592);
+                r0 = r0 - 1;
+                continue;
+            } else {
+                break;
+            }
+        }
+    }
+    while (1) {
+        r0 = LD16(sp - 588);
+        r5 = r0;
+        r0 = LD16(sp - 584);
+        SETSP((sp - 600));
+        r0 = GCALL3(0x06057930, r0, r5, 1);
+        r0 = (short)r0;
+        if ((r0 & r0) == 0) {
+            POLL();
+            SETR(8, r8);
+            SETR(10, r10);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 600));
+            SETPR(0x060567A2);
+            SETIN(0, r0);
+            r0 = GCALL1(r13, 2);
+            continue;
+        } else {
+            break;
+        }
+    }
+    r2 = LD8(0x060C063C);
+    if ((r2 & r2) == 0) {
+        SETSP((sp - 600));
+        r0 = GCALL1(0x06009A3A, 0x106);
+    } else {
+        SETR(8, r8);
+        SETR(10, r10);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 600));
+        SETPR(0x060567C2);
+        SETIN(0, r0);
+        r0 = GCALL1(r13, 31);
+        SETR(8, r8);
+        SETR(10, r10);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 600));
+        SETPR(0x060567C8);
+        r0 = GCALL1(0x06057B9C, r14);
+        SETSP((sp - 600));
+        r0 = GCALL1(0x0600996A, 0x107);
+        r12 = 0;
+        do {
+            SETR(8, r8);
+            SETR(10, r10);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 600));
+            SETPR(0x060567DA);
+            r0 = GCALL2(0x06057C3E, r14, r12);
+            SETR(8, r8);
+            SETR(10, r10);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 600));
+            SETPR(0x060567DE);
+            SETIN(0, r0);
+            r0 = GCALL1(r13, 2);
+            r12 = r12 + 8;
+        } while (AGAIN(!(((short)r12) > r10)));
+        SETR(8, r8);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 600));
+        SETPR(0x060567EA);
+        SETIN(0, r0);
+        r0 = GCALL1(r13, 31);
+    }
+    SETSP((sp - 600));
+    r0 = GCALL0(0x06057B40);
+    r12 = 30;
+    r11 = 0;
+    r10 = 0;
+    r9 = 48;
+    while (1) {
+        if (!((((short)r12) & ((short)r12)) == 0)) {
+            SETSP((sp - 600));
+            r0 = GCALL0(0x06009EDA);
+            if ((r0 & r0) == 0) {
+                if (((short)r12) == 1) {
+                    SETR(8, r8);
+                    SETR(9, r9);
+                    SETR(10, r10);
+                    SETR(11, r11);
+                    SETR(12, r12);
+                    SETR(13, r13);
+                    SETR(14, r14);
+                    SETSP((sp - 600));
+                    SETPR(0x06056848);
+                    r0 = GCALL2(0x06009B62, 12, 100);
+                }
+                r12 = r12 - 1;
+            }
+        }
+        r0 = LD32(0x060C1048);
+        if ((r0 & r9) == 32) {
+            r10 = r10 + 1;
+            if ((((short)r10) & 127) == 0) {
+                SETSP((sp - 600));
+                r0 = MODS(((short)(r11 + 1)), r8);
+                r11 = r0;
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 600));
+                SETPR(0x0605686E);
+                r0 = GCALL2(0x06057380, r14, r0);
+            }
+        }
+        SETSP((sp - 600));
+        r0 = GCALL0(0x0602BA34);
+        if (!((r0 & 0xF00) == 0)) {
+            break;
+        } else {
+            r0 = LD16(sp - 580);
+            r7 = r0;
+            r0 = LD16(sp - 576);
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 600));
+            SETPR(0x0605688C);
+            r0 = GCALL4(0x06058492, r14, (sp - 572), r0, r7);
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 600));
+            SETPR(0x06056890);
+            SETIN(0, r0);
+            r0 = GCALL1(r13, 2);
+        }
+        POLL();
+    }
+    if (!((((short)r12) & ((short)r12)) == 0)) {
+        SETSP((sp - 600));
+        r0 = GCALL0(0x06009EDA);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 600));
+        SETPR(0x060568A8);
+        r0 = GCALL2(0x06009B62, 12, 100);
+    }
+    SETSP((sp - 600));
+    r0 = GCALL0(0x06036E20);
+    r12 = r0;
+    if (((short)r12) >= -256) {
+        do {
+            SETSP((sp - 600));
+            GCALL1(0x06036E1A, r12);
+            SETSP((sp - 600));
+            r0 = GCALL1(0x060382B6, r14);
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 600));
+            SETPR(0x060568C8);
+            SETIN(0, r0);
+            r0 = GCALL1(r13, 2);
+            r12 = r12 - 16;
+        } while (AGAIN(((short)r12) >= -256));
+    }
+    SETSP((sp - 600));
+    r0 = GCALL1(0x06038268, r14);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, 0x06038268);
+    SETSP((sp - 600));
+    SETPR(0x060568E0);
+    r0 = GCALL1(0x06038268, (sp - 572));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETSP((sp - 600));
+    SETPR(0x060568E8);
+    r0 = GCALL1(0x06038268, (sp - 552));
+    SETSP((sp - 600));
+    SETPR(0x060568EE);
+    c2008 = R(8);
+    SETR(8, r8);
+    c2009 = R(9);
+    SETR(9, r9);
+    c2010 = R(10);
+    SETR(10, r10);
+    c2011 = R(11);
+    SETR(11, r11);
+    c2012 = R(12);
+    SETR(12, r12);
+    r0 = GCALL1(0x06037A06, 2);
+    SETR(8, c2008);
+    SETR(9, c2009);
+    SETR(10, c2010);
+    SETR(11, c2011);
+    SETR(12, c2012);
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return 0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06056A86(int r4, int r5, int r6, int r7)
+{
+    int r0, r2, r8, r9, r10, r11, r12, r13, r14, c2012;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    r14 = r4;
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), PR());
+    SETSP((sp - 16));
+    r0 = GCALL1(0x06008A96, 1);
+    r0 = GCALL2(0x06008ECA, 31, 0x1A0);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(13, 0x06008ECA);
+    SETR(14, r14);
+    SETPR(0x06056AA4);
+    r0 = GCALL2(0x06008ECA, 30, 0x320);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(14, r14);
+    SETPR(0x06056AAA);
+    r0 = GCALL2(0x06008ECA, 33, 0x180);
+    r12 = 0x060C1048;
+    r0 = LD32(0x060C1048);
+    if (!((r0 & 48) == 16)) {
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, r14);
+        SETSP((sp - 16));
+        SETPR(0x06056AE4);
+        r0 = GCALL1(0x06056BD0, r14);
+    } else {
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, r14);
+        SETSP((sp - 16));
+        SETPR(0x06056AB8);
+        r0 = GCALL1(0x06056B2C, r14);
+    }
+    r13 = 0x06006D36;
+    SETR(12, r12);
+    SETR(13, 0x06006D36);
+    SETR(14, r14);
+    SETSP((sp - 16));
+    SETPR(0x06056AEA);
+    c2012 = R(12);
+    SETR(12, r12);
+    r0 = GCALL1(0x06006D36, 2);
+    SETR(12, c2012);
+    r2 = LD32(r12);
+    if (!((r2 & 0xC00) == 0x400)) {
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 16));
+        SETPR(0x06056B02);
+        r0 = GCALL1(0x06056E2A, r14);
+    } else {
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 16));
+        SETPR(0x06056AFA);
+        r0 = GCALL1(0x06056C74, r14);
+    }
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 16));
+    SETPR(0x06056B06);
+    SETIN(0, r0);
+    r0 = GCALL1(r13, 2);
+    r0 = LD32(r12);
+    if (!((r0 & 48) == 16)) {
+        SETR(13, r13);
+        SETSP((sp - 16));
+        SETPR(0x06056B1C);
+        r0 = GCALL2(0x06057380, r14, 3);
+    } else {
+        SETR(13, r13);
+        SETSP((sp - 16));
+        SETPR(0x06056B12);
+        r0 = GCALL1(0x060571AC, r14);
+    }
+    SETSP((sp - 16));
+    SETPR(0x06056B20);
+    SETIN(0, r0);
+    r0 = GCALL1(r13, 2);
+    SETPR(LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP0(0x06036E54);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06056E2A(int r4)
+{
+    int r0, r2, r3, r5, r6, r7, r8, r9, r10, r11, r12, r13, r14, c6, c1007;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    r13 = 5;
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    r11 = 0;
+    r12 = 0x060DFE14;
+    r14 = 0;
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    r9 = 10;
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    ST32((sp - 36), MACL());
+    SETSP((sp - 36));
+    r10 = 10;
+    SETSP((sp - 76));
+    ST32(sp - 72, r4);
+    r8 = 0;
+    if (!(((short)0) >= 5)) {
+        do {
+            SETSP((sp - 76));
+            r0 = GCALL1(0x0602C430, r14);
+            ST16(sp - 64, r0);
+            if (!((((short)r0) & ((short)r0)) == 0)) {
+                SETSP((sp - 76));
+                r0 = GCALL0(0x06057044);
+                ST16(sp - 76, ((r0 << 2) << 1));
+                SETSP((sp - 76));
+                r0 = GCALL1(0x06057048, r14);
+                r7 = (r0 << 2) << 1;
+                ST16(r12, (((r14 << 2) << 2) + 0x2C0));
+                r2 = LD32(sp - 72);
+                ST32((sp - 80), ((((short)r10) << 1) + r2));
+                ST32((sp - 84), 81);
+                r0 = LD16(sp - 76);
+                r6 = r0;
+                r0 = LD16(sp - 64);
+                ST32(sp - 68, r0);
+                r5 = 1;
+                if (!(r0 > r13)) {
+                    r4 = 0;
+                } else {
+                    r4 = 1;
+                }
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 84));
+                SETPR(0x06056EC2);
+                r0 = GCALL4(0x0605895E, (r4 + 254), r5, r6, r7);
+                SETSP((sp - 76));
+                r2 = LD32(sp - 68);
+                r10 = r10 + r0;
+                c6 = r2 > r13;
+                c1007 = c6;
+                if (c6) {
+                    r8 = r8 + 1;
+                    c1007 = 1;
+                }
+                r8 = r8 + 1;
+            }
+            r14 = r14 + 1;
+        } while (AGAIN(!(((short)r14) >= r13)));
+    }
+    SETSP((sp - 76));
+    r0 = GCALL0(0x06057044);
+    ST16(sp - 76, ((r0 << 2) << 1));
+    SETSP((sp - 76));
+    r0 = GCALL1(0x06057048, 0);
+    ST16(r12, 0x370);
+    r7 = (r0 << 2) << 1;
+    r3 = LD32(sp - 72);
+    ST32((sp - 80), ((((short)r10) << 1) + r3));
+    ST32((sp - 84), 81);
+    r0 = LD16(sp - 76);
+    SETR(9, r9);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETSP((sp - 84));
+    SETPR(0x06056F0C);
+    r0 = GCALL4(0x0605895E, (185 + r8), 1, r0, r7);
+    SETSP((sp - 76));
+    r8 = 30;
+    r14 = r11;
+    do {
+        r10 = (short)r14;
+        r0 = LD8(0x060C0640 + r10);
+        r0 = r0 & 255;
+        if (!((r0 & 3) == 0)) {
+            SETSP((sp - 76));
+            r0 = GCALL1(0x06057092, r14);
+            ST16(sp - 76, ((r0 << 2) << 1));
+            SETSP((sp - 76));
+            r0 = GCALL1(0x06057148, r14);
+            r13 = (r0 << 2) << 1;
+            r5 = LD8(0x060C064A + r10);
+            r4 = (((((r5 & 255) << 2) << 2) + (r5 & 255)) << 1) + 238;
+            ST16(r12, ((((r5 & 255) << 2) << 2) + 0x200));
+            r2 = LD32(sp - 72);
+            r5 = (((short)r8) << 1) + r2;
+            r0 = LD16(r5);
+            ST16(0x060C385A + (((r0 & 0xFFFF) * 84) & 0xFFFF), r11);
+            ST32((sp - 80), r5);
+            SETSP((sp - 80));
+            r0 = DIVS(((short)r13), 24);
+            ST32((sp - 84), (r0 + 81));
+            r0 = LD16(sp - 76);
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(14, r14);
+            SETSP((sp - 84));
+            SETPR(0x06056F82);
+            r0 = GCALL4(0x0605895E, r4, 0, r0, r13);
+            SETSP((sp - 76));
+            r8 = r8 + r0;
+        }
+        r14 = r14 + 1;
+    } while (AGAIN(!(((short)r14) >= r9)));
+    SETSP((sp - 36));
+    SETMACL(LD32((sp - 36)));
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06057092(int r4)
+{
+    int r0, r3, r5, r6, r7, r12, r13, r14, c1005;
+
+    r14 = LD8(0x060C0640 + (r4 & 0xFFFF));
+    r0 = GCALL1(0x0602C482, r4);
+    r13 = r0;
+    r0 = GCALL1(0x0602C430, ((int)((unsigned)(r14 & 255) >> 2)));
+    r12 = r0;
+    r0 = GCALL0(0x06057044);
+    r14 = (short)r12;
+    r6 = r0;
+    if (!(r14 > 5)) {
+        r4 = r12;
+    } else {
+        r4 = ((r14 + 0) + (0 > r14)) >> 1;
+        if (!((1 & r14) == 0)) {
+            if (((short)r13) >= ((((r14 + 1) + 0) + (0 > (r14 + 1))) >> 1)) {
+                r3 = 0;
+                c1005 = 1;
+            } else {
+                r3 = 1;
+                c1005 = 0;
+            }
+            r4 = r4 + r3;
+        }
+    }
+    SETIN(0, r4);
+    SETIN(1, r13);
+    r0 = GCALL0(0x060943E8);
+    r7 = r0;
+    r13 = 3;
+    r0 = (short)r4;
+    r14 = 2;
+    if (r0 == 1) {
+        r4 = 6;
+        SETIN(5, 0);
+    } else {
+        if (r0 == 2) {
+            r4 = 4;
+            SETIN(5, 4);
+        } else {
+            if (r0 == 3) {
+                r4 = r13;
+                SETIN(5, r13);
+            } else {
+                if (r0 == 4) {
+                    r4 = r13;
+                    SETIN(5, r14);
+                } else {
+                    if (r0 == 5) {
+                        r4 = r14;
+                        SETIN(5, r14);
+                    }
+                }
+            }
+        }
+    }
+    r5 = R(5);
+    return (((r5 & 0xFFFF) * (r7 & 0xFFFF)) + r6) + r4;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06057148(int r4)
+{
+    int r0, r3, r5, r6, r7, r14;
+    short v12;
+    short v16;
+
+    r14 = LD8(0x060C0640 + (r4 & 0xFFFF));
+    r14 = (int)((unsigned)(r14 & 255) >> 2);
+    r0 = GCALL1(0x0602C482, r4);
+    v12 = (short)r0;
+    r0 = GCALL1(0x0602C430, r14);
+    v16 = (short)r0;
+    r5 = R(5);
+    r6 = R(6);
+    r7 = R(7);
+    r0 = GCALL6(0x06057048, r14, 0, 0, 0, v16, v12);
+    r4 = r0;
+    r5 = v16;
+    r3 = 5;
+    if (!(r5 > 5)) {
+        r4 = r4 + 2;
+    } else {
+        if (!(v12 >= ((((r5 + 1) + 0) + (0 > (r5 + 1))) >> 1))) {
+            r4 = r4 + 2;
+        } else {
+            r4 = r4 + r3;
+        }
+    }
+    return r4;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06057380(int r4, int r5)
+{
+    int r0, r2, r3, r6, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    r8 = 0x060C184A;
+    SETSP((sp - 80));
+    r9 = 0x060C1848;
+    ST32(sp - 72, r4);
+    r11 = (sp - 80) + 16;
+    ST16(sp - 68, (r5 & 255));
+    r12 = (sp - 80) + 28;
+    r2 = LD32(0x060C1048);
+    r13 = 40;
+    if (!((r2 & 0xC00) == 0x400)) {
+        SETSP((sp - 80));
+        r0 = GCALL1(0x06034D20, r11);
+        SETSP((sp - 80));
+        r0 = GCALL1(0x06034B84, r12);
+        r10 = 5;
+        r14 = 0;
+        do {
+            SETSP((sp - 80));
+            r0 = GCALL1(0x0602C430, r14);
+            ST16(sp - 80, r0);
+            r0 = (short)r0;
+            if (!((r0 & r0) == 0)) {
+                SETSP((sp - 80));
+                r0 = GCALL0(0x06057044);
+                ST16(sp - 76, (((r0 << 2) << 1) + 92));
+                SETSP((sp - 80));
+                r0 = GCALL1(0x06057048, r14);
+                r3 = LD16(sp - 80);
+                r0 = (r0 << 2) << 1;
+                if (!(r3 > r10)) {
+                    r2 = 0;
+                } else {
+                    r2 = 12;
+                }
+                ST16(sp - 80, (r0 + r2));
+                SETSP((sp - 80));
+                r0 = GCALL1(0x06032FF2, r14);
+                if (!((((short)r0) & ((short)r0)) == 0)) {
+                    r0 = LD16(sp - 76);
+                    ST16(r9, (r0 + 32));
+                    r3 = LD16(sp - 80);
+                    ST16(r8, (r3 + 12));
+                }
+                ST32((sp - 84), r11);
+                ST32((sp - 88), r12);
+                r0 = LD16(sp - 68);
+                ST32((sp - 92), r0);
+                r3 = LD32(sp - 72);
+                r0 = LD16(sp - 80);
+                r6 = r0;
+                r0 = LD16(sp - 76);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 92));
+                SETPR(0x060574E0);
+                r0 = GCALL4(0x06057594, r14, r0, r6, ((((short)r13) << 1) + r3));
+                SETSP((sp - 80));
+                r13 = r13 + r0;
+            }
+            r14 = r14 + 1;
+        } while (AGAIN(!(((short)r14) >= r10)));
+    } else {
+        SETSP((sp - 80));
+        r0 = GCALL1(0x06034C3A, r11);
+        SETSP((sp - 80));
+        r0 = GCALL1(0x06034B24, r12);
+        r10 = 0;
+        r14 = 0;
+        if (!(((short)0) >= 10)) {
+            do {
+                r0 = LD8(((short)r14) + 0x060C0640);
+                r0 = r0 & 255;
+                if (!((r0 & 3) == 0)) {
+                    SETSP((sp - 80));
+                    r0 = GCALL1(0x06056FA4, r10);
+                    ST16(sp - 76, (((r0 << 2) << 1) + 4));
+                    SETSP((sp - 80));
+                    r0 = GCALL1(0x06057012, r10);
+                    ST16(sp - 80, ((r0 << 2) << 1));
+                    SETSP((sp - 80));
+                    r0 = GCALL1(0x06032F6E, r14);
+                    if (!((((short)r0) & ((short)r0)) == 0)) {
+                        r0 = LD16(sp - 76);
+                        ST16(r9, (r0 + 32));
+                        r3 = LD16(sp - 80);
+                        ST16(r8, (r3 + 12));
+                    }
+                    ST32((sp - 84), r11);
+                    ST32((sp - 88), r12);
+                    r0 = LD16(sp - 68);
+                    ST32((sp - 92), r0);
+                    r3 = LD32(sp - 72);
+                    r0 = LD16(sp - 80);
+                    r6 = r0;
+                    r0 = LD16(sp - 76);
+                    SETR(8, r8);
+                    SETR(9, r9);
+                    SETR(10, r10);
+                    SETR(13, r13);
+                    SETR(14, r14);
+                    SETSP((sp - 92));
+                    SETPR(0x06057428);
+                    r0 = GCALL4(0x06057500, r14, r0, r6, ((((short)r13) << 1) + r3));
+                    SETSP((sp - 80));
+                    r13 = r13 + r0;
+                    r10 = r10 + 1;
+                }
+                r14 = r14 + 1;
+            } while (AGAIN(!(((short)r14) >= 10)));
+        }
+    }
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06057808(void)
+{
+    int r0;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    r0 = LD8(0x060FB8DC);
+    ST8(0x060FB8DC, (r0 | 32));
+    r0 = LD16(0x060FB8B4);
+    ST16(0x060FB8B4, (r0 & 255));
+    SETPR(0x06057822);
+    r0 = GCALL1(0x06006D36, 2);
+    r0 = GCALL1(0x06008A96, 1);
+    r0 = GCALL2(0x06008ECA, 34, 0x190);
+    r0 = GCALL3(0x06009078, 0x190, 0x19F, 192);
+    SETPR(0x06057842);
+    r0 = GCALL1(0x060094DE, 23);
+    SETPR(0x0605784A);
+    r0 = GCALL2(0x060095D6, 12, 8);
+    ST32((sp - 12), 0x190);
+    ST32((sp - 16), 10);
+    SETSP((sp - 16));
+    r0 = GCALL4(0x06035ACA, 8, 0, 0, 10);
+    ST16(0x060C1848, 152);
+    ST16(0x060C184A, 112);
+    ST32(0x060FAA20, 0);
+    ST32(0x060FAA24, 0);
+    ST16(0x060C184C, 0x180);
+    ST16(0x060C184E, -256);
+    ST16(0x060BB8FC, 1);
+    SETSP((sp - 8));
+    SETPR(LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return 1;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06057C3E(int r4, int r5)
+{
+    int r0, r1, r2, r3, r6, r7, r13, r14;
+    ENTRY_SP(sp);
+
+    r13 = R(13);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    ST32((sp - 12), MACL());
+    SETSP((sp - 12));
+    SETSP((sp - 16));
+    ST32(sp - 16, r4);
+    r14 = r4 + 0x104;
+    r1 = LD16(r14);
+    r4 = (((r1 & 0xFFFF) * 84) & 0xFFFF) + 0x060C381C;
+    r3 = (((0x100 - r5) << 1) + ((0x100 - r5) << 2)) + 0x100;
+    ST16(70 + r4, r3);
+    r0 = 68;
+    ST16(68 + r4, r3);
+    if (!((r5 & 0xFFFF) == 0x100)) {
+        SETSP((sp - 12));
+        SETMACL(LD32((sp - 12)));
+        SETSP((sp - 8));
+        SETPR(LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        SETR(13, r13);
+        return r0;
+    } else {
+        r0 = LD32(0x060C1048);
+        if (!((r0 & 48) == 16)) {
+            r4 = LD16(r14);
+            SETSP((sp - 16));
+            SETPR(0x06057CA8);
+            r0 = GCALL2(0x06068A8E, r4, 0);
+            r4 = LD32(sp - 16);
+            SETSP((sp - 12));
+            SETMACL(LD32((sp - 12)));
+            SETSP((sp - 8));
+            SETPR(LD32((sp - 8)));
+            SETSP((sp - 4));
+            SETR(14, LD32((sp - 4)));
+            SETSP(sp);
+            ST32((sp - 4), r14);
+            ST32((sp - 8), R(13));
+            SETSP((sp - 8));
+            ST32((sp - 12), PR());
+            SETSP((sp - 12));
+            SETSP((sp - 28));
+            ST32(sp - 20, r4);
+            r14 = LD8(0x060C063F);
+            r1 = LD32(0x060C1048);
+            r13 = 0;
+            if (!((r1 & 0xC00) == 0x400)) {
+                r1 = LD8(0x060C0640 + (r14 & 255));
+                r14 = (int)((unsigned)(r1 & 255) >> 2);
+                SETSP((sp - 28));
+                r0 = GCALL1(0x0602C50C, r14);
+                ST16(sp - 28, (((r0 << 1) + (r0 << 2)) + 40));
+                SETSP((sp - 28));
+                r0 = GCALL1(0x0602C430, r14);
+                ST16(sp - 24, r0);
+                SETSP((sp - 28));
+                r0 = GCALL0(0x06057044);
+                ST16(sp - 16, (((r0 << 2) << 1) + 92));
+                SETSP((sp - 28));
+                r0 = GCALL1(0x06057048, r14);
+                r1 = (r0 << 2) << 1;
+                r0 = LD16(sp - 24);
+                r6 = r1;
+                if (!(r0 > 5)) {
+                    r2 = 0;
+                } else {
+                    r2 = 12;
+                }
+                ST32((sp - 32), r13);
+                ST32((sp - 36), r13);
+                ST32((sp - 40), r13);
+                r0 = LD16(sp - 28);
+                r3 = LD32(sp - 20);
+                r7 = r0 << 1;
+                r0 = LD16(sp - 16);
+                SETSP((sp - 40));
+                SETPR(0x06057DBE);
+                r0 = GCALL4(0x06057594, r14, r0, (r6 + r2), (r7 + r3));
+            } else {
+                SETSP((sp - 28));
+                r0 = GCALL1(0x0602C4D8, (r14 & 255));
+                r14 = r0;
+                ST16(sp - 28, (((r0 << 1) + (r0 << 2)) + 40));
+                SETSP((sp - 28));
+                r0 = GCALL1(0x06056FA4, r14);
+                ST16(sp - 24, (((r0 << 2) << 1) + 4));
+                SETSP((sp - 28));
+                r0 = GCALL1(0x06057012, r14);
+                ST32((sp - 32), r13);
+                ST32((sp - 36), r13);
+                r6 = (r0 << 2) << 1;
+                ST32((sp - 40), r13);
+                r0 = LD16(sp - 28);
+                r3 = LD32(sp - 20);
+                r4 = LD8(0x060C063F);
+                r7 = r0 << 1;
+                r0 = LD16(sp - 24);
+                SETSP((sp - 40));
+                SETPR(0x06057D56);
+                r0 = GCALL4(0x06057500, (r4 & 255), r0, r6, (r7 + r3));
+            }
+            SETSP((sp - 12));
+            SETPR(LD32((sp - 12)));
+            SETSP((sp - 8));
+            SETR(13, LD32((sp - 8)));
+            SETSP((sp - 4));
+            SETR(14, LD32((sp - 4)));
+            SETSP(sp);
+            return r0;
+        } else {
+            r4 = LD16(r14);
+            SETR(14, r14);
+            SETSP((sp - 16));
+            SETPR(0x06057C8C);
+            r0 = GCALL2(0x06068A8E, r4, 253);
+            r2 = LD16(r14);
+            r0 = 0x060C3820;
+            ST16(0x060C3820 + (((r2 & 0xFFFF) * 84) & 0xFFFF), 85);
+            SETSP((sp - 12));
+            SETMACL(LD32((sp - 12)));
+            SETSP((sp - 8));
+            SETPR(LD32((sp - 8)));
+            SETSP((sp - 4));
+            SETR(14, LD32((sp - 4)));
+            SETSP(sp);
+            SETR(13, r13);
+            return r0;
+        }
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060582F4(int r4, int r5, int r6)
+{
+    int r0, r1, r2, r3, r7, r8, r9, r10, r11, r12, r13, r14, c21, c36, c1046;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r13 = R(13);
+    r14 = R(14);
+    r8 = R(8);
+    r9 = R(9);
+    L06057ECA:
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    r9 = 0;
+    r10 = 0xFC00;
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    r8 = r4;
+    r11 = 0x060C381C;
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    ST32((sp - 36), MACL());
+    SETSP((sp - 36));
+    SETSP((sp - 84));
+    r12 = 240;
+    r14 = 0x06068A8E;
+    ST16(sp - 60, 0);
+    L06057EEE:
+    r0 = LD16(sp - 60);
+    r0 = ((short)r0 * (short)25) + 140;
+    ST16(sp - 84, r0);
+    r0 = (short)r0;
+    ST32(sp - 68, r0);
+    ST32(sp - 52, ((r0 << 1) + r8));
+    r0 = LD16(sp - 60);
+    r0 = LD8(r0 + 0x060C1850);
+    r0 = r0 & 255;
+    ST16(sp - 80, r0);
+    r0 = (short)r0;
+    if (!((r0 & r0) == 0)) {
+        goto L06057F1C;
+    }
+    goto L06058232;
+    L06057F1C:
+    r0 = LD16(sp - 80);
+    r0 = r0 - 1;
+    ST16(sp - 80, r0);
+    r5 = (short)r0;
+    ST32(sp - 40, r5);
+    r5 = r5 + 0x060C064A;
+    ST32(sp - 76, r5);
+    r5 = LD8(r5);
+    r13 = LD16(sp - 84);
+    r13 = (r13 << 1) + r8;
+    r4 = LD16(r13);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 84));
+    SETPR(0x06057F48);
+    SETIN(0, r0);
+    r0 = GCALL2(r14, r4, ((((((r5 & 255) << 2) << 2) + (r5 & 255)) << 1) + 238));
+    r2 = LD16(r13);
+    r4 = (((r2 & 0xFFFF) * 84) & 0xFFFF) + r11;
+    r2 = LD16(46 + r4);
+    ST16(46 + r4, (r2 & r10));
+    r1 = LD32(sp - 76);
+    r3 = LD16(46 + r4);
+    r2 = LD8(r1);
+    ST16(46 + r4, (r3 | ((((r2 & 255) << 2) << 2) + 0x200)));
+    r0 = LD16(sp - 80);
+    ST32(sp - 56, r0);
+    r5 = 228 + r0;
+    r0 = LD16(r13 + 22);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 84));
+    SETPR(0x06057F7E);
+    SETIN(0, r0);
+    r0 = GCALL2(r14, r0, r5);
+    ST16(sp - 84, r9);
+    ST16(sp - 76, r9);
+    r0 = LD16(sp - 80);
+    ST32(sp - 64, (0x060C185E + ((signed char)(((r0 << 2) + r0) << 1))));
+    goto L06058084;
+    L06057FCC:
+    r0 = LD16(sp - 76);
+    ST32(sp - 80, r0);
+    r0 = LD8(r0 + 0x060C0640);
+    if (((r0 & 255) & 3) == 0) {
+        goto L0605807E;
+    }
+    r0 = LD16(sp - 76);
+    r3 = LD32(sp - 56);
+    if (r0 == r3) {
+        goto L0605807E;
+    }
+    r3 = LD32(sp - 64);
+    r2 = LD32(sp - 80);
+    r1 = LD8((r2 + r3));
+    if ((r1 & 255) == 255) {
+        goto L0605807E;
+    }
+    r0 = LD32(sp - 80);
+    r0 = LD8(r0 + 0x060C064A);
+    r0 = r0 & 255;
+    ST16(sp - 72, r0);
+    r4 = LD16(sp - 84);
+    r2 = LD32(sp - 68);
+    r4 = r4 + r2;
+    ST32(sp - 44, r4);
+    r4 = ((r4 + 1) << 1) + r8;
+    ST32(sp - 48, r4);
+    r4 = LD16(r4);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 84));
+    SETPR(0x06058020);
+    SETIN(0, r0);
+    r0 = GCALL2(r14, r4, (((((((short)r0) << 2) << 2) + ((short)r0)) << 1) + 236));
+    r4 = LD32(sp - 48);
+    r2 = LD16(r4);
+    r4 = (((r2 & 0xFFFF) * 84) & 0xFFFF) + r11;
+    r1 = 46 + r4;
+    r2 = LD16(46 + r4);
+    ST16(46 + r4, (r2 & r10));
+    r0 = LD16(sp - 72);
+    r3 = LD16(r1);
+    ST16(r1, (r3 | (((r0 << 2) << 2) + 0x200)));
+    r1 = LD32(sp - 44);
+    ST32(sp - 72, (((r1 + 12) << 1) + r8));
+    r3 = LD32(sp - 80);
+    r0 = LD32(sp - 64);
+    r2 = LD8(r0 + r3);
+    if (!((r2 & r2) == 0)) {
+        goto L06058070;
+    }
+    r5 = r12;
+    goto L06058072;
+    L06058070:
+    r5 = 241;
+    L06058072:
+    r4 = LD32(sp - 72);
+    r4 = LD16(r4);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 84));
+    SETPR(0x06058078);
+    SETIN(0, r0);
+    r0 = GCALL2(r14, r4, r5);
+    r3 = LD16(sp - 84);
+    ST16(sp - 84, (r3 + 1));
+    L0605807E:
+    r0 = LD16(sp - 76);
+    ST16(sp - 76, (r0 + 1));
+    L06058084:
+    r0 = LD16(sp - 76);
+    if (!(r0 >= 10)) {
+        POLL();
+        goto L06057FCC;
+    }
+    r4 = LD16(sp - 84);
+    r3 = LD32(sp - 68);
+    ST32(sp - 80, (r3 + r4));
+    if (r4 >= 9) {
+        goto L060580C8;
+    }
+    L0605809A:
+    r0 = LD32(sp - 80);
+    ST32(sp - 76, r0);
+    r0 = (r0 + 1) << 1;
+    r4 = LD16(r0 + r8);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 84));
+    SETPR(0x060580A8);
+    SETIN(0, r0);
+    r0 = GCALL2(r14, r4, 0);
+    r0 = LD32(sp - 76);
+    r0 = (r0 + 12) << 1;
+    r4 = LD16(r0 + r8);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 84));
+    SETPR(0x060580B4);
+    SETIN(0, r0);
+    r0 = GCALL2(r14, r4, r12);
+    r3 = LD16(sp - 84);
+    r3 = r3 + 1;
+    ST16(sp - 84, r3);
+    r2 = LD32(sp - 80);
+    ST32(sp - 80, (r2 + 1));
+    if (!(((short)r3) >= 9)) {
+        POLL();
+        goto L0605809A;
+    }
+    L060580C8:
+    r4 = LD32(sp - 52);
+    r5 = r9;
+    r0 = LD16(sp - 60);
+    r6 = (r0 << 1) + 0x060C1854;
+    L060580D6:
+    r2 = LD16(r4);
+    c21 = (r2 & 0xFFFF) * 84;
+    r5 = r5 + 1;
+    r2 = LD16(r6);
+    ST16(38 + ((c21 & 0xFFFF) + r11), r2);
+    r4 = r4 + 2;
+    if (!(((short)r5) >= 25)) {
+        POLL();
+        goto L060580D6;
+    }
+    r0 = LD32(sp - 40);
+    r0 = LD8(r0 + 0x060E1A98);
+    r0 = r0 & 255;
+    ST16(sp - 76, r0);
+    if (!(((short)r0) == 255)) {
+        goto L0605810A;
+    }
+    goto L0605820E;
+    L0605810A:
+    ST32(sp - 80, (r13 + 20));
+    r0 = LD16(sp - 76);
+    if ((r0 & 127) >= 10) {
+        goto L060581B0;
+    }
+    r0 = LD16(sp - 76);
+    r5 = r0;
+    r0 = LD8((127 & r5) + 0x060C064A);
+    r0 = r0 & 255;
+    ST16(sp - 68, r0);
+    r2 = LD32(sp - 56);
+    r4 = (((r0 << 2) << 2) + r0) << 1;
+    if (!(r5 == r2)) {
+        goto L06058142;
+    }
+    r0 = 236;
+    goto L06058144;
+    L06058142:
+    r0 = 235;
+    L06058144:
+    ST16(sp - 64, (r0 + r4));
+    r3 = LD32(sp - 80);
+    r3 = LD16(r3);
+    r2 = (((r3 & 0xFFFF) * 84) & 0xFFFF) + r11;
+    ST32(sp - 84, r2);
+    ST16(44 + r2, r9);
+    r0 = LD16(sp - 64);
+    r4 = LD32(sp - 80);
+    r4 = LD16(r4);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 84));
+    SETPR(0x06058166);
+    SETIN(0, r0);
+    r0 = GCALL3(r14, r4, r0, r6);
+    r3 = LD32(sp - 84);
+    r2 = LD16(46 + r3);
+    ST16(46 + r3, (r2 & r10));
+    r3 = LD32(sp - 84);
+    r3 = r3 + 46;
+    r0 = LD16(sp - 68);
+    r1 = LD16(r3);
+    ST16(r3, (r1 | (((r0 << 2) << 2) + 0x200)));
+    r3 = LD32(sp - 84);
+    ST16(r3 + 16, 0x178);
+    r3 = LD32(sp - 84);
+    ST16(r3 + 18, 40);
+    goto L060581F0;
+    L060581B0:
+    r1 = LD32(sp - 80);
+    r1 = LD16(r1);
+    r1 = (((r1 & 0xFFFF) * 84) & 0xFFFF) + r11;
+    ST32(sp - 84, r1);
+    ST16(44 + r1, 1);
+    r4 = LD32(sp - 80);
+    r4 = LD16(r4);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 84));
+    SETPR(0x060581CE);
+    SETIN(0, 44);
+    r0 = GCALL3(r14, r4, 0x266, r6);
+    r3 = LD32(sp - 84);
+    r2 = LD16(46 + r3);
+    ST16(46 + r3, (r2 & r10));
+    r3 = LD32(sp - 84);
+    r1 = LD16(46 + r3);
+    ST16(46 + r3, (r1 | 0x1F0));
+    r3 = LD32(sp - 84);
+    ST16(r3 + 16, 0x170);
+    r3 = LD32(sp - 84);
+    ST16(r3 + 18, 24);
+    L060581F0:
+    ST32(sp - 84, (r13 + 42));
+    r0 = LD16(sp - 76);
+    if ((r0 & 128) == 0) {
+        goto L06058202;
+    }
+    r5 = 241;
+    goto L06058204;
+    L06058202:
+    r5 = r12;
+    L06058204:
+    r4 = LD32(sp - 84);
+    r4 = LD16(r4);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 84));
+    SETPR(0x0605820A);
+    SETIN(0, r0);
+    r0 = GCALL2(r14, r4, r5);
+    goto L0605821E;
+    L0605820E:
+    r0 = LD16(r13 + 20);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 84));
+    SETPR(0x06058216);
+    SETIN(0, r0);
+    r0 = GCALL3(r14, r0, 0, r6);
+    r4 = LD16(42 + r13);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 84));
+    SETPR(0x0605821E);
+    SETIN(0, 42);
+    r0 = GCALL2(r14, r4, r12);
+    L0605821E:
+    r4 = LD16(44 + r13);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 84));
+    SETPR(0x06058226);
+    SETIN(0, 44);
+    r0 = GCALL2(r14, r4, 238);
+    r4 = LD16(46 + r13);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(14, r14);
+    SETSP((sp - 84));
+    SETPR(0x0605822E);
+    SETIN(0, 46);
+    r0 = GCALL2(r14, r4, 239);
+    goto L0605824C;
+    L06058232:
+    ST16(sp - 84, r9);
+    r13 = LD32(sp - 52);
+    L06058236:
+    r4 = LD16(r13);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 84));
+    SETPR(0x0605823C);
+    SETIN(0, r0);
+    r0 = GCALL2(r14, r4, 0);
+    r3 = LD16(sp - 84);
+    r3 = r3 + 1;
+    ST16(sp - 84, r3);
+    r13 = r13 + 2;
+    if (!(((short)r3) >= 25)) {
+        POLL();
+        goto L06058236;
+    }
+    L0605824C:
+    r0 = LD16(sp - 60);
+    r0 = r0 + 1;
+    ST16(sp - 60, r0);
+    r0 = (short)r0;
+    if (r0 >= 4) {
+        goto L0605825E;
+    }
+    POLL();
+    goto L06057EEE;
+    L0605825E:
+    SETSP((sp - 36));
+    SETMACL(LD32((sp - 36)));
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+    ST32((sp - 4), r14);
+    r0 = r4;
+    ST32((sp - 8), r13);
+    r7 = 10;
+    r4 = 0x060C0640;
+    ST32((sp - 12), r12);
+    ST32((sp - 16), r11);
+    r12 = 0;
+    ST32((sp - 20), r10);
+    r14 = 0;
+    ST32((sp - 24), r9);
+    ST32((sp - 28), r8);
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    SETSP((sp - 60));
+    ST16(sp - 52, r0);
+    ST16(sp - 48, r5);
+    r5 = 0;
+    ST32(sp - 56, r6);
+    r6 = 3;
+    L0605831C:
+    r3 = LD8(r4);
+    r5 = r5 + 1;
+    if (((r3 & 255) & r6) == 0) {
+        goto L06058328;
+    }
+    r14 = r14 + 1;
+    L06058328:
+    r4 = r4 + 1;
+    if (!(((short)r5) >= r7)) {
+        POLL();
+        goto L0605831C;
+    }
+    r9 = 0x060C1854;
+    r14 = (short)r14;
+    r11 = 0x060C1850;
+    ST32(sp - 60, r14);
+    if (r14 >= r6) {
+        goto L0605836C;
+    }
+    SETSP((sp - 60));
+    r0 = GCALL1(0x0602B954, -1);
+    ST16(sp - 60, r0);
+    ST8(r11, (r0 + 1));
+    r4 = LD16(sp - 60);
+    SETSP((sp - 60));
+    r0 = GCALL1(0x0602B930, r4);
+    ST8(r11 + 1, (r0 + 1));
+    r0 = r12;
+    ST8(r11 + 3, r0);
+    ST8(r11 + 2, r0);
+    ST16(r9, 56);
+    ST16(r9 + 2, 136);
+    r0 = r12;
+    ST16(r9 + 6, r0);
+    ST16(r9 + 4, r0);
+    goto L060583BE;
+    L0605836C:
+    r0 = LD16(sp - 52);
+    SETSP((sp - 60));
+    r0 = GCALL1(0x0602B998, r0);
+    r8 = r0;
+    r10 = r12;
+    r14 = 4;
+    r13 = 0 + r11;
+    L06058380:
+    SETSP((sp - 60));
+    r0 = GCALL1(0x0602B954, r8);
+    r8 = r0;
+    r10 = r10 + 1;
+    ST8(r13, (r0 + 1));
+    r13 = r13 + 1;
+    if (!(((short)r10) >= r14)) {
+        POLL();
+        goto L06058380;
+    }
+    r0 = LD32(sp - 60);
+    c36 = r0 == 3;
+    r6 = r12;
+    c1046 = c36;
+    if (!(c36)) {
+        goto L060583A6;
+    }
+    ST8(r11 + 3, r12);
+    ST16(sp - 48, 48);
+    c1046 = 1;
+    L060583A6:
+    r0 = LD16(sp - 48);
+    r4 = r12 + r0;
+    r5 = 0 + r9;
+    L060583B0:
+    ST16(r5, r4);
+    r6 = r6 + 1;
+    r4 = r4 + 48;
+    r5 = r5 + 2;
+    if (!(((short)r6) >= r14)) {
+        POLL();
+        goto L060583B0;
+    }
+    L060583BE:
+    r4 = LD32(sp - 56);
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    POLL();
+    goto L06057ECA;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060583F0(int r4, int r5, int r6, int r7)
+{
+    int r0, r2, r3, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    r13 = R(13);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), PR());
+    SETSP((sp - 28));
+    SETSP((sp - 40));
+    ST32(sp - 40, r4);
+    ST16(sp - 32, r6);
+    ST16(sp - 36, r7);
+    r0 = GCALL0(0x0602BA34);
+    r14 = 0x060C1044;
+    r10 = r0;
+    r2 = LD8(0x060C1044);
+    r0 = LD16(sp - 32);
+    r12 = 0;
+    if (r2 > r0) {
+        if (!((0x1000 & r10) == 0)) {
+            r4 = LD8(r14);
+            SETSP((sp - 40));
+            r0 = GCALL1(0x0602B998, r4);
+            r13 = 0;
+            ST8(r14, r0);
+            r12 = 4;
+            SETSP((sp - 40));
+            r0 = GCALL1(0x0600996A, 4);
+        }
+    }
+    r3 = LD8(r14);
+    r0 = LD16(sp - 36);
+    r11 = 48;
+    if (!(r3 >= r0)) {
+        if (!((r10 & 0x2000) == 0)) {
+            r13 = r11;
+            r12 = -4;
+            SETSP((sp - 40));
+            r0 = GCALL1(0x0600996A, 4);
+        }
+    }
+    r9 = 0x06006D36;
+    r10 = 0x0602B954;
+    while (1) {
+        r0 = (short)r12;
+        if (!((r0 & r0) == 0)) {
+            POLL();
+            r13 = r13 + r12;
+            if ((((short)r13) & ((short)r13)) == 0) {
+                r4 = LD8(r14);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(14, r14);
+                SETSP((sp - 40));
+                SETPR(0x06058464);
+                SETIN(0, r0);
+                r0 = GCALL1(r10, r4);
+                ST8(r14, r0);
+                r13 = r11;
+            }
+            r6 = LD32(sp - 40);
+            r4 = LD8(r14);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 40));
+            SETPR(0x06058470);
+            r0 = GCALL3(0x060582F4, r4, r13, r6);
+            r0 = (short)r13;
+            if (r0 == 48) {
+                break;
+            } else {
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 40));
+                SETPR(0x0605847A);
+                SETIN(0, r0);
+                r0 = GCALL1(r9, 2);
+                continue;
+            }
+        } else {
+            break;
+        }
+    }
+    SETSP((sp - 28));
+    SETPR(LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06058492(int r4, int r5, int r6, int r7)
+{
+    int r0, r3, r8, r9, r10, r11, r12, r13, r14, c2008, c2009, c2010, c2011, c2012, c2013;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    r10 = r4;
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    SETSP((sp - 40));
+    ST16(sp - 40, r6);
+    ST16(sp - 36, r7);
+    r11 = r5;
+    r0 = GCALL0(0x06036E20);
+    r13 = r0;
+    r12 = 0;
+    r0 = GCALL0(0x0602BA34);
+    r5 = r0;
+    r4 = 4;
+    if (!((((short)r13) & ((short)r13)) == 0)) {
+        r6 = LD8(0x060C1044);
+        r3 = LD16(sp - 40);
+        r14 = 32;
+        if (r6 > r3) {
+            r14 = 160;
+        }
+        r0 = LD16(sp - 36);
+        if (!(r6 >= r0)) {
+            r14 = r14 | 64;
+        }
+        if ((0x4000 & r5) == 0) {
+            if (!((0x1000 & r5) == 0)) {
+                r14 = r14 | 4;
+            }
+            if (!((r5 & 0x2000) == 0)) {
+                r14 = r14 | 3;
+            }
+        } else {
+            r12 = -16;
+            r14 = r14 | 34;
+            SETSP((sp - 40));
+            r0 = GCALL1(0x0600996A, r4);
+        }
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETSP((sp - 40));
+        SETPR(0x06058552);
+        r0 = GCALL2(0x0605864C, r11, r14);
+        r0 = LD16(sp - 36);
+        r6 = LD16(sp - 40);
+        SETR(10, r10);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETSP((sp - 40));
+        SETPR(0x0605855E);
+        c2013 = R(13);
+        SETR(13, r13);
+        r0 = GCALL4(0x060583F0, r10, 0, r6, r0);
+        SETR(13, c2013);
+    } else {
+        r6 = 16;
+        if ((r5 & 0x8000) == 0) {
+            r14 = r6;
+        } else {
+            r12 = r6;
+            SETSP((sp - 40));
+            r0 = GCALL1(0x0600996A, r4);
+            r14 = 17;
+        }
+        SETR(10, r10);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETSP((sp - 40));
+        SETPR(0x060584DE);
+        r0 = GCALL2(0x0605864C, r11, r14);
+    }
+    r0 = (short)r12;
+    if (!((r0 & r0) == 0)) {
+        r8 = 0x060382B6;
+        r11 = 14;
+        r9 = 0x06036E1A;
+        r14 = 0;
+        do {
+            r13 = r13 + r12;
+            SETSP((sp - 40));
+            SETIN(0, r0);
+            r0 = GCALL1(r9, r13);
+            SETSP((sp - 40));
+            SETIN(0, r0);
+            r0 = GCALL1(r8, r10);
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 40));
+            SETPR(0x0605857C);
+            c2008 = R(8);
+            SETR(8, r8);
+            c2009 = R(9);
+            SETR(9, r9);
+            c2010 = R(10);
+            SETR(10, r10);
+            c2011 = R(11);
+            SETR(11, r11);
+            c2012 = R(12);
+            SETR(12, r12);
+            r0 = GCALL1(0x06006D36, 2);
+            SETR(8, c2008);
+            SETR(9, c2009);
+            SETR(10, c2010);
+            SETR(11, c2011);
+            SETR(12, c2012);
+            r14 = r14 + 1;
+        } while (AGAIN(!(((short)r14) > r11)));
+    }
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605874E(int r4, int r5, int r6, int r7)
+{
+    int r0, r3;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    r3 = LD32(sp + 8);
+    ST32((sp - 8), r3);
+    r0 = LD16(sp + 6);
+    ST32((sp - 12), r0);
+    r3 = LD32(sp);
+    ST32((sp - 16), r3);
+    ST32((sp - 20), 8);
+    SETSP((sp - 20));
+    SETPR(0x06058764);
+    r0 = GCALL4(0x060588A0, r4, r5, r6, r7);
+    SETSP((sp - 4));
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06058B14(void)
+{
+    int r0, r1, r2, r5, r8, r9, r10, r11, r12, r13, r14, c2008, c2009, c2010, c2011, c2012;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    SETSP((sp - 572));
+    r0 = GCALL2(0x06038178, 4, (sp - 552));
+    r13 = (sp - 572) + 40;
+    r0 = GCALL2(0x06038178, 249, r13);
+    r9 = 0x060382B6;
+    r0 = GCALL1(0x060382B6, r13);
+    SETR(8, r8);
+    SETR(9, 0x060382B6);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETPR(0x06058B4A);
+    c2008 = R(8);
+    SETR(8, r8);
+    c2009 = R(9);
+    SETR(9, 0x060382B6);
+    c2010 = R(10);
+    SETR(10, r10);
+    c2011 = R(11);
+    SETR(11, r11);
+    c2012 = R(12);
+    SETR(12, r12);
+    r0 = GCALL0(0x06057808);
+    SETR(8, c2008);
+    SETR(9, c2009);
+    SETR(10, c2010);
+    SETR(11, c2011);
+    SETR(12, c2012);
+    r0 = GCALL1(0x06056944, (sp - 552));
+    SETR(8, r8);
+    SETR(9, 0x060382B6);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETPR(0x06058B5A);
+    c2008 = R(8);
+    SETR(8, r8);
+    c2009 = R(9);
+    SETR(9, 0x060382B6);
+    c2010 = R(10);
+    SETR(10, r10);
+    c2011 = R(11);
+    SETR(11, r11);
+    r0 = GCALL1(0x06056A86, r13);
+    SETR(8, c2008);
+    SETR(9, c2009);
+    SETR(10, c2010);
+    SETR(11, c2011);
+    SETR(9, 0x060382B6);
+    SETR(13, r13);
+    SETPR(0x06058B60);
+    c2008 = R(8);
+    SETR(8, r8);
+    c2009 = R(9);
+    SETR(9, 0x060382B6);
+    c2010 = R(10);
+    SETR(10, r10);
+    c2011 = R(11);
+    SETR(11, r11);
+    c2012 = R(12);
+    SETR(12, r12);
+    r0 = GCALL1(0x06037A06, 2);
+    SETR(8, c2008);
+    SETR(9, c2009);
+    SETR(10, c2010);
+    SETR(11, c2011);
+    SETR(12, c2012);
+    r14 = 0x06006D36;
+    r12 = -256;
+    do {
+        SETSP((sp - 572));
+        GCALL1(0x06036E1A, r12);
+        SETSP((sp - 572));
+        SETIN(0, r0);
+        r0 = GCALL1(r9, r13);
+        SETR(9, r9);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 572));
+        SETPR(0x06058B72);
+        SETIN(0, r0);
+        r0 = GCALL1(r14, 2);
+        r12 = r12 + 16;
+    } while (AGAIN(!(((short)r12) > 0)));
+    r0 = LD16(0x060C1848);
+    ST16(sp - 568, r0);
+    r0 = LD16(0x060C184A);
+    ST16(sp - 560, r0);
+    ST16(sp - 556, 0);
+    SETSP((sp - 572));
+    r0 = GCALL0(0x0605788A);
+    SETSP((sp - 572));
+    r0 = GCALL1(0x0600996A, 0x106);
+    r11 = 0x100;
+    r8 = 0x100;
+    ST32(sp - 572, 0x100);
+    r12 = 0x060FB8B4;
+    r0 = 0x258;
+    r10 = 1;
+    while (1) {
+        ST16(sp - 564, r0);
+        r0 = LD16(sp - 556);
+        if (!((r0 & r0) == 0)) {
+            break;
+        } else {
+            r0 = LD16(sp - 564);
+            if (!((r0 & r0) == 0)) {
+                POLL();
+                r0 = LD16(sp - 560);
+                r5 = r0;
+                r0 = LD16(sp - 568);
+                SETSP((sp - 572));
+                r0 = GCALL3(0x06057930, r0, r5, 0);
+                r0 = (short)r0;
+                if (!((r0 & r0) == 0)) {
+                    r0 = r10;
+                    ST16(sp - 556, r0);
+                }
+                r1 = LD8(0x060C063C);
+                if ((r1 & r1) == 0) {
+                    r2 = LD32(sp - 572);
+                    r2 = r2 + r8;
+                    ST32(sp - 572, r2);
+                    if ((r2 & r11) == 0) {
+                        r0 = LD8(0x060FB8DC);
+                        ST8(0x060FB8DC, (r0 | 32));
+                        r0 = LD16(r12);
+                        r0 = r0 & 255;
+                    } else {
+                        r0 = LD8(0x060FB8DC);
+                        ST8(0x060FB8DC, (r0 | 32));
+                        r0 = LD16(r12);
+                        r0 = (r0 & 255) | 0x700;
+                    }
+                    ST16(r12, r0);
+                    r8 = r8 - 3;
+                    r0 = LD32(sp - 572);
+                    r0 = r0 & 255;
+                    ST32(sp - 572, r0);
+                    if (!(r8 >= 16)) {
+                        r0 = r10;
+                        ST16(sp - 556, r0);
+                    }
+                }
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 572));
+                SETPR(0x06058C58);
+                SETIN(0, r0);
+                r0 = GCALL1(r14, 2);
+                r0 = LD16(sp - 564);
+                r0 = r0 - 1;
+                continue;
+            } else {
+                break;
+            }
+        }
+    }
+    while (1) {
+        r0 = LD16(sp - 560);
+        r5 = r0;
+        r0 = LD16(sp - 568);
+        SETSP((sp - 572));
+        r0 = GCALL3(0x06057930, r0, r5, 1);
+        r0 = (short)r0;
+        if ((r0 & r0) == 0) {
+            POLL();
+            SETR(9, r9);
+            SETR(11, r11);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 572));
+            SETPR(0x06058C72);
+            SETIN(0, r0);
+            r0 = GCALL1(r14, 2);
+            continue;
+        } else {
+            break;
+        }
+    }
+    r2 = LD8(0x060C063C);
+    if ((r2 & r2) == 0) {
+        SETSP((sp - 572));
+        r0 = GCALL1(0x06009A3A, 0x106);
+    } else {
+        SETR(9, r9);
+        SETR(11, r11);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 572));
+        SETPR(0x06058C92);
+        SETIN(0, r0);
+        r0 = GCALL1(r14, 31);
+        SETR(9, r9);
+        SETR(11, r11);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 572));
+        SETPR(0x06058C98);
+        r0 = GCALL1(0x06057B9C, r13);
+        SETSP((sp - 572));
+        r0 = GCALL1(0x0600996A, 0x107);
+        r12 = 0;
+        do {
+            SETR(9, r9);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 572));
+            SETPR(0x06058CAA);
+            r0 = GCALL2(0x06057C3E, r13, r12);
+            SETR(9, r9);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 572));
+            SETPR(0x06058CAE);
+            SETIN(0, r0);
+            r0 = GCALL1(r14, 2);
+            r12 = r12 + 8;
+        } while (AGAIN(!(((short)r12) > r11)));
+        SETR(9, r9);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 572));
+        SETPR(0x06058CBA);
+        SETIN(0, r0);
+        r0 = GCALL1(r14, 31);
+    }
+    SETSP((sp - 572));
+    r0 = GCALL0(0x06057B40);
+    SETR(9, r9);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 572));
+    SETPR(0x06058CD2);
+    SETIN(0, r0);
+    r0 = GCALL1(r14, 180);
+    SETSP((sp - 572));
+    r0 = GCALL0(0x06036E20);
+    r12 = r0;
+    if (((short)r12) >= -256) {
+        do {
+            SETSP((sp - 572));
+            GCALL1(0x06036E1A, r12);
+            SETSP((sp - 572));
+            SETIN(0, r0);
+            r0 = GCALL1(r9, r13);
+            SETR(9, r9);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 572));
+            SETPR(0x06058CF0);
+            SETIN(0, r0);
+            r0 = GCALL1(r14, 2);
+            r12 = r12 - 16;
+        } while (AGAIN(((short)r12) >= -256));
+    }
+    SETSP((sp - 572));
+    r0 = GCALL1(0x06038268, r13);
+    SETSP((sp - 572));
+    r0 = GCALL1(0x06038268, (sp - 552));
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return 0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06058D96(int r4, int r5, int r6, int r7)
+{
+    int r0, r2;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    SETPR(0x06058D9E);
+    r0 = GCALL0(0x06039016);
+    r2 = LD32(0x06002F78);
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP0(r2);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06059064(int r4, int r5, int r6, int r7)
+{
+    int r0, r8, r9, r10, r11, r12;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605906C);
+    r0 = GCALL1(0x06038A30, r4);
+    r0 = GCALL1(0x0600AC90, -1);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06059078);
+    r0 = GCALL0(0x060386C8);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605907E);
+    r0 = GCALL0(0x06038544);
+    SETPR(0x06059084);
+    r0 = GCALL0(0x060385B0);
+    SETPR(0x0605908A);
+    r0 = GCALL0(0x060384F8);
+    SETPR(0x06059090);
+    r0 = GCALL0(0x06032934);
+    SETPR(0x06059096);
+    r0 = GCALL0(0x0603799A);
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    POLL();
+    UNFRAME(sp);
+    r0 = GJUMP0(0x060371D0);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060590D0(int r4, int r5, int r6, int r7)
+{
+    int r0, r2, r3, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    r12 = r4;
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    r9 = r5;
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    ST32((sp - 36), MACL());
+    SETSP((sp - 36));
+    SETSP((sp - 64));
+    r0 = GCALL1(0x06008A96, 1);
+    r0 = GCALL2(0x06038178, 30, r12);
+    r0 = GCALL2(0x06038178, 10, r9);
+    r0 = GCALL2(0x060383B6, 0x100, r12);
+    r0 = GCALL2(0x060383B6, -256, r9);
+    r11 = 0;
+    r13 = 0x060DFE14;
+    ST16(sp - 64, 0);
+    ST16(0x060DFE14, 0x370);
+    SETR(8, 0x06058AB4);
+    SETR(9, r9);
+    SETR(11, 0);
+    SETR(12, r12);
+    SETR(13, 0x060DFE14);
+    SETR(14, 0);
+    SETPR(0x06059122);
+    r0 = GCALL2(0x06058AB4, r12, 0x060B6D68);
+    r14 = 0 + r0;
+    ST16(0x060DFE14, 0x3B0);
+    SETR(8, 0x06058AB4);
+    SETR(9, r9);
+    SETR(11, 0);
+    SETR(12, r12);
+    SETR(13, 0x060DFE14);
+    SETR(14, r14);
+    SETPR(0x06059132);
+    r0 = GCALL2(0x06058AB4, ((((short)r14) << 1) + r12), 0x060B6D74);
+    r14 = r14 + r0;
+    r10 = LD16((((short)r14) << 1) + r12);
+    r10 = (((r10 & 0xFFFF) * 84) & 0xFFFF) + 0x060C381C;
+    r0 = GCALL2(0x0606AAC8, r10, 5);
+    r14 = r14 + 1;
+    ST16(r10 + 10, 1);
+    ST16(r10 + 4, 0x1F0);
+    ST16((32 + r10), 154);
+    ST16(r10 + 20, 154);
+    ST16(r10 + 26, 32);
+    ST16(r10 + 22, 32);
+    ST16(r10 + 28, 0x117);
+    ST16(r10 + 24, 0x117);
+    ST16((34 + r10), 64);
+    ST16(r10 + 30, 64);
+    r2 = LD16(46 + r10);
+    ST16(46 + r10, (r2 | 0x37F));
+    ST16(0x060DFE14, 0x180);
+    r0 = GCALL2(0x06008ECA, 82, 0x180);
+    SETR(9, r9);
+    SETR(11, 0);
+    SETR(12, r12);
+    SETR(13, 0x060DFE14);
+    SETR(14, r14);
+    SETPR(0x06059196);
+    r0 = GCALL2(0x06058AB4, ((((short)r14) << 1) + r12), 0x060B6DC6);
+    r14 = r14 + r0;
+    r0 = GCALL1(0x06008A96, 0);
+    ST16(0x060DFE14, 0x1B0);
+    r0 = GCALL2(0x06008ECA, 3, 0x1B0);
+    r10 = 0x060589EC;
+    ST32((sp - 68), r9);
+    ST32((sp - 72), 0x1EF);
+    SETR(9, r9);
+    SETR(10, 0x060589EC);
+    SETR(11, 0);
+    SETR(12, r12);
+    SETR(13, 0x060DFE14);
+    SETR(14, r14);
+    SETSP((sp - 72));
+    SETPR(0x060591BA);
+    r0 = GCALL4(0x060589EC, 0x2BF, 1, 16, 168);
+    SETSP((sp - 64));
+    r2 = LD16(sp - 64);
+    ST16(sp - 64, (r2 + r0));
+    ST16(0x060DFE14, 0x180);
+    r0 = LD32(0x060C0AA4);
+    if ((r0 & r0) == 0) {
+        r4 = 0x26D;
+    } else {
+        r4 = 0x26E;
+    }
+    r2 = LD16(sp - 64);
+    ST32((sp - 68), ((r2 << 1) + r9));
+    ST32((sp - 72), 0x1EF);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 72));
+    SETPR(0x0605923C);
+    r0 = GCALL4(0x0605895E, r4, 1, 16, 188);
+    r8 = 0x2D0;
+    SETSP((sp - 64));
+    ST16(sp - 64, r11);
+    r9 = 96;
+    do {
+        ST16(r13, r8);
+        ST32((sp - 68), ((((short)r14) << 1) + r12));
+        ST32((sp - 72), 81);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 72));
+        SETPR(0x0605925C);
+        SETIN(0, r0);
+        r0 = GCALL4(r10, 0x273, 1, r9, 132);
+        SETSP((sp - 64));
+        r14 = r14 + r0;
+        r3 = LD16(sp - 64);
+        r9 = r9 + 112;
+        r3 = r3 + 1;
+        ST16(sp - 64, r3);
+        r8 = r8 + 16;
+    } while (AGAIN(!(((short)r3) >= 2)));
+    r0 = LD8(0x060C18CC);
+    ST16(sp - 48, (r0 & 255));
+    ST16(sp - 60, r11);
+    while (1) {
+        r0 = LD16(sp - 60);
+        if ((r0 & r0) == 0) {
+            r4 = 136;
+        } else {
+            r4 = 248;
+        }
+        r0 = LD16(sp - 48);
+        ST32(sp - 56, r0);
+        if (r0 == 2) {
+            r4 = r4 - 16;
+        }
+        ST16(sp - 52, r11);
+        r8 = r4;
+        r0 = LD16(sp - 60);
+        r9 = r0;
+        r0 = LD16(sp - 48);
+        r3 = LD32(sp - 56);
+        r9 = (short)r9 * (short)r0;
+        if (r3 > 0) {
+            do {
+                r4 = (short)r9;
+                ST32(sp - 44, r4);
+                r3 = LD8(0x060C064A + r4);
+                r3 = r3 & 255;
+                ST16(sp - 64, r3);
+                ST16(r13, (((r3 << 2) << 2) + 0x200));
+                r4 = (((short)r14) << 1) + r12;
+                r2 = LD16(r4);
+                ST16(0x060C385A + (((r2 & 0xFFFF) * 84) & 0xFFFF), r11);
+                ST32((sp - 68), r4);
+                ST32((sp - 72), 82);
+                ST16(32 + (sp - 72), r8);
+                r0 = LD16(sp - 64);
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 72));
+                SETPR(0x060592FC);
+                SETIN(0, r0);
+                r0 = GCALL4(r10, (((((r0 << 2) << 2) + r0) << 1) + 238), 0, r8, 152);
+                SETSP((sp - 64));
+                r7 = 160;
+                r14 = r14 + r0;
+                ST16(r13, 0x3B0);
+                ST32((sp - 68), ((((short)r14) << 1) + r12));
+                ST32((sp - 72), 82);
+                r6 = LD16(32 + (sp - 72));
+                r0 = LD32(sp - 44);
+                r6 = r6 - 16;
+                r0 = LD8(r0 + 0x060C0640);
+                r0 = (r0 & 255) & 3;
+                r5 = 1;
+                if (!(r0 == 2)) {
+                    r4 = 0x1B1;
+                } else {
+                    r4 = 0x1B0;
+                }
+                SETR(8, r8);
+                SETR(9, r9);
+                SETR(10, r10);
+                SETR(11, r11);
+                SETR(12, r12);
+                SETR(13, r13);
+                SETR(14, r14);
+                SETSP((sp - 72));
+                SETPR(0x06059362);
+                SETIN(0, r0);
+                r0 = GCALL4(r10, r4, r5, r6, r7);
+                SETSP((sp - 64));
+                r14 = r14 + r0;
+                r8 = r8 + 32;
+                r0 = LD16(sp - 52);
+                r0 = r0 + 1;
+                ST16(sp - 52, r0);
+                r3 = LD32(sp - 56);
+                r9 = r9 + 1;
+            } while (AGAIN(!(((short)r0) >= r3)));
+        }
+        r0 = LD16(sp - 60);
+        r0 = r0 + 1;
+        ST16(sp - 60, r0);
+        if (((short)r0) >= 2) {
+            break;
+        }
+        POLL();
+    }
+    SETSP((sp - 36));
+    SETMACL(LD32((sp - 36)));
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    UNFRAME(sp);
+    r0 = GJUMP1(0x06006D36, 2);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060593A4(int r4, int r5, int r6, int r7)
+{
+    int r0, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    r12 = 76;
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    r11 = r5;
+    r13 = 0x060383B6;
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    r10 = r4;
+    r14 = 0x06006D36;
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    r8 = -4;
+    do {
+        SETSP((sp - 32));
+        r0 = GCALL2(r13, (-r12), r11);
+        SETR(8, r8);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 32));
+        SETPR(0x060593CA);
+        SETIN(0, r0);
+        r0 = GCALL1(r14, 2);
+        r12 = r12 - 16;
+    } while (AGAIN(((short)r12) >= r8));
+    r9 = 0x100;
+    r12 = 0x100;
+    while (1) {
+        SETSP((sp - 32));
+        SETIN(0, r0);
+        r0 = GCALL2(r13, r12, r10);
+        r0 = (short)r12;
+        if ((r0 & r0) == 0) {
+            break;
+        } else {
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 32));
+            SETPR(0x060593E6);
+            SETIN(0, r0);
+            r0 = GCALL1(r14, 2);
+            r12 = r12 - 16;
+        }
+        POLL();
+    }
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 32));
+    SETPR(0x060593F0);
+    r0 = GCALL1(0x0605944C, 0x10E);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 32));
+    SETPR(0x060593F4);
+    SETIN(0, r0);
+    r0 = GCALL1(r14, 30);
+    r12 = 0;
+    do {
+        SETSP((sp - 32));
+        SETIN(0, r0);
+        r0 = GCALL2(r13, r12, r10);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 32));
+        SETPR(0x06059400);
+        SETIN(0, r0);
+        r0 = GCALL1(r14, 2);
+        r12 = r12 + 16;
+    } while (AGAIN(!(((short)r12) >= r9)));
+    r12 = r8;
+    do {
+        SETSP((sp - 32));
+        SETIN(0, r0);
+        r0 = GCALL2(r13, (-r12), r11);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 32));
+        SETPR(0x06059414);
+        SETIN(0, r0);
+        r0 = GCALL1(r14, 2);
+        r12 = r12 + 16;
+    } while (AGAIN(!(((short)r12) > 76)));
+    SETSP((sp - 32));
+    r0 = GCALL1(0x06038268, r10);
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP1(0x06038268, r11);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605944C(int r4)
+{
+    int r0, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), PR());
+    SETSP((sp - 16));
+    SETSP((sp - 20));
+    ST16(sp - 20, r4);
+    r0 = GCALL1(0x06008A96, 0);
+    ST16(0x060DFE14, 0x1B0);
+    r0 = GCALL2(0x06008ECA, 3, 0x1B0);
+    SETPR(0x06059472);
+    r0 = GCALL3(0x0605949A, 20, 32, 0x1F3);
+    r12 = 0x06006D36;
+    r13 = LD16(sp - 20);
+    r13 = r13 & 0xFFFF;
+    r14 = 0;
+    if (!((unsigned)0 >= (unsigned)r13)) {
+        do {
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 20));
+            SETPR(0x06059484);
+            r0 = GCALL0(0x0605950C);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 20));
+            SETPR(0x06059488);
+            SETIN(0, r0);
+            r0 = GCALL1(r12, 2);
+            r14 = r14 + 1;
+        } while (AGAIN(!((unsigned)r14 >= (unsigned)r13)));
+    }
+    SETSP((sp - 16));
+    SETPR(LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    r4 = LD16(0x060C18E8);
+    r0 = GCALL1(0x060692DC, (r4 & 0xFFFF));
+    ST16(0x060C18E8, 0);
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    ST8(0x060C18E6, 0);
+    return 0x060C18E6;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060595A0(int r4, int r5, int r6, int r7)
+{
+    int r0, r8, r9, r10, r11, r12, c2008, c2009, c2010, c2011, c2012;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    SETSP((sp - 8));
+    ST16(sp - 8, r4);
+    r0 = GCALL2(0x0600A8F4, 32, 0x2FFE);
+    ST32((sp - 12), 0x8000);
+    SETSP((sp - 12));
+    r0 = GCALL4(0x06038BF0, 16, 16, 0x12F, 207);
+    SETSP((sp - 8));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x060595C8);
+    c2008 = R(8);
+    SETR(8, r8);
+    c2009 = R(9);
+    SETR(9, r9);
+    c2010 = R(10);
+    SETR(10, r10);
+    c2011 = R(11);
+    SETR(11, r11);
+    c2012 = R(12);
+    SETR(12, r12);
+    r0 = GCALL1(0x06037A06, 0);
+    SETR(8, c2008);
+    SETR(9, c2009);
+    SETR(10, c2010);
+    SETR(11, c2011);
+    SETR(12, c2012);
+    r0 = LD16(sp - 8);
+    if ((r0 & r0) == 0) {
+        SETSP((sp - 8));
+        r0 = GCALL1(0x060368DE, 1);
+        SETSP((sp - 8));
+        r0 = GCALL0(0x06036BCA);
+    }
+    r4 = LD16(sp - 8);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETSP((sp - 8));
+    SETPR(0x060595E2);
+    c2008 = R(8);
+    SETR(8, r8);
+    c2009 = R(9);
+    SETR(9, r9);
+    c2010 = R(10);
+    SETR(10, r10);
+    c2011 = R(11);
+    SETR(11, r11);
+    c2012 = R(12);
+    SETR(12, r12);
+    r0 = GCALL1(0x0602E1DA, r4);
+    SETR(8, c2008);
+    SETR(9, c2009);
+    SETR(10, c2010);
+    SETR(11, c2011);
+    SETR(12, c2012);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETSP((sp - 8));
+    SETPR(0x060595EA);
+    c2009 = R(9);
+    SETR(9, r9);
+    r0 = GCALL2(0x06029CA4, -1, 30);
+    SETR(9, c2009);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETSP((sp - 8));
+    SETPR(0x060595F0);
+    c2008 = R(8);
+    SETR(8, r8);
+    c2009 = R(9);
+    SETR(9, r9);
+    c2010 = R(10);
+    SETR(10, r10);
+    c2011 = R(11);
+    SETR(11, r11);
+    c2012 = R(12);
+    SETR(12, r12);
+    r0 = GCALL0(0x0602D32C);
+    SETR(8, c2008);
+    SETR(9, c2009);
+    SETR(10, c2010);
+    SETR(11, c2011);
+    SETR(12, c2012);
+    SETSP((sp - 4));
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    POLL();
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    UNFRAME(sp);
+    r0 = GJUMP0(0x0602D002);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060595F8(int r4, int r5, int r6)
+{
+    int r0, r1, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    r13 = 0;
+    r14 = 0x100;
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    r12 = 0x100;
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), PR());
+    SETSP((sp - 28));
+    r9 = 0x06006D36;
+    SETSP((sp - 36));
+    r10 = 0x060383DA;
+    ST32(sp - 32, r4);
+    ST8(sp - 36, r6);
+    do {
+        r1 = LD8(sp - 36);
+        if ((r1 & r1) == 0) {
+            r11 = r13;
+        } else {
+            r11 = r12;
+        }
+        r4 = LD32(sp - 32);
+        SETSP((sp - 36));
+        r0 = GCALL3(r10, r4, r14, r11);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 36));
+        SETPR(0x0605962E);
+        r0 = GCALL1(r9, 2);
+        r13 = r13 + 16;
+        r12 = r12 - 16;
+    } while (AGAIN(!(r13 > r14)));
+    SETSP((sp - 28));
+    SETPR(LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06059648(void)
+{
+    int r0, r8, r9, r10, r11, r12, r14;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06059652);
+    r0 = GCALL0(0x0600ADCE);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06059658);
+    r0 = GCALL0(0x06056156);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605965E);
+    r0 = GCALL0(0x060385B0);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06059666);
+    r0 = GCALL1(0x06009D12, 0x060B2600);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605966E);
+    r0 = GCALL1(0x06029582, 0x379);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06059676);
+    r0 = GCALL2(0x06029BD0, -1, 30);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605967C);
+    r0 = GCALL0(0x06058B14);
+    r14 = 0x0600ADAE;
+    r0 = LD8(0x060C1254);
+    if (!((r0 & r0) == 0)) {
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, r14);
+        SETSP((sp - 8));
+        SETPR(0x06059724);
+        r0 = GCALL1(0x060595A0, 1);
+        SETSP((sp - 8));
+        GCALL0(0x060379EE);
+        SETR(14, r14);
+        SETSP((sp - 8));
+        SETPR(0x06059730);
+        r0 = GCALL0(0x06038650);
+        SETSP((sp - 8));
+        r0 = GCALL0(0x060389E2);
+        SETSP((sp - 8));
+        r0 = GCALL0(0x060329A0);
+    } else {
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, r14);
+        SETSP((sp - 8));
+        SETPR(0x0605968E);
+        r0 = GCALL2(0x06029CA4, -1, 10);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(14, r14);
+        SETSP((sp - 8));
+        SETPR(0x06059694);
+        r0 = GCALL0(0x0605618C);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(14, r14);
+        SETSP((sp - 8));
+        SETPR(0x06059698);
+        SETIN(0, r0);
+        r0 = GCALL0(r14);
+        SETR(14, r14);
+        SETSP((sp - 8));
+        SETPR(0x0605969E);
+        r0 = GCALL0(0x06049730);
+        SETSP((sp - 8));
+        r0 = GCALL0(0x06059F0E);
+        if (((r0 & 255) & (r0 & 255)) == 0) {
+            SETR(14, r14);
+            SETSP((sp - 8));
+            SETPR(0x0605971C);
+            r0 = GCALL0(0x06059750);
+        } else {
+            SETR(14, r14);
+            SETSP((sp - 8));
+            SETPR(0x060596AC);
+            r0 = GCALL0(0x06059776);
+        }
+    }
+    SETR(14, r14);
+    SETSP((sp - 8));
+    SETPR(0x06059740);
+    SETIN(0, r0);
+    r0 = GCALL0(r14);
+    SETSP((sp - 8));
+    GCALL0(0x0603302C);
+    SETSP((sp - 8));
+    SETPR(0x0605974A);
+    SETIN(0, r0);
+    r0 = GCALL0(r14);
+    SETPR(LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06059750(int r4, int r5, int r6, int r7)
+{
+    int r0;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    r0 = LD32(0x060C0AA8);
+    if (r0 == 2) {
+        SETSP((sp - 4));
+        SETPR(0x0605975E);
+        r0 = GCALL3(0x060597D2, 0, 0, r6);
+        SETSP((sp - 4));
+        SETPR(0x06059766);
+        r0 = GCALL1(0x06029582, 0xD95);
+        SETSP((sp - 4));
+        SETPR(0x0605976A);
+        r0 = GCALL0(0x06059850);
+    }
+    SETSP((sp - 4));
+    SETPR(0x0605976E);
+    r0 = GCALL0(0x06058D96);
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP1(0x060A4C6C, 0);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06059776(int r4, int r5, int r6, int r7)
+{
+    int r0, r2, r14;
+    ENTRY_SP(sp);
+
+    r14 = R(14);
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    GCALL1(0x060550D8, 2);
+    SETPR(0x06059786);
+    r6 = R(6);
+    r0 = GCALL4(0x06029582, 0xE27, 0, r6, r7);
+    r0 = LD32(0x060C0AA8);
+    if (!(r0 == 2)) {
+        SETPR(LD32((sp - 4)));
+        SETSP(sp);
+        SETR(14, r14);
+        return r0;
+    } else {
+        SETPR(LD32((sp - 4)));
+        SETSP(sp);
+        r5 = 1;
+        ST32((sp - 4), R(14));
+        SETSP((sp - 4));
+        ST32((sp - 8), PR());
+        SETSP((sp - 8));
+        r14 = 0x060B6DE8;
+        r0 = LD16(0x060C0676);
+        r4 = 0;
+        if (!((r0 & 0xFFFF) == 3)) {
+            ST32(r14, r5);
+            ST32(r14 + 4, r4);
+        } else {
+            ST32(r14, r4);
+            ST32(r14 + 4, r5);
+        }
+        r0 = LD32(0x060C0AA4);
+        r4 = r14;
+        if (!((r0 & r0) == 0)) {
+            r5 = 0x060B6E31;
+        } else {
+            r5 = 0x060B6E10;
+        }
+        SETSP((sp - 8));
+        r0 = GCALL2(0x06094A58, (r4 + 8), r5);
+        r4 = 0x060B6DE8;
+        SETPR(LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        POLL();
+        ST32((sp - 4), PR());
+        SETSP((sp - 4));
+        SETSP((sp - 8));
+        ST32(sp - 8, r4);
+        SETPR(0x06058D68);
+        r0 = GCALL0(0x06039016);
+        r4 = LD32(sp - 8);
+        r2 = LD32(0x06002F48);
+        SETSP((sp - 4));
+        SETPR(LD32((sp - 4)));
+        SETSP(sp);
+        SETIN(0, r0);
+        UNFRAME(sp);
+        r0 = GJUMP2(r2, r4, 0);
+        return r0;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06059798(int r4, int r5, int r6, int r7)
+{
+    int r0;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    r0 = LD32(0x060C0AA8);
+    if (r0 == 2) {
+        ST32(0x060B6DE8, 0);
+        ST32(0x060B6DEC, 0);
+        SETSP((sp - 8));
+        r0 = GCALL3(0x06094A58, 0x060B6DF0, 0x060B6E52, r6);
+        SETSP((sp - 8));
+        SETPR(0x060597BA);
+        r0 = GCALL1(0x06058D5C, 0x060B6DE8);
+        SETSP((sp - 8));
+        SETPR(0x060597C0);
+        r0 = GCALL1(0x06029582, 49);
+        SETSP((sp - 8));
+        SETPR(0x060597C4);
+        r0 = GCALL0(0x06059850);
+    }
+    SETSP((sp - 8));
+    SETPR(0x060597C8);
+    r0 = GCALL0(0x06058D96);
+    SETPR(LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP1(0x060A4C6C, 0);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605986A(int r4, int r5, int r6, int r7)
+{
+    int r0, r2, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    r14 = r4;
+    ST32((sp - 12), MACL());
+    SETSP((sp - 12));
+    SETSP((sp - 20));
+    ST16(sp - 16, r5);
+    ST16(sp - 20, r6);
+    r0 = GCALL4(0x060381EA, 1, r14, r6, r7);
+    r0 = GCALL2(0x0603840E, r14, 3);
+    r0 = GCALL1(0x06008A96, 1);
+    ST16(0x060DFE14, 0x330);
+    ST32((sp - 24), r14);
+    ST32((sp - 28), 0x1F3);
+    r0 = LD16(sp - 20);
+    r7 = r0;
+    r0 = LD16(sp - 16);
+    SETR(14, r14);
+    SETSP((sp - 28));
+    SETPR(0x060598AC);
+    r0 = GCALL4(0x0605895E, 0, 1, r0, r7);
+    r2 = LD16(r14);
+    r14 = 0x060C381C + (((r2 & 0xFFFF) * 84) & 0xFFFF);
+    ST16(36 + r14, -8);
+    ST16(38 + r14, 0);
+    SETSP((sp - 28));
+    r0 = GCALL2(0x0606AAC8, r14, 3);
+    ST16(72 + r14, 8);
+    ST16(74 + r14, 8);
+    SETSP((sp - 12));
+    SETMACL(LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETPR(LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return 74;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06059B16(int r4, int r5, int r6, int r7)
+{
+    int r0;
+    ENTRY_SP(sp);
+
+    r0 = LD32(0x060C0AA8);
+    if (r0 == 0) {
+        return r0;
+    } else {
+        if (r0 == 1) {
+            ST32((sp - 4), PR());
+            SETSP((sp - 4));
+            r0 = GCALL4(0x060381EA, 7, 0x060C18CE, r6, r7);
+            r0 = GCALL2(0x06038392, 128, 0x060C18CE);
+            r0 = GCALL1(0x06008A96, 1);
+            SETPR(0x0605A004);
+            r0 = GCALL2(0x06068BA4, 0x2C2, 0x2CF);
+            ST16(0x060DFE14, 0x330);
+            r0 = GCALL2(0x06008ECA, 84, 0x330);
+            ST16(0x060C18E4, 0x812C);
+            ST8(0x060C18E3, 0);
+            SETPR(LD32((sp - 4)));
+            SETSP(sp);
+            ST8(0x060C18E2, 0);
+            return 0x060C18E3;
+        } else {
+            if (r0 == 2) {
+                ST32((sp - 4), PR());
+                SETSP((sp - 4));
+                SETPR(0x06059B3C);
+                r0 = GCALL0(0x06059B70);
+                r0 = GCALL0(0x06059BF2);
+                SETPR(0x06059B44);
+                r0 = GCALL0(0x06059C0A);
+                SETPR(0x06059B48);
+                r0 = GCALL0(0x06059CC8);
+                SETPR(0x06059B4C);
+                r0 = GCALL0(0x060599C8);
+                GCALL1(0x060550D8, 2);
+                SETPR(LD32((sp - 4)));
+                SETSP(sp);
+                POLL();
+                UNFRAME(sp);
+                r0 = GJUMP1(0x06029582, 113);
+                return r0;
+            } else {
+                return r0;
+            }
+        }
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605A024(int r4, int r5, int r6, int r7)
+{
+    int r0, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), PR());
+    SETSP((sp - 16));
+    r0 = GCALL4(0x06059F98, r4, r5, r6, r7);
+    r4 = (short)r0;
+    r5 = 0;
+    if (!(r4 >= 0)) {
+        r4 = r5;
+    }
+    r6 = 99;
+    if (r4 > 99) {
+        r4 = r6;
+    }
+    r12 = 0x060C18CE;
+    if ((r4 & r4) == 0) {
+        r13 = r5;
+        r14 = 0x2C3;
+    } else {
+        r14 = 0x2C2;
+        ST32((sp - 20), (r12 + 4));
+        ST32((sp - 24), 0x1F1);
+        ST32((sp - 28), r4);
+        ST32((sp - 32), 10);
+        SETR(12, r12);
+        SETR(14, 0x2C2);
+        SETSP((sp - 32));
+        SETPR(0x0605A068);
+        r0 = GCALL4(0x060588A0, 0x2C4, 1, 189, 127);
+        SETSP((sp - 16));
+        r13 = (short)r0;
+    }
+    ST32((sp - 20), (r12 + 2));
+    ST32((sp - 24), 0x1F0);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETSP((sp - 24));
+    SETPR(0x0605A088);
+    r0 = GCALL4(0x0605895E, r14, 1, 40, 96);
+    SETSP((sp - 16));
+    SETPR(LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP1(0x06038370, (((r13 << 1) + r12) + 4));
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605A258(void)
+{
+    int r0, r8, r9, r10, r11, r12, r14;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605A262);
+    r0 = GCALL0(0x060376BE);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605A268);
+    r0 = GCALL1(0x06037A06, 1);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605A26C);
+    r0 = GCALL0(0x0605A2C2);
+    r0 = GCALL0(0x0605A390);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605A276);
+    r0 = GCALL1(0x06036722, 19);
+    GCALL0(0x06035926);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605A282);
+    r0 = GCALL0(0x06036E54);
+    ST32(0x060C1650, 0x0605A8F4);
+    r0 = GCALL3(0x0603666E, 19, 1, 10);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605A298);
+    r0 = GCALL1(0x06035E94, r0);
+    r14 = r0 & 0xFFFF;
+    ST32(0x060C1650, 0);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(14, r14);
+    SETPR(0x0605A2A4);
+    r0 = GCALL0(0x06036E82);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(14, r14);
+    SETPR(0x0605A2AA);
+    r0 = GCALL0(0x06036938);
+    r0 = GCALL1(0x06036C10, 19);
+    SETR(14, r14);
+    SETPR(0x0605A2B6);
+    r0 = GCALL1(0x06037A06, 1);
+    r0 = GCALL1(0x0605A556, r14);
+    SETPR(LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r14;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605A2C2(void)
+{
+    int r0, r1, r2, r3, r4, r7, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    r0 = GCALL1(0x06035D64, 0x060B6ED0);
+    r11 = 10;
+    r12 = 0x00080000;
+    r13 = 5;
+    r8 = 0x060EC478;
+    r14 = 0;
+    r9 = 0x06035CDA;
+    r10 = 255;
+    do {
+        ST32((sp - 36), 0x0605A798);
+        SETSP((sp - 36));
+        r0 = MODS(r14, r13);
+        r0 = (r0 << 1) + 12;
+        ST32((sp - 40), r0);
+        if (r14 >= r13) {
+            r7 = 24;
+        } else {
+            r7 = 11;
+        }
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 40));
+        SETPR(0x0605A30E);
+        SETIN(0, r0);
+        r0 = GCALL4(r9, 12, (r14 + 1), r10, r7);
+        r4 = r0 & 0xFFFF;
+        r0 = r4;
+        r3 = ((short)((((r4 << 1) + r0) << 2) << 1)) + r8;
+        r2 = LD32(r3 + 12);
+        r14 = r14 + 1;
+        ST32(r3 + 12, (r2 | r12));
+        SETSP((sp - 32));
+    } while (AGAIN(!(r14 >= r11)));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    ST32((sp - 4), r14);
+    ST32((sp - 8), r13);
+    ST32((sp - 12), r12);
+    r12 = 1;
+    ST32((sp - 16), r11);
+    ST32((sp - 20), r10);
+    ST32((sp - 24), r9);
+    r9 = 11;
+    r10 = 0x06037D02;
+    ST32((sp - 28), PR());
+    SETSP((sp - 28));
+    r11 = 255;
+    r13 = 0x060C165C;
+    r14 = 0x060C1658;
+    do {
+        ST32((sp - 32), r11);
+        SETSP((sp - 32));
+        SETIN(0, r0);
+        r0 = GCALL4(r10, -1, 0x0605AB70, 12, r12);
+        r0 = (short)r0;
+        SETSP((sp - 28));
+        if (r0 >= 0) {
+            r2 = LD32(r14);
+            r3 = LD32(r13);
+            r1 = LD8(20 + r3);
+            ST8(r2, (r1 + 8));
+            r3 = LD32(r14);
+            r0 = LD32(r13);
+            r0 = LD8(r0 + 21);
+            ST8(r3 + 1, r0);
+        }
+        r12 = r12 + 1;
+    } while (AGAIN(!(r12 >= r9)));
+    ST32((sp - 32), r11);
+    SETR(10, r10);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 32));
+    SETPR(0x0605AAFA);
+    SETIN(0, r0);
+    r0 = GCALL4(r10, -1, 0x0605AC32, 12, 1);
+    r0 = (short)r0;
+    SETSP((sp - 28));
+    if (r0 >= 0) {
+        r3 = LD32(r14);
+        r2 = LD32(r13);
+        r1 = LD8(20 + r2);
+        ST8(r3, r1);
+        r3 = LD32(r14);
+        r0 = LD32(r13);
+        r0 = LD8(r0 + 21);
+        ST8(r3 + 1, r0);
+    }
+    ST32((sp - 32), r11);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 32));
+    SETPR(0x0605AB22);
+    SETIN(0, r0);
+    r0 = GCALL4(r10, -1, 0x0605AC32, 12, 6);
+    r0 = (short)r0;
+    SETSP((sp - 28));
+    if (r0 >= 0) {
+        r2 = LD32(r14);
+        r3 = LD32(r13);
+        r1 = LD8(20 + r3);
+        ST8(r2, r1);
+        r3 = LD32(r14);
+        r0 = LD32(r13);
+        r0 = LD8(r0 + 21);
+        ST8(r3 + 1, r0);
+    }
+    SETPR(LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    r7 = R(7);
+    SETR(7, r7);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605ACD8(void)
+{
+    int r0, r8, r9, r10, r11, r12, r14;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605ACE2);
+    r0 = GCALL1(0x06037A06, 1);
+    r0 = GCALL0(0x0605AD30);
+    r0 = GCALL0(0x0605AE92);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605ACF0);
+    r0 = GCALL1(0x06036722, 29);
+    GCALL0(0x06035926);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605ACFC);
+    r0 = GCALL0(0x06036E54);
+    r0 = GCALL3(0x0603666E, 29, 2, 20);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605AD0C);
+    r0 = GCALL1(0x06035E94, r0);
+    r14 = r0 & 0xFFFF;
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(14, r14);
+    SETPR(0x0605AD12);
+    r0 = GCALL0(0x06036E82);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(14, r14);
+    SETPR(0x0605AD18);
+    r0 = GCALL0(0x06036938);
+    r0 = GCALL1(0x06036C10, 29);
+    SETR(14, r14);
+    SETPR(0x0605AD24);
+    r0 = GCALL1(0x06037A06, 1);
+    GCALL1(0x0605AEE8, r14);
+    SETPR(LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r14;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605B2CE(void)
+{
+    int r0, r8, r9, r10, r11, r12, r14;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605B2D8);
+    r0 = GCALL1(0x06037A06, 1);
+    r0 = GCALL0(0x0605B326);
+    r0 = GCALL0(0x0605B458);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605B2E6);
+    r0 = GCALL1(0x06036722, 39);
+    GCALL0(0x06035926);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605B2F2);
+    r0 = GCALL0(0x06036E54);
+    r0 = GCALL3(0x0603666E, 39, 3, 30);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x0605B302);
+    r0 = GCALL1(0x06035E94, r0);
+    r14 = r0 & 0xFFFF;
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(14, r14);
+    SETPR(0x0605B308);
+    r0 = GCALL0(0x06036E82);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(14, r14);
+    SETPR(0x0605B30E);
+    r0 = GCALL0(0x06036938);
+    r0 = GCALL1(0x06036C10, 39);
+    SETR(14, r14);
+    SETPR(0x0605B31A);
+    r0 = GCALL1(0x06037A06, 1);
+    GCALL1(0x0605B50C, r14);
+    SETPR(LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r14;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605BD90(int r4, int r5, int r6, int r7)
+{
+    int r0, r8, r9, r10, r11, r12;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    r0 = LD8(0x060C02A6);
+    if (!((r0 & r0) == 0)) {
+        SETPR(LD32((sp - 4)));
+        SETSP(sp);
+        return r0;
+    } else {
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 4));
+        SETPR(0x0605BDA2);
+        r0 = GCALL2(0x0601A2AC, 0, 0x060B70EC);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 4));
+        SETPR(0x0605BDAA);
+        r0 = GCALL2(0x0601A2AC, 1, 0x060B710A);
+        SETSP((sp - 4));
+        SETPR(0x0605BDB0);
+        r0 = GCALL1(0x06006D36, 121);
+        SETSP((sp - 4));
+        SETPR(0x0605BDB6);
+        r0 = GCALL1(0x060234A6, 1);
+        SETSP((sp - 4));
+        SETPR(0x0605BDBE);
+        r0 = GCALL2(0x0605CF66, 2, 2);
+        SETPR(LD32((sp - 4)));
+        SETSP(sp);
+        UNFRAME(sp);
+        r0 = GJUMP1(0x0600996A, 104);
+        return r0;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605BDE6(int r4, int r5, int r6, int r7)
+{
+    int r0;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    SETSP((sp - 8));
+    SETPR(0x0605BDF0);
+    r0 = GCALL1(0x0604E380, 1);
+    ST16(sp - 8, r0);
+    r5 = LD16(sp - 8);
+    r4 = LD8(0x060C029C);
+    SETSP((sp - 4));
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP2(0x060236DE, (r4 & 255), r5);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605BE60(int r4, int r5, int r6, int r7)
+{
+    int r0;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    r0 = GCALL0(0x06039F54);
+    r0 = GCALL0(0x0605CBE2);
+    SETPR(0x0605BE72);
+    r0 = GCALL0(0x0605D2EC);
+    SETPR(0x0605BE7A);
+    r0 = GCALL2(0x0605CE7E, 2, 0);
+    SETPR(0x0605BE82);
+    r0 = GCALL2(0x0605CF66, 2, 1);
+    SETPR(0x0605BE88);
+    r0 = GCALL1(0x0605CFD0, 1);
+    SETPR(0x0605BE8E);
+    r0 = GCALL0(0x0605D564);
+    SETPR(0x0605BE94);
+    r0 = GCALL0(0x0605D7B4);
+    r0 = LD8(0x060C02A6);
+    if (!((r0 & r0) == 0)) {
+        SETSP((sp - 4));
+        SETPR(0x0605BEBA);
+        r0 = GCALL1(0x0605D3D4, 1);
+    } else {
+        SETSP((sp - 4));
+        SETPR(0x0605BEA2);
+        r0 = GCALL0(0x0605DAE8);
+        SETSP((sp - 4));
+        SETPR(0x0605BEA8);
+        r0 = GCALL1(0x0605D3D4, 0);
+        SETSP((sp - 4));
+        SETPR(0x0605BEAC);
+        r0 = GCALL1(0x0605CD48, 0);
+        SETSP((sp - 4));
+        SETPR(0x0605BEB0);
+        r0 = GCALL1(0x0605CD48, 1);
+    }
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP1(0x0605E084, 0);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605BEC2(int r4, int r5, int r6, int r7)
+{
+    int r0, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), PR());
+    SETSP((sp - 12));
+    SETSP((sp - 16));
+    r0 = LD8(0x060C02A6);
+    if ((r0 & r0) == 0) {
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 16));
+        SETPR(0x0605BEDC);
+        r0 = GCALL4(0x06023472, 96, 1, 0, r7);
+        r14 = 0x0601A2AC;
+        SETSP((sp - 16));
+        r0 = GCALL1(0x06039FF0, 0);
+        ST16(sp - 16, r0);
+        r0 = (short)r0;
+        if ((r0 & r0) == 0) {
+            r5 = 0x060B7176;
+        } else {
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(14, r14);
+            SETSP((sp - 16));
+            SETPR(0x0605BEF2);
+            SETIN(0, r0);
+            r0 = GCALL2(r14, 0, 0x060B7176);
+            r5 = 0x060B7192;
+        }
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, r14);
+        SETSP((sp - 16));
+        SETPR(0x0605BEFE);
+        SETIN(0, r0);
+        r0 = GCALL2(r14, 1, r5);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(14, r14);
+        SETSP((sp - 16));
+        SETPR(0x0605BF04);
+        r0 = GCALL0(0x06023450);
+        SETSP((sp - 16));
+        GCALL0(0x0605DBAE);
+        SETSP((sp - 16));
+        r0 = GCALL1(0x0600996A, 118);
+        r13 = 0x06006D36;
+        SETR(13, 0x06006D36);
+        SETR(14, r14);
+        SETSP((sp - 16));
+        SETPR(0x0605BF1A);
+        r0 = GCALL1(0x06006D36, 181);
+        SETR(13, 0x06006D36);
+        SETR(14, r14);
+        SETSP((sp - 16));
+        SETPR(0x0605BF20);
+        SETIN(0, r0);
+        r0 = GCALL2(r14, 0, 0x060B7124);
+        r0 = LD16(sp - 16);
+        r4 = 1;
+        if ((r0 & r0) == 0) {
+            r5 = 0x060B7138;
+        } else {
+            r5 = 0x060B7152;
+        }
+        SETR(13, r13);
+        SETSP((sp - 16));
+        SETPR(0x0605BF34);
+        SETIN(0, r0);
+        r0 = GCALL2(r14, r4, r5);
+        SETR(13, r13);
+        SETSP((sp - 16));
+        SETPR(0x0605BF3A);
+        r0 = GCALL1(0x060234A6, 1);
+        SETR(13, r13);
+        SETSP((sp - 16));
+        SETPR(0x0605BF40);
+        r0 = GCALL0(0x0605D488);
+        SETR(13, r13);
+        SETSP((sp - 16));
+        SETPR(0x0605BF44);
+        SETIN(0, r0);
+        r0 = GCALL1(r13, 31);
+        SETSP((sp - 16));
+        r0 = GCALL1(0x0600996A, 106);
+        SETSP((sp - 16));
+        SETPR(0x0605BF50);
+        SETIN(0, r0);
+        r0 = GCALL1(r13, 61);
+    }
+    SETSP((sp - 12));
+    SETPR(LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605BFE2(int r4, int r5, int r6, int r7)
+{
+    int r0;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    SETSP((sp - 8));
+    SETPR(0x0605BFEC);
+    r0 = GCALL1(0x0604E380, 1);
+    ST16(sp - 8, r0);
+    r5 = LD16(sp - 8);
+    r4 = LD8(0x060C029C);
+    SETSP((sp - 4));
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP2(0x060236DE, (r4 & 255), r5);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605BFFE(int r4, int r5, int r6, int r7)
+{
+    int r0;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    r0 = GCALL0(0x06039F54);
+    r0 = GCALL0(0x0605CBE2);
+    SETPR(0x0605C010);
+    r0 = GCALL2(0x0605CE7E, 3, 1);
+    SETPR(0x0605C016);
+    r0 = GCALL0(0x0605D2EC);
+    SETPR(0x0605C01C);
+    r0 = GCALL0(0x0605D564);
+    SETPR(0x0605C022);
+    r0 = GCALL0(0x0605D694);
+    SETPR(0x0605C028);
+    r0 = GCALL0(0x0605D7B4);
+    SETPR(0x0605C034);
+    r0 = GCALL3(0x06075F92, 0x230, 0x280, 0);
+    r0 = LD8(0x060C02A6);
+    if (!((r0 & r0) == 0)) {
+        SETSP((sp - 4));
+        SETPR(0x0605C04C);
+        r0 = GCALL2(0x0601A2AC, 0, 0x060B71A2);
+        SETSP((sp - 4));
+        SETPR(0x0605C054);
+        r0 = GCALL2(0x0601A2AC, 1, 0x060B71A2);
+        SETSP((sp - 4));
+        SETPR(0x0605C05A);
+        r0 = GCALL0(0x06023450);
+        SETPR(LD32((sp - 4)));
+        SETSP(sp);
+        UNFRAME(sp);
+        r0 = GJUMP2(0x0605CF66, 3, 1);
+        return r0;
+    } else {
+        SETPR(LD32((sp - 4)));
+        SETSP(sp);
+        UNFRAME(sp);
+        r0 = GJUMP1(0x0605D3D4, 1);
+        return r0;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605C062(void)
+{
+    int r0, r8, r9, r10, r11, r12;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    SETSP((sp - 16));
+    r0 = COPYB((sp - 16), 0x060B260C, 10);
+    r0 = LD8(0x060C02A6);
+    if ((r0 & r0) == 0) {
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 16));
+        SETPR(0x0605C07E);
+        r0 = GCALL0(0x0605D5F4);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 16));
+        SETPR(0x0605C084);
+        r0 = GCALL1(0x06006D36, 121);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 16));
+        SETPR(0x0605C08C);
+        r0 = GCALL2(0x0601A2AC, 0, 0x060B71AC);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 16));
+        SETPR(0x0605C094);
+        r0 = GCALL2(0x0601A2AC, 1, 0x060B71D8);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 16));
+        SETPR(0x0605C09A);
+        r0 = GCALL1(0x060234A6, 1);
+        SETSP((sp - 16));
+        r0 = GCALL1(0x0600996A, 120);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 16));
+        SETPR(0x0605C0A8);
+        r0 = GCALL2(0x0605CF66, 3, 2);
+        SETSP((sp - 16));
+        SETPR(0x0605C0AE);
+        r0 = GCALL1(0x06006D36, 61);
+    }
+    SETSP((sp - 16));
+    SETPR(0x0605C0B4);
+    r0 = GCALL1(0x0605E084, 1);
+    SETSP((sp - 4));
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605C142(int r4, int r5, int r6, int r7)
+{
+    int r0;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    SETSP((sp - 8));
+    SETPR(0x0605C14C);
+    r0 = GCALL1(0x0604E380, 1);
+    ST16(sp - 8, r0);
+    r5 = LD16(sp - 8);
+    r4 = LD8(0x060C029C);
+    SETSP((sp - 4));
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP2(0x060236DE, (r4 & 255), r5);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605C196(int r4, int r5, int r6, int r7)
+{
+    int r0;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    r0 = LD8(0x060C02A6);
+    if (!((r0 & r0) == 0)) {
+        SETPR(LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        return r0;
+    } else {
+        SETSP((sp - 8));
+        GCALL0(0x0605D724);
+        SETR(14, 0x06006D36);
+        SETSP((sp - 8));
+        SETPR(0x0605C1AE);
+        r0 = GCALL1(0x06006D36, 51);
+        SETSP((sp - 8));
+        r0 = GCALL1(0x0600996A, 107);
+        SETR(14, 0x06006D36);
+        SETSP((sp - 8));
+        SETPR(0x0605C1BA);
+        r0 = GCALL1(0x06006D36, 31);
+        SETSP((sp - 8));
+        r0 = GCALL1(0x06022EDA, 11);
+        SETR(14, 0x06006D36);
+        SETSP((sp - 8));
+        SETPR(0x0605C1C8);
+        r0 = GCALL2(0x0601A2AC, 0, 0x060B7200);
+        SETR(14, 0x06006D36);
+        SETSP((sp - 8));
+        SETPR(0x0605C1D0);
+        r0 = GCALL2(0x0601A2AC, 1, 0x060B721E);
+        SETR(14, 0x06006D36);
+        SETSP((sp - 8));
+        SETPR(0x0605C1D6);
+        r0 = GCALL1(0x060234A6, 1);
+        SETR(14, 0x06006D36);
+        SETSP((sp - 8));
+        SETPR(0x0605C1DA);
+        r0 = GCALL1(0x06006D36, 2);
+        SETSP((sp - 8));
+        r0 = GCALL1(0x0603C990, 55);
+        SETR(14, 0x06006D36);
+        SETSP((sp - 8));
+        SETPR(0x0605C1E6);
+        r0 = GCALL2(0x0605CF66, 4, 1);
+        SETSP((sp - 8));
+        SETPR(0x0605C1EA);
+        r0 = GCALL1(0x06006D36, 60);
+        SETPR(LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        UNFRAME(sp);
+        r0 = GJUMP1(0x060234A6, 1);
+        return r0;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605C214(int r4, int r5, int r6, int r7)
+{
+    int r0, r3, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), PR());
+    SETSP((sp - 12));
+    SETSP((sp - 20));
+    r13 = 0x060C029C;
+    r3 = LD8(0x060C029C);
+    ST16(sp - 20, (r3 & 255));
+    r0 = LD8(0x060C029D);
+    ST16(sp - 16, (r0 & 255));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, 0x060C029C);
+    SETPR(0x0605C232);
+    r0 = GCALL1(0x0604E380, 1);
+    r14 = r0;
+    r6 = LD8(0x060C029C);
+    r7 = r0;
+    r4 = LD16(sp - 20);
+    r0 = LD16(sp - 16);
+    r0 = GCALL4(0x0604D5D4, r4, r0, (r6 & 255), r7);
+    if (((r0 & 0xFFFF) & (r0 & 0xFFFF)) == 0) {
+        SETSP((sp - 20));
+        r0 = GCALL1(0x0600996A, 103);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 20));
+        SETPR(0x0605C258);
+        r0 = GCALL2(0x0605CF66, 5, 1);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 20));
+        SETPR(0x0605C25E);
+        r0 = GCALL1(0x06006D36, 121);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 20));
+        SETPR(0x0605C266);
+        r0 = GCALL2(0x0601A2AC, 0, 0x060B7238);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 20));
+        SETPR(0x0605C26E);
+        r0 = GCALL2(0x0601A2AC, 1, 0x060B7248);
+    }
+    r4 = LD8(r13);
+    SETSP((sp - 12));
+    SETPR(LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP2(0x060236DE, (r4 & 255), ((short)r14));
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605C28E(int r4, int r5, int r6, int r7)
+{
+    int r0;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    r0 = LD8(0x060C02A6);
+    if (!((r0 & r0) == 0)) {
+        SETPR(LD32((sp - 4)));
+        SETSP(sp);
+        return r0;
+    } else {
+        SETSP((sp - 4));
+        SETPR(0x0605C2A0);
+        r0 = GCALL2(0x0601A2AC, 0, 0x060B725E);
+        SETSP((sp - 4));
+        SETPR(0x0605C2A8);
+        r0 = GCALL2(0x0601A2AC, 1, 0x060B7272);
+        SETPR(LD32((sp - 4)));
+        SETSP(sp);
+        UNFRAME(sp);
+        r0 = GJUMP1(0x060234A6, 1);
+        return r0;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605C2D0(int r4, int r5, int r6, int r7)
+{
+    int r0, r3, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), PR());
+    SETSP((sp - 12));
+    SETSP((sp - 20));
+    r13 = 0x060C029C;
+    r3 = LD8(0x060C029C);
+    ST16(sp - 20, (r3 & 255));
+    r0 = LD8(0x060C029D);
+    ST16(sp - 16, (r0 & 255));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, 0x060C029C);
+    SETPR(0x0605C2EE);
+    r0 = GCALL1(0x0604E380, 1);
+    r14 = r0;
+    r6 = LD8(0x060C029C);
+    r7 = r0;
+    r4 = LD16(sp - 20);
+    r0 = LD16(sp - 16);
+    r0 = GCALL4(0x0604D5D4, r4, r0, (r6 & 255), r7);
+    if (((r0 & 0xFFFF) & (r0 & 0xFFFF)) == 0) {
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 20));
+        SETPR(0x0605C30E);
+        r0 = GCALL2(0x0605F568, 23, 0);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 20));
+        SETPR(0x0605C314);
+        r0 = GCALL0(0x0605F626);
+    }
+    r4 = LD8(r13);
+    SETSP((sp - 12));
+    SETPR(LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP2(0x060236DE, (r4 & 255), ((short)r14));
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605C3EE(int r4, int r5, int r6, int r7)
+{
+    int r0;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    r0 = LD8(0x060C02A6);
+    if (!((r0 & r0) == 0)) {
+        SETPR(LD32((sp - 4)));
+        SETSP(sp);
+        return r0;
+    } else {
+        SETSP((sp - 4));
+        SETPR(0x0605C400);
+        r0 = GCALL2(0x0601A2AC, 0, 0x060B7296);
+        SETSP((sp - 4));
+        SETPR(0x0605C408);
+        r0 = GCALL2(0x0601A2AC, 1, 0x060B72AA);
+        SETPR(LD32((sp - 4)));
+        SETSP(sp);
+        UNFRAME(sp);
+        r0 = GJUMP1(0x060234A6, 1);
+        return r0;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605C430(int r4, int r5, int r6, int r7)
+{
+    int r0, r3, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), PR());
+    SETSP((sp - 12));
+    SETSP((sp - 20));
+    r13 = 0x060C029C;
+    r3 = LD8(0x060C029C);
+    ST16(sp - 20, (r3 & 255));
+    r0 = LD8(0x060C029D);
+    ST16(sp - 16, (r0 & 255));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETR(13, 0x060C029C);
+    SETPR(0x0605C44E);
+    r0 = GCALL1(0x0604E380, 1);
+    r14 = r0;
+    r6 = LD8(0x060C029C);
+    r7 = r0;
+    r4 = LD16(sp - 20);
+    r0 = LD16(sp - 16);
+    r0 = GCALL4(0x0604D5D4, r4, r0, (r6 & 255), r7);
+    if (((r0 & 0xFFFF) & (r0 & 0xFFFF)) == 0) {
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 20));
+        SETPR(0x0605C46E);
+        r0 = GCALL2(0x0605F568, 23, 1);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 20));
+        SETPR(0x0605C474);
+        r0 = GCALL0(0x0605F626);
+    }
+    r4 = LD8(r13);
+    SETSP((sp - 12));
+    SETPR(LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP2(0x060236DE, (r4 & 255), ((short)r14));
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+void f0605C546(int r4, int r5, int r6, int r7)
+{
+    int r0, r3;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    r3 = LD8(0x060C02A6);
+    if (!((r3 & r3) == 0)) {
+        SETPR(LD32((sp - 4)));
+        SETSP(sp);
+        return;
+    } else {
+        SETSP((sp - 4));
+        SETPR(0x0605C558);
+        r0 = GCALL2(0x0601A2AC, 0, 0x060B7296);
+        SETSP((sp - 4));
+        SETPR(0x0605C560);
+        r0 = GCALL2(0x0601A2AC, 1, 0x060B72AA);
+        SETPR(LD32((sp - 4)));
+        SETSP(sp);
+        UNFRAME(sp);
+        r0 = GJUMP1(0x060234A6, 1);
+        return;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605C588(int r4, int r5, int r6, int r7)
+{
+    int r0, r3, r8, r9, r10, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), PR());
+    SETSP((sp - 12));
+    SETSP((sp - 20));
+    r13 = 0x060C029C;
+    r3 = LD8(0x060C029C);
+    ST16(sp - 20, (r3 & 255));
+    r0 = LD8(0x060C029D);
+    ST16(sp - 16, (r0 & 255));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(12, r12);
+    SETR(13, 0x060C029C);
+    SETPR(0x0605C5A6);
+    r0 = GCALL1(0x0604E380, 1);
+    r14 = r0;
+    r6 = LD8(0x060C029C);
+    r7 = r0;
+    r4 = LD16(sp - 20);
+    r0 = LD16(sp - 16);
+    r0 = GCALL4(0x0604D5D4, r4, r0, (r6 & 255), r7);
+    if (((r0 & 0xFFFF) & (r0 & 0xFFFF)) == 0) {
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 20));
+        SETPR(0x0605C5C6);
+        r0 = GCALL2(0x0605F568, 23, 2);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 20));
+        SETPR(0x0605C5CC);
+        r0 = GCALL1(0x0605F690, 23);
+    }
+    r4 = LD8(r13);
+    SETSP((sp - 12));
+    SETPR(LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP2(0x060236DE, (r4 & 255), ((short)r14));
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605C660(int r4, int r5, int r6, int r7)
+{
+    int r0;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    r0 = LD8(0x060C02A6);
+    if (!((r0 & r0) == 0)) {
+        SETPR(LD32((sp - 4)));
+        SETSP(sp);
+        return r0;
+    } else {
+        SETSP((sp - 4));
+        SETPR(0x0605C672);
+        r0 = GCALL2(0x0601A2AC, 0, 0x060B7296);
+        SETSP((sp - 4));
+        SETPR(0x0605C67A);
+        r0 = GCALL2(0x0601A2AC, 1, 0x060B72AA);
+        SETPR(LD32((sp - 4)));
+        SETSP(sp);
+        UNFRAME(sp);
+        r0 = GJUMP1(0x060234A6, 1);
+        return r0;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605C6A2(int r4, int r5, int r6, int r7)
+{
+    int r0, r3, r8, r9, r10, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), PR());
+    SETSP((sp - 12));
+    r13 = 0x060C029C;
+    SETSP((sp - 20));
+    r3 = LD8(0x060C029C);
+    ST16(sp - 20, (r3 & 255));
+    r0 = LD8(0x060C029D);
+    ST16(sp - 16, (r0 & 255));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(12, r12);
+    SETR(13, 0x060C029C);
+    SETPR(0x0605C6C0);
+    r0 = GCALL1(0x0604E380, 1);
+    r6 = LD8(0x060C029C);
+    r14 = r0;
+    r4 = LD16(sp - 20);
+    r7 = r0;
+    r0 = LD16(sp - 16);
+    r0 = GCALL4(0x0604D5D4, r4, r0, (r6 & 255), r7);
+    if (((r0 & 0xFFFF) & (r0 & 0xFFFF)) == 0) {
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 20));
+        SETPR(0x0605C6E0);
+        r0 = GCALL2(0x0605F568, 23, 3);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 20));
+        SETPR(0x0605C6E6);
+        r0 = GCALL1(0x0605F690, 23);
+    }
+    r4 = LD8(r13);
+    SETSP((sp - 12));
+    SETPR(LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP2(0x060236DE, (r4 & 255), ((short)r14));
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605CFD0(int r4)
+{
+    int r0, r1, r2, r3, r5, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    ST32((sp - 36), MACL());
+    SETSP((sp - 36));
+    SETSP((sp - 64));
+    ST16(sp - 64, r4);
+    r0 = COPYB((sp - 56), 0x060B2616, 10);
+    r0 = GCALL1(0x06008A96, 1);
+    r0 = GCALL2(0x06022F1C, 6, 0x0605D1A0);
+    r8 = 0x400;
+    r12 = 0x060D7E60;
+    r11 = 0x06068BDC;
+    r3 = LD32(0x060D7E64);
+    r13 = 0x198;
+    r1 = LD16(42 + r3);
+    r14 = 0x18E;
+    ST16(42 + r3, (r1 | 0x400));
+    r0 = 0;
+    r3 = LD32(0x060D7E60);
+    ST16(r3 + 6, 0);
+    do {
+        SETR(8, r8);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 64));
+        SETPR(0x0605D020);
+        SETIN(0, r0);
+        r0 = GCALL1(r11, ((short)r14));
+        r14 = r14 + 1;
+    } while (AGAIN(!(((short)r14) > r13)));
+    r10 = (sp - 64) + 20;
+    SETSP((sp - 64));
+    r0 = GCALL2(0x0605EAF6, r10, 4);
+    r11 = (sp - 64) + 8;
+    r13 = 0;
+    r9 = -8;
+    do {
+        r14 = (((short)r13) << 1) + r10;
+        ST32(sp - 60, r14);
+        r2 = LD16(r14);
+        r14 = (((r2 & 0xFFFF) * 84) & 0xFFFF) + 0x060C381C;
+        r3 = LD16(42 + r14);
+        ST16(42 + r14, (r3 | r8));
+        ST16(44 + r14, 1);
+        ST16(46 + r14, 0x200);
+        SETSP((sp - 64));
+        r0 = GCALL2(0x0606950C, r14, 1);
+        r4 = LD32(sp - 60);
+        r4 = LD16(r4);
+        SETSP((sp - 64));
+        r0 = GCALL3(0x0600D0E4, r4, 20, 27);
+        r0 = (short)r13;
+        if (r0 == 1) {
+            ST16(38 + r14, -4);
+            ST16(36 + r14, 8);
+        } else {
+            if (r0 == 2) {
+                ST16(38 + r14, r9);
+                ST16(36 + r14, r9);
+            } else {
+                if (r0 == 3) {
+                    ST16(38 + r14, -16);
+                    r1 = LD16(sp - 64);
+                    if (!((r1 & r1) == 0)) {
+                        r11 = r11 + 2;
+                        ST16(36 + r14, 16);
+                    }
+                }
+            }
+        }
+        r5 = LD16(r11);
+        r4 = LD16((((short)r13) << 1) + r10);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 64));
+        SETPR(0x0605D0FE);
+        r0 = GCALL2(0x06068A8E, r4, (r5 & 0xFFFF));
+        r2 = LD16(r11);
+        r13 = r13 + 1;
+        ST16(48 + r14, r2);
+        r11 = r11 + 2;
+    } while (AGAIN(!(((short)r13) >= 4)));
+    r1 = LD32(r12);
+    ST32((sp - 68), (20 + r1));
+    r0 = LD32(r12);
+    ST32((sp - 72), (18 + r0));
+    r4 = LD32(r12);
+    r0 = LD16(r4 + 8);
+    SETSP((sp - 72));
+    r0 = GCALL1(0x0600CA6A, (r0 & 0xFFFF));
+    r3 = LD32((sp - 72));
+    ST16(r3, r0);
+    r3 = LD32((sp - 68));
+    ST16(r3, r0);
+    r1 = LD16(sp - 64);
+    if ((r1 & r1) == 0) {
+        r2 = LD32(r12);
+        r0 = LD16(r2 + 18);
+        ST16(r2 + 18, (r0 + 0xFF3F));
+        r2 = LD32(r12);
+        r0 = LD16(r2 + 20);
+        ST16(r2 + 20, (r0 + 0xFF3D));
+        r0 = 1;
+        r2 = LD32(r12);
+        ST16(r2 + 16, 1);
+    } else {
+        r3 = LD32(r12);
+        r0 = LD16(r3 + 18);
+        ST16(r3 + 18, (r0 + 0xFF41));
+        r3 = LD32(r12);
+        r0 = LD16(r3 + 20);
+        ST16(r3 + 20, (r0 + 0xFF43));
+        r3 = LD32(r12);
+        r0 = 3;
+        ST16(r3 + 16, 3);
+    }
+    SETSP((sp - 36));
+    SETMACL(LD32((sp - 36)));
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605D1A0(void)
+{
+    int r0, r1, r3, r4, r5, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    ST32((sp - 36), MACL());
+    SETSP((sp - 36));
+    SETSP((sp - 48));
+    r13 = (sp - 48) + 4;
+    r0 = GCALL2(0x0605EC1E, r13, 4);
+    r8 = 0xFF00;
+    r10 = 1;
+    r11 = 0x060C381C;
+    r14 = 0;
+    r9 = 0x06068A8E;
+    do {
+        r12 = LD16(((r14 + 1) << 1) + r13);
+        r0 = LD32(0x060D7E64);
+        r0 = LD16(r0 + 4);
+        r12 = (((r12 & 0xFFFF) * 84) & 0xFFFF) + r11;
+        ST16(r12 + 4, ((r0 - r14) - 1));
+        r1 = LD16(60 + r12);
+        if ((r1 & 0xFFFF) >= r8) {
+            r5 = LD16(48 + r12);
+            r3 = LD32(0x26006038);
+            r0 = (r14 + 1) << 1;
+            r4 = LD16(r0 + r13);
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 48));
+            SETPR(0x0605D20A);
+            SETIN(0, r0);
+            r0 = GCALL2(r9, r4, ((r5 & 0xFFFF) + (r3 & r10)));
+            SETSP((sp - 48));
+            r0 = GCALL0(0x0600A0B8);
+            ST16((62 + r12), (r0 + 64));
+        }
+        r14 = r14 + 1;
+    } while (AGAIN(!(r14 >= 3)));
+    r12 = 0x060D7E60;
+    r14 = 0;
+    r5 = LD32(0x060D7E60);
+    r4 = LD32(0x060D7E60);
+    r0 = LD16(r5 + 20);
+    r5 = r0;
+    r0 = LD16(r4 + 16);
+    SETSP((sp - 48));
+    r0 = GCALL2(0x060647BA, r0, r5);
+    if (!((((short)r0) & ((short)r0)) == 0)) {
+        r0 = LD16(r13 + 6);
+        r14 = r10;
+        ST16((62 + ((((r0 & 0xFFFF) * 84) & 0xFFFF) + r11)), 0x100);
+    }
+    r4 = LD32(r12);
+    r0 = LD16(r4 + 18);
+    SETSP((sp - 48));
+    r0 = GCALL1(0x06020EE4, (r0 & 0xFFFF));
+    if (!((r0 & r0) == 0)) {
+        r0 = LD16(r13 + 6);
+        r14 = r10;
+        r0 = (((r0 & 0xFFFF) * 84) & 0xFFFF) + r11;
+        ST16((62 + r0), 0x200);
+    }
+    if (!((((short)r14) & ((short)r14)) == 0)) {
+        r0 = LD16(r13 + 6);
+        ST16(sp - 48, r0);
+        r4 = LD16(sp - 48);
+        r5 = LD16(48 + ((((r0 & 0xFFFF) * 84) & 0xFFFF) + r11));
+        SETSP((sp - 48));
+        SETPR(0x0605D294);
+        SETIN(0, 48);
+        r0 = GCALL2(r9, r4, ((r5 & 0xFFFF) - 1));
+        if (!((r0 & r0) == 0)) {
+            SETSP((sp - 48));
+            r0 = GCALL1(0x0600996A, 117);
+        }
+    }
+    SETSP((sp - 36));
+    SETMACL(LD32((sp - 36)));
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605D7B4(int r4)
+{
+    int r0, r2, r3, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), PR());
+    SETSP((sp - 16));
+    SETSP((sp - 84));
+    r0 = COPYB((sp - 76), 0x060B2620, 58);
+    SETPR(0x0605D7CE);
+    r0 = GCALL1(0x0605D92C, r4);
+    r0 = GCALL2(0x06022F1C, 12, 0x0605D81E);
+    r2 = LD32(0x060D7E60);
+    ST16(r2 + 6, 0);
+    r0 = GCALL1(0x06008A96, 1);
+    r12 = 0x06068BDC;
+    r13 = 57;
+    r14 = 53;
+    do {
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 84));
+        SETPR(0x0605D7EE);
+        SETIN(0, r0);
+        r0 = GCALL1(r12, ((short)r14));
+        r14 = r14 + 1;
+    } while (AGAIN(!(((short)r14) > r13)));
+    SETSP((sp - 84));
+    r0 = GCALL2(0x0605EAF6, (sp - 84), 4);
+    SETSP((sp - 84));
+    SETPR(0x0605D80A);
+    r0 = GCALL3(0x0603FA36, (sp - 84), (sp - 76), 0);
+    r3 = LD32(0x060D7E60);
+    ST16(r3 + 16, 60);
+    SETSP((sp - 16));
+    SETPR(LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return 60;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605D92C(void)
+{
+    int r0, r2, r3;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    SETSP((sp - 60));
+    r0 = COPYB((sp - 52), 0x060B265A, 44);
+    r0 = GCALL2(0x06022F1C, 20, 0x0605D980);
+    r3 = LD32(0x060D7E60);
+    ST16(r3 + 6, 0);
+    ST8(0x060C191A, 0);
+    r2 = LD32(0x060D7E60);
+    ST16(r2 + 18, 255);
+    r2 = LD32(0x060D7E60);
+    ST16(r2 + 20, 0);
+    r0 = GCALL1(0x0605DA58, 0);
+    r0 = GCALL2(0x0605EAF6, (sp - 60), 3);
+    SETPR(0x0605D978);
+    r0 = GCALL3(0x0603FA36, (sp - 60), (sp - 52), 0);
+    SETSP((sp - 8));
+    SETPR(LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605E084(int r4)
+{
+    int r0, r1, r2, r3, r5, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    ST32((sp - 36), MACL());
+    SETSP((sp - 36));
+    SETSP((sp - 56));
+    ST16(sp - 56, r4);
+    r0 = COPYB((sp - 52), 0x060B268C, 8);
+    ST8(0x060C191A, 0);
+    r0 = GCALL2(0x06022F1C, 21, 0x0605E17A);
+    r12 = 0x060D7E60;
+    r2 = LD32(0x060D7E60);
+    ST16(r2 + 6, 0);
+    r0 = GCALL1(0x06008A96, 1);
+    r13 = 22;
+    r11 = 0x06068BDC;
+    r14 = 3;
+    do {
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 56));
+        SETPR(0x0605E0CC);
+        SETIN(0, r0);
+        r0 = GCALL1(r11, r14);
+        r14 = r14 + 1;
+    } while (AGAIN(!(r14 > r13)));
+    SETSP((sp - 56));
+    r0 = GCALL1(0x0605E5D8, 21);
+    r13 = 29;
+    r14 = 23;
+    do {
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 56));
+        SETPR(0x0605E0E0);
+        r0 = GCALL2(0x0605E860, 21, r14);
+        r14 = r14 + 1;
+    } while (AGAIN(!(r14 >= r13)));
+    r13 = (sp - 56) + 12;
+    SETSP((sp - 56));
+    r0 = GCALL2(0x0605EAF6, r13, 3);
+    r14 = LD16(sp - 56);
+    r2 = LD32(r12);
+    r14 = ((r14 << 1) << 1) + (sp - 52);
+    ST32((sp - 60), (16 + r2));
+    r5 = LD16(r14);
+    SETSP((sp - 60));
+    r0 = GCALL2(0x0600C950, 31, (r5 & 0xFFFF));
+    r1 = LD32((sp - 60));
+    ST16(r1, r0);
+    r3 = LD32(r12);
+    ST32((sp - 60), (18 + r3));
+    r0 = LD16(r14 + 2);
+    SETSP((sp - 60));
+    r0 = GCALL2(0x0600C950, 31, (r0 & 0xFFFF));
+    r1 = LD32((sp - 60));
+    r14 = r13;
+    r10 = 0x380;
+    r8 = -8;
+    ST16(r1, r0);
+    r9 = 1;
+    ST32(sp - 56, (r13 + 6));
+    do {
+        r2 = LD16(r14);
+        r13 = (((r2 & 0xFFFF) * 84) & 0xFFFF) + 0x060C381C;
+        ST16(44 + r13, r9);
+        ST16(46 + r13, r10);
+        r5 = LD32(r12);
+        r0 = LD16(r5 + 16);
+        r4 = LD16(r14);
+        SETSP((sp - 56));
+        r0 = GCALL2(0x0600D148, r4, r0);
+        r0 = 36;
+        r14 = r14 + 2;
+        ST16(36 + r13, r8);
+        r3 = LD32(sp - 56);
+    } while (AGAIN(!((unsigned)r14 >= (unsigned)r3)));
+    SETSP((sp - 36));
+    SETMACL(LD32((sp - 36)));
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605E200(void)
+{
+    int r0, r1, r2, r3, r4, r5, r8, r13, r14, c1;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    r14 = 0x060D7E60;
+    SETSP((sp - 16));
+    r4 = LD32(0x060D7E60);
+    r0 = LD16(r4 + 14);
+    if ((r0 & r0) == 0) {
+        ST32(r4, 0x0605E234);
+        r3 = LD32(r14);
+        ST16(r3 + 14, 80);
+        SETR(14, r14);
+        SETSP((sp - 16));
+        SETPR(0x0605E226);
+        r0 = GCALL1(0x0605E266, 1);
+        r2 = LD32(r14);
+        ST16(r2 + 20, 1);
+    } else {
+        r0 = LD16(r4 + 14);
+        ST16(r4 + 14, (r0 - 1));
+    }
+    SETSP((sp - 8));
+    SETPR(LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    ST32((sp - 4), r14);
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(8));
+    SETSP((sp - 12));
+    ST32((sp - 16), PR());
+    SETSP((sp - 16));
+    ST32((sp - 20), MACL());
+    SETSP((sp - 20));
+    SETSP((sp - 36));
+    r14 = (sp - 36) + 8;
+    r0 = GCALL2(0x0605EC1E, r14, 3);
+    r13 = r14;
+    r4 = LD16(r13);
+    r0 = GCALL1(0x0606948A, r4);
+    r3 = r13 + 2;
+    r14 = r14 + 4;
+    ST32(sp - 36, r3);
+    r1 = LD16(r3);
+    c1 = (r1 & 0xFFFF) * 84;
+    r1 = LD16(r13);
+    r0 = LD16(((((r1 & 0xFFFF) * 84) & 0xFFFF) + 0x060C381C) + 4);
+    ST16(((c1 & 0xFFFF) + 0x060C381C) + 4, (r0 + 1));
+    ST32(sp - 32, r14);
+    r2 = LD16(r14);
+    r1 = LD16(r13);
+    r0 = LD16(((((r1 & 0xFFFF) * 84) & 0xFFFF) + 0x060C381C) + 4);
+    r14 = 0x060D7E60;
+    ST16(((((r2 & 0xFFFF) * 84) & 0xFFFF) + 0x060C381C) + 4, (r0 + 3));
+    r2 = LD16(r13);
+    r3 = (((r2 & 0xFFFF) * 84) & 0xFFFF) + 0x060C381C;
+    r0 = LD16(r3 + 18);
+    ST16(r3 + 18, (r0 + 1));
+    r3 = LD32(0x060D7E60);
+    r0 = LD16(r3 + 18);
+    r8 = r0 & 0xFFFF;
+    r0 = LD16(r3 + 8);
+    r0 = GCALL1(0x0600CA6A, (r0 & 0xFFFF));
+    if (r8 == r0) {
+        r2 = LD32(r14);
+        ST16(r2 + 4, 0x1E0);
+        r5 = LD32(r14);
+        r0 = LD16(r5 + 16);
+        r4 = LD32(r14);
+        r5 = r0;
+        r0 = LD16(r4 + 8);
+        SETSP((sp - 36));
+        r0 = GCALL2(0x0600D148, r0, r5);
+        ST8(0x060C191A, 0);
+        r1 = LD32(r14);
+        ST32(r1, 0x0605E17A);
+    }
+    r5 = LD32(sp - 36);
+    r5 = LD16(r5);
+    r4 = LD16(r13);
+    SETSP((sp - 36));
+    r0 = GCALL2(0x0600A3DC, r4, r5);
+    r5 = LD32(sp - 32);
+    r5 = LD16(r5);
+    r4 = LD16(r13);
+    SETSP((sp - 36));
+    r0 = GCALL2(0x0600A3DC, r4, r5);
+    r4 = LD32(r14);
+    r0 = LD16(r4 + 8);
+    SETSP((sp - 36));
+    r0 = GCALL1(0x0600CA6A, (r0 & 0xFFFF));
+    SETSP((sp - 36));
+    SETPR(0x0605E3CC);
+    r0 = GCALL1(0x0605E3DA, r0);
+    SETSP((sp - 20));
+    SETMACL(LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETPR(LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(8, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605E234(void)
+{
+    int r0, r1, r2, r3, r4, r5, r8, r13, r14, c1;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    r14 = 0x060D7E60;
+    r4 = LD32(0x060D7E60);
+    r0 = LD16(r4 + 14);
+    if (!((r0 & r0) == 0)) {
+        r0 = LD16(r4 + 14);
+        ST16(r4 + 14, (r0 - 1));
+    } else {
+        ST16(r4 + 14, 110);
+        SETR(14, r14);
+        SETSP((sp - 8));
+        SETPR(0x0605E24A);
+        r0 = GCALL1(0x0605E266, 0);
+        r2 = LD32(r14);
+        ST16(r2 + 20, 0);
+        r3 = LD32(r14);
+        ST32(r3, 0x0605E200);
+    }
+    SETPR(LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    ST32((sp - 4), r14);
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(8));
+    SETSP((sp - 12));
+    ST32((sp - 16), PR());
+    SETSP((sp - 16));
+    ST32((sp - 20), MACL());
+    SETSP((sp - 20));
+    SETSP((sp - 36));
+    r14 = (sp - 36) + 8;
+    r0 = GCALL2(0x0605EC1E, r14, 3);
+    r13 = r14;
+    r4 = LD16(r13);
+    r0 = GCALL1(0x0606948A, r4);
+    r3 = r13 + 2;
+    r14 = r14 + 4;
+    ST32(sp - 36, r3);
+    r1 = LD16(r3);
+    c1 = (r1 & 0xFFFF) * 84;
+    r1 = LD16(r13);
+    r0 = LD16(((((r1 & 0xFFFF) * 84) & 0xFFFF) + 0x060C381C) + 4);
+    ST16(((c1 & 0xFFFF) + 0x060C381C) + 4, (r0 + 1));
+    ST32(sp - 32, r14);
+    r2 = LD16(r14);
+    r1 = LD16(r13);
+    r0 = LD16(((((r1 & 0xFFFF) * 84) & 0xFFFF) + 0x060C381C) + 4);
+    r14 = 0x060D7E60;
+    ST16(((((r2 & 0xFFFF) * 84) & 0xFFFF) + 0x060C381C) + 4, (r0 + 3));
+    r2 = LD16(r13);
+    r3 = (((r2 & 0xFFFF) * 84) & 0xFFFF) + 0x060C381C;
+    r0 = LD16(r3 + 18);
+    ST16(r3 + 18, (r0 + 1));
+    r3 = LD32(0x060D7E60);
+    r0 = LD16(r3 + 18);
+    r8 = r0 & 0xFFFF;
+    r0 = LD16(r3 + 8);
+    r0 = GCALL1(0x0600CA6A, (r0 & 0xFFFF));
+    if (r8 == r0) {
+        r2 = LD32(r14);
+        ST16(r2 + 4, 0x1E0);
+        r5 = LD32(r14);
+        r0 = LD16(r5 + 16);
+        r4 = LD32(r14);
+        r5 = r0;
+        r0 = LD16(r4 + 8);
+        SETSP((sp - 36));
+        r0 = GCALL2(0x0600D148, r0, r5);
+        ST8(0x060C191A, 0);
+        r1 = LD32(r14);
+        ST32(r1, 0x0605E17A);
+    }
+    r5 = LD32(sp - 36);
+    r5 = LD16(r5);
+    r4 = LD16(r13);
+    SETSP((sp - 36));
+    r0 = GCALL2(0x0600A3DC, r4, r5);
+    r5 = LD32(sp - 32);
+    r5 = LD16(r5);
+    r4 = LD16(r13);
+    SETSP((sp - 36));
+    r0 = GCALL2(0x0600A3DC, r4, r5);
+    r4 = LD32(r14);
+    r0 = LD16(r4 + 8);
+    SETSP((sp - 36));
+    r0 = GCALL1(0x0600CA6A, (r0 & 0xFFFF));
+    SETSP((sp - 36));
+    SETPR(0x0605E3CC);
+    r0 = GCALL1(0x0605E3DA, r0);
+    SETSP((sp - 20));
+    SETMACL(LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETPR(LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(8, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605E3DA(int r4)
+{
+    int r0, r1, r2, r3, r5, r6, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    r9 = r4 + 1;
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    ST32((sp - 36), MACL());
+    SETSP((sp - 36));
+    SETSP((sp - 48));
+    r0 = GCALL1(0x0600C9AA, r9);
+    r14 = 0;
+    r8 = 0x060D5F30;
+    r12 = 124;
+    r0 = LD16(0x060D7EB4);
+    ST16(sp - 44, r0);
+    r2 = LD16(0x060D7EB6);
+    ST16(sp - 48, r2);
+    r2 = LD16(sp - 48);
+    ST32(sp - 40, (r2 - 12));
+    r13 = 2;
+    while (!(((short)r14) >= 10)) {
+        POLL();
+        SETSP((sp - 48));
+        r0 = GCALL1(0x06039FF0, ((short)r14));
+        if (!((r0 & r0) == 0)) {
+            r11 = (((short)r14) * r12) + r8;
+            if (!(((short)r14) >= r13)) {
+                r0 = LD16(r11 + 20);
+                SETSP((sp - 48));
+                r0 = GCALL1(0x0600C9AA, r0);
+                r4 = LD16(0x060D7EB4);
+                r10 = (short)r4;
+                r0 = LD16(sp - 44);
+                r11 = r0;
+                r5 = r11 - r10;
+                r6 = LD16(0x060D7EB6);
+                if (r5 >= 0) {
+                    r1 = r5;
+                } else {
+                    r1 = r10 - r11;
+                }
+                if (!(r1 >= r13)) {
+                    r4 = LD16(sp - 48);
+                    r5 = (short)r6;
+                    if (!(r11 == r10)) {
+                        r4 = r4 - 1;
+                    }
+                    if (!(r5 > ((short)r4))) {
+                        r3 = LD32(sp - 40);
+                        if (r5 > r3) {
+                            SETSP((sp - 48));
+                            r0 = GCALL1(0x0605E504, ((((short)r14) * r12) + r8));
+                        }
+                    }
+                }
+            } else {
+                r3 = LD16(36 + r11);
+                if ((r3 & 0xFFFF) == 255) {
+                    r0 = LD16(r11 + 20);
+                    SETSP((sp - 48));
+                    r0 = GCALL1(0x0600C9AA, r0);
+                    r4 = LD16(0x060D7EB4);
+                    r10 = (short)r4;
+                    r0 = LD16(sp - 44);
+                    r11 = r0;
+                    r5 = r11 - r10;
+                    r6 = LD16(0x060D7EB6);
+                    if (r5 >= 0) {
+                        r1 = r5;
+                    } else {
+                        r1 = r10 - r11;
+                    }
+                    if (!(r1 >= r13)) {
+                        r4 = LD16(sp - 48);
+                        r5 = (short)r6;
+                        if (!(r11 == r10)) {
+                            r4 = r4 - 1;
+                        }
+                        if (!(r5 > ((short)r4))) {
+                            r3 = LD32(sp - 40);
+                            if (r5 > r3) {
+                                SETSP((sp - 48));
+                                r0 = GCALL1(0x0605E504, ((((short)r14) * r12) + r8));
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        r14 = r14 + 1;
+    }
+    r14 = -1;
+    r12 = 0xFFC0;
+    r11 = 0xFCC0 + r9;
+    do {
+        if (!((((short)r14) & ((short)r14)) == 0)) {
+            SETR(9, r9);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 48));
+            SETPR(0x0605E4E0);
+            r0 = GCALL1(0x0605E544, ((r9 + r14) + r12));
+            SETSP((sp - 48));
+            r0 = GCALL1(0x0605E592, (r14 + r11));
+        } else {
+            SETR(9, r9);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 48));
+            SETPR(0x0605E4D4);
+            r0 = GCALL1(0x0605FFF0, r9);
+        }
+        r14 = r14 + 1;
+    } while (AGAIN(!(((short)r14) >= r13)));
+    SETSP((sp - 36));
+    SETMACL(LD32((sp - 36)));
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605E504(int r4)
+{
+    int r0, r3;
+
+    r0 = LD8(r4 + 4);
+    r0 = r0 & 255;
+    if ((r0 & 224) == 0) {
+        r0 = 46;
+        r3 = LD16(46 + r4);
+        if (((r3 & 0xFFFF) & 0x1228) == 0) {
+            r0 = LD8(r4 + 4);
+            r0 = r0 | 64;
+            ST8(r4 + 4, r0);
+        }
+    }
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605E544(int r4, int r5, int r6, int r7)
+{
+    int r0, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    r14 = r4;
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    SETSP((sp - 12));
+    SETR(14, r14);
+    SETPR(0x0605E552);
+    r0 = GCALL4(0x0605FFF0, (r4 + 64), 0, r6, r7);
+    if ((r14 & 0xFFFF) >= 0x1000) {
+        SETSP((sp - 8));
+        SETPR(LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        return r0;
+    } else {
+        r0 = LD16(((r14 & 0xFFFF) << 1) + 0x060EE8B0);
+        r0 = (r0 & 15) & 0xFFFF;
+        if (r0 == 13) {
+            SETSP((sp - 8));
+            SETPR(LD32((sp - 8)));
+            SETSP((sp - 4));
+            SETR(14, LD32((sp - 4)));
+            SETSP(sp);
+            return r0;
+        } else {
+            SETR(14, r14);
+            SETSP((sp - 12));
+            SETPR(0x0605E572);
+            r0 = GCALL1(0x0605FFF0, r14);
+            r4 = r14 & 0xFFFF;
+            ST32(sp - 12, r4);
+            SETSP((sp - 12));
+            SETPR(0x0605E57C);
+            r0 = GCALL2(0x06022088, r4, 0);
+            r4 = LD32(sp - 12);
+            SETSP((sp - 8));
+            SETPR(LD32((sp - 8)));
+            SETSP((sp - 4));
+            SETR(14, LD32((sp - 4)));
+            SETSP(sp);
+            UNFRAME(sp);
+            r0 = GJUMP2(0x0600CDC4, r4, 0x700);
+            return r0;
+        }
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605E5D8(int r4)
+{
+    int r0, r1, r2, r3, r5, r6, r7, r8, r9, r10, r11, r12, r13, r14;
+    FRAME(sp, 64);
+
+    ST16(sp - 56, r4);
+    r8 = (sp - 64) + 12;
+    r0 = COPYB((sp - 52), 0x060B2694, 8);
+    r14 = 0x060D7E60;
+    r1 = LD32(0x060D7E60);
+    ST32(sp - 64, r1);
+    r3 = LD32(0x060D7E64);
+    ST32(sp - 60, r3);
+    r0 = GCALL7(0x06022F1C, 22, 0x0605E69E, 0, 0, LD32((sp - 64)), LD32((sp - 60)), LD32((sp - 56)));
+    r2 = LD32(0x060D7E60);
+    ST16(r2 + 6, 0);
+    r3 = LD32(0x060D7E60);
+    r0 = LD16(sp - 56);
+    r13 = (sp - 64) + 20;
+    ST16(r3 + 16, r0);
+    r3 = LD32(0x060D7E60);
+    r0 = LD32(sp - 64);
+    r0 = LD16(r0 + 8);
+    ST16(r3 + 18, r0);
+    r6 = R(6);
+    r7 = R(7);
+    r0 = GCALL7(0x0605EAF6, r13, 4, 0, 0, LD32((sp - 64)), LD32((sp - 60)), LD32((sp - 56)));
+    r9 = 1;
+    r10 = 0x200;
+    r12 = 4;
+    r6 = 0x060C1AA8;
+    r5 = 0;
+    r11 = 0x380;
+    do {
+        r7 = ((short)r5) << 1;
+        r3 = LD16(r13 + r7);
+        ST16(r6, r3);
+        r2 = LD16(r6);
+        r4 = (((r2 & 0xFFFF) * 84) & 0xFFFF) + 0x060C381C;
+        ST16(44 + r4, r9);
+        ST16(46 + r4, r11);
+        r0 = LD16(r7 + r8);
+        r7 = (short)r5;
+        ST16(r4 + 4, r0);
+        if (r7 == 1) {
+            r0 = 62;
+            ST16(62 + r4, r10);
+        } else {
+            r0 = r7;
+            if (r0 == 2) {
+                r0 = 62;
+                ST16(62 + r4, r10);
+            }
+        }
+        r5 = r5 + 1;
+    } while (AGAIN(!(((short)r5) >= r12)));
+    r3 = LD32(sp - 64);
+    ST32(r14, r3);
+    r2 = LD32(sp - 60);
+    ST32(0x060D7E64, r2);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605E860(int r4, int r5)
+{
+    int r0, r1, r2, r3, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    ST32((sp - 36), MACL());
+    SETSP((sp - 36));
+    SETSP((sp - 80));
+    ST16(sp - 72, r4);
+    ST16(sp - 80, r5);
+    r0 = COPYB((sp - 64), 0x060B269C, 10);
+    r11 = 0x060D7E60;
+    r1 = LD32(0x060D7E60);
+    ST32(sp - 76, r1);
+    r3 = LD32(0x060D7E64);
+    ST32(sp - 68, r3);
+    r4 = LD16(sp - 80);
+    r0 = GCALL2(0x06022F1C, r4, 0x0605E95C);
+    r2 = LD32(0x060D7E60);
+    ST16(r2 + 6, 0);
+    r8 = (sp - 80) + 28;
+    r3 = LD32(0x060D7E60);
+    ST16(r3 + 18, 0);
+    r3 = LD32(0x060D7E60);
+    r0 = LD16(sp - 72);
+    ST16(r3 + 20, r0);
+    r0 = GCALL2(0x0605EAF6, r8, 5);
+    r2 = LD32(sp - 76);
+    r9 = 5;
+    r0 = LD16(r2 + 8);
+    r13 = 0;
+    ST16(sp - 80, r0);
+    r10 = (sp - 80) + 16;
+    do {
+        r4 = LD16(sp - 80);
+        r12 = (((short)r13) << 1) + r8;
+        r5 = LD16(r12);
+        SETSP((sp - 80));
+        r0 = GCALL2(0x0600A3DC, r4, r5);
+        r2 = LD16(r12);
+        r14 = (((r2 & 0xFFFF) * 84) & 0xFFFF) + 0x060C381C;
+        ST16(44 + r14, 1);
+        ST16(46 + r14, 0x380);
+        ST16(r14 + 4, 0x15E);
+        r4 = LD16(r12);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 80));
+        SETPR(0x0605E8FA);
+        r0 = GCALL2(0x06068A8E, r4, 0);
+        r13 = r13 + 1;
+        r2 = LD16(r10);
+        ST16(48 + r14, r2);
+        r0 = 60;
+        ST16(60 + r14, 0xFF00);
+        r10 = r10 + 2;
+    } while (AGAIN(!(((short)r13) >= r9)));
+    r3 = LD32(sp - 76);
+    ST32(r11, r3);
+    r2 = LD32(sp - 68);
+    ST32(0x060D7E64, r2);
+    SETSP((sp - 36));
+    SETMACL(LD32((sp - 36)));
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605F1D0(int r4)
+{
+    int r0, r5;
+    FRAME(sp, 8);
+
+    ST32(sp - 8, r4);
+    r0 = GCALL5(0x0605F0A6, r4, 0, 0, 0, LD32((sp - 8)));
+    r5 = r0;
+    if ((r0 & r0) == 0) {
+        return 0;
+    } else {
+        r4 = LD32(0x060D7E60);
+        r0 = LD16(r4 + 12);
+        if (!((r0 & 0xFFFF) == 255)) {
+            return 0;
+        } else {
+            r0 = LD16(sp - 6);
+            ST16(r4 + 12, r0);
+            return r5;
+        }
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605F626(int r4, int r5, int r6, int r7)
+{
+    int r0;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    r0 = GCALL1(0x0600996A, 110);
+    SETPR(0x0605F636);
+    r0 = GCALL1(0x06006D36, 121);
+    SETPR(0x0605F63E);
+    r0 = GCALL2(0x0601A2AC, 0, 0x060B742C);
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP2(0x0601A2AC, 1, 0x060B742C);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605F690(int r4)
+{
+    int r0, r1, r2, r5, r9, r10, r11, r12, r13, r14, c2009, c2010, c2011, c2012;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r12 = R(12);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), PR());
+    SETSP((sp - 28));
+    ST32((sp - 32), MACL());
+    SETSP((sp - 32));
+    SETSP((sp - 36));
+    ST32(sp - 36, 110);
+    r14 = ((short)((((r4 << 1) + r4) << 2) << 1)) + 0x060D7B48;
+    r0 = GCALL1(0x0600996A, 110);
+    r11 = 0x06006D36;
+    SETR(11, 0x06006D36);
+    SETR(14, r14);
+    SETPR(0x0605F6C2);
+    c2009 = R(9);
+    SETR(9, r9);
+    c2010 = R(10);
+    SETR(10, r10);
+    c2011 = R(11);
+    SETR(11, 0x06006D36);
+    c2012 = R(12);
+    SETR(12, r12);
+    r0 = GCALL1(0x06006D36, 121);
+    SETR(9, c2009);
+    SETR(10, c2010);
+    SETR(11, c2011);
+    SETR(12, c2012);
+    SETR(11, 0x06006D36);
+    SETR(12, 0x0601A2AC);
+    SETR(14, r14);
+    SETPR(0x0605F6CA);
+    r0 = GCALL2(0x0601A2AC, 0, 0x060B742C);
+    SETR(11, 0x06006D36);
+    SETR(12, 0x0601A2AC);
+    SETR(14, r14);
+    SETPR(0x0605F6D0);
+    r0 = GCALL2(0x0601A2AC, 1, 0x060B742C);
+    SETR(11, 0x06006D36);
+    SETR(12, 0x0601A2AC);
+    SETR(14, r14);
+    SETPR(0x0605F6D6);
+    r0 = GCALL0(0x06023450);
+    r0 = LD16(r14 + 14);
+    r5 = r0 & 0xFFFF;
+    r0 = LD16(r14 + 10);
+    SETR(11, 0x06006D36);
+    SETR(12, 0x0601A2AC);
+    SETR(14, r14);
+    SETPR(0x0605F6E2);
+    r0 = GCALL2(0x06068A8E, (r0 & 0xFFFF), r5);
+    r0 = LD16(r14 + 8);
+    r0 = GCALL1(0x0606948A, r0);
+    r0 = LD16(r14 + 10);
+    r0 = GCALL1(0x0606948A, r0);
+    r13 = 0x060C381C;
+    r0 = LD16(r14 + 8);
+    r0 = (((r0 & 0xFFFF) * 84) & 0xFFFF) + 0x060C381C;
+    r2 = LD16(r0 + 4);
+    ST16((4 + r0), (r2 - 5));
+    r0 = LD16(r14 + 10);
+    r0 = (((r0 & 0xFFFF) * 84) & 0xFFFF) + 0x060C381C;
+    r2 = LD16(r0 + 4);
+    ST16((4 + r0), (r2 + 5));
+    SETR(11, 0x06006D36);
+    SETR(12, 0x0601A2AC);
+    SETR(13, 0x060C381C);
+    SETR(14, r14);
+    SETPR(0x0605F728);
+    r0 = GCALL2(0x0601A2AC, 0, 0x060B7440);
+    SETR(11, 0x06006D36);
+    SETR(13, 0x060C381C);
+    SETR(14, r14);
+    SETPR(0x0605F72E);
+    r0 = GCALL2(0x0601A2AC, 1, 0x060B7440);
+    r4 = LD32(sp - 36);
+    r0 = GCALL1(0x0600996A, r4);
+    r9 = 32;
+    r12 = 0x06023602;
+    r10 = 0;
+    do {
+        SETSP((sp - 36));
+        SETIN(0, r0);
+        r0 = GCALL1(r12, 0);
+        r0 = r0 & 255;
+        if (!((r0 & r0) == 0)) {
+            SETSP((sp - 36));
+            r0 = GCALL3(0x0605F794, 0, 0, -1);
+        }
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 36));
+        SETPR(0x0605F752);
+        SETIN(0, r0);
+        r0 = GCALL1(r12, 1);
+        if (!(((r0 & 255) & (r0 & 255)) == 0)) {
+            SETSP((sp - 36));
+            r0 = GCALL3(0x0605F794, 1, 0, -1);
+        }
+        r0 = LD16(r14 + 8);
+        r0 = (((r0 & 0xFFFF) * 84) & 0xFFFF) + r13;
+        r1 = LD16(r0 + 38);
+        ST16(r0 + 38, (r1 - 1));
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 36));
+        SETPR(0x0605F778);
+        SETIN(0, r0);
+        r0 = GCALL1(r11, 5);
+        r10 = r10 + 1;
+    } while (AGAIN(!(((short)r10) >= r9)));
+    SETSP((sp - 32));
+    SETMACL(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETPR(LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605FD0C(int r4, int r5, int r6)
+{
+    int r0, r1, r2, r3, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    ST32((sp - 36), MACL());
+    SETSP((sp - 36));
+    SETSP((sp - 76));
+    ST16(sp - 68, r4);
+    r13 = (sp - 76) + 12;
+    ST16(sp - 72, r5);
+    ST16(sp - 76, r6);
+    r0 = COPYB((sp - 64), 0x060B26B0, 18);
+    r0 = GCALL1(0x06008A96, 1);
+    SETR(13, r13);
+    SETPR(0x0605FD46);
+    r0 = GCALL1(0x060689F8, r13);
+    r0 = LD16(sp - 68);
+    r0 = GCALL2(0x06022F1C, r0, 0x0605FE74);
+    r2 = LD32(0x060D7E60);
+    ST16(r2 + 6, 0);
+    r3 = LD32(0x060D7E60);
+    ST32((sp - 80), (20 + r3));
+    r0 = LD16(sp - 76);
+    r5 = r0;
+    r0 = LD16(sp - 72);
+    SETSP((sp - 80));
+    r0 = GCALL2(0x0600C950, r0, r5);
+    r1 = LD32((sp - 80));
+    ST16(r1, r0);
+    r3 = LD32(0x060D7E60);
+    r12 = (sp - 76) + 32;
+    ST16(r3 + 18, 0x10F);
+    r3 = LD32(0x060D7E60);
+    ST16(r3 + 16, 0);
+    r0 = GCALL2(0x0605EAF6, r12, 4);
+    r11 = r13;
+    r10 = 0x060C381C;
+    r8 = -16;
+    r13 = 0;
+    do {
+        r9 = (r13 << 1) + r12;
+        r2 = LD16(r9);
+        r14 = (((r2 & 0xFFFF) * 84) & 0xFFFF) + r10;
+        ST16(44 + r14, 1);
+        ST16(46 + r14, 0x380);
+        r5 = LD16(r11);
+        r4 = LD16(r9);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 76));
+        SETPR(0x0605FDBC);
+        r0 = GCALL2(0x06068A8E, r4, r5);
+        r0 = LD16(r11 + 2);
+        ST16((48 + r14), r0);
+        r6 = LD16(sp - 76);
+        r0 = LD16(sp - 72);
+        r4 = LD16(r9);
+        SETSP((sp - 76));
+        r0 = GCALL3(0x0600D0E4, r4, r0, r6);
+        if (r13 >= 2) {
+            ST16(38 + r14, -8);
+        } else {
+            ST16(38 + r14, r8);
+        }
+        r3 = LD16((r13 << 1) + r12);
+        r3 = (((r3 & 0xFFFF) * 84) & 0xFFFF) + r10;
+        r2 = LD16(42 + r3);
+        ST16(42 + r3, (r2 | 0x400));
+        if (r13 == 1) {
+            r0 = LD16(r14 + 4);
+            ST16(r14 + 4, (r0 + 2));
+        }
+        if (!((r13 & r13) == 0)) {
+            SETSP((sp - 76));
+            r0 = GCALL2(0x0606950C, r14, 1);
+        }
+        r13 = r13 + 1;
+        r11 = r11 + 4;
+    } while (AGAIN(!(r13 >= 4)));
+    SETSP((sp - 76));
+    SETPR(0x0605FE22);
+    r0 = GCALL0(0x0605FF10);
+    SETSP((sp - 36));
+    SETMACL(LD32((sp - 36)));
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605FE74(void)
+{
+    int r0, r4, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), PR());
+    SETSP((sp - 24));
+    SETSP((sp - 32));
+    r12 = sp - 32;
+    r4 = r12;
+    r0 = GCALL2(0x0605EC1E, r4, 4);
+    r0 = GCALL1(0x060600C4, r4);
+    SETR(12, r12);
+    SETPR(0x0605FE94);
+    r0 = GCALL1(0x06060156, r12);
+    SETR(12, r12);
+    SETPR(0x0605FE98);
+    r0 = GCALL1(0x06060248, r12);
+    r0 = LD32(0x060D7E60);
+    r0 = LD16(r0 + 18);
+    r0 = r0 & 0xFFFF;
+    if ((r0 & 15) == 0) {
+        r10 = 0x060692DC;
+        r11 = 4;
+        r13 = 1;
+        r14 = 2 + r12;
+        do {
+            r4 = LD16(r14);
+            SETSP((sp - 32));
+            SETIN(0, r0);
+            r0 = GCALL1(r10, r4);
+            r13 = r13 + 1;
+            r14 = r14 + 2;
+        } while (AGAIN(!(((short)r13) >= r11)));
+        SETSP((sp - 32));
+        r0 = GCALL0(0x06022F14);
+    }
+    SETSP((sp - 24));
+    SETPR(LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605FFF0(int r4, int r5, int r6, int r7)
+{
+    int r0, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    r14 = r4;
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), PR());
+    SETSP((sp - 12));
+    if (!(((short)r14) >= 0x1000)) {
+        r13 = (((short)r14) << 1) + 0x060EC8B0;
+        r0 = LD16(r13);
+        if (!(((r0 & 0xFFFF) & 32) == 0)) {
+            SETSP((sp - 12));
+            r0 = GCALL2(0x0601F232, ((short)r14), 17);
+        }
+        r0 = LD16(r13);
+        if (!(((r0 & 0xFFFF) & 16) == 0)) {
+            SETR(14, r14);
+            SETSP((sp - 12));
+            SETPR(0x06060026);
+            r0 = GCALL1(0x06022C08, r14);
+        }
+        SETSP((sp - 12));
+        r0 = GCALL1(0x06060038, r14);
+    }
+    SETPR(LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP2(0x06022088, ((short)r14), 0);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060546DA(int r4, int r5, int r6, int r7)
+{
+    int r0;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    SETPR(0x060546F0);
+    r0 = GCALL0(0x0600ADCE);
+    SETPR(0x060546F6);
+    r0 = GCALL0(0x0600B0B8);
+    SETPR(0x060546FC);
+    r0 = GCALL0(0x06030E20);
+    SETR(13, 0);
+    SETPR(0x06054706);
+    r0 = GCALL1(0x06009D12, 0x060C17C5);
+    GCALL3(0x060311BA, 32, 18, 16);
+    ST32((sp - 36), 0);
+    ST32((sp - 40), 0x060B2450);
+    SETR(11, 0x060311BA);
+    SETR(13, 0);
+    SETSP((sp - 40));
+    SETPR(0x0605471C);
+    r0 = GCALL0(0x06031594);
+    SETSP((sp - 32));
+    r0 = GCALL1(0x0600AC1E, -1);
+    SETR(8, 0x06006D36);
+    SETR(9, 0x260060B0);
+    SETR(11, 0x060311BA);
+    SETR(12, 64);
+    SETR(13, 0);
+    SETR(14, 0x06031684);
+    SETSP((sp - 32));
+    r0 = GJUMP0(0x06054758);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06054E06(int r4, int r5, int r6, int r7)
+{
+    int r0, r8, r9, r10, r11, r12;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    r0 = GCALL0(0x06054ED4);
+    if ((r0 & r0) == 0) {
+        SETPR(LD32((sp - 8)));
+        SETSP((sp - 4));
+        SETR(14, LD32((sp - 4)));
+        SETSP(sp);
+        return r0;
+    } else {
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 8));
+        SETPR(0x06054E18);
+        r0 = GCALL0(0x0600ADAE);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 8));
+        SETPR(0x06054E1E);
+        r0 = GCALL0(0x0600ADCE);
+        SETSP((sp - 8));
+        r0 = GCALL1(0x06008A96, 1);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 8));
+        SETPR(0x06054E2A);
+        r0 = GCALL1(0x060094DE, 3);
+        SETSP((sp - 8));
+        r0 = GCALL1(0x06008ECE, 5);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 8));
+        SETPR(0x06054E38);
+        r0 = GCALL2(0x060095D6, 3, 4);
+        SETR(8, r8);
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETSP((sp - 8));
+        SETPR(0x06054E40);
+        r0 = GCALL2(0x06029BD0, -1, 16);
+        SETR(14, 0x06006D36);
+        SETSP((sp - 8));
+        r0 = GJUMP0(0x06054E4A);
+        return r0;
+    }
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605C84C(int r4, int r5, int r6, int r7)
+{
+    int r0, r1, r2, r3, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    r0 = GCALL1(0x0600996A, 131);
+    r13 = 0x06006D36;
+    r0 = LD8(0x060C02A6);
+    if ((r0 & r0) == 0) {
+        SETR(13, r13);
+        SETSP((sp - 32));
+        SETPR(0x0605C874);
+        r0 = GCALL0(0x0603A0D8);
+        r8 = 0xFFFF;
+        r12 = 64;
+        r9 = 0xFC00;
+        r10 = 0x400;
+        r11 = 0x00010000;
+        r14 = 0x060C1914;
+        do {
+            SETSP((sp - 32));
+            r0 = GCALL2(0x0600D5EA, 0, r8);
+            r3 = LD32(0x060C033C);
+            ST32(0x060C033C, (r3 - r11));
+            r2 = LD32(r14);
+            r4 = 3;
+            if (!(r2 >= r9)) {
+                r1 = LD32(r14);
+                ST32(r14, (r1 + r10));
+            }
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 32));
+            SETPR(0x0605C8A2);
+            r0 = GCALL1(r13, r4);
+            r12 = r12 - 1;
+        } while (AGAIN(!(r12 == 0)));
+        ST32(r14, r11);
+        SETR(13, r13);
+        SETSP((sp - 32));
+        SETPR(0x0605C8B0);
+        r0 = GCALL2(0x0601A2AC, 0, 0x060B72BE);
+        SETR(13, r13);
+        SETSP((sp - 32));
+        SETPR(0x0605C8B8);
+        r0 = GCALL2(0x0601A2AC, 1, 0x060B72CE);
+        SETR(13, r13);
+        SETSP((sp - 32));
+        SETPR(0x0605C8BE);
+        r0 = GCALL0(0x06023450);
+    }
+    SETR(13, r13);
+    SETR(14, 0x06039FBC);
+    SETSP((sp - 32));
+    r0 = GJUMP0(0x0605C8C8);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605C900(int r4, int r5, int r6, int r7)
+{
+    int r0;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), PR());
+    SETSP((sp - 12));
+    SETSP((sp - 16));
+    SETR(13, 0x06039FE8);
+    SETR(14, 0x06006D36);
+    SETSP((sp - 16));
+    r0 = GJUMP4(0x0605C968, r4, r5, r6, r7);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06054E4A(int r4, int r5, int r6, int r7)
+{
+    int r0, r8, r9, r10, r11, r12, r14;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r14 = R(14);
+    r8 = R(8);
+    r9 = R(9);
+    while (1) {
+        SETSP(sp);
+        r0 = GCALL0(0x06054ED4);
+        if (!((r0 & r0) == 0)) {
+            POLL();
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(14, r14);
+            SETSP(sp);
+            SETPR(0x06054E4A);
+            r0 = GCALL1(r14, 2);
+            continue;
+        } else {
+            break;
+        }
+    }
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETSP(sp);
+    SETPR(0x06054E5A);
+    r0 = GCALL2(0x06029CA4, -1, 16);
+    SETPR(LD32(sp));
+    SETSP((sp + 4));
+    SETR(14, LD32((sp + 4)));
+    SETSP((sp + 8));
+    SETSP((sp + 8));
+    r0 = GJUMP0(0x0600ADAE);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605C968(int r4, int r5, int r6, int r7)
+{
+    int r0, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r13 = R(13);
+    r14 = R(14);
+    r8 = R(8);
+    r9 = R(9);
+    while (1) {
+        SETSP(sp);
+        r0 = GCALL0(r13);
+        if ((r0 & r0) == 0) {
+            POLL();
+            SETR(8, r8);
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP(sp);
+            SETPR(0x0605C968);
+            r0 = GCALL1(r14, 2);
+            continue;
+        } else {
+            break;
+        }
+    }
+    SETSP(sp);
+    r0 = GCALL0(0x0605CBCC);
+    SETSP(sp);
+    GCALL0(0x06068DE0);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETSP(sp);
+    SETPR(0x0605C980);
+    r0 = GCALL0(0x0603AF34);
+    SETSP(sp);
+    r0 = GCALL0(0x0602F368);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETSP(sp);
+    SETPR(0x0605C98C);
+    r0 = GCALL1(0x0603CAC0, 2);
+    SETSP(sp);
+    r0 = GCALL1(0x0609D730, 16);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETSP(sp);
+    SETPR(0x0605C998);
+    r0 = GCALL0(0x0603C724);
+    SETSP(sp);
+    SETPR(0x0605C99E);
+    r0 = GCALL1(0x0604E380, 1);
+    ST16(sp, r0);
+    r5 = LD16(sp);
+    r4 = LD8(0x060C029C);
+    SETSP((sp + 4));
+    SETPR(LD32((sp + 4)));
+    SETSP((sp + 8));
+    SETR(13, LD32((sp + 8)));
+    SETSP((sp + 12));
+    SETR(14, LD32((sp + 12)));
+    SETSP((sp + 16));
+    r0 = GJUMP2(0x060236DE, (r4 & 255), r5);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06050036(int r4, int r5, int r6, int r7)
+{
+    int r0, r1, r2, r3, r8, r9, r10, r11, r12, r14, c4;
+
+    r4 = 0x060F48B0;
+    r0 = LD8(0x060F48B6);
+    ST16(0x060C068A, (r0 & 255));
+    r0 = LD8(0x060F48B7);
+    ST8(0x060C063F, r0);
+    r1 = LD8(0x060F48B0);
+    ST8(0x060C063D, r1);
+    r0 = LD8(0x060F48B1);
+    ST8(0x060C0680, r0);
+    r0 = LD8(0x060F48B2);
+    ST8(0x060C0681, r0);
+    r0 = LD8(0x060F48B3);
+    ST8(0x060C0682, r0);
+    r0 = LD8(0x060F48B4);
+    ST8(0x060C0683, r0);
+    r1 = LD16(0x060F48E6);
+    r8 = 0x060E1C4E;
+    r11 = 8;
+    r9 = 0x060E1C46;
+    r12 = 20;
+    r10 = 0x060E1C56;
+    r7 = 0;
+    ST16(0x060C1256, r1);
+    r5 = 0;
+    r3 = LD16(0x060F48E8);
+    ST16(0x060C1258, r3);
+    r2 = LD32(0x060F4B4C);
+    ST32(0x060C1048, r2);
+    do {
+        r1 = LD8(((r4 + 38) + r5));
+        r6 = r7;
+        ST8((r9 + r5), r1);
+        r1 = LD8(((r4 + 46) + r5));
+        ST8((r8 + r5), r1);
+        r14 = (((r5 << 2) + r5) << 2) & 255;
+        do {
+            r1 = r6;
+            r2 = (r14 + r10) + r6;
+            r6 = r6 + 2;
+            r3 = LD16(((0x1FC + r4) + r14) + r1);
+            ST16(r2, r3);
+        } while (AGAIN(!((unsigned)r6 >= (unsigned)r12)));
+        r5 = r5 + 1;
+    } while (AGAIN(!((unsigned)r5 >= (unsigned)r11)));
+    r11 = 10;
+    r14 = 0x060C0672;
+    r5 = r7;
+    do {
+        r2 = r5 + r14;
+        r1 = LD16(((r4 + 58) + r5));
+        r5 = r5 + 2;
+        ST16(r2, r1);
+    } while (AGAIN(!((unsigned)r5 >= (unsigned)r11)));
+    r5 = r7;
+    r8 = 0x060E1C32;
+    r9 = 0x060E1B6A;
+    r10 = 0x060E1AA2;
+    do {
+        r3 = LD8(((r4 + 8) + r5));
+        r6 = r5 << 1;
+        ST8(0x060C0640 + r5, r3);
+        r3 = LD8(((r4 + 18) + r5));
+        ST8(0x060C064A + r5, r3);
+        r3 = LD8(((r4 + 28) + r5));
+        ST8(0x060C0654 + r5, r3);
+        r1 = LD16(((r4 + 68) + r6));
+        ST16((r6 + r8), r1);
+        r2 = LD16(((r4 + 88) + r6));
+        ST16(0x060C065E + r6, r2);
+        r6 = r7;
+        r14 = (((r5 << 2) + r5) << 2) & 255;
+        do {
+            r1 = r6;
+            r2 = (r14 + r10) + r6;
+            r3 = LD16(((r4 + 108) + r14) + r1);
+            r6 = r6 + 2;
+            ST16(r2, r3);
+            c4 = (unsigned)r6 >= (unsigned)r12;
+            r3 = LD16(((0x134 + r4) + r14) + r1);
+            ST16(((r14 + r9) + r1), r3);
+        } while (AGAIN(!(c4)));
+        r5 = r5 + 1;
+    } while (AGAIN(!((unsigned)r5 >= (unsigned)r11)));
+    POLL();
+    r0 = GJUMP0(0x06032EF2);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06050CA2(int r4, int r5, int r6, int r7)
+{
+    int r0;
+    ENTRY_SP(sp);
+
+    SETSP((sp - 4));
+    ST16(sp - 4, r4);
+    r5 = LD16(sp - 4);
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP3(0x06050D08, 91, r5, -2);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06050D08(int r4, int r5, int r6)
+{
+    int r0, r3, r11, r12, r13, r14, c2011, c2012;
+    ENTRY_SP(sp);
+
+    r11 = R(11);
+    r12 = R(12);
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), PR());
+    SETSP((sp - 20));
+    r14 = 0x06006D36;
+    SETSP((sp - 40));
+    ST16(sp - 32, r4);
+    ST16(sp - 36, r5);
+    ST16(sp - 28, r6);
+    SETR(14, 0x06006D36);
+    SETPR(0x06050D26);
+    c2011 = R(11);
+    SETR(11, r11);
+    c2012 = R(12);
+    SETR(12, r12);
+    r0 = GCALL1(0x06006D36, 2);
+    SETR(11, c2011);
+    SETR(12, c2012);
+    r0 = GCALL1(0x06008A96, 0);
+    r12 = 0x060DFE14;
+    r0 = LD16(0x060DFE14);
+    ST16(sp - 24, r0);
+    r0 = LD16(sp - 36);
+    ST16(0x060DFE14, r0);
+    r0 = GCALL2(0x06008ECA, 35, (0x3F0 & r0));
+    r0 = GCALL1(0x060691DA, 1);
+    ST16(sp - 40, r0);
+    r0 = LD16(sp - 32);
+    r0 = r0 & 0xFFFF;
+    ST32(sp - 36, r0);
+    SETR(12, 0x060DFE14);
+    SETR(14, 0x06006D36);
+    SETPR(0x06050D54);
+    r0 = GCALL1(0x06068BDC, r0);
+    ST32((sp - 44), (sp - 40));
+    ST32((sp - 48), 0x1F3);
+    r0 = LD16(sp - 28);
+    r6 = r0;
+    r0 = LD16(sp - 32);
+    SETR(12, 0x060DFE14);
+    SETR(14, 0x06006D36);
+    SETSP((sp - 48));
+    SETPR(0x06050D6E);
+    r0 = GCALL4(0x0605895E, r0, 0, (r6 + 8), 100);
+    SETSP((sp - 40));
+    SETR(12, 0x060DFE14);
+    SETR(14, 0x06006D36);
+    SETPR(0x06050D74);
+    c2011 = R(11);
+    SETR(11, r11);
+    c2012 = R(12);
+    SETR(12, 0x060DFE14);
+    r0 = GCALL1(0x06006D36, 2);
+    SETR(11, c2011);
+    SETR(12, c2012);
+    r0 = GCALL1(0x0600996A, 6);
+    r13 = 0xE00;
+    r11 = 0x260060B0;
+    while (1) {
+        r3 = LD16(r11);
+        if (!(((r3 & 0xFFFF) & r13) == 0)) {
+            break;
+        } else {
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 40));
+            SETPR(0x06050D8C);
+            SETIN(0, r0);
+            r0 = GCALL1(r14, 2);
+        }
+        POLL();
+    }
+    r4 = LD16(sp - 40);
+    SETSP((sp - 40));
+    r0 = GCALL1(0x060692DC, r4);
+    SETR(12, r12);
+    SETR(14, r14);
+    SETSP((sp - 40));
+    SETPR(0x06050D9C);
+    SETIN(0, r0);
+    r0 = GCALL1(r14, 2);
+    SETSP((sp - 40));
+    r0 = GCALL1(0x06008A96, 0);
+    r4 = LD32(sp - 36);
+    SETSP((sp - 40));
+    r0 = GCALL1(0x06068CC4, r4);
+    SETR(12, r12);
+    SETSP((sp - 40));
+    SETPR(0x06050DAE);
+    SETIN(0, r0);
+    r0 = GCALL1(r14, 2);
+    r0 = LD16(sp - 24);
+    ST16(r12, r0);
+    SETSP((sp - 20));
+    SETPR(LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06053D40(int r4, int r5)
+{
+    int r0, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), PR());
+    SETSP((sp - 24));
+    SETSP((sp - 28));
+    r12 = 0x06029E0C;
+    ST32(sp - 28, r4);
+    r13 = 0x200;
+    if (!((r5 & r5) == 0)) {
+        SETSP((sp - 28));
+        r0 = DIVU(0x100, r5);
+        r11 = r0;
+        r10 = 0x06006D36;
+        r14 = 0x100;
+        do {
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 28));
+            SETPR(0x06053D6E);
+            SETIN(0, r0);
+            r0 = GCALL2(r12, -1, r14);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 28));
+            SETPR(0x06053D72);
+            SETIN(0, r0);
+            r0 = GCALL1(r10, 2);
+            r14 = r14 + r11;
+        } while (AGAIN(!((unsigned)r14 >= (unsigned)r13)));
+    }
+    r4 = LD32(sp - 28);
+    SETSP((sp - 28));
+    SETPR(0x06053D7E);
+    r0 = GCALL2(r12, r4, r13);
+    SETSP((sp - 24));
+    SETPR(LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06054CD2(int r4, int r5, int r6, int r7)
+{
+    int r0, r8, r9, r10, r11, r12;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    ST8(0x060C17DC, 0);
+    ST8(0x060C17DA, 0);
+    r0 = GCALL0(0x06052338);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06054CE8);
+    r0 = GCALL0(0x0600ADCE);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06054CEE);
+    r0 = GCALL0(0x06030E20);
+    r0 = GCALL0(0x0604D7BE);
+    GCALL0(0x0604D568);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06054CFE);
+    r0 = GCALL0(0x06054D5C);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06054D02);
+    r0 = GCALL0(0x06054D08);
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP0(0x0600ADAE);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f06058DC6(void)
+{
+    int r0, r8, r9, r10, r11, r12;
+    ENTRY_SP(sp);
+
+    r10 = R(10);
+    r11 = R(11);
+    r12 = R(12);
+    r8 = R(8);
+    r9 = R(9);
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    SETSP((sp - 164));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06058DD2);
+    r0 = GCALL0(0x0600ADAE);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06058DD8);
+    r0 = GCALL0(0x0600ADCE);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06058DDE);
+    r0 = GCALL0(0x06030E20);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06058DE4);
+    r0 = GCALL1(0x06029582, 1);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06058DEA);
+    r0 = GCALL1(0x06006D36, 5);
+    r0 = GCALL0(0x06058EA0);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06058DF2);
+    r0 = GCALL0(0x06059064);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06058DFA);
+    r0 = GCALL2(0x06009B62, 12, 100);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06058E02);
+    r0 = GCALL1(0x06029582, 249);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06058E08);
+    r0 = GCALL1(0x06037A06, 1);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06058E12);
+    r0 = GCALL2(0x060590D0, (sp - 104), (sp - 164));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06058E1A);
+    r0 = GCALL2(0x06029BD0, -1, 30);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06058E24);
+    r0 = GCALL2(0x060593A4, (sp - 104), (sp - 164));
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06058E28);
+    r0 = GCALL1(0x060595A0, 0);
+    GCALL0(0x060379EE);
+    SETR(8, r8);
+    SETR(9, r9);
+    SETR(10, r10);
+    SETR(11, r11);
+    SETR(12, r12);
+    SETPR(0x06058E34);
+    r0 = GCALL0(0x06038650);
+    r0 = GCALL0(0x060389E2);
+    r0 = GCALL0(0x060329A0);
+    SETPR(0x06058E46);
+    r0 = GCALL0(0x0600ADAE);
+    SETSP((sp - 4));
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f060597D2(int r4, int r5, int r6, int r7)
+{
+    int r0, r2, r14;
+    ENTRY_SP(sp);
+
+    r5 = 1;
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    r14 = 0x060B6DE8;
+    r0 = LD16(0x060C0676);
+    r4 = 0;
+    if (!((r0 & 0xFFFF) == 3)) {
+        ST32(r14, r5);
+        ST32(r14 + 4, r4);
+    } else {
+        ST32(r14, r4);
+        ST32(r14 + 4, r5);
+    }
+    r0 = LD32(0x060C0AA4);
+    r4 = r14;
+    if (!((r0 & r0) == 0)) {
+        r5 = 0x060B6E31;
+    } else {
+        r5 = 0x060B6E10;
+    }
+    SETSP((sp - 8));
+    r0 = GCALL3(0x06094A58, (r4 + 8), r5, r6);
+    r4 = 0x060B6DE8;
+    SETPR(LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    POLL();
+    ST32((sp - 4), PR());
+    SETSP((sp - 4));
+    SETSP((sp - 8));
+    ST32(sp - 8, r4);
+    SETPR(0x06058D68);
+    r0 = GCALL0(0x06039016);
+    r4 = LD32(sp - 8);
+    r2 = LD32(0x06002F48);
+    SETSP((sp - 4));
+    SETPR(LD32((sp - 4)));
+    SETSP(sp);
+    SETIN(0, r0);
+    UNFRAME(sp);
+    r0 = GJUMP2(r2, r4, 0);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605CE84(int r4, int r5, int r6, int r7)
+{
+    int r0, r1, r2, r3, r8, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    r14 = r6;
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), R(8));
+    SETSP((sp - 28));
+    ST32((sp - 32), PR());
+    SETSP((sp - 32));
+    SETSP((sp - 40));
+    ST16(sp - 36, r4);
+    ST16(sp - 40, r5);
+    r0 = GCALL1(0x06008A96, 1);
+    r0 = LD16(sp - 36);
+    r0 = GCALL2(0x06022F1C, r0, 0x0603DDA6);
+    r13 = 0x060D7E60;
+    r12 = 0x060D7E64;
+    r2 = LD32(0x060D7E60);
+    r9 = 0x06068BDC;
+    ST16(r2 + 6, 0);
+    r3 = LD32(0x060D7E64);
+    ST16(44 + r3, 1);
+    r3 = LD16(sp - 40);
+    r14 = r14 + (((r3 << 2) << 1) << 1);
+    r3 = LD32(0x060D7E60);
+    r10 = LD16(r14);
+    ST16(r3 + 12, r10);
+    r0 = LD16(r14 + 2);
+    r11 = r0;
+    if (((short)r11) > 0) {
+        do {
+            SETR(9, r9);
+            SETR(10, r10);
+            SETR(11, r11);
+            SETR(12, r12);
+            SETR(13, r13);
+            SETR(14, r14);
+            SETSP((sp - 40));
+            SETPR(0x0605CEE4);
+            SETIN(0, r0);
+            r0 = GCALL1(r9, ((short)r10));
+            r11 = r11 - 1;
+            r10 = r10 + 1;
+        } while (AGAIN(((short)r11) > 0));
+    }
+    r5 = LD32(r13);
+    r4 = LD32(r13);
+    r0 = LD16(r5 + 12);
+    r5 = r0 & 0xFFFF;
+    r0 = LD16(r4 + 8);
+    SETR(12, r12);
+    SETR(13, r13);
+    SETR(14, r14);
+    SETSP((sp - 40));
+    SETPR(0x0605CEFE);
+    r0 = GCALL2(0x06068A8E, (r0 & 0xFFFF), r5);
+    r0 = LD16(r14 + 8);
+    r4 = LD32(r13);
+    r6 = r0;
+    r0 = LD16(r14 + 6);
+    r5 = r0;
+    r0 = LD16(r4 + 8);
+    SETSP((sp - 40));
+    r0 = GCALL3(0x0600D0E4, r0, r5, r6);
+    r2 = LD32(r12);
+    r0 = LD16(r14 + 10);
+    ST16((36 + r2), r0);
+    r3 = LD32(r12);
+    r0 = LD16(r14 + 12);
+    ST16((38 + r3), r0);
+    r8 = LD32(r13);
+    r4 = LD32(r13);
+    r0 = LD16(r4 + 8);
+    SETSP((sp - 40));
+    r0 = GCALL1(0x0600CA6A, (r0 & 0xFFFF));
+    ST16((r8 + 14), r0);
+    r3 = LD32(r12);
+    r0 = LD16(r14 + 14);
+    ST16((46 + r3), r0);
+    r3 = LD32(r12);
+    r1 = LD16(42 + r3);
+    ST16(42 + r3, (r1 | 0x400));
+    r0 = LD16(r14 + 4);
+    r4 = LD32(r12);
+    SETSP((sp - 32));
+    SETPR(LD32((sp - 32)));
+    SETSP((sp - 28));
+    SETR(8, LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP2(0x0606950C, r4, r0);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605D3D4(int r4)
+{
+    int r0, r1, r2, r3, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), PR());
+    SETSP((sp - 24));
+    SETSP((sp - 28));
+    ST16(sp - 28, r4);
+    r0 = GCALL2(0x06022F1C, 9, 0x0603DDA6);
+    r14 = 0x060D7E60;
+    r12 = 0;
+    r2 = LD32(0x060D7E60);
+    ST16(r2 + 6, 0);
+    r0 = GCALL1(0x06008A96, 1);
+    r10 = 0x06068BDC;
+    r11 = 36;
+    r13 = 32;
+    do {
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 28));
+        SETPR(0x0605D406);
+        SETIN(0, r0);
+        r0 = GCALL1(r10, ((short)r13));
+        r13 = r13 + 1;
+    } while (AGAIN(!(((short)r13) > r11)));
+    r13 = 0x060D7E64;
+    r2 = LD32(r14);
+    ST16(r2 + 6, r12);
+    r3 = LD32(r14);
+    ST16(r3 + 10, 96);
+    r3 = LD32(0x060D7E64);
+    ST16(44 + r3, 1);
+    r3 = LD32(0x060D7E64);
+    ST16(46 + r3, 0x200);
+    r3 = LD32(0x060D7E64);
+    ST16(r3 + 4, 10);
+    r4 = LD32(r14);
+    r0 = LD16(r4 + 8);
+    SETSP((sp - 28));
+    r0 = GCALL3(0x0600D0E4, r0, 21, 16);
+    r1 = LD16(sp - 28);
+    if ((r1 & r1) == 0) {
+        r4 = LD32(r14);
+        r0 = LD16(r4 + 8);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 28));
+        SETPR(0x0605D46C);
+        r0 = GCALL2(0x06068A8E, (r0 & 0xFFFF), 32);
+        r2 = LD32(r13);
+        ST16(38 + r2, r12);
+        r0 = r12;
+        r3 = LD32(r14);
+        ST16(r3 + 14, r0);
+    } else {
+        r4 = LD32(r14);
+        r0 = LD16(r4 + 8);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 28));
+        SETPR(0x0605D452);
+        r0 = GCALL2(0x06068A8E, (r0 & 0xFFFF), 36);
+        r2 = LD32(r13);
+        r3 = LD32(r14);
+        r0 = LD16(r3 + 10);
+        ST16((38 + r2), r0);
+    }
+    SETSP((sp - 24));
+    SETPR(LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605D694(int r4, int r5, int r6, int r7)
+{
+    int r0, r1, r2, r3, r9, r10, r11, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), R(11));
+    SETSP((sp - 16));
+    ST32((sp - 20), R(10));
+    SETSP((sp - 20));
+    ST32((sp - 24), R(9));
+    SETSP((sp - 24));
+    ST32((sp - 28), PR());
+    SETSP((sp - 28));
+    r0 = GCALL2(0x06022F1C, 11, 0x0603DDA6);
+    r10 = 0;
+    r13 = 0x060D7E60;
+    r11 = 0x060D7E64;
+    r2 = LD32(0x060D7E60);
+    ST16(r2 + 6, 0);
+    r3 = LD32(0x060D7E64);
+    r1 = LD16(42 + r3);
+    ST16(42 + r3, (r1 | 0x400));
+    r0 = GCALL1(0x06008A96, 1);
+    r9 = 0x06068BDC;
+    r12 = 49;
+    r14 = 48;
+    do {
+        SETR(9, r9);
+        SETR(10, r10);
+        SETR(11, r11);
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 28));
+        SETPR(0x0605D6D2);
+        SETIN(0, r0);
+        r0 = GCALL1(r9, ((short)r14));
+        r14 = r14 + 1;
+    } while (AGAIN(!(((short)r14) > r12)));
+    r0 = r10;
+    r2 = LD32(r13);
+    ST16(r2 + 6, r0);
+    r3 = LD32(r13);
+    ST16(r3 + 10, r0);
+    r4 = LD32(r11);
+    SETSP((sp - 28));
+    r0 = GCALL2(0x0606AAC8, r4, 7);
+    r2 = LD32(r11);
+    ST16(44 + r2, 1);
+    r2 = LD32(r11);
+    ST16(46 + r2, 0x200);
+    r4 = LD32(r13);
+    r0 = LD16(r4 + 8);
+    SETSP((sp - 28));
+    r0 = GCALL3(0x0600D0E4, r0, 38, 44);
+    r4 = LD32(r13);
+    r0 = LD16(r4 + 8);
+    SETPR(LD32((sp - 28)));
+    SETSP((sp - 24));
+    SETR(9, LD32((sp - 24)));
+    SETSP((sp - 20));
+    SETR(10, LD32((sp - 20)));
+    SETSP((sp - 16));
+    SETR(11, LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    UNFRAME(sp);
+    r0 = GJUMP2(0x06068A8E, (r0 & 0xFFFF), 48);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605F23E(int r4, int r5, int r6)
+{
+    int r0, r1, r2, r3;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), PR());
+    SETSP((sp - 8));
+    SETSP((sp - 20));
+    ST32(sp - 16, r4);
+    ST32(sp - 12, r5);
+    ST32(sp - 20, r6);
+    r0 = GCALL1(0x06008A96, 1);
+    SETPR(0x0605F258);
+    r0 = GCALL2(0x06068BA4, 100, 203);
+    r0 = GCALL2(0x06008ECA, 4, 0x3D0);
+    r0 = GCALL2(0x06022F1C, 0, 0x0605F314);
+    r3 = LD32(0x060D7E60);
+    ST16(r3 + 6, 0);
+    r0 = GCALL0(0x0600BD74);
+    r6 = LD32(sp - 12);
+    r3 = LD16(0x060D7EB6);
+    r5 = LD32(sp - 16);
+    r1 = LD16(0x060D7EB4);
+    r4 = LD32(0x060D7E60);
+    r0 = LD16(r4 + 8);
+    r0 = GCALL3(0x0600D0E4, r0, (r5 + r1), (r6 + r3));
+    r5 = LD32(sp - 20);
+    r4 = LD32(0x060D7E60);
+    r0 = LD16(r4 + 8);
+    SETR(14, 0x060D7E60);
+    SETPR(0x0605F29E);
+    r0 = GCALL2(0x06068A8E, (r0 & 0xFFFF), (r5 + 99));
+    r4 = LD32(0x060D7E60);
+    r0 = LD16(r4 + 8);
+    r0 = GCALL1(0x0606948A, r0);
+    r2 = LD32(0x060D7E64);
+    r0 = LD16(r2 + 4);
+    ST16(r2 + 4, (r0 - 3));
+    r3 = LD32(0x060D7E64);
+    ST16(46 + r3, 0x3D0);
+    r3 = LD32(0x060D7E60);
+    ST16(r3 + 10, 255);
+    r3 = LD32(0x060D7E60);
+    r0 = LD16(sp - 18);
+    ST16(r3 + 12, r0);
+    ST16(0x060D7B46, 1);
+    SETSP((sp - 8));
+    SETPR(LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}
+
+/* Lifted by decomp/lift.py, not yet rewritten by hand. */
+int f0605F538(void)
+{
+    int r0, r12, r13, r14;
+    ENTRY_SP(sp);
+
+    ST32((sp - 4), R(14));
+    SETSP((sp - 4));
+    ST32((sp - 8), R(13));
+    SETSP((sp - 8));
+    ST32((sp - 12), R(12));
+    SETSP((sp - 12));
+    ST32((sp - 16), PR());
+    SETSP((sp - 16));
+    r0 = GCALL1(0x06008A96, 1);
+    r0 = GCALL2(0x06008ECA, 20, 0x380);
+    r13 = 86;
+    r12 = 0x06068BDC;
+    r14 = 78;
+    do {
+        SETR(12, r12);
+        SETR(13, r13);
+        SETR(14, r14);
+        SETSP((sp - 16));
+        SETPR(0x0605F558);
+        r0 = GCALL1(r12, r14);
+        r14 = r14 + 1;
+    } while (AGAIN(!(r14 > r13)));
+    SETPR(LD32((sp - 16)));
+    SETSP((sp - 12));
+    SETR(12, LD32((sp - 12)));
+    SETSP((sp - 8));
+    SETR(13, LD32((sp - 8)));
+    SETSP((sp - 4));
+    SETR(14, LD32((sp - 4)));
+    SETSP(sp);
+    return r0;
+}

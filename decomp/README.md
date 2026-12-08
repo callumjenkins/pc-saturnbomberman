@@ -206,7 +206,9 @@ original does, at each call that can switch tasks:
   pushes by hand with `ST32` needs its own `SETSP`.
 - `ENTRY_SP(` in a definition is what lets `gen.py` and `run.py` swap a row whose `yields` is set.
 
-`batch.py --parked` drafts and checks the rows that task can park in and are not resume points.
+`batch.py --parked` drafts and checks the rows that task can park in and are not resume points. `draft.py` lifts such a
+row parked as well, and a row that returns with a larger function's frame popped (the shared tail of that function),
+which keeps r15 in the context the same way.
 
 ## Library names
 
@@ -307,5 +309,6 @@ calls such a routine does not get them back, since the swap puts r8 to r14 back 
 A row is `todo` (no C yet), `drafted` (C in `src/`, not swapped), `swapped`, `asm` or `dead`, and `status.py` keeps the last
 three when it rewrites the table. `asm` keeps the game's SH-2 code, which the recompile translates, where C cannot stand in
 for it: a reset entry, an `rte` handler, `setjmp` and `longjmp`, a routine that jumps into its own body, a function that
-never returns, and the resume points inside one of those. `dead` is a row that never runs as code, such as data the
+never returns, an SHC runtime routine the C calls through `g_routine`, and every resume point, which the build keeps as
+generated code by design (see "Functions a task can park in"). `dead` is a row that never runs as code, such as data the
 recompile took for a function. Both carry a `reason`, and `status.py` names any that has none.
