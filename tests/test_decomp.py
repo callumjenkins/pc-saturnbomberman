@@ -319,11 +319,21 @@ def test_a_definition_with_entry_sp_is_parked(tmp_path):
     assert (found[0x06006B38].parked, found[0x06006B3C].parked) == (True, False)
 
 
-def test_a_function_with_a_hook_on_one_of_its_instructions_cannot_be_swapped(tmp_path):
+def hooked_swap(tmp_path, monkeypatch, c: str) -> list[int]:
     table = tmp_path / "status.tsv"
     status.write_table([status.Row("KRNL", 0x0606CF28, 11, 0, True, "swapped", hooked=True)], str(table))
+    monkeypatch.setattr(status, "hooked", lambda **_: {0x0606CF28: {0x0606CF2E}})
+    monkeypatch.setattr(status, "definitions", lambda *_: {"f0606CF28": c})
+    return gen.swapped(str(table))
+
+
+def test_a_function_with_a_hook_on_one_of_its_instructions_cannot_be_swapped_without_calling_hook_there(tmp_path, monkeypatch):
     with pytest.raises(SystemExit, match="0606CF28"):
-        gen.swapped(str(table))
+        hooked_swap(tmp_path, monkeypatch, "int f0606CF28(int n) { ST8(n, LD8(n) | 0x40); }")
+
+
+def test_a_function_whose_c_calls_hook_at_its_hooked_instruction_can_be_swapped(tmp_path, monkeypatch):
+    assert hooked_swap(tmp_path, monkeypatch, "int f0606CF28(int n) { ST8(n, LD8(n) | HOOK(0x0606CF2E, 2, 0x40)); }") == [0x0606CF28]
 
 
 def test_the_hooked_column_survives_a_round_trip(tmp_path):

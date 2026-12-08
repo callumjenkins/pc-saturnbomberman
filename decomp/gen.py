@@ -131,10 +131,19 @@ def swapped(table: str = status.TABLE, module: str | None = None) -> list[int]:
     if parked:
         sys.exit("swapped, but a task can park inside and its C does not keep what a resumed task reads: "
                  + ", ".join("%08X" % r.address for r in parked))
-    caught = [r for r in rows if r.module == name and r.state == "swapped" and r.hooked]
+    caught = unhooked(name, [r.address for r in rows if r.module == name and r.state == "swapped" and r.hooked])
     if caught:
-        sys.exit("swapped, but a hook is on one of its instructions: " + ", ".join("%08X" % r.address for r in caught))
+        sys.exit("swapped, but a hook is on one of its instructions and its C does not call HOOK there: "
+                 + ", ".join("%08X" % a for a in caught))
     return sorted(r.address for r in rows if r.module == name and r.state == "swapped")
+
+
+def unhooked(name: str, addresses: list[int]) -> list[int]:
+    """Those of `addresses` whose C does not call HOOK at every address game.toml hooks in their code."""
+    hooks = status.hooked(module=name)
+    texts = status.definitions(modules.load(name).src)
+    return [a for a in addresses
+            if any("HOOK(0x%08X," % h not in texts.get("f%08X" % a, "") for h in hooks.get(a, ()))]
 
 
 def render_inc(sigs: list[Signature]) -> str:

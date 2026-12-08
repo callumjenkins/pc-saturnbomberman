@@ -10829,7 +10829,7 @@ int f0606CF28(int n)
 {
     gaddr flags = 0x060D5F34 + n * 124;
 
-    ST8(flags, LD8(flags) | 0x40);
+    ST8(flags, LD8(flags) | HOOK(0x0606CF2E, 2, 0x40));
     return 0x060D5F34;
 }
 

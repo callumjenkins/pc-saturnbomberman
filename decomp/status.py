@@ -167,12 +167,12 @@ def functions(root: str = ROOT) -> list[Row]:
     return rows
 
 
-def holding(code: dict[int, set[int]], addresses: set[int]) -> set[int]:
-    return {entry for entry, insns in code.items() if insns & addresses}
+def holding(code: dict[int, set[int]], addresses: set[int]) -> dict[int, set[int]]:
+    return {entry: insns & addresses for entry, insns in code.items() if insns & addresses}
 
 
-def hooked(root: str = ROOT, module: str | None = None) -> set[int]:
-    """The functions of a module whose code holds an address game.toml hooks."""
+def hooked(root: str = ROOT, module: str | None = None) -> dict[int, set[int]]:
+    """The addresses game.toml hooks in the code of each function of a module that holds one."""
     name = module or modules.current().name
     hooks = set(config.load(os.path.join(root, "game.toml")).hooks.get(name, []))
     return holding(function_code(root, name), hooks)

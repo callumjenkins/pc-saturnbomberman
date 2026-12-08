@@ -2321,7 +2321,7 @@ IP	06002E20	19	0	yes	no	no	no	no	drafted
 KRNL	06006000	27	2	no	yes	yes	no	no	swapped		
 KRNL	06006174	24	2	no	yes	yes	no	yes	asm		kernel entry: sets r15 to 060BCBC0 and clears memory before the kernel starts
 KRNL	0600619C	4	0	yes	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
-KRNL	060061C4	17	0	yes	yes	yes	yes	no	drafted		
+KRNL	060061C4	17	0	yes	yes	yes	yes	no	asm		the kernel's setjmp, which the runtime hooks to save a task's place for its scheduler
 KRNL	060061E6	18	0	yes	yes	no	yes	no	asm		task switch: loads r8 to r15, mach and macl from a task's saved context
 KRNL	0600620C	6	0	yes	yes	no	no	no	swapped		
 KRNL	06006218	10	0	yes	yes	no	no	no	swapped	clear_io_words	
@@ -9072,7 +9072,7 @@ KRNL	0605E3CC	7	0	yes	no	no	no	yes	asm		resume point after a call that can switc
 KRNL	0605E3DA	123	14	no	no	yes	no	no	drafted		
 KRNL	0605E4D4	30	6	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	0605E4E0	30	6	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
-KRNL	0605E504	15	0	yes	no	no	yes	no	drafted		
+KRNL	0605E504	15	0	yes	no	no	yes	no	swapped		
 KRNL	0605E544	39	6	no	no	yes	no	no	drafted		
 KRNL	0605E552	32	4	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	0605E572	12	2	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
@@ -10193,7 +10193,7 @@ KRNL	0606CD0C	168	6	no	yes	no	no	no	swapped
 KRNL	0606CE8C	18	2	no	yes	no	no	no	swapped		
 KRNL	0606CEB0	18	2	no	yes	no	no	no	swapped		
 KRNL	0606CED4	19	6	no	yes	no	no	no	swapped		
-KRNL	0606CF28	11	0	yes	yes	no	yes	no	drafted	rec_set_bit6	
+KRNL	0606CF28	11	0	yes	yes	no	yes	no	swapped	rec_set_bit6	
 KRNL	0606CF3E	199	26	no	yes	yes	no	no	swapped		
 KRNL	0606D034	76	12	no	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads
 KRNL	0606D098	7	0	yes	no	no	no	yes	asm		resume point after a call that can switch tasks: the build keeps the generated code here, and its function's C leaves what it reads

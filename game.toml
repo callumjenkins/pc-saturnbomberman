@@ -12244,6 +12244,11 @@ symbol = "swap_f0605E266"
 
 [[replace]]
 module = "KRNL"
+at = 0x0605E504
+symbol = "swap_f0605E504"
+
+[[replace]]
+module = "KRNL"
 at = 0x0605E592
 symbol = "swap_f0605E592"
 
@@ -14591,6 +14596,11 @@ symbol = "swap_f0606CEB0"
 module = "KRNL"
 at = 0x0606CED4
 symbol = "swap_f0606CED4"
+
+[[replace]]
+module = "KRNL"
+at = 0x0606CF28
+symbol = "swap_f0606CF28"
 
 [[replace]]
 module = "KRNL"

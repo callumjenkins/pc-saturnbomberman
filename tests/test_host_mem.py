@@ -170,6 +170,12 @@ def test_a_register_set_as_an_input_is_not_one_the_function_gives_back(mem):
     assert (ctypes.c_uint32 * 16).in_dll(mem, "g_regs")[3:5][:] == [7, 9]
 
 
+
+def test_a_hook_in_the_cosim_leaves_the_value_as_the_game_s_code_without_hooks_does(mem):
+    mem.g_hook.restype = ctypes.c_uint32
+    assert mem.g_hook(0x0605E512, 3, 0x1228) == 0x1228 and ctypes.c_uint32.in_dll(mem, "g_regs_set").value == 0
+
+
 @pytest.fixture
 def run(tmp_path):
     source = tmp_path / "functions.c"

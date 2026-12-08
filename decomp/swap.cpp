@@ -64,6 +64,13 @@ void g_reg_in(int n, uint32_t value)
     g_cur->r[n] = value;
 }
 
+uint32_t g_hook(uint32_t addr, int n, uint32_t value)
+{
+    g_cur->r[n] = value;
+    sh2_hook(*g_cur, addr);
+    return g_cur->r[n];
+}
+
 uint32_t g_pr(void)
 {
     return g_cur->pr;

@@ -39,6 +39,8 @@
  *   SETIN(n,v)      r0 to r7 in the context, for a callee that reads one the calling convention does not pass, and for the
  *                   path that made no call before a block that reads what a call left: it is not a result the function gives back.
  *   PR() SETPR(v)   pr, which the prologue pushes and the epilogue pops.
+ *   HOOK(addr,n,v)  v, or what the runtime's hook at addr (game.toml's [[hook]]) puts in rn when rn holds v there.
+ *                   The C of a function with a hooked instruction calls it where that instruction sets rn.
  *   MACH() MACL()   MACH and MACL in the context, which a function a task can park in saves and restores as it does pr.
  *   SETMACH(v) SETMACL(v)
  *   FRAME(sp, n)    declares sp, the game's stack pointer on entry, and reserves n bytes of the game's
@@ -114,6 +116,8 @@ void g_pr_set(uint32_t value);
 #define SETIN(n, v) g_reg_in((n), (uint32_t)(v))
 #define PR() ((int)g_pr())
 #define SETPR(v) g_pr_set((uint32_t)(v))
+uint32_t g_hook(uint32_t addr, int n, uint32_t value);
+#define HOOK(addr, n, v) ((int)g_hook((addr), (n), (uint32_t)(v)))
 uint32_t g_mac_reg(int high);
 void g_mac_reg_set(int high, uint32_t value);
 #define MACH() ((int)g_mac_reg(1))
@@ -227,6 +231,7 @@ typedef volatile unsigned short *H16PTR;
 #define SETIN(n, v) ((void)(v))
 #define PR() (0)
 #define SETPR(v) ((void)(v))
+#define HOOK(addr, n, v) (v)
 #define MACH() (0)
 #define MACL() (0)
 #define SETMACH(v) ((void)(v))

@@ -177,6 +177,12 @@ rest. A call from the C to a function that is not swapped runs the generated one
 is not swapped if the C jumps to an address inside another function, since the recompile has no entry there.
 `tests/test_targets.py` checks every call and jump target of the C is a function the recompile has.
 
+A `[[hook]]` in `game.toml` makes the generated code call the runtime's `sh2_hook` after one instruction, and the
+invincibility of `--invincible` routes is three such hooks, each setting a register. The C of a function with a hooked
+instruction calls `HOOK(addr, n, v)` where that instruction sets rn to v, which runs the hook on the context in the build
+and is v in the cosim; `gen.py` refuses to swap a hooked function whose C does not. The kernel's `setjmp`, `longjmp` and
+task switch have hooks that run the runtime's own code, and are `asm`.
+
 ## Functions a task can park in
 
 A task parks inside a call to the game's yield and comes back at the call's return address, either on the

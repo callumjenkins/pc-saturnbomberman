@@ -107,6 +107,14 @@ void g_reg_in(int n, uint32_t value)
     g_regs[n] = value;
 }
 
+/* No hook is set in the cosim, as in a run without --hook. */
+uint32_t g_hook(uint32_t addr, int n, uint32_t value)
+{
+    (void)addr;
+    (void)n;
+    return value;
+}
+
 uint32_t g_pr(void)
 {
     return g_pr_value;

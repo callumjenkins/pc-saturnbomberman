@@ -2401,6 +2401,7 @@ int f0605DF00(int);
 int f0605DF9C(void);
 void f0605E17A(void);
 int f0605E266(int);
+int f0605E504(int);
 void f0605E592(unsigned short);
 int f0605E5D8(int);
 int f0605E69E(void);
@@ -2871,6 +2872,7 @@ void f0606CD0C(int, int, int, int);
 int f0606CE8C(unsigned char);
 int f0606CEB0(unsigned char);
 int f0606CED4(int, int);
+int f0606CF28(int);
 int f0606CF3E(int, int, int, int);
 int f0606D0CC(int, int, int, int);
 int f0606D18C(int);
@@ -9387,6 +9389,7 @@ void swap_f0605DF00(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0605DF00(
 void swap_f0605DF9C(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0605DF9C(); }
 void swap_f0605E17A(SH2Context& c) { InSwap in(c); f0605E17A(); }
 void swap_f0605E266(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0605E266((int)c.r[4]); }
+void swap_f0605E504(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0605E504((int)c.r[4]); }
 void swap_f0605E592(SH2Context& c) { InSwap in(c); f0605E592((unsigned short)c.r[4]); }
 void swap_f0605E5D8(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0605E5D8((int)c.r[4]); }
 void swap_f0605E69E(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0605E69E(); }
@@ -9857,6 +9860,7 @@ void swap_f0606CD0C(SH2Context& c) { InSwap in(c); f0606CD0C((int)c.r[4], (int)c
 void swap_f0606CE8C(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0606CE8C((unsigned char)c.r[4]); }
 void swap_f0606CEB0(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0606CEB0((unsigned char)c.r[4]); }
 void swap_f0606CED4(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0606CED4((int)c.r[4], (int)c.r[5]); }
+void swap_f0606CF28(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0606CF28((int)c.r[4]); }
 void swap_f0606CF3E(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0606CF3E((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0606D0CC(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0606D0CC((int)c.r[4], (int)c.r[5], (int)c.r[6], (int)c.r[7]); }
 void swap_f0606D18C(SH2Context& c) { InSwap in(c); c.r[0] = (uint32_t)f0606D18C((int)c.r[4]); }

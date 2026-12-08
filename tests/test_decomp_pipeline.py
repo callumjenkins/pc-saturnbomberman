@@ -43,7 +43,7 @@ def test_an_asm_row_keeps_its_state_and_reason_when_its_c_is_in_src(monkeypatch)
 
 def test_a_hook_on_an_inner_instruction_marks_its_function():
     code = {0x06006000: {0x06006000, 0x06006002, 0x06006004}, 0x06006010: {0x06006010, 0x06006012}}
-    assert status.holding(code, {0x06006004}) == {0x06006000}
+    assert status.holding(code, {0x06006004}) == {0x06006000: {0x06006004}}
 
 
 def test_batch_skips_a_hooked_function(monkeypatch):
