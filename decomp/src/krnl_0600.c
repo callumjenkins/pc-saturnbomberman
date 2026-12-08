@@ -6224,7 +6224,7 @@ int f060064E0(int r4, int r5, int r6, int r7)
     ST32((sp - 12), PR());
     SETSP((sp - 12));
     r4 = 0x060BC12C;
-    r0 = LD16(0x25F80004);
+    r0 = LD16(VDP2_TVSTAT);
     if ((r0 & 1) == 0) {
         r3 = 223;
         c1003 = 1;
@@ -9286,7 +9286,7 @@ int f0600B0B8(void)
     SETSP((sp - 160));
     r0 = GCALL0(0x0609AFF4);
     r14 = 0;
-    ST32(0x25E00000, 0);
+    ST32(VDP2_VRAM, 0);
     ST16(sp - 160, 0);
     r0 = GCALL3(0x06099CDC, 0x25E5FFFE, 1, (sp - 160));
     SETR(14, 0);

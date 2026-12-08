@@ -13701,7 +13701,7 @@ int f06024048(int r4, int r5, int r6, int r7)
     SETPR(LD32((sp - 4)));
     SETSP(sp);
     UNFRAME(sp);
-    r0 = GJUMP4(0x06068E10, 1, 0x25E20000, 2, 1);
+    r0 = GJUMP4(0x06068E10, 1, VDP2_VRAM_A1, 2, 1);
     return r0;
 }
 
@@ -13719,7 +13719,7 @@ int f0602404E(int r4, int r5, int r6, int r7)
     SETPR(LD32((sp - 4)));
     SETSP(sp);
     UNFRAME(sp);
-    r0 = GJUMP4(0x06068E10, 1, 0x25E20000, 2, 1);
+    r0 = GJUMP4(0x06068E10, 1, VDP2_VRAM_A1, 2, 1);
     return r0;
 }
 
@@ -16813,12 +16813,12 @@ int f06028FA8(int r4, int r5, int r6, int r7)
     SETSP((sp - 8));
     ST32((sp - 12), PR());
     SETSP((sp - 12));
-    r13 = 0x20100063;
+    r13 = SMPC_SF;
     do {
         r2 = LD8(r13);
     } while (AGAIN(((r2 & 255) & r14) == r14));
     ST8(r13, r14);
-    ST8(0x2010001F, 26);
+    ST8(SMPC_COMREG, 26);
     do {
         r0 = LD8(r13);
         r0 = r0 & 255;
@@ -16851,7 +16851,7 @@ int f06028FA8(int r4, int r5, int r6, int r7)
                 r2 = LD8(r13);
             } while (AGAIN(((r2 & 255) & r14) == r14));
             ST8(r13, r14);
-            ST8(0x2010001F, 25);
+            ST8(SMPC_COMREG, 25);
             do {
                 r0 = LD8(r13);
                 r0 = r0 & 255;
@@ -24515,7 +24515,7 @@ int f060240CA(int r4, int r5, int r6, int r7)
     SETPR(LD32((sp - 4)));
     SETSP(sp);
     UNFRAME(sp);
-    r0 = GJUMP4(0x06068E10, 1, 0x25E20000, 2, 1);
+    r0 = GJUMP4(0x06068E10, 1, VDP2_VRAM_A1, 2, 1);
     return r0;
 }
 

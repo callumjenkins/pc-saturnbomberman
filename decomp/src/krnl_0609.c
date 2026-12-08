@@ -15378,7 +15378,7 @@ int f0609BAA4(int r4, int r5, int r6)
     r14 = r5;
     r12 = r4;
     r9 = 0x060A8DCC;
-    r10 = 0x25F00000;
+    r10 = VDP2_CRAM;
     r13 = 0x060FB8E4;
     v40 = (signed char)r6;
     r0 = GCALL5(0x0609BA80, r12, 0, 0, 0, v40);
@@ -15401,7 +15401,7 @@ int f0609BAA4(int r4, int r5, int r6)
                         r7 = R(7);
                         SETIN(0, r0);
                         r0 = GCALL5(r9, r12, 0, (v40 & 255), r7, v40);
-                        r0 = 0x25F00000;
+                        r0 = VDP2_CRAM;
                     } else {
                         while (1) {
                             r0 = r5 << 2;
@@ -15416,7 +15416,7 @@ int f0609BAA4(int r4, int r5, int r6)
                                     r7 = R(7);
                                     SETIN(0, r0);
                                     r0 = GCALL5(r9, r12, 0, (v40 & 255), r7, v40);
-                                    r0 = 0x25F00000;
+                                    r0 = VDP2_CRAM;
                                     break;
                                 }
                             } else {
@@ -15473,7 +15473,7 @@ int f0609BAA4(int r4, int r5, int r6)
                             r7 = R(7);
                             SETIN(0, r0);
                             r0 = GCALL5(r9, r12, 0, (v40 & 255), r7, v40);
-                            r0 = 0x25F00000;
+                            r0 = VDP2_CRAM;
                         } else {
                             while (1) {
                                 r0 = r5 << 2;
@@ -15488,7 +15488,7 @@ int f0609BAA4(int r4, int r5, int r6)
                                         r7 = R(7);
                                         SETIN(0, r0);
                                         r0 = GCALL5(r9, r12, 0, (v40 & 255), r7, v40);
-                                        r0 = 0x25F00000;
+                                        r0 = VDP2_CRAM;
                                         break;
                                     }
                                 } else {
@@ -15544,7 +15544,7 @@ int f0609BAA4(int r4, int r5, int r6)
                                 r7 = R(7);
                                 SETIN(0, r0);
                                 r0 = GCALL5(r9, r12, 0, (v40 & 255), r7, v40);
-                                r0 = 0x25F00000;
+                                r0 = VDP2_CRAM;
                             } else {
                                 while (1) {
                                     r0 = r5 << 2;
@@ -15559,7 +15559,7 @@ int f0609BAA4(int r4, int r5, int r6)
                                             r7 = R(7);
                                             SETIN(0, r0);
                                             r0 = GCALL5(r9, r12, 0, (v40 & 255), r7, v40);
-                                            r0 = 0x25F00000;
+                                            r0 = VDP2_CRAM;
                                             break;
                                         }
                                     } else {
@@ -15610,7 +15610,7 @@ int f0609BAA4(int r4, int r5, int r6)
                             r7 = R(7);
                             SETIN(0, r0);
                             r0 = GCALL5(r9, r12, 0, (v40 & 255), r7, v40);
-                            r0 = 0x25F00000;
+                            r0 = VDP2_CRAM;
                         } else {
                             while (1) {
                                 r0 = r5 << 2;
@@ -15625,7 +15625,7 @@ int f0609BAA4(int r4, int r5, int r6)
                                         r7 = R(7);
                                         SETIN(0, r0);
                                         r0 = GCALL5(r9, r12, 0, (v40 & 255), r7, v40);
-                                        r0 = 0x25F00000;
+                                        r0 = VDP2_CRAM;
                                         break;
                                     }
                                 } else {

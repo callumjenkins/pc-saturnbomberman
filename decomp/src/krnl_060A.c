@@ -17255,7 +17255,7 @@ int f060A5398(int r4, int r5, int r6, int r7)
     SETIN(0, r0);
     r0 = GCALL2(r2, r14, 0);
     r13 = (r13 << 2) << 2;
-    ST32(0x25FE0010 + (r13 << 1), 0x101);
+    ST32(SCU_D0EN + (r13 << 1), 0x101);
     r0 = LD32(sp - 28);
     r3 = (SR() & ~1) | ((unsigned)r13 >> 31);
     r0 = (((r0 & 15) << 2) << 2) | (r3 & -241);
@@ -28970,7 +28970,7 @@ int f060ADE9E(int r4, int r5, int r6, int r7)
             r0 = (SR() & ~1) | 1;
             SETSR(((r0 & -241) | 240));
             r4 = 1;
-            r0 = LD16(0x25F80004);
+            r0 = LD16(VDP2_TVSTAT);
             if ((((r0 & 0xFFFF) & 1) & ((r0 & 0xFFFF) & 1)) == 0) {
                 r0 = LD32(0x06000324);
                 if (!((r0 & r0) == 0)) {

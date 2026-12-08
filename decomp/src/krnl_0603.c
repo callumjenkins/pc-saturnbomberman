@@ -12068,7 +12068,7 @@ int f06030E20(int r4, int r5, int r6, int r7)
     r5 = LD32(r14);
     SETSP((sp - 8));
     SETPR(0x06030E76);
-    r0 = GCALL2(0x06009470, 1, (r5 + 0x25E00000));
+    r0 = GCALL2(0x06009470, 1, (r5 + VDP2_VRAM));
     SETPR(LD32((sp - 8)));
     SETSP((sp - 4));
     SETR(14, LD32((sp - 4)));
@@ -17591,12 +17591,12 @@ int f06039016(int r4, int r5, int r6, int r7)
     r1 = LD32(0x060C0AA8);
     if ((r1 & r1) == 0) {
         r4 = 1;
-        r5 = 0x20100063;
+        r5 = SMPC_SF;
         do {
             r3 = LD8(r5);
         } while (AGAIN(((r3 & 255) & r4) == r4));
         ST8(r5, r4);
-        ST8(0x2010001F, 25);
+        ST8(SMPC_COMREG, 25);
         do {
             r0 = LD8(r5);
             r0 = r0 & 255;
