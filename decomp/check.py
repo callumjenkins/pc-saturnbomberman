@@ -70,14 +70,18 @@ class Counting(sh2emu.CPU):
     _operators: dict[int, bool] = {}
     seen: set[tuple[int, bool]] | None = None     # (pc, taken) for each conditional branch of the called function's own code
     saved_slots: set[int] | frozenset[int] = frozenset()   # where the function pushed the registers it gives back, as it was entered
+    under_test = True
     stub: list[int] | None = None                 # when set, a call out of the function's own code returns the next of these without running
 
-    def call(self, entry: int, max_steps: int = STEP_LIMIT, **regs: int) -> int:
+    def call(self, entry: int, max_steps: int = STEP_LIMIT, under_test: bool = True, **regs: int) -> int:
+        """Runs the function at `entry`. One the host build calls is not `under_test`: what it reads of its own saved
+        registers and of the stack is its own business, as the C has nothing that stands for it."""
         self.code, self.outer = self._body(entry), []
         self.own = self.code
         self.entry_sp = regs.get("r15", self.r[15])
+        self.under_test = under_test
         self.saved_slots = set()
-        self.mem.stack_written = set()
+        self.mem.stack_written = set() if under_test else None
         self.mem.stack_span = (self.entry_sp - STACK_BELOW, self.entry_sp)
         self._popping = False
         self.mem.saved_slots = self.saved_slots
@@ -135,7 +139,7 @@ class Counting(sh2emu.CPU):
         self.executed += 1
         if low < self.r[15] <= low + STACK_BELOW and self.mem.stack_written:     # what a returned call pushed is stale: a later read of it is of leftovers
             self.mem.stack_written.difference_update(range(low, self.r[15]))
-        if self.executed <= PROLOGUE and self.code is self.own and self._saves_register(ins):
+        if self.executed <= PROLOGUE and self.code is self.own and self._saves_register(ins) and self.under_test:
             self.saved_slots.add(self.r[15])
         op = ins.op
         if self.seen is not None and op in CONDITIONAL and pc in self.own and self.code is self.own:
@@ -341,8 +345,8 @@ def hook_for(cpu, state, junk: list[int], lib: ctypes.CDLL):
             cpu.r[:8] = junk
             cpu.r[:4] = regs[:4]                                # r0 to r3 are what the C set in the context with SETIN
             if n < 0:
-                return cpu.call(addr, **{"r%d" % i: args[i] for i in range(-n)})
-            return cpu.call(addr, **{"r%d" % (4 + i): args[i] for i in range(min(n, 4))})
+                return cpu.call(addr, under_test=False, **{"r%d" % i: args[i] for i in range(-n)})
+            return cpu.call(addr, under_test=False, **{"r%d" % (4 + i): args[i] for i in range(min(n, 4))})
         except Exception as e:                      # an access outside the mapped memory, or no return
             state["error"] = str(e)
             return 0

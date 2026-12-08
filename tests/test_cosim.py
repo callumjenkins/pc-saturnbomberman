@@ -469,7 +469,13 @@ PUSH_R8 = sh2.encode("mov.l Rm,@-Rn", 15, 8, 0)
 POP_R8 = sh2.encode("mov.l @Rm+,Rn", 8, 15, 0)
 
 
-def run_with_a_saved_register(monkeypatch, *body: int) -> check.Counting:
+SAVED_SLOT_ACCESSES = [
+    pytest.param(sh2.encode("mov.l Rm,@Rn", 15, 1, 0), id="a store over it"),
+    pytest.param(sh2.encode("mov.l @Rm,Rn", 1, 15, 0), id="a load of it"),
+]
+
+
+def run_with_a_saved_register(monkeypatch, *body: int, under_test: bool = True) -> check.Counting:
     words = [PUSH_R8, *body, RTS, POP_R8]
     mem = sh2emu.Memory()
     ram = mem.add(0x06000000, 0x100000)
@@ -480,7 +486,7 @@ def run_with_a_saved_register(monkeypatch, *body: int) -> check.Counting:
     machine.attach(cpu)
     monkeypatch.setattr(check.Counting, "_code", {BASE: {BASE + 2 * i for i in range(len(words))}})
     counting = check.counting(cpu)
-    counting.call(BASE)
+    counting.call(BASE, under_test=under_test)
     return counting
 
 
@@ -488,13 +494,15 @@ def test_a_function_that_pops_what_it_pushed_in_its_prologue_runs_to_the_end(mon
     run_with_a_saved_register(monkeypatch)
 
 
-@pytest.mark.parametrize("access", [
-    pytest.param(sh2.encode("mov.l Rm,@Rn", 15, 1, 0), id="a store over it"),
-    pytest.param(sh2.encode("mov.l @Rm,Rn", 1, 15, 0), id="a load of it"),
-])
+@pytest.mark.parametrize("access", SAVED_SLOT_ACCESSES)
 def test_a_trial_in_which_the_function_touches_a_register_it_saved_other_than_to_pop_it_is_skipped(monkeypatch, access):
     with pytest.raises(sh2emu.MemoryError_, match="saved"):
         run_with_a_saved_register(monkeypatch, access)
+
+
+@pytest.mark.parametrize("access", SAVED_SLOT_ACCESSES)
+def test_a_function_the_host_build_calls_may_touch_a_register_it_saved(monkeypatch, access):
+    run_with_a_saved_register(monkeypatch, access, under_test=False)
 
 
 def test_the_slots_a_call_saved_are_forgotten_when_it_returns(monkeypatch):
